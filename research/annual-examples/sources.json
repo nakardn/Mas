@@ -1,0 +1,32 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "file": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Relevant extracted text read on PDF5,30,31,71,72,73,98; visually inspected PDF73 and98. No whole-document review."
+    },
+    {
+      "file": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "Extracted PDF10-12 read; PDF10 annual bracket table visually inspected. No whole-document review."
+    },
+    {
+      "file": "research/discharged-credit/mod-tax.html",
+      "url": "https://www.hachvana.mod.gov.il/Benefits/migufey/Pages/kitsbat.aspx",
+      "bytes": 118293,
+      "sha256": "fd46043cba9544e247b291759cfcd29b988f3ff1a874cf6bd04013216a489f49",
+      "readScope": "Tax explanation and July-start half-year example read from archived HTML with markup removed. Ministry of Defense source, not Tax Authority."
+    }
+  ],
+  "evidenceImages": [
+    "research/annual-examples/guide2025-p98.png",
+    "research/annual-examples/payroll2026-p10.png",
+    "research/annual-examples/guide2025-p73.png"
+  ]
+}

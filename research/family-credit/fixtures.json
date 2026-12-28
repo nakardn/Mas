@@ -1,0 +1,318 @@
+{
+  "checkedOn": "2026-11-06",
+  "method": "Independent arithmetic from annualpoint2904; no productmodule imports or calls. Component amounts, not complete assessment/refund.",
+  "fixtures": [
+    {
+      "id": "published-working-spouse-child",
+      "kind": "published-official-component-illustration",
+      "source": "Annualguide2025 PDF66",
+      "conditions": "Registeredspouse, combinedassessment, spousebusinesspersonalexertionincome, qualifyingchildren; lowincomeexclusion not triggered",
+      "expected": {
+        "additionalPoints": 2,
+        "nominalCredit": 5808
+      },
+      "limits": "Guidepublishes two points, not this exact taxbill or withheldsum; currencyvalue is independently extended."
+    },
+    {
+      "id": "published-separate-maintained-spouse",
+      "kind": "published-official-component-illustration",
+      "source": "Annualguide2025 PDF67",
+      "conditions": "Woman separatelyassessed, nonworkingmaintainedspouse, actualspecial37status, childpoints",
+      "expected": {
+        "additionalPoints": 0.5,
+        "nominalCredit": 1452
+      }
+    },
+    {
+      "id": "nominal-2025-0.5",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "points": 0.5
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 1452
+      }
+    },
+    {
+      "id": "nominal-2025-1",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "points": 1
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 2904
+      }
+    },
+    {
+      "id": "nominal-2025-1.5",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "points": 1.5
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 4356
+      }
+    },
+    {
+      "id": "nominal-2025-1.75",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "points": 1.75
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 5082
+      }
+    },
+    {
+      "id": "nominal-2025-2",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "points": 2
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 5808
+      }
+    },
+    {
+      "id": "nominal-2026-0.5",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "points": 0.5
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 1452
+      }
+    },
+    {
+      "id": "nominal-2026-1",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "points": 1
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 2904
+      }
+    },
+    {
+      "id": "nominal-2026-1.5",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "points": 1.5
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 4356
+      }
+    },
+    {
+      "id": "nominal-2026-1.75",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "points": 1.75
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 5082
+      }
+    },
+    {
+      "id": "nominal-2026-2",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "points": 2
+      },
+      "expected": {
+        "pointValue": 2904,
+        "nominalCredit": 5808
+      }
+    },
+    {
+      "id": "38-clean-boundary-false--0.01",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "childAllowance": false,
+        "spouseIncome": 25409.99,
+        "noNewcomerInteraction": true
+      },
+      "expected": {
+        "threshold": 25410,
+        "excludeSpouseIncome": true,
+        "additional38Points": 0
+      }
+    },
+    {
+      "id": "38-clean-boundary-false-0",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "childAllowance": false,
+        "spouseIncome": 25410,
+        "noNewcomerInteraction": true
+      },
+      "expected": {
+        "threshold": 25410,
+        "excludeSpouseIncome": true,
+        "additional38Points": 0
+      }
+    },
+    {
+      "id": "38-clean-boundary-false-0.01",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "childAllowance": false,
+        "spouseIncome": 25410.01,
+        "noNewcomerInteraction": true
+      },
+      "expected": {
+        "threshold": 25410,
+        "excludeSpouseIncome": false,
+        "additional38Points": 1.75
+      }
+    },
+    {
+      "id": "38-clean-boundary-true--0.01",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "childAllowance": true,
+        "spouseIncome": 29039.99,
+        "noNewcomerInteraction": true
+      },
+      "expected": {
+        "threshold": 29040,
+        "excludeSpouseIncome": true,
+        "additional38Points": 0
+      }
+    },
+    {
+      "id": "38-clean-boundary-true-0",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "childAllowance": true,
+        "spouseIncome": 29040,
+        "noNewcomerInteraction": true
+      },
+      "expected": {
+        "threshold": 29040,
+        "excludeSpouseIncome": true,
+        "additional38Points": 0
+      }
+    },
+    {
+      "id": "38-clean-boundary-true-0.01",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2026,
+        "childAllowance": true,
+        "spouseIncome": 29040.01,
+        "noNewcomerInteraction": true
+      },
+      "expected": {
+        "threshold": 29040,
+        "excludeSpouseIncome": false,
+        "additional38Points": 2
+      }
+    },
+    {
+      "id": "39-helper-nochild",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "verifiedCombinedAssessment": true,
+        "helperHoursEachWeek": 24,
+        "qualifyingMonths": 9,
+        "childAllowance": false,
+        "chosenRoute": "39"
+      },
+      "expected": {
+        "points": 1.5,
+        "nominalCredit": 4356
+      },
+      "limits": "Do not also grant38or infer actualhelpfrom totals."
+    },
+    {
+      "id": "credit-capacity-floor",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "nominalCredit": 2904,
+        "independentlyVerifiedAvailableTax": 1000
+      },
+      "expected": {
+        "usedCredit": 1000,
+        "unusedNominal": 1904,
+        "refundOrGrant": null
+      }
+    },
+    {
+      "id": "41-externally-established-baskets",
+      "kind": "constructed-formula-trace-not-entitlement",
+      "input": {
+        "verifiedNonregisteredSpouse": true,
+        "unmarriedMonths": 6,
+        "unmarriedPointBasket": 2.25,
+        "marriedMonths": 6,
+        "marriedPointBasket": 3.25
+      },
+      "expected": {
+        "annualEquivalentPoints": 2.75,
+        "nominalCredit": 7986
+      },
+      "limits": "Thebasketvaluesandfullmonthassignmentareexternallyestablished; notanexampleofactualeligibilityorweddingmonthrule."
+    },
+    {
+      "id": "40B-age-category-2025",
+      "kind": "constructed-age-table-from-official-yearwording",
+      "input": {
+        "year": 2025
+      },
+      "expected": {
+        "selfQualifyingBirthYears": [
+          2008,
+          2009
+        ],
+        "turning18BirthYear": 2007,
+        "turning18Qualifies": false,
+        "points": 1,
+        "nominalCredit": 2904
+      },
+      "limits": "No automaticspouseallocation and no pointperperson."
+    },
+    {
+      "id": "40B-age-category-2026",
+      "kind": "constructed-age-table-from-official-yearwording",
+      "input": {
+        "year": 2026
+      },
+      "expected": {
+        "selfQualifyingBirthYears": [
+          2009,
+          2010
+        ],
+        "turning18BirthYear": 2008,
+        "turning18Qualifies": false,
+        "points": 1,
+        "nominalCredit": 2904
+      },
+      "limits": "No automaticspouseallocation and no pointperperson."
+    }
+  ]
+}

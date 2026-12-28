@@ -1,0 +1,208 @@
+{
+  "checked": "2026-11-19",
+  "sources": [
+    {
+      "id": "judgment-refund",
+      "title": "Tax Authority Instruction 3/2020 · interest on repayment after judgment",
+      "url": "https://www.gov.il/BlobFolder/policy/3-2020-income-tax-inst-/he/Policy_IncomeTaxInst_hor-03-2020.pdf",
+      "path": "research/legal-resolution-appeal-procedure/judgment-refund-notes.json",
+      "format": "web",
+      "readScope": "Section 2.17 of the instruction, assessment code 11, and the legislation on the 2025 interest-law reform.",
+      "capture": "Dated research note with direct links to the Tax Authority instruction, the Act and the commencement order.",
+      "bytes": 968,
+      "sha256": "602777e05aac1a8e37a967c8edceec32488236781a94905c5272f4d48f28ea9c"
+    },
+    {
+      "id": "rental-amendment159",
+      "title": "Enacted Amendment 159 · Gazette 2112",
+      "url": "https://fs.knesset.gov.il/17/law/17_lsr_300771.pdf",
+      "path": "research/legal-resolution-appeal-procedure/rental-amendment159.pdf",
+      "readScope": "PDF 1, printed page 2. Section 1 inserts §122(a1) and repeals old §122(b). Section 2 sets application and transition.",
+      "capture": "Original Knesset Gazette PDF, visually checked.",
+      "bytes": 53989,
+      "sha256": "1439ef8a2cea1bdeec53d44cdc765c4f4fd9930a06035850178d9d85f25d910b"
+    },
+    {
+      "id": "rental-decision403-10",
+      "title": "Jerusalem District Court · Tax appeal 403/10",
+      "url": "https://www.capitax.co.il/Attachments/403-10.pdf",
+      "path": "research/legal-resolution-appeal-procedure/rental-decision403-10.pdf",
+      "readScope": "PDF 30, §§55–56, rate eligibility before and after Amendment 159 and 2006 transition.",
+      "capture": "Original court decision archived by Capitax. PDF page 30 visually checked.",
+      "bytes": 1040730,
+      "sha256": "16991af7bf296f1564456e6fc88b50bdcfcf0de4e3cde666b4d00ff9ba706f55"
+    },
+    {
+      "id": "rental-decision11034",
+      "title": "Central District Court · Tax appeal 11034-02-13",
+      "url": "https://www.capitax.co.il/Attachments/11034-02-13.pdf",
+      "path": "research/legal-resolution-appeal-procedure/rental-decision11034.pdf",
+      "readScope": "PDF 2, paragraph 7(b), reduction in assessed residential rental tax and the Tax Authority’s stated position.",
+      "capture": "Original court decision archived by Capitax. PDF page 2 visually checked.",
+      "bytes": 471716,
+      "sha256": "a30cbc7637d74a2bfe593e561b32339fc87454ded020a962418e47019aa565d1"
+    },
+    {
+      "id": "rental-ita-2024",
+      "title": "Tax Authority · Section 122 notice of 10 January 2024",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-281223/he/IncomeTax_IncomeTaxRepresentInfo_represent-info-281223.pdf",
+      "path": "research/legal-resolution-appeal-procedure/rental-ita-2024.pdf",
+      "readScope": "PDF 1, describes the §122(f) deduction and late-payment additions.",
+      "capture": "Direct Tax Authority PDF. Its own heading dates it 10 January 2024. Page 1 visually checked.",
+      "bytes": 127687,
+      "sha256": "406b972a3b8885f44ad22e066817ad79213acbfa6b695f8f10cf4fb21e5c91c0"
+    },
+    {
+      "id": "rules",
+      "title": "Income tax appeal regulations · earlier retained text",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100079.pdf",
+      "path": "research/legal-resolution-appeal-procedure/rules.pdf",
+      "readScope": "PDF 1–2, regulations 2–6. Read with the 2021 amendment.",
+      "capture": "National Insurance hosted copy through the amendments identified in its footnotes.",
+      "bytes": 63085,
+      "sha256": "f44e4d6854c3e817eca91e840fb49ec7c4a76c57ecc961967dfa55b694c9f06a"
+    },
+    {
+      "id": "update",
+      "title": "2021 income tax appeal procedure amendment · Gazette 9512",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law2021-10/he/LegalInformation_kesher_%D7%AA%D7%A7%D7%A0%D7%95%D7%AA%20%D7%91%D7%99%D7%AA%20%D7%9E%D7%A9%D7%A4%D7%98%20%D7%A2%D7%A8%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%91%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%20%D7%9E%D7%A1%20%D7%94%D7%9B%D7%A0%D7%A1%D7%94%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20%D7%94%D7%AA%D7%A9%D7%A4%D7%90-2021.pdf",
+      "path": "research/legal-resolution-appeal-procedure/update.pdf",
+      "readScope": "PDF 1–2, §§3–10. Notice, pleadings, civil procedure references and transition.",
+      "capture": "Ministry of Justice hosted Gazette publication, printed pages 3786–3787.",
+      "bytes": 48415,
+      "sha256": "3a6501c469e8ce367f0735db683f497d955261144c9ac6a1898e753c81dad5b4"
+    },
+    {
+      "id": "btl-appeal-right",
+      "title": "National Insurance-hosted Income Tax Ordinance · appeal and payment provisions",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "readScope": "PDF 139, 146 and 149, court decisions, further appeal and payment obligations.",
+      "capture": "Retained consolidation used by the ordinance reader.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "civil-appeal-period",
+      "title": "Civil Procedure Regulation 137 · Gazette 8669 and official guidance",
+      "url": "https://olaw.org.il/takanot/takanot-8669.pdf#page=8",
+      "path": "research/legal-resolution-appeal-procedure/civil-appeal-period-notes.json",
+      "format": "web",
+      "readScope": "Original Gazette, amending Gazette §45 and official Ministry of Justice and Judiciary explanations.",
+      "capture": "Dated research note with direct references to published materials.",
+      "bytes": 1056,
+      "sha256": "1ba2ef3bafa797e88ab1813b652bca6f0aa7272535e9f7ea1bc6b6e6acdc3de1"
+    },
+    {
+      "id": "court-recess",
+      "title": "Court recess schedule and Civil Procedure Regulation 179(b)",
+      "url": "https://www.gov.il/BlobFolder/policy/manager_of_courts_directives_courts_recess_duty/he/mva625.pdf#page=1",
+      "path": "research/legal-resolution-appeal-procedure/court-recess-notes.json",
+      "format": "web",
+      "readScope": "Civil Procedure Regulation 179, regular court recess periods and the separate last-day rules for Friday and Saturday.",
+      "capture": "Dated research note linking the enacted rules and the Courts Administration directions.",
+      "bytes": 2728,
+      "sha256": "1607e3a86746994c60d8ea76f77f4e4d4f0b05b930102ecb46b96277a9a432b5"
+    },
+    {
+      "id": "payment-after-decision",
+      "title": "Official examples of payment after a tax decision",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/taxes_b_spring_2023/he/roei_heshbon_test_exmes_taxes_b_spring_2023.pdf",
+      "path": "research/legal-resolution-appeal-procedure/payment-after-decision-notes.json",
+      "format": "web",
+      "readScope": "Tax Authority assessment codes and holiday-payment guide, the Council’s worked solution, Amendments 64 and 99, and the 1998 reporting-date postponement law.",
+      "capture": "Dated research note linking both official documents.",
+      "bytes": 2403,
+      "sha256": "77f2fd47de65f74ea030f3e0ea77d275b8fb155b0d8819258afe31889157797a"
+    },
+    {
+      "id": "amendment118",
+      "title": "Enacted Amendment 118 · Gazette 1690",
+      "url": "https://fs.knesset.gov.il/14/law/14_lsr_211570.pdf",
+      "path": "research/legal-resolution-appeal-procedure/amendment118.pdf",
+      "readScope": "Printed pages 10–11, §§5 and 6 inserting Ordinance §187(d) and the §190 midpoint rule, and §8 governing application.",
+      "capture": "Knesset-hosted original Gazette scan, both pages visually checked.",
+      "bytes": 107778,
+      "sha256": "a8d00998073e1f7e3cf97b3311030526c8a1a2817d83676824b13aada49f536f"
+    },
+    {
+      "id": "order1953",
+      "title": "Income Tax Payment on Filing Order · Gazette 362",
+      "url": "https://olaw.org.il/takanot/takanot-0362.pdf",
+      "path": "research/legal-resolution-appeal-procedure/payment-order1953.pdf",
+      "readScope": "PDF 1–2, cover and payment order §1 on printed page 1048.",
+      "capture": "Original Gazette scan archived by OLAW. Both pages were visually checked.",
+      "bytes": 500561,
+      "sha256": "525bdf3a3c519ed2886e6e1c5c9ffd2da6e0b537b2cb9b389da3cd6997223c5d"
+    },
+    {
+      "id": "return-guide2025",
+      "title": "Tax Authority 2025 annual guide · payment with the return",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "readScope": "PDF 120, printed page 118, Chapter H §10(a) and footnote 29.",
+      "capture": "Retained official PDF. The payment timing and balance wording were visually checked.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "amendment52",
+      "title": "Enacted Amendment 52 · Gazette 1050",
+      "url": "https://fs.knesset.gov.il/10/law/10_lsr_203794.pdf",
+      "path": "research/legal-resolution-appeal-procedure/amendment52.pdf",
+      "readScope": "Printed pages 158–159, §5 adding Ordinance §192A and §7(c) setting its application by notice dispatch.",
+      "capture": "Knesset-hosted original Gazette scan, both pages visually checked.",
+      "bytes": 101185,
+      "sha256": "4f07b63be3f2d89209d2f343f2c8bddf4dcdffac218de7618372779c3da690e9"
+    },
+    {
+      "id": "fees",
+      "title": "Judiciary court fees notice · effective 1 January 2026",
+      "url": "https://www.gov.il/BlobFolder/generalpage/fees_16/he/8869-11-19_fees_8869-11-19_fees_cf1126.pdf",
+      "path": "research/legal-resolution-appeal-procedure/fees.pdf",
+      "readScope": "PDF 1–2, commencement and District Court item 17.",
+      "capture": "Official accessible fee notice. Item 17 visually verified.",
+      "bytes": 208556,
+      "sha256": "7aabc3ed7969f03761db232459f2a0644023bce0a9b66f74149e852303062862"
+    },
+    {
+      "id": "judgment",
+      "title": "Supreme Court decision 6687/11 · Courts Administration v. Abutbul",
+      "url": "https://www.capitax.co.il/Attachments/6687-11.pdf",
+      "path": "research/legal-resolution-appeal-procedure/judgment.pdf",
+      "readScope": "PDF 3–5 and 27–28. Regulatory history, cessation notice and disposition.",
+      "capture": "Original court decision PDF hosted by a third-party legal archive.",
+      "bytes": 344323,
+      "sha256": "ec29aa79132105b049565693d04bb50ded250c6540f913791edb0e674182333c"
+    }
+  ],
+  "renderedProofs": [
+    {"path": "research/legal-resolution-appeal-procedure/rental-amendment159-1.png", "bytes": 122403, "sha256": "1d0e609a350b394e961d373302adaed9be23c81c8a0a3068aade15ff380ab902"},
+    {"path": "research/legal-resolution-appeal-procedure/rental-decision11034-02.png", "bytes": 173873, "sha256": "87800068d7b72002e2ccb6694945b268899a7f0ba8c3970f570dcf08d0b342a1"},
+    {"path": "research/legal-resolution-appeal-procedure/rental-decision403-10-30.png", "bytes": 199417, "sha256": "3ebe37d830564fc7ddffd6f2e89666ed968f21fdf1d12737959e28b669fe07a2"},
+    {"path": "research/legal-resolution-appeal-procedure/rental-ita-2024-1.png", "bytes": 144832, "sha256": "8da4e4d5fb9ae0385bc33ab99faf4f3c65a0a67128beea69824336c23bba0960"},
+    {"path": "research/legal-resolution-appeal-procedure/payment-order1953-01.png", "bytes": 88659, "sha256": "625a66d39e514ef62a270de355990b28039383ba68c37033bc9565776143c07f"},
+    {"path": "research/legal-resolution-appeal-procedure/payment-order1953-02.png", "bytes": 115736, "sha256": "0a71d184ee2604de22b698e325672b1df2f3130eb528ea5dc823fb068acce878"},
+    {"path": "research/legal-resolution-appeal-procedure/payment-guide-120.png", "bytes": 375412, "sha256": "4a342b152790de049a8c2afc71a16efafd854531f7c00ff9dfabad48f1bbc5a8"},
+    {
+      "path": "research/legal-resolution-appeal-procedure/amendment52-1.png",
+      "bytes": 138538,
+      "sha256": "34799fa0cdff8fb2db7160d7bb7679074c98351aa97118e190dc2f3f7e8a8483"
+    },
+    {
+      "path": "research/legal-resolution-appeal-procedure/amendment52-2.png",
+      "bytes": 121563,
+      "sha256": "a1b15052854dcdf563a9e7ab647890ad68ce732c97163ebccc45e9ef2d88be4a"
+    },
+    {
+      "path": "research/legal-resolution-appeal-procedure/amendment118-1.png",
+      "bytes": 166183,
+      "sha256": "7102feca5bc2973b836817e53a9ad0fd8ac876c06427c281c656c0067ff8a8b7"
+    },
+    {
+      "path": "research/legal-resolution-appeal-procedure/amendment118-2.png",
+      "bytes": 143762,
+      "sha256": "d07dfa84472fdddd28c631dbfd189da44e7a8d2ae432a71e816110b3dd33730e"
+    }
+  ]
+}

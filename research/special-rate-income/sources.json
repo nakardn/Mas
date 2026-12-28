@@ -1,0 +1,51 @@
+{
+  "checked": "2026-11-20",
+  "sources": [
+    {
+      "id": "law",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "PDF119–120:124/125/125A; retained structured3(vav)/8/121B; source discrepancy in124cross-reference retained",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "provenance": "Retained official-hosted primary PDF, unchanged"
+    },
+    {
+      "id": "guide2025",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF38/printed36:key money full payment/earlier accrual date;PDF40/printed38:maximum versus fixed rate, creator condition, post-death source/year and three field-split examples;PDF10additional-tax context",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "provenance": "Retained official-hosted primary PDF, unchanged"
+    }
+  ],
+  "priorYearSources": [
+    {
+      "year": 2023,
+      "path": "research/rentals/annual-routing-2023.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2024/he/IncomeTax_inst-05-2024.pdf#page=48",
+      "readScope": "§9.16 and three reporting examples, printed pp. 48–49. The first sentence omits the negation contradicted by example 1. Examples 2 and 3 limit the special-field amount to the relevant receipt and allocate the remainder.",
+      "bytes": 858703,
+      "sha256": "c087d58a3b87394c3f951c6e02f5afd31edef2bb64df8028cdfb198380ff4873"
+    },
+    {
+      "year": 2024,
+      "path": "research/credits/annual-routing-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-07-2025/he/IncomeTax_inst-07-2025.pdf#page=49",
+      "readScope": "§9.17 and three reporting examples, printed pp. 49–50. Example 3 prints ₪41,280 for the ordinary remainder, but the formula in the same sentence gives ₪60,280. The split follows the formula and reconciles to the receipt.",
+      "bytes": 928875,
+      "sha256": "8495a5f54cb608bb94db884ef3ea707ec58db0ca648164769f734b69460ea020"
+    }
+  ],
+  "differences": [
+    "Retained official law124prints161where structured reading has121; raw Hebrew unchanged.",
+    "2025guide40heading and body disagree on258/272allocation. This tool uses the explicit body and three worked examples and discloses the conflict."
+  ],
+  "open": [
+    "Actual source/entitlement, residence/treaty/company and recipient/year decisions",
+    "Calendar/extension and actual payment acceptance, eviction/depreciation costs,8(a)/(b)/(c)spreading",
+    "Death-grant/disability exemptions, mixed special-rate ordering, credits and actual2026forms",
+    "Full historical/regulatory/effective-date and subsequent-amendment review"
+  ]
+}

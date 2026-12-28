@@ -1,0 +1,1018 @@
+{
+  "checked": "2026-11-30",
+  "inputs": [
+    {
+      "path": "research/legal-review-charge/sources.json",
+      "sha256": "91da818d5279ba4b3634bb222f4ddeaa38c84e48d43cc84503d982dc43921bd2"
+    },
+    {
+      "path": "research/legal-review-charge/reviews.json",
+      "sha256": "5e2d6bdab7e8610e30e569ce02feca31ffed37848533a9a24f424d3b8ee574f2"
+    },
+    {
+      "path": "research/legal-review-source/sources.json",
+      "sha256": "c8677c9e47e609b319c30d1ec73b73138edc7ae4a2485420166deaea7a4f4513"
+    },
+    {
+      "path": "research/legal-review-source/reviews.json",
+      "sha256": "59625219b3c80720ab488c1d3eace45ea1a6038e2ce84b208f204183f92ec6e9"
+    },
+    {
+      "path": "research/legal-review-timing/sources.json",
+      "sha256": "e716c50aa0ab566e16d64c04fefd9d31509b84af07373253760ec899eb37465a"
+    },
+    {
+      "path": "research/legal-review-timing/reviews.json",
+      "sha256": "c0c48c42288ff3c1cb6a555035777500ccb89fa2f95e966d1931321996c0a488"
+    },
+    {
+      "path": "research/legal-review-rates/sources.json",
+      "sha256": "de31f60116eaf8941fe08fdab8b3ce4564967dd8c30bd7f27a46980bf4116ae2"
+    },
+    {
+      "path": "research/legal-review-rates/reviews.json",
+      "sha256": "cddfa6a630564e03ec5211883c539075a02cf7443f4d6445d63c2c0405a4c7fa"
+    },
+    {
+      "path": "research/legal-review-offences/sources.json",
+      "sha256": "d55f315d37b7ab34a1d738d7aaf06617c040a65f44c85a353d138450534ad05e"
+    },
+    {
+      "path": "research/legal-review-offences/reviews.json",
+      "sha256": "1413ed51c418b3894fc1b1fa63acf9217677cca493b7b354a12673f0823d4045"
+    },
+    {
+      "path": "research/legal-review-administration/sources.json",
+      "sha256": "53df2d5d68d4177b08d8766db7205cea91f2a41aca875e690f05535aa936ee2b"
+    },
+    {
+      "path": "research/legal-review-administration/reviews.json",
+      "sha256": "1443d708668dd21d438957f918cd88b834420e0b8164f57d5c612332c01f798a"
+    },
+    {
+      "path": "research/legal-review-exemptions/sources.json",
+      "sha256": "717dde83c75435abbbf2c337a1f3d44d4f4ff0ac97cf05da0e20b11ee5b9fa40"
+    },
+    {
+      "path": "research/legal-review-exemptions/reviews.json",
+      "sha256": "2866935050e329b42eb46c8fcec56bfc84e538b2a949b98b8c12edd172e8ec99"
+    },
+    {
+      "path": "research/legal-review-deductions/sources.json",
+      "sha256": "5e6f7f66369e3e3079d75e59119dbda43eae68693e8028ab07e0c586923d11d3"
+    },
+    {
+      "path": "research/legal-review-deductions/reviews.json",
+      "sha256": "ea03ef3e9268baad246dec66fdf88b8bc2df0be972e116cc86afc960ffda7a07"
+    },
+    {
+      "path": "research/legal-review-credits/sources.json",
+      "sha256": "2e30494e1bdc4034ff27a0dd45975edb10957ac8f34456d2ab1ec0d3afb10bed"
+    },
+    {
+      "path": "research/legal-review-credits/reviews.json",
+      "sha256": "9e18ef27a326f525794b420e5518e5bee759f6a74e388c3166424be8346b071d"
+    },
+    {
+      "path": "research/legal-review-entities/sources.json",
+      "sha256": "1eaab19ed0f9510e286cf35568831168c6ea4ea8ccbf08dfa72c77cfe4cd6b0f"
+    },
+    {
+      "path": "research/legal-review-entities/reviews.json",
+      "sha256": "8c320fa55946ea9d37910325e4e6a515317a9963f54195614f6ac790ae35ce68"
+    },
+    {
+      "path": "research/legal-review-international/sources.json",
+      "sha256": "f14f85e598f6a39e7c6499ec6af4fb253c41bb5de58013b16a0954a55ec0909c"
+    },
+    {
+      "path": "research/legal-review-international/reviews.json",
+      "sha256": "f7a9bf92d3ed626d2b4e98bb072b32fa47d895468872ef43662f65bab218ad22"
+    },
+    {
+      "path": "research/legal-review-business/sources.json",
+      "sha256": "4ab2f51d08fc346271e336d624b3b50616e4706b9bc1470d3283240f5d95fb47"
+    },
+    {
+      "path": "research/legal-review-business/reviews.json",
+      "sha256": "7ac87a70cee2b249dfa8de0136f4374cb947087e67b8f491c7ea0efe62b26910"
+    },
+    {
+      "path": "research/legal-review-capital/sources.json",
+      "sha256": "86b1f9774e51896b730cd905a0e6661321d40dd084d859f03e862b3ed0226efd"
+    },
+    {
+      "path": "research/legal-review-capital/reviews.json",
+      "sha256": "be3500b42a2cd1f177d82a3baeab0f39033896f0e698edee9fd4600f0212a8ba"
+    },
+    {
+      "path": "research/legal-review-restructuring/sources.json",
+      "sha256": "d419e69e43455aa36343b70477811baa4da52b632a7daad0331ca9d7c4b3de3c"
+    },
+    {
+      "path": "research/legal-review-restructuring/reviews.json",
+      "sha256": "9b8173b6f983652d38970390a631d66429be38242ace94a15bd2315fabb4716b"
+    },
+    {
+      "path": "research/legal-review-representative/sources.json",
+      "sha256": "3debe86a341d6472a1260ad677ba967910a03090809237285234cbc4bfd77317"
+    },
+    {
+      "path": "research/legal-review-representative/reviews.json",
+      "sha256": "d016b2f2eb1c44c00f5b671299acf1c3df7644028399144f338236a4fe1ab7ac"
+    },
+    {
+      "path": "research/legal-review-schedules/sources.json",
+      "sha256": "fdf4ded994ee72a3c793b10b19bab717829b4c94ec1c3b23eb0a04ffab8a06d9"
+    },
+    {
+      "path": "research/legal-review-schedules/reviews.json",
+      "sha256": "500124af00c26069abc01d442d03a26aed73719f66b89af95f1341b5f31a1ecd"
+    },
+    {
+      "path": "research/legal-review-definitions/sources.json",
+      "sha256": "608297a6b973e568fb858df981c3daee5c50d78e3197eaaee5f9097b9d0fcd16"
+    },
+    {
+      "path": "research/legal-review-definitions/reviews.json",
+      "sha256": "446f9337535bfd708b1100b406cca6ea85e695dad4bdd72d6aac080ba0351a10"
+    },
+    {
+      "path": "research/legal-review-returns/sources.json",
+      "sha256": "185b13f065b496171a1bf8e1e2580b39f411af583307f3c06bd9375876ca1629"
+    },
+    {
+      "path": "research/legal-review-returns/reviews.json",
+      "sha256": "ba941ffe272054942c2ec5a1a0d40372111cf5199c2cdc28a9cb8d7625f5f4fe"
+    },
+    {
+      "path": "research/legal-review-assessment/sources.json",
+      "sha256": "ff698ea70e651f4c448cc18c4fdfb5971b8b71230bc4b93297d02cd4da8a9cb3"
+    },
+    {
+      "path": "research/legal-review-assessment/reviews.json",
+      "sha256": "c2242c270ba57e78c044e181a29ae24d7723f8f317b9e20b7daffce44765f807"
+    },
+    {
+      "path": "research/legal-review-withholding/sources.json",
+      "sha256": "0a5f89ddaa914320c11f9f8c51fd95f0d79c18774cc1c5d7ad6ead4d1de3eb91"
+    },
+    {
+      "path": "research/legal-review-withholding/reviews.json",
+      "sha256": "ae16198182d3a1c2381baf87745b9ba7c07a8aab643973f82ea4e58ae743f10b"
+    },
+    {
+      "path": "research/legal-review-collection/sources.json",
+      "sha256": "a4b401c28d13e3944ef75b4170f924ad65725d93806a5da5040d2c26f6a2de20"
+    },
+    {
+      "path": "research/legal-review-collection/reviews.json",
+      "sha256": "79090afcda404c7fc91e53293f3e484ac03bcab50bfc30103a4c9e5463e3529e"
+    },
+    {
+      "path": "research/legal-resolution-historical/findings.json",
+      "sha256": "368cec55f2b1328fad18c43c444c2618e7d2aaa6e3581d821a3b05b6a278e2f5"
+    },
+    {
+      "path": "research/legal-resolution-historical/sources.json",
+      "sha256": "0bc8f6105658ac3f48f58e5fd933a359d63ea2e242a1be1c240ea39c1cfafc66"
+    },
+    {
+      "path": "research/legal-resolution-capital/findings.json",
+      "sha256": "848578f6a5dbcd18481c6b8b85b1e3c09b506f9b64cc5b850550141fb836631a"
+    },
+    {
+      "path": "research/legal-resolution-capital/sources.json",
+      "sha256": "8c1c123475cd473399871597983c1b2fbf82d42f2869e084615d7348cf95b8ee"
+    },
+    {
+      "path": "research/legal-resolution-procedure/findings.json",
+      "sha256": "a5a50c83825b8e632fc74d7ae2f7c814094d1e98eeb8696cc05a4e4d582b56c9"
+    },
+    {
+      "path": "research/legal-resolution-procedure/sources.json",
+      "sha256": "447599ec72fc037986d493579e6a8a03cc9826fee0ec69d21cd2e07fced24aa8"
+    },
+    {
+      "path": "research/legal-resolution-exchange/findings.json",
+      "sha256": "6e2967507accc965cd2a185942c8d277921851609074c988e83b283ebdc351d6"
+    },
+    {
+      "path": "research/legal-resolution-exchange/sources.json",
+      "sha256": "4b7c6a12aaa0f05ee0b74d16fa8e7b797782de6d4daf91b5a6ba337ff9bac261"
+    },
+    {
+      "path": "research/legal-resolution-worker/findings.json",
+      "sha256": "46e3463e0b623727f9cb2ad0d2740abef0a064f6062914b9541a1a187cdd8967"
+    },
+    {
+      "path": "research/legal-resolution-worker/sources.json",
+      "sha256": "68db3c55127b2f100e97126194099c3fbaec1a985f35f54161700f88837c0924"
+    },
+    {
+      "path": "research/legal-resolution-lease/findings.json",
+      "sha256": "a235001126542e85e1741fe66a6d97a17690c6cd106d878225f7f98fa5156ad5"
+    },
+    {
+      "path": "research/legal-resolution-lease/sources.json",
+      "sha256": "70b422ddb0e91673716fa5b04d3b6fe002859c2f21a94622fcee174d8b1757a2"
+    },
+    {
+      "path": "research/legal-resolution-costs/findings.json",
+      "sha256": "6b4f27756b3f6f9e7bb0887a93dde21712f40ee68c2dfc1034d9c049cce1aedb"
+    },
+    {
+      "path": "research/legal-resolution-costs/sources.json",
+      "sha256": "87d1550ccaa9af9ffcf97106e61b0315ea5010a9548404a07c104e367bc8e875"
+    },
+    {
+      "path": "research/legal-resolution-savings/findings.json",
+      "sha256": "7dfd8d2e41d38ac3290ddaa344a26fa0e61ea57b0676b508059e210cab6676ae"
+    },
+    {
+      "path": "research/legal-resolution-savings/sources.json",
+      "sha256": "5925f4705b3c3abcf84b945eff723546acdedfb40775ff77c805f036a6852c55"
+    },
+    {
+      "path": "research/legal-resolution-pension-advice/findings.json",
+      "sha256": "2ee79ac54b52afc05958fa0ae57582cdae92cf6201d898348ae584118966d5d5"
+    },
+    {
+      "path": "research/legal-resolution-pension-advice/sources.json",
+      "sha256": "fa7b96fcdfc092ba77a91b4c5beccb13ad7fe67e404ffdd1c24fd8a3aadcdc04"
+    },
+    {
+      "path": "research/legal-resolution-deposit-history/findings.json",
+      "sha256": "cdf1bf3fbbcf3d4cb577ab16ed61a412cf96cbd2f9ad86d3db29678b8844ad1a"
+    },
+    {
+      "path": "research/legal-resolution-deposit-history/sources.json",
+      "sha256": "2701ac22409524a52c8fb83e4b8849c2d5e8e7960fca4db80f9b933d5b5e1825"
+    },
+    {
+      "path": "research/legal-resolution-water-sales/findings.json",
+      "sha256": "52da084ab08bece6a5b751845cf653624f431e884d4bd506f2116896bebdddb0"
+    },
+    {
+      "path": "research/legal-resolution-water-sales/sources.json",
+      "sha256": "c0bd9bd8051a5859a17190a66bab55b05eb9a39f2246c46d34e18b6b0556e65d"
+    },
+    {
+      "path": "research/legal-resolution-foreign-social/findings.json",
+      "sha256": "1d7af81866bf452bd0e279dab2765dcde2b02cd5ef9cfeda4f2935a85ded8afc"
+    },
+    {
+      "path": "research/legal-resolution-foreign-social/sources.json",
+      "sha256": "8f44bba5b9b651f19c743eeb175b5a453626e4394f0b8ab4263805f637bdd234"
+    },
+    {
+      "path": "research/legal-resolution-state-loan/findings.json",
+      "sha256": "f6007ac6ef14057e27177db5504c82db7fbc0e5d5b483ecb861750003c8a6204"
+    },
+    {
+      "path": "research/legal-resolution-state-loan/sources.json",
+      "sha256": "637fcb5a021c8e7162e14b823aa9d497494648fca6fe7a62ef13e06011a11ec5"
+    },
+    {
+      "path": "research/legal-resolution-deposit-residency/findings.json",
+      "sha256": "bcc1cbcb85d26ccad7d27d329aeabe940ddf08670ff557f6e43c04b5bbaf946e"
+    },
+    {
+      "path": "research/legal-resolution-deposit-residency/sources.json",
+      "sha256": "6730c7d278dca332e5146305e1609936340d8056955326ec61d23a3caf28f362"
+    },
+    {
+      "path": "research/legal-resolution-real-interest/findings.json",
+      "sha256": "b0a6654c4aba9ee03d1b3ed3d4cef96c2cd8634d5f87e5bdd34b3a062ce47648"
+    },
+    {
+      "path": "research/legal-resolution-real-interest/sources.json",
+      "sha256": "b1ab6377d213698fb7c275f6cf72d18d0418944b1a1e9de0ff5388e2783110eb"
+    },
+    {
+      "path": "research/legal-resolution-appeal-procedure/findings.json",
+      "sha256": "61cdbd4aaf2ce278bbe8b07974f83c4c219fe5d67dcb9564542af42649e78bfb"
+    },
+    {
+      "path": "research/legal-resolution-appeal-procedure/sources.json",
+      "sha256": "d25df9c3a8c39fa5d03dd2f0d2e5e91a99637ed141863519948d671d99db9826"
+    },
+    {
+      "path": "research/legal-resolution-ruling-fee/findings.json",
+      "sha256": "4b73738a14ac809cbc3581e50e5fa859a7c19fc71204fa7f11bfedb9ed5c3595"
+    },
+    {
+      "path": "research/legal-resolution-ruling-fee/sources.json",
+      "sha256": "e734dccfb8c8c2a2f0015ee764260f254f71c3f9460efc18f85de73ce34420bd"
+    },
+    {
+      "path": "research/legal-resolution-advance-discount/findings.json",
+      "sha256": "755d83dad9d02763329edd11a40c342ce483dcdbb668959e05b6ff6765c20d1e"
+    },
+    {
+      "path": "research/legal-resolution-advance-discount/sources.json",
+      "sha256": "bea18979d120cdbfaa6c91962543a0f0d229fdb93eee8475fc4f5a1e41f825b2"
+    },
+    {
+      "path": "research/legal-resolution-charter-exemption/findings.json",
+      "sha256": "f2544b748f3fd73ab5aeefcaaae51cd1ba9449078acdeba2e2ec94f13fa321bb"
+    },
+    {
+      "path": "research/legal-resolution-charter-exemption/sources.json",
+      "sha256": "1928fecc622b8d60bbed23f3774f0f2309704a8553d3e612dda05a5bdd55e5c9"
+    },
+    {
+      "path": "research/legal-resolution-debt-indexation/findings.json",
+      "sha256": "823e3e84dd1bf4089cf124d30431dbff530eafacaa31e8bb10f89be6c0cbf51e"
+    },
+    {
+      "path": "research/legal-resolution-debt-indexation/sources.json",
+      "sha256": "c8cb125030c5455988054aefc9b7015f62156d95a2e993b649894004a527a073"
+    },
+    {
+      "path": "research/legal-resolution-preferred-dividend/findings.json",
+      "sha256": "026ef2e7b4dcda83fe6be04b63c7a5333d20935cc60efb6f72f0a216f048e8ff"
+    },
+    {
+      "path": "research/legal-resolution-preferred-dividend/sources.json",
+      "sha256": "d04b4f9c77664baa34b84487c5ca1b14df995d28b601157b299d3e093ad3ddc7"
+    },
+    {
+      "path": "research/legal-resolution-company-income-direction/findings.json",
+      "sha256": "8d371b2ad32c4cd984c4abc4d8b6f4aff98abc7532518447f7c856b05c1c894b"
+    },
+    {
+      "path": "research/legal-resolution-company-income-direction/sources.json",
+      "sha256": "f5767492ecdab9fe32c528dffb4852c20dc322a1fd8a59df23abb9a9ff11cfb4"
+    },
+    {
+      "path": "research/legal-resolution-transparent-company/findings.json",
+      "sha256": "81bf7eb607b515146e8a65512b399d6fdf3ae70986f21c80273afbf2833e7706"
+    },
+    {
+      "path": "research/legal-resolution-transparent-company/sources.json",
+      "sha256": "bb95b47f9d9e7e2fb451c0068d3f325041aa13b0c01e4270521c12b8c46ad554"
+    },
+    {
+      "path": "research/legal-resolution-reserve-credit/findings.json",
+      "sha256": "b654e3c427062a7ae536c8d14d0ab5e252b3964248acf09ffcf1ed85904abe14"
+    },
+    {
+      "path": "research/legal-resolution-reserve-credit/sources.json",
+      "sha256": "d0c43b9f3b1feac39ee32da5b774300dc1c029429acfd79f3a9c7b19b0718ec1"
+    },
+    {
+      "path": "research/legal-resolution-vocational-credit/findings.json",
+      "sha256": "862b97abcdd0ae6456492a51f99a2498f0398cfe2a37b3e9676fc8f258f05eb1"
+    },
+    {
+      "path": "research/legal-resolution-vocational-credit/sources.json",
+      "sha256": "2f87772514ecadff97f6a1aa162b177257490bf3a3693be39b62409e03bfe625"
+    },
+    {
+      "path": "research/legal-resolution-care-payer/findings.json",
+      "sha256": "10e7990f14e25ceca13727cd0436058a450f6e793b6d111221e5e7ed295909a0"
+    },
+    {
+      "path": "research/legal-resolution-care-payer/sources.json",
+      "sha256": "37662f6ad9c602abb85098d0a14822ce494f7f1c89990d22f04f328f089fec4b"
+    },
+    {
+      "path": "research/legal-resolution-pension-wage/findings.json",
+      "sha256": "52fea94553ceb387c8aba355f1e94ab53b579a4aea6a2ab1b245c65c36bb980a"
+    },
+    {
+      "path": "research/legal-resolution-pension-wage/sources.json",
+      "sha256": "6d2ca9d5b543dd0a9cda13f02cc600d6d9978390f64e37cb35ba4294bd03007b"
+    },
+    {
+      "path": "research/legal-resolution-donations/findings.json",
+      "sha256": "516a41b035e6007aca07522b5faf6dd3172d266ec0697f91871ce98347375f34"
+    },
+    {
+      "path": "research/legal-resolution-donations/sources.json",
+      "sha256": "16e0ac4c23f2a8eed9fb432081b879060a5900ad63ce579aca08ae8e8506247e"
+    },
+    {
+      "path": "research/legal-resolution-retained-dividends/findings.json",
+      "sha256": "5551afc796af39aecafddda5ab53587f387bc09179a6f1870e996f9416593aa9"
+    },
+    {
+      "path": "research/legal-resolution-retained-dividends/sources.json",
+      "sha256": "1bddd83342a5cb35881b0c052679faa497ed969927df860706ba74cd4d77af50"
+    },
+    {
+      "path": "research/ordinance/knesset-register-2026-11-17.json",
+      "sha256": "f6619299dea69d18534ea6a7df52c5795768bb428c6feabf41d1313db88c9ed5"
+    },
+    {
+      "path": "research/ordinance/knesset-register-2026-11-20.json",
+      "sha256": "f6619299dea69d18534ea6a7df52c5795768bb428c6feabf41d1313db88c9ed5"
+    },
+    {
+      "path": "research/ordinance/knesset-register-2026-11-23.json",
+      "sha256": "f6619299dea69d18534ea6a7df52c5795768bb428c6feabf41d1313db88c9ed5"
+    },
+    {
+      "path": "research/ordinance/knesset-register-2026-11-26.json",
+      "sha256": "f6619299dea69d18534ea6a7df52c5795768bb428c6feabf41d1313db88c9ed5"
+    },
+    {
+      "path": "research/ordinance/knesset-register-2026-11-30.json",
+      "sha256": "f6619299dea69d18534ea6a7df52c5795768bb428c6feabf41d1313db88c9ed5"
+    },
+    {
+      "path": "research/ordinance/amendment-dates.json",
+      "sha256": "9883b87e8ba6f832c3b6a2b9183dec84bef9e845f7761e14d67520a94e0cd360"
+    },
+    {
+      "path": "research/ordinance/statutory-version-checks.json",
+      "sha256": "8f63c9be3f449dc5f0c7afebc60e9ebe62b2dcf5bddd861c552fc8a2a38fa017"
+    }
+  ],
+  "output": "dist/legal/review-records.json",
+  "outputSha256": "5c3a5cccbefb5aeea8d18710a3da56040f10ce46bd8d1a8dc1af2e54c433e406",
+  "reviewedSections": [
+    "1",
+    "2",
+    "2א",
+    "3",
+    "3א",
+    "4",
+    "4א",
+    "5",
+    "6",
+    "7",
+    "8",
+    "8א",
+    "8ב",
+    "8ג",
+    "9",
+    "9א",
+    "9ב",
+    "9ג",
+    "9ד",
+    "10",
+    "11",
+    "11א",
+    "11ב",
+    "11ג",
+    "12",
+    "13",
+    "13א",
+    "14",
+    "14א",
+    "14ב",
+    "15",
+    "15א",
+    "15ב",
+    "16",
+    "16א",
+    "16ב",
+    "16ג",
+    "16ד",
+    "16ה",
+    "17",
+    "18",
+    "19",
+    "20",
+    "20א",
+    "20א1",
+    "20א2",
+    "20א3",
+    "20ב",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "26א",
+    "27",
+    "27א",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "32א",
+    "33",
+    "33א",
+    "34",
+    "35",
+    "35א",
+    "36",
+    "36א",
+    "37",
+    "38",
+    "39",
+    "39א",
+    "39ב",
+    "40",
+    "40א",
+    "40ב",
+    "40ג",
+    "40ד",
+    "40ה",
+    "40ו",
+    "41",
+    "41א",
+    "42",
+    "43",
+    "44",
+    "45",
+    "45א",
+    "45ב",
+    "46",
+    "46א",
+    "46ב",
+    "46ג",
+    "47",
+    "47א",
+    "47ב",
+    "47ג",
+    "48",
+    "48א",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "53א",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "58א",
+    "59",
+    "60",
+    "60א",
+    "60ב",
+    "61",
+    "62",
+    "62א",
+    "63",
+    "64",
+    "64א",
+    "64א1",
+    "64א2",
+    "64א3",
+    "64א4",
+    "64א5",
+    "64א6",
+    "64א7",
+    "64א7א",
+    "64א7ב",
+    "64א7ג",
+    "64א8",
+    "64א9",
+    "64א10",
+    "64א10א",
+    "64א11",
+    "64ב",
+    "65",
+    "65א",
+    "66",
+    "66א",
+    "66ב",
+    "67",
+    "67א",
+    "67ב",
+    "67ג",
+    "67ד",
+    "67ה",
+    "67ו",
+    "67ז",
+    "67ח",
+    "67ט",
+    "67י",
+    "67יא",
+    "68",
+    "68א",
+    "68ב",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "75א",
+    "75ב",
+    "75ב1",
+    "75ב2",
+    "75ג",
+    "75ד",
+    "75ה",
+    "75ו",
+    "75ו1",
+    "75ז",
+    "75ח",
+    "75ח1",
+    "75ט",
+    "75י",
+    "75יא",
+    "75יב",
+    "75יג",
+    "75יד",
+    "75טו",
+    "75טז",
+    "75טז1",
+    "75טז2",
+    "75טז3",
+    "75יז",
+    "75יח",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "81א",
+    "81ב",
+    "81ג",
+    "81ד",
+    "81ה",
+    "81ו",
+    "82",
+    "83",
+    "84",
+    "85",
+    "85א",
+    "85ב",
+    "85ג",
+    "86",
+    "87",
+    "87א",
+    "87ב",
+    "87ג",
+    "87ד",
+    "87ה",
+    "87ו",
+    "87ז",
+    "88",
+    "88א",
+    "89",
+    "90",
+    "91",
+    "92",
+    "92א",
+    "93",
+    "93א",
+    "94",
+    "94א",
+    "94ב",
+    "94ג",
+    "94ד",
+    "95",
+    "96",
+    "97",
+    "98",
+    "98א",
+    "99",
+    "100",
+    "100א",
+    "100א1",
+    "100ב",
+    "100ג",
+    "100ד",
+    "100ה",
+    "101",
+    "101א",
+    "101ב",
+    "102",
+    "103",
+    "103א",
+    "103א1",
+    "103ב",
+    "103ג",
+    "103ד",
+    "103ה",
+    "103ו",
+    "103ז",
+    "103ח",
+    "103ט",
+    "103י",
+    "103יא",
+    "103יב",
+    "103יג",
+    "103יד",
+    "103טו",
+    "103טז",
+    "103יז",
+    "103יח",
+    "103יט",
+    "103כ",
+    "104",
+    "104א",
+    "104ב",
+    "104ג",
+    "104ד",
+    "104ה",
+    "104ו",
+    "104ז",
+    "104ח",
+    "105",
+    "105א",
+    "105ב",
+    "105ג",
+    "105ד",
+    "105ה",
+    "105ו",
+    "105ז",
+    "105ח",
+    "105ט",
+    "105י",
+    "105י1",
+    "105יא",
+    "105יב",
+    "105יג",
+    "105יד",
+    "105טו",
+    "105טז",
+    "105יז",
+    "105יח",
+    "105יט",
+    "105יט1",
+    "105יט2",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "119א",
+    "120",
+    "120א",
+    "120ב",
+    "121",
+    "121א",
+    "121ב",
+    "122",
+    "122א",
+    "123",
+    "124",
+    "124א",
+    "124ב",
+    "124ג",
+    "125",
+    "125א",
+    "125ב",
+    "125ב1",
+    "125ג",
+    "125ד",
+    "125ה",
+    "125ו",
+    "126",
+    "126א",
+    "127",
+    "128",
+    "129",
+    "129א",
+    "129ב",
+    "129ג",
+    "129ד",
+    "129ה",
+    "130",
+    "130א",
+    "131",
+    "131א",
+    "131ב",
+    "131ג",
+    "131ד",
+    "131ה",
+    "132",
+    "132א",
+    "133",
+    "134",
+    "134א",
+    "134ב",
+    "135",
+    "135א",
+    "135א1",
+    "135ב",
+    "135ג",
+    "135ד",
+    "135ה",
+    "135ה1",
+    "135ו",
+    "135ז",
+    "135ח",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "140א",
+    "141",
+    "141א",
+    "141ב",
+    "142",
+    "143",
+    "144",
+    "144א",
+    "145",
+    "145א",
+    "145א1",
+    "145א2",
+    "145ב",
+    "146",
+    "147",
+    "148",
+    "149",
+    "150",
+    "150א",
+    "151",
+    "152",
+    "153",
+    "154",
+    "155",
+    "156",
+    "157",
+    "158",
+    "158א",
+    "158ב",
+    "158ג",
+    "158ד",
+    "158ה",
+    "158ו",
+    "159",
+    "159א",
+    "160",
+    "160א",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165",
+    "166",
+    "167",
+    "168",
+    "169",
+    "170",
+    "171",
+    "172",
+    "173",
+    "173א",
+    "173ב",
+    "174",
+    "174א",
+    "175",
+    "176",
+    "177",
+    "178",
+    "179",
+    "180",
+    "181",
+    "181א",
+    "181ב",
+    "181ג",
+    "182",
+    "183",
+    "184",
+    "185",
+    "186",
+    "187",
+    "187א",
+    "188",
+    "189",
+    "190",
+    "190א",
+    "191",
+    "191א",
+    "191ב",
+    "191ג",
+    "192",
+    "192א",
+    "193",
+    "193א",
+    "194",
+    "194א",
+    "195",
+    "195א",
+    "195ב",
+    "195ג",
+    "195ד",
+    "195ה",
+    "195ו",
+    "195ז",
+    "195ח",
+    "195ט",
+    "195י",
+    "195יא",
+    "195יב",
+    "195יג",
+    "195יד",
+    "195טו",
+    "195טז",
+    "195יז",
+    "195יח",
+    "195יט",
+    "195כ",
+    "195כא",
+    "195כב",
+    "195כג",
+    "195כד",
+    "196",
+    "197",
+    "198",
+    "199",
+    "200",
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "205א",
+    "206",
+    "207",
+    "207א",
+    "207ב",
+    "207ג",
+    "207ד",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "214א",
+    "214ב",
+    "214ג",
+    "214ד",
+    "215",
+    "215א",
+    "215ב",
+    "216",
+    "216א",
+    "216ב",
+    "216ג",
+    "217",
+    "218",
+    "219",
+    "220",
+    "220א",
+    "220ב",
+    "221",
+    "222",
+    "223",
+    "224",
+    "224א",
+    "225",
+    "226",
+    "227",
+    "228",
+    "228א",
+    "229",
+    "230",
+    "230א",
+    "231",
+    "232",
+    "233",
+    "234",
+    "235",
+    "235א",
+    "235ב",
+    "235ג",
+    "235ד",
+    "236",
+    "236א",
+    "236ב",
+    "236ב1",
+    "236ג",
+    "236ד",
+    "236ה",
+    "236ו",
+    "236ז",
+    "236ח",
+    "236ט",
+    "237",
+    "238",
+    "239",
+    "240",
+    "240א",
+    "240ב",
+    "241",
+    "242",
+    "243",
+    "244",
+    "244א",
+    "245",
+    "246",
+    "247",
+    "",
+    "",
+    "",
+    ""
+  ]
+}

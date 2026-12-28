@@ -1,0 +1,15 @@
+# Special taxpayers and transparent coverage — 7 November 2026
+
+All 118 captured entries in statutory חלק ד׳ now have bounded source-comparison records. Three research batches contribute 561 named checkpoints: entities/REIT 40 entries and 194 checks; international/family/early trusts 40 and 137; later trusts/business/special transactions 38 and 230. Their full reports, source inventories, exact text/HTML hashes and visually inspected PDF proof hashes remain in the corresponding `legal-review-*` folders.
+
+Overall the inventory contains 581 entries, 307 comparison records and 1,477 checkpoints: 263 aligned records, 42 flagged differences and two inconclusive records. Another 274 entries await dedicated comparisons. No comprehensive legal, effective-date or regulations flag has been promoted; the full expansion goal remains active.
+
+The new ten difference records distinguish annotation, historical-marker and cohort presentation from operative wording. Notably, 75טז1/75טז2 retain historical newcomer exceptions with cohort notes in the reading copy while the official consolidation prints current deletions. Selected final Amendment 272 clauses and transitions were directly inspected. The selected final Amendment 273 check confirms the historical 53א request deadline outside its codified body. These checks do not complete amendment chains, legal classification or live filing eligibility. No calculator formula or Hebrew legal text changed.
+
+The retained official consolidation and structured snapshot remain unchanged. New comparisons are dated 7 November; earlier comparison dates remain 6 November. Reused originals retain their actual capture provenance. The inventory generation date is separate from both.
+
+A collapsed part/schedule table exposes all 20 blocks, with canonical Hebrew references, friendly names, comparison fractions, flagged differences, unresolved results and pending comparisons. Names and nonzero counts filter the library. Its CSV exports all 20 rows and their original comparison date ranges. Full/filtered evidence CSVs now include each comparison date; JSON retains every checkpoint and source fingerprint.
+
+Validation: all 648 tests pass, including conservation of counts by part, canonical coverage, source/proof hashes, actual retained anchors, date validity, preservation of older dates and CSV fields. Browser checks confirmed 30 pending capital-gain entries, 118 special-taxpayer entries, ten special-taxpayer differences, a working coverage CSV download and unchanged salary baseline of ₪13,404. At 390px and 320px the document has no horizontal overflow; the deliberately wide table scrolls within its own region. No browser console errors were observed. Private publication preserves the existing audience.
+
+Unfinished work includes the other dedicated comparisons, full final enactment/amendment chains, commencement and savings, applicable regulations/orders, case law, current legal classifications and the remaining integrated calculations/workflows. Source alignment alone is not certification of current governing law.

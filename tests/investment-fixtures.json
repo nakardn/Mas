@@ -1,0 +1,14 @@
+{
+ "surcharge":{"source":"https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf","pages":[3,4],"roundingTolerance":0.5,"cases":[
+  {"example":"3.1","totalTaxable":700000,"capitalTaxable":300000,"generalTax":0,"capitalTax":0,"total":0},
+  {"example":"3.2","totalTaxable":1100000,"capitalTaxable":700000,"generalTax":11353,"capitalTax":0,"total":11353},
+  {"example":"3.3","totalTaxable":1500000,"capitalTaxable":1100000,"generalTax":23353,"capitalTax":7569,"total":30922}
+ ]},
+ "fx":{"source":"https://www.gov.il/BlobFolder/policy/professional-directives-271125-1/he/IncomeTax_professional-directives-271125-1.pdf","pages":[10,11],"cases":[
+  {"example":"1","input":{"costForeign":1000,"proceedsForeign":1200,"purchaseRate":3.4,"saleRate":3.7},"costILS":3400,"proceedsILS":4440,"nominal":1040,"exemptInflation":300,"taxableGain":740,"eligibleLoss":0},
+  {"example":"2","input":{"costForeign":1000,"proceedsForeign":800,"purchaseRate":3.4,"saleRate":3.7},"costILS":3400,"proceedsILS":2960,"nominal":-440,"exemptInflation":0,"taxableGain":0,"eligibleLoss":440},
+  {"example":"2 variation","input":{"costForeign":1000,"proceedsForeign":800,"purchaseRate":3.4,"saleRate":5},"costILS":3400,"proceedsILS":4000,"nominal":600,"exemptInflation":600,"taxableGain":0,"eligibleLoss":0},
+  {"example":"3","input":{"costForeign":1000,"proceedsForeign":1200,"purchaseRate":3.7,"saleRate":3.4},"costILS":3700,"proceedsILS":4080,"nominal":380,"exemptInflation":0,"taxableGain":380,"eligibleLoss":0},
+  {"example":"4","input":{"costForeign":1000,"proceedsForeign":900,"purchaseRate":3.7,"saleRate":3.4},"costILS":3700,"proceedsILS":3060,"nominal":-640,"exemptInflation":0,"taxableGain":0,"eligibleLoss":340}
+ ]}
+}

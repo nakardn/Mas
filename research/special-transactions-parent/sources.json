@@ -1,0 +1,65 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "form159a.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/withdrawal-funds/he/Service_Pages_Income_tax_annual-report-2025_itc159a.pdf",
+      "date": "Revision September 2025",
+      "readPages": [
+        1
+      ],
+      "hosting": "official-gov.il",
+      "bytes": 259949,
+      "sha256": "49d4ce63bbf743f729cf8122e70c311de3fccee923af239b3094066991a2e886"
+    },
+    {
+      "file": "form159.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc-financial-compensation-without-deduction-tax/he/IncomeTax_itc159.pdf",
+      "date": "Revision July 2021",
+      "readPages": [
+        1
+      ],
+      "hosting": "official-gov.il",
+      "bytes": 240587,
+      "sha256": "b584d053b3586cdc95e5e0a8dc40714073ffd69b8d2dc7cffce6bf46397748c8"
+    },
+    {
+      "file": "circular04-2025-rental.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-070425/he/IncomeTax_professional-directives-070425.pdf",
+      "date": "7 April 2025",
+      "readPages": [
+        1,
+        7
+      ],
+      "hosting": "official-gov.il",
+      "bytes": 276336,
+      "sha256": "fbd6ca66b7ecfc17590d998c2b25b853dd8a9c633e688a895af20d2bc99d7dff"
+    }
+  ],
+  "officialLaw": {
+    "file": "../../dist/legal/income-tax-ordinance-btl.pdf",
+    "readPages": [
+      85,
+      86,
+      87
+    ],
+    "scope": "All ten targeted statutory entries compared against raw text and rendered pages; page88 unrelated small-business continuation not substantively re-reviewed."
+  },
+  "services": [
+    {
+      "url": "https://www.gov.il/he/service/withdrawal-funds",
+      "updated": "12 August 2026",
+      "review": "Full visible service via browser, captured AX text; 6443.85 April2026, double threshold, total exempt-inclusive income, no more than three times gap, fund route. No eligibility/deadline decision."
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc-financial-compensation-without-deduction-tax",
+      "updated": "6 April 2025",
+      "review": "Full visible service plus one-page actual top-linked July2021 form read; abbreviated service wording and older attachments distinguished."
+    }
+  ],
+  "limits": [
+    "Complete withdrawal regulations/amendments, actual fund decisions, medical/kinship eligibility and time periods not comprehensively reconciled.",
+    "159A template monthly/continuing period distinguished from service request cap; corrected declarations or cessation can alter amount.",
+    "No whole11-page rental circular review claimed; page1scope and page7section2.8 only."
+  ]
+}

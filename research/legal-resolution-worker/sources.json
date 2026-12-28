@@ -1,0 +1,452 @@
+{
+  "checked": "2026-11-10",
+  "sources": [
+    {
+      "id": "annual-withholding-notices",
+      "title": "Tax Authority · notice of 28 May 2026 and earlier annual withholding deadlines",
+      "url": "https://www.capitax.co.il/Attachments/28052026-1.pdf",
+      "path": "research/legal-resolution-worker/annual-withholding-report-notes.json",
+      "format": "web",
+      "readScope": "2023–2025 general extensions, timely online approval, 2024 monetary-sanction relief and the official two-step filing service.",
+      "capture": "Dated note with links to the official-authored notices, including the 28 May 2026 PDF retained on a public mirror.",
+      "bytes": 1525,
+      "sha256": "d8bfc89e08a39d7ebbb5baa1a551459fe01a8d2c56d3ef08cbe1d341b49635a1"
+    },
+    {
+      "id": "employee-withholding-credit",
+      "title": "Council of Certified Public Accountants · withholding credit example",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/taxes_b_fall_2023/he/roei_heshbon_test_exmes_fall2023_taxes_b_fall_2023.pdf",
+      "path": "research/legal-resolution-worker/withholding-credit-notes.json",
+      "format": "web",
+      "readScope": "Fall 2023 worked solution, question 1(3)(b), printed page 14, and the Tax Authority description of Form 106.",
+      "capture": "Dated research note with direct links to the two official publications.",
+      "bytes": 838,
+      "sha256": "03fa06ef5c4932663e83752b2700bf7dc5435e98222922329175bd94f2d4d458"
+    },
+    {
+      "id": "hcj8193-transparent",
+      "title": "Supreme Court judgment · HCJ 8193/17, 24 December 2018",
+      "path": "dist/legal/evidence/followup-transparent-company-judgment.pdf",
+      "url": "https://www.capitax.co.il/Attachments/8193-17.pdf",
+      "readScope": "PDF 1–2, paragraphs 2–5, regulations and disposition.",
+      "capture": "Court judgment retained from a public mirror. Both pages visually checked.",
+      "bytes": 134375,
+      "sha256": "3d66373fd0bf44e11980c4b9fd64314cf10638af27f1a446d2c731e5a890908c"
+    },
+    {
+      "id": "guide2025",
+      "title": "Tax Authority 2025 annual guide · foreign-worker credits",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF97 / printed95 visually read. Selected48Acredit categories and month proration; not a2026instrument certificate.",
+      "capture": "Official-hosted PDF captured or retained original rehashed; only specified pages newly reviewed.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "instruction2018",
+      "title": "Tax Authority instruction9/2018 · 2017 returns",
+      "path": "research/foreign-worker/instruction9-2018.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-inst-09-2018/he/Policy_IncomeTaxInst_hor_9-2018_acc.pdf",
+      "readScope": "PDF10 section3.15 text and visual read. Distinguishes2017halfpoint from2018onwardonepoint; dated administrative guidance, no current permit/status or final regulation verification.",
+      "capture": "Official-hosted PDF captured or retained original rehashed; only specified pages newly reviewed.",
+      "bytes": 695813,
+      "sha256": "497e55ec355cfc10991c59fdc1fd9bf5598f86a3a7925141cffb6316173ac6d1"
+    },
+    {
+      "id": "draft2017",
+      "title": "2017 foreign-worker credit proration draft · NOT final regulations",
+      "path": "research/foreign-worker/draft2017.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/draft-secondary-legislation_141017-1/he/LegalInformation_draft-secondary-legislation_Takanot_ovdim_zarim_ACC.pdf",
+      "readScope": "Single page text and visual read. Proposed3(c)cross-reference correction,comment deadline14Oct2017 and proposed2018commencement. Not proof of enactment.",
+      "capture": "Official-hosted PDF captured or retained original rehashed; only specified pages newly reviewed.",
+      "bytes": 121676,
+      "sha256": "54c8a4d364aa35e7ce392fcfb764d509614dcd575688ba0d4aa9ad6624bd2034"
+    },
+    {
+      "id": "proposal2024",
+      "title": "30 October2024 government programme · proposed foreign-worker/area credit changes",
+      "path": "research/foreign-worker/program2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/seder-gov301024/he/program2-301024.pdf",
+      "readScope": "PDF153–154 text and visual read. Proposed directions to amend48Aregulations and repeal48order from2025. Not an enacted amendment/repeal or proof of implementation.",
+      "capture": "Official-hosted PDF captured or retained original rehashed; only specified pages newly reviewed.",
+      "bytes": 3352612,
+      "sha256": "1ee6d03c637f796c046d3950e9976bc69f50a78a19514fda2445fcc17a958b0f"
+    },
+    {
+      "id": "regulations2014",
+      "title": "2014 regulations · Gazette7430 p14 · third-party reproduction",
+      "path": "research/foreign-worker/regulations2014-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/07102014.pdf",
+      "bytes": 25216,
+      "sha256": "b1de149237971deb7d04c009eee0ca3f8cda096048163570a991b4ff900c0922",
+      "readScope": "Single reproduced page visually read in full. Definitions,lawful worker conditions,nursing branch,credits/proration/exclusion and2015application. Text extraction has a broken font map; substantive findings rely on rendered page.",
+      "capture": "Reproduction of an enacted Gazette page hosted by a third party; official-hosted matching bytes/authentication and complete later chain not established."
+    },
+    {
+      "id": "repeal2007",
+      "title": "Repeal of2007foreign-resident credit rules · Gazette7430 p15 · third-party reproduction",
+      "path": "research/foreign-worker/repeal2007-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/07102014-2.pdf",
+      "bytes": 25087,
+      "sha256": "07a9051e62e1594708651a924361e65abbc85663694ae85551c83035a2c0b862",
+      "readScope": "Top instrument visually read: express repeal and1Jan2015income commencement. Adjacent water rules not reviewed substantively. Broken extraction font map; visual page used.",
+      "capture": "Reproduction of an enacted Gazette page hosted by a third party; official-hosted matching bytes/authentication and complete later chain not established."
+    },
+    {
+      "id": "amend2017",
+      "title": "2017 amendment · Gazette7754 p472 · third-party reproduction",
+      "path": "research/foreign-worker/amend2017-mirror.pdf",
+      "url": "https://haimasher.com/Media/Uploads/takanot%20oved%20%20zar%202017.pdf",
+      "bytes": 34814,
+      "sha256": "957fa0aecadfa6a99492dd1dbf3c458ead65801a14f819a75caac9afcc369f83",
+      "readScope": "Lower instrument text and visual read. Adds3(a1)onepoint from2018and2017halfpointtemporaryrule. Signing27Dec2016,published1Jan2017. Adjacent instruments not substantive scope.",
+      "capture": "Reproduction of an enacted Gazette page hosted by a third party; official-hosted matching bytes/authentication and complete later chain not established."
+    },
+    {
+      "id": "amend2018",
+      "title": "2018 amendment · Gazette8059 p2656 · third-party reproduction",
+      "path": "research/foreign-worker/amend2018-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/12082018.pdf",
+      "bytes": 137113,
+      "sha256": "62aaccc380ce3b7559c50420f1ec3145c4b62f19a3a9e81ad0bd855354051132",
+      "readScope": "Middle instrument visually read.3(c)replaces(a)or(b)with(a)through(b); commencement1Jan2019,income2019onward. Signed18Jul2018,published12Aug2018. Differs from the2017draft2018commencement.",
+      "capture": "Reproduction of an enacted Gazette page hosted by a third party; official-hosted matching bytes/authentication and complete later chain not established."
+    },
+    {
+      "id": "areaorder1995",
+      "title": "1995 area-resident credit order · Gazette 5674, page 1356",
+      "url": "https://olaw.org.il/takanot/takanot-5674.pdf",
+      "readScope": "PDF1 and PDF4, printed page 1356. Cover date and the complete one-clause order. The neighboring commencement clauses concern other instruments.",
+      "capture": "Published Gazette page retrieved from a third-party mirror and visually read. The signature line gives 13 March 1995. The issue date is 6 April 1995.",
+      "path": "research/area-credit-order/gazette-5674.pdf",
+      "bytes": 278710,
+      "sha256": "33fa6a9614ae0c29e1324ba5220942a359f8f8cf3f03435bc605b1c1aff0cc57"
+    },
+    {
+      "id": "gazette-start-rule",
+      "title": "Attorney General Guideline 2.3100 · when regulations take effect",
+      "path": "research/area-credit-order/gazette-drafting-guidance.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/official_gazette_file/he/23100.pdf",
+      "readScope": "PDF page 39, printed page 35, section 20.1. Reproduces section 17 of the Interpretation Ordinance and explains the default publication-date rule for legislative regulations.",
+      "capture": "Retained Justice Ministry PDF. Its discussion supplies the default rule; the date and text of the tax order come from Gazette 5674.",
+      "bytes": 425376,
+      "sha256": "970c458025ff6570aedcc70aeb013e265536ee125863aa04dd4a4697600f5049"
+    },
+    {
+      "id": "areapayroll2024",
+      "title": "Population and Immigration Authority · 2024 construction payroll procedure 9.1.1003",
+      "url": "https://www.gov.il/BlobFolder/policy/palestinian_workers_constructions_social_rights_procedure/he/9.1.1003.pdf",
+      "readScope": "PDF3–4, edition 9 dated 19 August 2024, sections 2.8.2 and 2.8.3. Credit points and point value for the described payroll procedure.",
+      "capture": "Official government PDF, retained in full. The cited page range supports 2024 administrative practice.",
+      "path": "research/area-credit-order/construction-procedure.pdf",
+      "bytes": 218605,
+      "sha256": "212f08e205882be25f5acd56311acd84e9316866254a620025f31d85770898fe"
+    },
+    {
+      "id": "area-payroll-2025",
+      "title": "Population and Immigration Authority Circular 01-25 · January 2025 payroll",
+      "path": "research/legal-resolution-worker/area-payroll-circular-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/changes_in_taxes_palestinian_workers_2018/he/changes_in_taxes_palestinian_workers_01012025.pdf",
+      "readScope": "PDF 1 · circular dated 22 January 2025, wage tax brackets and monthly point value. The circular specifies no number of area-resident points.",
+      "capture": "Official payroll circular downloaded and retained.",
+      "bytes": 220126,
+      "sha256": "4b2d850eb3f0134d4d21db45f7e230880904224c69e6b992c39da2eb0a858aae"
+    },
+    {
+      "id": "union-dues-7079",
+      "title": "Gazette 7079 · union dues, treatment fees and wage withholding",
+      "url": "https://www.capitax.co.il/Attachments/18012012.pdf",
+      "path": "research/legal-resolution-worker/union-dues-gazette-7079.pdf",
+      "readScope": "PDF 1–2, printed 656–657 · regulation 2(7), eligible bases and withholding regulation 9(a)(18).",
+      "capture": "Published Gazette pages retained from a third-party archive.",
+      "bytes": 40125,
+      "sha256": "9f5073d10d903e47206680945be505c82e91851771483a17fff32bb04732a02b"
+    },
+    {
+      "id": "immigrant-gazette3769",
+      "title": "Gazette 3769 / Special immigrant credit rules, 1977",
+      "url": "https://olaw.org.il/takanot/takanot-3769.pdf",
+      "path": "research/capital-cost-rules/gazette-3769.pdf",
+      "readScope": "PDF p. 2, printed p. 84, rules 1-5.",
+      "capture": "Scanned Gazette. Printed page visually checked.",
+      "bytes": 544641,
+      "sha256": "6ab51ffb5d5fbbbeb7b3be2905b18077a3569b4ba59c48638f0ecb6af8e96960"
+    },
+    {
+      "id": "immigrant-gazette4169",
+      "title": "Gazette 4169 / Specified Vietnamese refugees, 1980",
+      "url": "https://olaw.org.il/takanot/takanot-4169.pdf",
+      "path": "research/legal-resolution-worker/immigrant-gazette-4169.pdf",
+      "readScope": "PDF p. 4, printed p. 40, regulation 1.",
+      "capture": "Scanned Gazette. Printed page visually checked.",
+      "bytes": 586776,
+      "sha256": "d02c373440dab9e7671dda3b5343a923807e1fcbe591e594c9f8bc7a5e6f4f67"
+    },
+    {
+      "id": "immigrant-amendment262",
+      "title": "Gazette 2994 / Amendment 262, 2022",
+      "url": "https://fs.knesset.gov.il/24/law/24_lsr_648920.pdf",
+      "path": "research/legal-resolution-worker/immigrant-amendment-262.pdf",
+      "readScope": "PDF p. 2, printed p. 1000, sections 1-2.",
+      "capture": "Knesset copy of final Act.",
+      "bytes": 161990,
+      "sha256": "baf0284bbaa0f265f49257b95d3b1884dc50885ef775108b2a59bf81bbbf265c"
+    },
+    {
+      "id": "immigrant-guide2025",
+      "title": "Tax Authority 2025 rights guide / new immigrant credits",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "readScope": "PDF pp. 16, 20, 37, 66-69, 94-95 and 118-120. Selected personal credits, family calculation and advance payments. PDF 42–43 also cover including the interest of children under 18 and the annual income-tested §125D guidance.",
+      "capture": "Retained official PDF. Both pages visually checked.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "immigrant-amendment89",
+      "title": "Gazette 1394 / Amendment 89, joint assessment",
+      "url": "https://fs.knesset.gov.il/12/law/12_lsr_210800.PDF",
+      "path": "research/legal-resolution-worker/immigrant-amendment-89.pdf",
+      "readScope": "PDF pp. 1-5, printed pp. 177-181. Selected sections 3, 5, 6, 10, 14-17, 22 and 24.",
+      "capture": "Final Gazette scan from the Knesset. PDF pages 3–5 establish the selected family amendments and §24 application from tax year 1993.",
+      "bytes": 246939,
+      "sha256": "ca42accc80cf19c54a18fb66bf293096c9ff778b2311699f58dcf5206c603ad1"
+    },
+    {
+      "id": "immigrant-amendment89-first-bill",
+      "path": "research/legal-resolution-worker/immigrant-amendment89-first-bill.pdf",
+      "url": "https://fs.knesset.gov.il/12/law/12_ls1_4594120.pdf",
+      "title": "Government Bill 2115 · registered-spouse proposal, February 1992",
+      "readScope": "PDF 2–3, §§5(2) and 11(c) and explanation. Proposed repeal of §38(b) and a distinct threshold under proposed §65(c).",
+      "capture": "Retained primary-source PDF. Printed passages checked against the text.",
+      "bytes": 279757,
+      "sha256": "f28675f557b2e9cecaf934785b8a57ec7b6dd63f94db4110d0f23b49ebf1828f"
+    },
+    {
+      "id": "immigrant-amendment89-plenum",
+      "path": "research/legal-resolution-worker/immigrant-amendment89-plenum.pdf",
+      "url": "https://fs.knesset.gov.il/12/Plenum/12_ptm_531974.pdf",
+      "title": "Knesset plenary appendix · text of Amendment 89 for final readings",
+      "readScope": "PDF 72, printed p. 3919, point 5(2) reinstating §38(b) and specifying the nonregistered spouse’s exclusion.",
+      "capture": "Retained primary-source PDF. Printed passages checked against the text.",
+      "bytes": 7147031,
+      "sha256": "d0fd773599e5778229993c20fe54b569c58a17e7d571772fd22893924f4a4555"
+    },
+    {
+      "id": "spouse-guide-2024",
+      "path": "dist/legal/evidence/followup-costs-registryguide2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2024.pdf",
+      "title": "Tax Authority 2024 annual filing guide · working spouse",
+      "readScope": "PDF 64, printed p. 62. Confirms the inclusive threshold and the other spouse’s exclusion in combined filing.",
+      "capture": "Retained primary-source PDF. Printed passages checked against the text.",
+      "bytes": 8300241,
+      "sha256": "80dea8571f7241a89fe9d6bc59b1716302eb15dfb8c9cd7bb6505228539a93bc"
+    },
+    {
+      "id": "family-ordinance",
+      "title": "Income Tax Ordinance / family assessment and withholding",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "readScope": "PDF pp. 43, 45, 66–68, 85, 142 and 144. Selected family, assignment, withholding and advance-payment provisions.",
+      "capture": "Retained official-hosted consolidation.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "family-officer2023",
+      "title": "Tax Authority / officer-initiated registered-spouse changes, 13 February 2023",
+      "url": "https://www.gov.il/BlobFolder/generalpage/upload-hidden-files/he/IncomeTax_change-partner-registered.pdf",
+      "path": "research/legal-resolution-worker/family-registered-officer-2023.pdf",
+      "readScope": "PDF pp. 1-3. Procedure for existing files and model notices A and B.",
+      "capture": "Official Tax Authority PDF.",
+      "bytes": 164927,
+      "sha256": "d1accdd29318ba343278c4c223a53a75b617aff0e83ebe968834f56cbd57c50b"
+    },
+    {
+      "id": "family-form4435",
+      "title": "Tax Authority / Form 4435, joint choice",
+      "url": "https://www.gov.il/BlobFolder/service/itc4435/he/Service_Pages_Income_tax_4435.ai_.pdf",
+      "path": "research/family-assessment/form4435.pdf",
+      "readScope": "PDF p. 1. Joint signatures and printed income-year declaration.",
+      "capture": "Retained official form.",
+      "bytes": 120664,
+      "sha256": "a3300aa65c5949288bbbd29af8a08e1f128d4c477bc05398050717e72fafc9ff"
+    },
+    {
+      "id": "family-amendment147",
+      "title": "Gazette 2023 / Amendment 147, child investment income",
+      "url": "https://fs.knesset.gov.il/16/law/16_lsr_299994.pdf",
+      "path": "dist/legal/evidence/amendment-147.pdf",
+      "readScope": "PDF p. 12, printed p. 776, sections 12 and 13, and PDF p. 55, general commencement in section 80(a).",
+      "capture": "Final Gazette. Relevant section visually checked.",
+      "bytes": 361878,
+      "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db"
+    },
+    {
+      "id": "family-amendment199",
+      "title": "Gazette 2426 / Amendment 199, shared income source",
+      "url": "https://haimasher.com/Media/Uploads/tikon%20199.pdf",
+      "path": "dist/legal/evidence/followup-historical-indexation2426.pdf",
+      "readScope": "PDF p. 14, printed p. 250, sections 2-5.",
+      "capture": "Visually checked the enacted Gazette reproduction.",
+      "bytes": 178195,
+      "sha256": "8a59b86fc62f77ed866455e70319ae4d09fa55ce07311cb218f7e86a9c5b62ee"
+    },
+    {
+      "id": "family-form1301-2025",
+      "title": "Tax Authority / 2025 Form 1301, shared income source",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "path": "dist/legal/evidence/filing-form1301-2025.pdf",
+      "readScope": "PDF p. 1, the shared-source declaration.",
+      "capture": "Retained Tax Authority form.",
+      "bytes": 259012,
+      "sha256": "2b2d7907ec5d1fe7ca2cb81e1103d271975f5963850f913154a9e8a62a2ef30e"
+    },
+    {
+      "id": "hcj-8421-14",
+      "title": "High Court of Justice 8421/14 and joined petitions · 7 March 2017",
+      "url": "https://www.capitax.co.il/Attachments/8421-14.pdf",
+      "path": "research/legal-resolution-worker/court-credit-scope-notes.json",
+      "readScope": "PDF pages 2–3, paragraphs A–E. Published judgment reproduced by a third party.",
+      "capture": "Dated research note with a link to the published judgment. The fingerprint is for the note.",
+      "bytes": 2149,
+      "sha256": "5b9cbffef20bd569fc61f3f541e1153a2b7673f417a663e097068e9d28e210e1"
+    },
+    {
+      "id": "district-7425-07-22",
+      "title": "Tel Aviv District Court 7425-07-22 · 1 February 2023",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law7425-07-22/he/LegalInformation_kesher_7425-07-22.pdf",
+      "path": "research/legal-resolution-worker/court-credit-scope-notes.json",
+      "readScope": "Paragraphs 29–30.2 and 36–39. Published copy hosted by the Tax Authority.",
+      "capture": "Dated research note with a link to the published judgment. The fingerprint is for the note.",
+      "bytes": 2149,
+      "sha256": "5b9cbffef20bd569fc61f3f541e1153a2b7673f417a663e097068e9d28e210e1"
+    },
+    {
+      "id": "district-54158-02-22",
+      "title": "Central District Court 54158-02-22 · 1 November 2023",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law54158-02-22/he/LegalInformation_kesher_%D7%A2-%D7%9E%2051158-02-22%20%D7%93%D7%91%20%D7%A9%D7%9E%D7%99%D7%A8%D7%94%20%D7%95%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F%20%D7%A0%20%D7%A4-%D7%A9%20%D7%A4%D7%AA%D7%97%20%D7%AA%D7%A7%D7%95%D7%95%D7%94%20-%20%D7%A4%D7%A1%D7%A7%20%D7%93%D7%99%D7%9F%20-%201-11-23.pdf",
+      "path": "research/legal-resolution-worker/court-credit-scope-notes.json",
+      "readScope": "Judgment ¶¶1–5, 24–29 and 37. Published copy hosted by the Tax Authority.",
+      "capture": "Dated research note with a link to the published judgment. The fingerprint is for the note.",
+      "bytes": 2149,
+      "sha256": "5b9cbffef20bd569fc61f3f541e1153a2b7673f417a663e097068e9d28e210e1"
+    },
+    {
+      "id": "area-order-draft2016",
+      "url": "https://fs.knesset.gov.il/20/Committees/20_cs_bg_348008.pdf",
+      "title": "Finance Ministry draft area-resident credit order, 2016",
+      "path": "research/legal-resolution-worker/area-worker-repeal-and-payroll-notes.json",
+      "readScope": "Three-page committee submission and draft order.",
+      "capture": "Dated research note based on the linked source. The fingerprint is for the note.",
+      "bytes": 1067,
+      "sha256": "25f96f08c2c5efec625359ab673c35bc1d5f6aee711332f2d6293f26e671a0bf"
+    },
+    {
+      "id": "area-order-committee2017",
+      "url": "https://oknesset.org/meetings/2/0/2012764.html",
+      "title": "Finance Committee transcript 625, 23 January 2017 (reproduced)",
+      "path": "research/legal-resolution-worker/area-worker-repeal-and-payroll-notes.json",
+      "readScope": "Chair remarks and closing of the discussion.",
+      "capture": "Dated research note based on the linked source. The fingerprint is for the note.",
+      "format": "web",
+      "bytes": 1067,
+      "sha256": "25f96f08c2c5efec625359ab673c35bc1d5f6aee711332f2d6293f26e671a0bf"
+    },
+    {
+      "id": "area-employer-payroll2025",
+      "url": "https://www.gov.il/BlobFolder/policy/palestinian_workers_constructions_procedure/he/9.1.1001.pdf",
+      "title": "Population and Immigration Authority construction procedure 9.1.1001",
+      "path": "research/legal-resolution-worker/area-worker-repeal-and-payroll-notes.json",
+      "readScope": "Version 9 of 3 April 2025, pages 14–15. Employer calculations, payslips and reporting.",
+      "capture": "Dated research note based on the linked source. The fingerprint is for the note.",
+      "bytes": 1067,
+      "sha256": "25f96f08c2c5efec625359ab673c35bc1d5f6aee711332f2d6293f26e671a0bf"
+    },
+    {
+      "id": "area-point2026",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "title": "Tax Authority April 2026 payroll booklet",
+      "readScope": "PDF 12. General monthly section 33א credit-point value for 2026.",
+      "capture": "Retained official PDF. The cited amount was checked against the publisher’s online copy.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "id": "family-amendment132",
+      "title": "Gazette 1863 · Amendment 132, child investment income",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf",
+      "path": "dist/legal/evidence/amendment-132.pdf",
+      "readScope": "PDF 13–14, enacted §§19–20, and PDF 52, general application under §89(a) and the separate §64A1 commencement under §89(c).",
+      "capture": "Enacted Gazette retained from the Knesset.",
+      "bytes": 760785,
+      "sha256": "30319a9527aed0a624d811ed6ea9433957970d8f0dfd8497d1ca9356ca830b72"
+    },
+    {
+      "id": "foster-care-amendment218",
+      "title": "Gazette 2534 · Foster Care for Children Law and Ordinance Amendment 218",
+      "url": "https://fs.knesset.gov.il/20/Committees/20_cs_bg_350850.pdf",
+      "path": "research/legal-resolution-worker/foster-care-amendment218-gazette.pdf",
+      "readScope": "PDF 1 and 28, publication and §69 tax amendments. PDF 31, §90(a) commencement.",
+      "capture": "Final Gazette reproduction retained from the Knesset. Cited pages checked against the enacted text.",
+      "bytes": 345745,
+      "sha256": "f49bc57fb845528e21f7ab7730d084ff99209e5c2791e6b9aa09b0e0afd79275"
+    },
+    {
+      "id": "committee-credit-review-2026",
+      "title": "Knesset · foreign-worker credit policy discussion, 13 July 2026",
+      "url": "https://main.knesset.gov.il/News/PressReleases/Pages/press13072026b.aspx",
+      "path": "research/legal-resolution-worker/committee-credit-review-2026.json",
+      "format": "web",
+      "readScope": "Official release, closing committee request, dated 13 July 2026.",
+      "capture": "Retained dated note from the official committee release.",
+      "bytes": 630,
+      "sha256": "d6ca60f5f1ee0a8ddcf8457c125e91ee4af35f430f25ec6287739481992bd139"
+    },
+    {
+      "id": "worker-point-value-2026",
+      "title": "Tax Authority · 2026 payroll booklet, point value",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "path": "dist/legal/evidence/deposit-payroll2026.pdf",
+      "readScope": "PDF p. 12, published monthly credit-point value.",
+      "capture": "Retained official Tax Authority payroll booklet.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "id": "family-disability-circular16-2003",
+      "title": "Tax Authority Circular 16/2003 · disability exemption and family assessment",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-16-2003/he/Policy_IncomeTaxInst_hoz16-2003.pdf",
+      "readScope": "PDF pp. 1–3, sections 2 and 3. Dated guidance applying the 2002 reform framework.",
+      "path": "dist/legal/evidence/followup-family-disability-circular16-2003.pdf",
+      "format": "pdf",
+      "capture": "Retained original Tax Authority PDF, dated 18 September 2003.",
+      "bytes": 40422,
+      "sha256": "3c39203ffca71f3e0c3761463db709b173347193197ca1cb5b80702db7b5e685"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/area-credit-order/gazette-cover.png",
+      "bytes": 77899,
+      "sha256": "e24bbf7c64b1c529dbfd095499ce8b27aba5bcfb2057669be73c0d2c1fabf905"
+    },
+    {
+      "path": "research/area-credit-order/gazette-order.png",
+      "bytes": 68653,
+      "sha256": "2b602d9fc6de21446c620b9fa5ac2bb0900156855f844a26172c8ead062bee83"
+    },
+    {
+      "path": "research/area-credit-order/construction-3.png",
+      "bytes": 228416,
+      "sha256": "22210d6b9e826b0a4ca50ee45bba6395ea8bb0a1aac4b98c85d35e42c5d7d503"
+    },
+    {
+      "path": "research/area-credit-order/construction-4.png",
+      "bytes": 196535,
+      "sha256": "4d31c46ce1f41805bbc5fcb8edd48880c0c8d9ee28f5c8a3643597396a18ba2f"
+    }
+  ]
+}

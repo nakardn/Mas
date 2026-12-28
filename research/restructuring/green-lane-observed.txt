@@ -1,0 +1,230 @@
+Browser tab: 1, Title: "בקשה להחלטת מיסוי ב\"מסלול הירוק\" | רשות המסים בישראל", URL: "https://www.gov.il/he/service/pre-ruling-green-lane-tax".
+1 AXWebArea בקשה להחלטת מיסוי ב"מסלול הירוק" | רשות המסים בישראל, URL: gov.il/he/service/pre-ruling-green-lane-tax
+	2 container
+		3 link Description: דלג לתוכן האתר, Value: gov.il/he/service/pre-ruling-green-lane-tax, ID: skip-to-site-btn
+		4 link Description: לדף הבית של Gov.il, Value: gov.il/he, ID: mainlogo-h
+		5 pop up button חיפוש שירות או מידע
+			6 text חיפוש שירות או מידע
+		7 content list topmenu
+			8 button (collapsed) שירותים, ID: tm-1, Secondary Actions: Expand
+			9 link Description: משרדים וגופי ממשל, Value: gov.il/he/departments/govil-landing-page, ID: tm-2
+			10 button (collapsed) מידע, ID: tm-3, Secondary Actions: Expand
+			11 link Description: קבלת קהל, Value: gov.il/he/government-service-branches, ID: tm-4
+		12 button (collapsed) Description: בחירת שפה, ID: lang-menu, Secondary Actions: Expand
+			223 text עברית
+			13 image
+			14 text |
+		15 link Description: לחצו לחיוג למוקד מענה ממשלתי מרכזי שמספרו 1 2 9 9, Value: tel:1299, ID: phone
+		16 link Description: כניסה לאזור האישי הממשלתי, Value: my.gov.il/, ID: private-zone
+		17 container
+			18 container Description: מיקום באתר, ID: breadcrumbs
+				19 content list
+					20 container
+						21 link Description: gov.il, Value: gov.il/he
+					22 container
+						23 link Description: מסים ותשלומים, Value: gov.il/he/subjects/economy_and_finance
+					24 container
+						25 link Description: דיווחים ואישורי מס, Value: gov.il/he/subjects/economy_and_finance/taxonomyterm7620
+					26 text בקשה להחלטת מיסוי ב"מסלול הירוק"
+			27 container content
+				28 container
+					29 heading בקשה להחלטת מיסוי ב"מסלול הירוק", Value: 1
+						30 text בקשה להחלטת מיסוי ב"מסלול הירוק"
+					31 heading Value: 2, שירות זה מאפשר להגיש בקשה להחלטת מיסוי ב"מסלול הירוק", הליך מקוצר ומזורז לקבלת החלטת מיסוי בנושאים מסוימים, על סמך הצהרות והתחייבות המבקשים.
+						32 text שירות זה מאפשר להגיש בקשה להחלטת מיסוי ב"מסלול הירוק", הליך מקוצר ומזורז לקבלת החלטת מיסוי בנושאים מסוימים, על סמך הצהרות והתחייבות המבקשים.
+					33 text שתפו:
+					34 content list
+						35 link Description: שתפו בטלגרם נפתח בחלון חדש, Value: t.me/share/url
+						36 link Description: שתפו באימייל נפתח בחלון חדש, Value: gov.il/he/service/pre-ruling-green-lane-tax
+						37 link Description: שתפו בטוויטר נפתח בחלון חדש, Value: twitter.com/intent/tweet, ID: TwitterURL
+						38 link Description: שתפו בלינקדאין נפתח בחלון חדש, Value: linkedin.com/shareArticle, ID: LinkedinURL
+						39 link Description: שתפו בפייסבוק נפתח בחלון חדש, Value: facebook.com/sharer.php, ID: FacebookURL
+						40 link Description: שתפו בוואטסאפ נפתח בחלון חדש, Value: web.whatsapp.com/send, ID: WhatsappURL_Desktop
+					41 text שירות מקוון
+					42 link Description: להגשת הבקשה, Help: להגשת הבקשה - בקשה להחלטת מיסוי ב"מסלול הירוק", Value: secapp.taxes.gov.il/tmmisuyweb/startpage.aspx
+					43 tab group accordion
+						44 container
+							45 link (expanded) Description: מהו המסלול הירוק, Value: gov.il/he/service/pre-ruling-green-lane-tax, Secondary Actions: Collapse
+							46 container Description: מהו המסלול הירוק, ID: collapseItem1
+								47 text במטרה לייעל הליכים ולשפר את השירות הניתן לציבור, הוקמו "מסלולים ירוקים" במס הכנסה המאפשרים לקבל החלטות מיסוי מראש, לפני אירועים שיכולים להיות להם השלכות משמעותיות לגבי מסים כמו: רכישה, מכירה, מיזוג או פיצול חברות, הלוואה, הנפקה ועוד.
+								48 text מסלול ירוק הוא הליך מקוצר ומזורז בנושאים מסויימים המפורטים בהמשך, שרמת המורכבות שלהם מאפשרת לקבוע מסגרות וקריטריונים, המאפשרים לרשות המסים לתת החלטת מיסוי על סמך הצהרות והתחייבויות של המבקשים בעזרת טופס ייעודי לכל סוג בקשה.
+						49 link (collapsed) Description: מי יכולים להגיש את בקשה, Value: gov.il/he/service/pre-ruling-green-lane-tax, Secondary Actions: Expand
+						50 link (collapsed) Description: הסברים לטפסים ב"מסלול הירוק" על פי נושאים, Value: gov.il/he/service/pre-ruling-green-lane-tax, Secondary Actions: Expand
+						51 link (collapsed) Description: מה צריך לצרף לבקשה, Value: gov.il/he/service/pre-ruling-green-lane-tax, Secondary Actions: Expand
+						52 link (collapsed) Description: רשימת הטפסים המלאה ב"מסלול הירוק", Value: gov.il/he/service/pre-ruling-green-lane-tax, Secondary Actions: Expand
+					53 link Description: להגשת הבקשה, Help: להגשת הבקשה - בקשה להחלטת מיסוי ב"מסלול הירוק", Value: secapp.taxes.gov.il/tmmisuyweb/startpage.aspx
+					54 tab group Description: קבצים מצורפים, ID: accordion-files
+						55 tab (selectable, settable, boolean) Description: קבצים מצורפים, ID: heading, קבצים מצורפים
+קבצים מצורפים
+קבצים מצורפים, Value: 0
+2
+קבצים מצורפים
+						56 button להורדת כל הקבצים
+						57 container Description: קבצים מצורפים, ID: file_collapseItems
+							58 container
+								59 heading אופציות לעובדי חברה, Value: 2
+									60 text אופציות לעובדי חברה
+								61 container Description: קבצים מצורפים, ID: group0_file_collapseItem0
+									62 link Description: טופס 916: החלפת מסלול אופציות 3(ט) למסלול 102 הוני באמצעות נאמן סוג הקובץ : pdf משקל : 40.66 Kb, Help: טופס 916: החלפת מסלול אופציות 3(ט) למסלול 102 הוני באמצעות נאמן, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								63 container Description: קבצים מצורפים, ID: group0_file_collapseItem1
+									64 link Description: טופס 917: החלפת מסלול אופציות ללא נאמן למסלול באמצעות נאמן סוג הקובץ : pdf משקל : 36.71 Kb, Help: טופס 917: החלפת מסלול אופציות ללא נאמן למסלול באמצעות נאמן, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								65 container Description: קבצים מצורפים, ID: group0_file_collapseItem2
+									66 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_952.…, Description: מונגש לתוכנות הקראה - טופס 952: בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור חברת חוץ כחברה מעבידה בהתאם להוראות סעיף 102 סוג הקובץ : docx משקל : 18.55 Kb, Help: מונגש לתוכנות הקראה - טופס 952: בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור חברת חוץ כחברה מעבידה בהתאם להוראות סעיף 102
+								67 container Description: קבצים מצורפים, ID: group0_file_collapseItem3
+									68 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_952.…, Description: טופס 952: בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור חברת חוץ כחברה מעבידה בהתאם להוראות סעיף 102 לפקודת מס הכנסה סוג הקובץ : pdf משקל : 364 Kb, Help: טופס 952: בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור חברת חוץ כחברה מעבידה בהתאם להוראות סעיף 102 לפקודת מס הכנסה
+								69 container Description: קבצים מצורפים, ID: group0_file_collapseItem4
+									70 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_951.…, Description: מונגש לתוכנות הקראה - טופס 951: בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור חברת חוץ כחברה מעבידה בהתאם להוראות סעיף 102 סוג הקובץ : docx משקל : 28.47 Kb, Help: מונגש לתוכנות הקראה - טופס 951: בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור חברת חוץ כחברה מעבידה בהתאם להוראות סעיף 102
+								71 container Description: קבצים מצורפים, ID: group0_file_collapseItem5
+									72 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_951.…, Description: טופס 951: אישור זמני לעסקת רכישה - הסדר אופן מיסוי אופציות בהתאם להוראות סעיף 102 וסעיף 3(ט) לפקודת מס הכנסה (נוסח חדש) התשכ"א סוג הקובץ : pdf משקל : 955.13 Kb, Help: טופס 951: אישור זמני לעסקת רכישה - הסדר אופן מיסוי אופציות בהתאם להוראות סעיף 102 וסעיף 3(ט) לפקודת מס הכנסה (נוסח חדש) התשכ"א
+								73 container Description: קבצים מצורפים, ID: group0_file_collapseItem6
+									74 link Description: טופס 928: החלפת אופציות/מניות שהוקצו במסגרת עסקת מכירת מניות החברה סוג הקובץ : pdf משקל : 476.69 Kb, Help: טופס 928: החלפת אופציות/מניות שהוקצו במסגרת עסקת מכירת מניות החברה, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								75 container Description: קבצים מצורפים, ID: group0_file_collapseItem7
+									76 link Description: טופס 927: תכנית ESPP ללא נאמן סוג הקובץ : pdf משקל : 427.87 Kb, Help: טופס 927: תכנית ESPP ללא נאמן, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								77 container Description: קבצים מצורפים, ID: group0_file_collapseItem8
+									78 link Description: טופס 926: תכנית ESPP עם נאמן סוג הקובץ : pdf משקל : 491.5 Kb, Help: טופס 926: תכנית ESPP עם נאמן, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								79 container Description: קבצים מצורפים, ID: group0_file_collapseItem9
+									80 link Description: טופס 923: מימוש נטו של אופציות לעובדים בחברה פרטית (NET EXERCISE) סוג הקובץ : pdf משקל : 108.92 Kb, Help: טופס 923: מימוש נטו של אופציות לעובדים בחברה פרטית (NET EXERCISE), Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								81 container Description: קבצים מצורפים, ID: group0_file_collapseItem10
+									82 link Description: טופס 922: מנגנוני התאמה בשינויים בהון, בחלוקת מניות הטבה ודיבידנדים סוג הקובץ : pdf משקל : 398.05 Kb, Help: טופס 922: מנגנוני התאמה בשינויים בהון, בחלוקת מניות הטבה ודיבידנדים, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itcy…
+								83 container Description: קבצים מצורפים, ID: group0_file_collapseItem11
+									84 link Description: טופס 906: RSU - הקצאת יחידות למניה סוג הקובץ : pdf משקל : 43.34 Kb, Help: טופס 906: RSU - הקצאת יחידות למניה, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_906h…
+								85 container Description: קבצים מצורפים, ID: group0_file_collapseItem12
+									86 link Description: טופס 911: תימחור מחדש של אופציות לעובדים סוג הקובץ : pdf משקל : 40.55 Kb, Help: טופס 911: תימחור מחדש של אופציות לעובדים, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_911h…
+								87 container Description: קבצים מצורפים, ID: group0_file_collapseItem13
+									88 link Description: טופס 912: מימוש נטו של אופציות לעובדים בחברה ציבורית (NET EXERCISE) סוג הקובץ : pdf משקל : 49.39 Kb, Help: טופס 912: מימוש נטו של אופציות לעובדים בחברה ציבורית (NET EXERCISE), Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_912h…
+								89 heading מיזוגים ופיצולים, Value: 2
+									90 text מיזוגים ופיצולים
+								91 container Description: קבצים מצורפים, ID: group1_file_collapseItem0
+									92 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: טופס 984א: בקשה לפי סעיפים 105ח ו103-ט לפקודה לאישור מראש מאת המנהל (1) של חברה, בתום השנה או בתום רבעון סוג הקובץ : pdf משקל : 1.46 Mb, Help: טופס 984א: בקשה לפי סעיפים 105ח ו103-ט לפקודה לאישור מראש מאת המנהל (1) של חברה, בתום השנה או בתום רבעון
+								93 container Description: קבצים מצורפים, ID: group1_file_collapseItem1
+									94 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: טופס 984: בקשה לפי סעיפים 105ח ו103-ט לפקודה לאישור מראש מאת המנהל (1) של חברה, בתום השנה או בתום רבעון סוג הקובץ : pdf משקל : 1.89 Mb, Help: טופס 984: בקשה לפי סעיפים 105ח ו103-ט לפקודה לאישור מראש מאת המנהל (1) של חברה, בתום השנה או בתום רבעון
+								95 container Description: קבצים מצורפים, ID: group1_file_collapseItem2
+									96 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: טופס 983 מונגש: בקשה לפי סעיף 103ט לפקודה לאישור מראש מאת המנהל למיזוג על דרך של החלפת מניות בהתאם להוראות סעיף 103כ לפקודה סוג הקובץ : pdf משקל : 263.08 Kb, Help: טופס 983 מונגש: בקשה לפי סעיף 103ט לפקודה לאישור מראש מאת המנהל למיזוג על דרך של החלפת מניות בהתאם להוראות סעיף 103כ לפקודה
+								97 container Description: קבצים מצורפים, ID: group1_file_collapseItem3
+									98 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: טופס 983: בקשה לפי סעיף 103ט לפקודה לאישור מראש מאת המנהל למיזוג על דרך של החלפת מניות בהתאם להוראות סעיף 103כ לפקודה סוג הקובץ : pdf משקל : 1.87 Mb, Help: טופס 983: בקשה לפי סעיף 103ט לפקודה לאישור מראש מאת המנהל למיזוג על דרך של החלפת מניות בהתאם להוראות סעיף 103כ לפקודה
+								99 container Description: קבצים מצורפים, ID: group1_file_collapseItem4
+									100 link Description: טופס 982א - מונגש לתוכנת הקראה סוג הקובץ : pdf משקל : 518.81 Kb, Help: טופס 982א - מונגש לתוכנת הקראה, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								101 container Description: קבצים מצורפים, ID: group1_file_collapseItem5
+									102 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: טופס 982א: בקשה מראש להעברת מלוא הזכויות בחברה פרטית תושבת ישראל לחברה פרטית שאינה תושבת ישראל בהתאם לסעיף 104א(א) לפקודה סוג הקובץ : pdf משקל : 1.58 Mb, Help: טופס 982א: בקשה מראש להעברת מלוא הזכויות בחברה פרטית תושבת ישראל לחברה פרטית שאינה תושבת ישראל בהתאם לסעיף 104א(א) לפקודה
+								103 container Description: קבצים מצורפים, ID: group1_file_collapseItem6
+									104 link Description: טופס 982 - מונגש לתוכנת הקראה סוג הקובץ : pdf משקל : 471.9 Kb, Help: טופס 982 - מונגש לתוכנת הקראה, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_…
+								105 container Description: קבצים מצורפים, ID: group1_file_collapseItem7
+									106 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: מונגש טופס 981 ו-981א: בקשה לפי סעיף 103ט ו - 103א1(ב) לפקודה לאישור מראש מאת המנהל למיזוג חברות אחיות פרטיות סוג הקובץ : pdf משקל : 245.82 Kb, Help: מונגש טופס 981 ו-981א: בקשה לפי סעיף 103ט ו - 103א1(ב) לפקודה לאישור מראש מאת המנהל למיזוג חברות אחיות פרטיות
+								107 container Description: קבצים מצורפים, ID: group1_file_collapseItem8
+									108 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: טופס 981 ו-981א: בקשה לפי סעיף 103ט ו - 103א1(ב) לפקודה לאישור מראש מאת המנהל למיזוג חברות אחיות פרטיות סוג הקובץ : pdf משקל : 1.77 Mb, Help: טופס 981 ו-981א: בקשה לפי סעיף 103ט ו - 103א1(ב) לפקודה לאישור מראש מאת המנהל למיזוג חברות אחיות פרטיות
+								109 container Description: קבצים מצורפים, ID: group1_file_collapseItem9
+									110 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: טופס 980 ו-980א: בקשה לפי סעיף 103ט ו - 103א1(ב) לפקודה לאישור מראש מאת המנהל למיזוג חברת בת פרטית עם ולתוך חברת אם סוג הקובץ : pdf משקל : 1.75 Mb, Help: טופס 980 ו-980א: בקשה לפי סעיף 103ט ו - 103א1(ב) לפקודה לאישור מראש מאת המנהל למיזוג חברת בת פרטית עם ולתוך חברת אם
+								111 container Description: קבצים מצורפים, ID: group1_file_collapseItem10
+									112 link Help: טופס 915: בקשה לאישור ניכוי מס במקור לבעלי זכויות בחברה הנעברת ובקשה לרצף מס בהחלפת אופציות, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_915h…, Description: טופס 915: בקשה לאישור ניכוי מס במקור לבעלי זכויות בחברה הנעברת ובקשה לרצף מס בהחלפת אופציות סוג הקובץ : pdf משקל : 262.6 Kb
+								113 container Description: קבצים מצורפים, ID: group1_file_collapseItem11
+									114 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_914h…, Description: טופס 914: בקשה לפי סעיף 104ח(ב)(1)(ה) לפקודה לאישור מראש מאת המנהל כי החלפת מניות של חברה פרטית עומדת בתנאים הקבועים בסעיף סוג הקובץ : pdf משקל : 124.31 Kb, Help: טופס 914: בקשה לפי סעיף 104ח(ב)(1)(ה) לפקודה לאישור מראש מאת המנהל כי החלפת מניות של חברה פרטית עומדת בתנאים הקבועים בסעיף
+								115 container Description: קבצים מצורפים, ID: group1_file_collapseItem12
+									116 link Description: טופס 904: מיזוג קרנות נאמנות פטורות סוג הקובץ : pdf משקל : 40.45 Kb, Help: טופס 904: מיזוג קרנות נאמנות פטורות, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_904h…
+								117 container Description: קבצים מצורפים, ID: group1_file_collapseItem13
+									118 link Description: טופס 903: מיזוג קרנות נאמנות חייבות סוג הקובץ : pdf משקל : 44.55 Kb, Help: טופס 903: מיזוג קרנות נאמנות חייבות, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_903h…
+								119 container Description: קבצים מצורפים, ID: group1_file_collapseItem14
+									120 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_…, Description: טופס 982: בקשה מראש להעברת מלוא הזכויות בחברה פרטית תושבת ישראל לחברה פרטית שאינה תושבת ישראל בהתאם לסעיף 104ב(א) לפקודה סוג הקובץ : pdf משקל : 1.79 Mb, Help: טופס 982: בקשה מראש להעברת מלוא הזכויות בחברה פרטית תושבת ישראל לחברה פרטית שאינה תושבת ישראל בהתאם לסעיף 104ב(א) לפקודה
+								121 heading מיסוי בינלאומי, Value: 2
+									122 text מיסוי בינלאומי
+								123 container Description: קבצים מצורפים, ID: group2_file_collapseItem0
+									124 link Description: טופס 905: קביעת מחיר מקורי ויום רכישה בעת קבלת נכס חו"ל STEP UP סוג הקובץ : pdf משקל : 38.07 Kb, Help: טופס 905: קביעת מחיר מקורי ויום רכישה בעת קבלת נכס חו"ל STEP UP, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_905h…
+								125 container Description: קבצים מצורפים, ID: group2_file_collapseItem1
+									126 link Help: טופס 913: עמידה בתנאים לקבלת מעמד 'תושב ישראל לראשונה' ו'תושב חוזר ותיק', Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/itc_913New.pdf, Description: טופס 913: עמידה בתנאים לקבלת מעמד 'תושב ישראל לראשונה' ו'תושב חוזר ותיק' סוג הקובץ : pdf משקל : 385.65 Kb
+								127 container Description: קבצים מצורפים, ID: group2_file_collapseItem2
+									128 link Help: מונגש לתוכנות הקראה- טופס 913: עמידה בתנאים לקבלת מעמד 'תושב ישראל לראשונה' ו'תושב חוזר ותיק', Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/itc_913New.docx, Description: מונגש לתוכנות הקראה- טופס 913: עמידה בתנאים לקבלת מעמד 'תושב ישראל לראשונה' ו'תושב חוזר ותיק' סוג הקובץ : docx משקל : 19.16 Kb
+								129 heading שוק ההון, Value: 2
+									130 text שוק ההון
+								131 container Description: קבצים מצורפים, ID: group3_file_collapseItem0
+									132 link Help: מונגש לתוכנות הקראה - טופס 938 - בקשה לקביעת עלות לנייר ערך נסחר לצורך ניכוי המס במקור, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: מונגש לתוכנות הקראה - טופס 938 - בקשה לקביעת עלות לנייר ערך נסחר לצורך ניכוי המס במקור סוג הקובץ : docx משקל : 15.67 Kb
+								133 container Description: קבצים מצורפים, ID: group3_file_collapseItem1
+									134 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: מונגש לתוכנות הקראה - טופס 988 - בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: שותפות מוגבלת להשקעה בנכסים פיננסיים סוג הקובץ : docx משקל : 28.78 Kb, Help: מונגש לתוכנות הקראה - טופס 988 - בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: שותפות מוגבלת להשקעה בנכסים פיננסיים
+								135 container Description: קבצים מצורפים, ID: group3_file_collapseItem2
+									136 link Help: טופס 988 - בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: שותפות מוגבלת להשקעה בנכסים פיננסיים, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: טופס 988 - בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: שותפות מוגבלת להשקעה בנכסים פיננסיים סוג הקובץ : pdf משקל : 116.15 Kb
+								137 container Description: קבצים מצורפים, ID: group3_file_collapseItem3
+									138 link Description: טופס 938 - בקשה לקביעת עלות לנייר ערך נסחר לצורך ניכוי המס במקור סוג הקובץ : pdf משקל : 206.53 Kb, Help: טופס 938 - בקשה לקביעת עלות לנייר ערך נסחר לצורך ניכוי המס במקור, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								139 container Description: קבצים מצורפים, ID: group3_file_collapseItem4
+									140 link Description: טופס 924: הצעת רכש חליפין רכישה עצמית של אגרות חוב הנסחרות בבורסה סוג הקובץ : pdf משקל : 443.32 Kb, Help: טופס 924: הצעת רכש חליפין רכישה עצמית של אגרות חוב הנסחרות בבורסה, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…
+								141 container Description: קבצים מצורפים, ID: group3_file_collapseItem5
+									142 link Description: טופס 907: 'מסלול ירוק' חישוב שיעור ניכיון משוקלל סוג הקובץ : pdf משקל : 42.86 Kb, Help: טופס 907: 'מסלול ירוק' חישוב שיעור ניכיון משוקלל, Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_907h…
+								143 heading מס ערך מוסף, Value: 2
+									144 text מס ערך מוסף
+								145 container Description: קבצים מצורפים, ID: group4_file_collapseItem0
+									146 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_…, Description: טופס 945 - בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור סיווג כמלכ"ר לעניין חוק מע"מ לצורך השתתפות במכרז סוג הקובץ : pdf משקל : 329.91 Kb, Help: טופס 945 - בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור סיווג כמלכ"ר לעניין חוק מע"מ לצורך השתתפות במכרז
+								147 container Description: קבצים מצורפים, ID: group4_file_collapseItem1
+									148 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_…, Description: מונגש לתוכנות הקראה - טופס 945 בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור סיווג כמלכ"ר לעניין חוק מע"מ לצורך השתתפות סוג הקובץ : docx משקל : 17.76 Kb, Help: מונגש לתוכנות הקראה - טופס 945 בקשה להחלטת מיסוי בהסכם ב"מסלול ירוק" בנושא: אישור סיווג כמלכ"ר לעניין חוק מע"מ לצורך השתתפות
+								149 container Description: קבצים מצורפים, ID: group4_file_collapseItem2
+									150 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_…, Description: טופס 979 - בקשה להחלטת מיסוי בנושא: חיוב במס ערך מוסף של שירותים שניתנים לקרנות השקעה בהון סיכון ופרייבט אקוויטי סוג הקובץ : pdf משקל : 1.23 Mb, Help: טופס 979 - בקשה להחלטת מיסוי בנושא: חיוב במס ערך מוסף של שירותים שניתנים לקרנות השקעה בהון סיכון ופרייבט אקוויטי
+								151 container Description: קבצים מצורפים, ID: group4_file_collapseItem3
+									152 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_…, Description: מונגש - טופס 979 - בקשה להחלטת מיסוי בנושא: חיוב במס ערך מוסף של שירותים שניתנים לקרנות השקעה בהון סיכון ופרייבט אקוויטי סוג הקובץ : docx משקל : 22.51 Kb, Help: מונגש - טופס 979 - בקשה להחלטת מיסוי בנושא: חיוב במס ערך מוסף של שירותים שניתנים לקרנות השקעה בהון סיכון ופרייבט אקוויטי
+								153 heading חוקי עידוד, Value: 2
+									154 text חוקי עידוד
+								155 container Description: קבצים מצורפים, ID: group5_file_collapseItem0
+									156 link Help: טופס 974: בקשה לאישור מראש כי חברות המספקות שירותי פיתוח לחברה מהוות "מעסיק משאיל", Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_…, Description: טופס 974: בקשה לאישור מראש כי חברות המספקות שירותי פיתוח לחברה מהוות "מעסיק משאיל" סוג הקובץ : pdf משקל : 439.51 Kb
+								157 container Description: קבצים מצורפים, ID: group5_file_collapseItem1
+									158 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_…, Description: טופס 975: בקשה לפי סעיף 51ט לחוק לעידוד השקעות הון לאישור מראש בנושא: "מפעל תעשייתי", "מפעל טכנולוגי מועדף"/"מפעל טכנולוגי מועדף סוג הקובץ : pdf משקל : 1.36 Mb, Help: טופס 975: בקשה לפי סעיף 51ט לחוק לעידוד השקעות הון לאישור מראש בנושא: "מפעל תעשייתי", "מפעל טכנולוגי מועדף"/"מפעל טכנולוגי מועדף
+								159 heading קבצים מונגשים לתוכנת הקראה, Value: 2
+									160 text קבצים מונגשים לתוכנת הקראה
+								161 container Description: קבצים מצורפים, ID: group6_file_collapseItem0
+									162 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: מונגש - טופס 980 ו-980א: בקשה לפי סעיף 103ט ו - 103א1(ב) לפקודה לאישור מראש מאת המנהל למיזוג חברת בת פרטית עם ולתוך חברת אם סוג הקובץ : pdf משקל : 143.19 Kb, Help: מונגש - טופס 980 ו-980א: בקשה לפי סעיף 103ט ו - 103א1(ב) לפקודה לאישור מראש מאת המנהל למיזוג חברת בת פרטית עם ולתוך חברת אם
+								163 container Description: קבצים מצורפים, ID: group6_file_collapseItem1
+									164 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: מונגש טופס 984: בקשה לפי סעיפים 105ח ו103-ט לפקודה לאישור מראש מאת המנהל (1) של חברה, בתום השנה או בתום רבעון סוג הקובץ : pdf משקל : 224.76 Kb, Help: מונגש טופס 984: בקשה לפי סעיפים 105ח ו103-ט לפקודה לאישור מראש מאת המנהל (1) של חברה, בתום השנה או בתום רבעון
+								165 container Description: קבצים מצורפים, ID: group6_file_collapseItem2
+									166 link Value: gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc9…, Description: מונגש טופס 984א: בקשה לפי סעיפים 105ח ו103-ט לפקודה לאישור מראש מאת המנהל (1) של חברה, בתום השנה או בתום רבעון סוג הקובץ : pdf משקל : 221.29 Kb, Help: מונגש טופס 984א: בקשה לפי סעיפים 105ח ו103-ט לפקודה לאישור מראש מאת המנהל (1) של חברה, בתום השנה או בתום רבעון
+								167 container Description: קבצים מצורפים, ID: group6_file_collapseItem3
+									168 link Help: טופס 974 מונגש: בקשה לאישור מראש כי חברות המספקות שירותי פיתוח לחברה מהוות "מעסיק משאיל", Value: …, Description: טופס 974 מונגש: בקשה לאישור מראש כי חברות המספקות שירותי פיתוח לחברה מהוות "מעסיק משאיל" סוג הקובץ : pdf משקל : 76.73 Kb
+								169 container Description: קבצים מצורפים, ID: group6_file_collapseItem4
+									170 link Value: …, Description: טופס 975: בקשה לפי סעיף 51ט לחוק לעידוד השקעות הון לאישור מראש בנושא: "מפעל תעשייתי", "מפעל טכנולוגי מועדף"/"מפעל טכנולוגי מועדף סוג הקובץ : pdf משקל : 160.02 Kb, Help: טופס 975: בקשה לפי סעיף 51ט לחוק לעידוד השקעות הון לאישור מראש בנושא: "מפעל תעשייתי", "מפעל טכנולוגי מועדף"/"מפעל טכנולוגי מועדף
+				171 container
+					172 heading 2
+					173 heading רשות המסים בישראל, Value: 3
+						174 link Description: רשות המסים בישראל, Value: …
+					175 heading מרכז המידע והשירותים המקוונים, Value: 2
+						176 text מרכז המידע והשירותים המקוונים
+					177 link Description: *4954, Value: …
+					178 heading פרטי התקשרות, Value: 2
+						179 text פרטי התקשרות
+					180 content list
+						181 container
+							182 text שעות מענה טלפוני: בימים א'-ה' בין השעות 08:15 עד 15:30
+							183 link Description: לאזור האישי באתר רשות המסים, Value: …
+					184 container MoreOnTheSameSubject
+						185 heading עוד באותו נושא, Value: 2
+							186 text עוד באותו נושא
+						187 content list
+							188 link Description: קישור חיצוני פתיחה בדף חדש, Value: …
+							189 link Description: קישור חיצוני פתיחה בדף חדש, Value: …
+		190 text דף זה עודכן לאחרונה בתאריך 01.09.2026
+		191 button (collapsed) Description: עוזר ה-AI הממשלתי, ID: chat-pill-button, Secondary Actions: Expand
+		192 button Description: חזרה לראש הדף, ID: backToTop
+		193 container footerContainer
+			194 heading מידע שימושי, Value: 5
+				195 text מידע שימושי
+			196 content list supportLinks_0
+				197 link Description: לכל השירותים, Value: …
+				198 link Description: RSS, Value: …
+				199 link Description: צרו קשר עם משרדי הממשלה, Value: …
+				200 link Description: תנאי שימוש, Value: …
+			201 heading תמיכה, Value: 5
+				202 text תמיכה
+			203 content list supportLinks_1
+				204 link Description: התקשרו למוקד 1299, Value: …
+				205 link Description: למענה אנושי בצ'אט - מוקד 1299, Value: …
+				206 link Description: תמיכה טכנית בשירותים מקוונים, Value: …
+				207 link Description: מוקד מענה ממשלתי מרכזי, Value: …
+				208 link Description: פנייה לאבטחת מידע, Value: …
+			209 heading מידע נוסף, Value: 5
+				210 text מידע נוסף
+			211 content list supportLinks_2
+				212 link Description: אודות האתר, Value: …
+				213 link Description: הצהרת נגישות, Value: …
+				214 link Description: מפת האתר, Value: …
+				215 link Description: חופש המידע, Value: …
+				216 link Description: שימוש בקבצי "cookies", Value: …
+			217 content list networksList
+				218 link Description: פייסבוק מערך הדיגיטל הלאומי, Value: …
+				219 link Description: טוויטר מערך הדיגיטל הלאומי, Value: …
+				220 link Description: יו טיוב מערך הדיגיטל הלאומי, Value: …
+				221 link Description: לינקדאין מערך הדיגיטל הלאומי, Value: …
+				222 link Description: טלגרם מערך הדיגיטל הלאומי, Value: …
+
+The focused UI element is 1 AXWebArea בקשה להחלטת מיסוי ב"מסלול הירוק" | רשות המסים בישראל, URL: gov.il/he/service/pre-ruling-green-lane-tax

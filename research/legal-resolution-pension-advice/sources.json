@@ -1,0 +1,56 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette2024",
+      "title": "Pension Advice and Marketing Supervision Act, 2005 · Gazette 2024",
+      "url": "https://fs.knesset.gov.il/16/law/16_lsr_299985.pdf",
+      "path": "research/legal-resolution-pension-advice/gazette2024.pdf",
+      "readScope": "PDF 2, 10, 12 and 18 inspected visually. Adviser definition, payment categories, written agreement, insertion of section 47ג and the original commencement wording.",
+      "capture": "Retained from the official source and inspected against the rendered PDF.",
+      "bytes": 170679,
+      "sha256": "13453ccb92be5a7f7a42131341986fcad261770c139a4bb7a69decd823526cc2"
+    },
+    {
+      "id": "amendment183",
+      "title": "Pension Advice and Marketing Supervision Amendment 3, 2011 · Gazette 2280",
+      "url": "https://fs.knesset.gov.il/18/law/18_lsr_301283.pdf",
+      "path": "research/legal-resolution-pension-advice/amendment183.pdf",
+      "readScope": "PDF 15–16 inspected visually. Clause 12 updates the cross-reference in section 47ג(b). Clause 20 sets a special commencement for specified clearing-system provisions.",
+      "capture": "Retained from the official source and inspected against the rendered PDF.",
+      "bytes": 201314,
+      "sha256": "4ab9542b496e8f19620169dd9ca2d899e3be5bfa90be3612a91233d9101ec761"
+    },
+    {
+      "id": "form135",
+      "title": "Israel Tax Authority · 2025 Form 135 and instructions",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc135-2025.pdf",
+      "path": "research/legal-resolution-pension-advice/form135-2025.pdf",
+      "readScope": "PDF 4, instructions for the selected individual deduction and credit fields, inspected visually.",
+      "capture": "Retained from the official source and inspected against the rendered PDF.",
+      "bytes": 1337032,
+      "sha256": "207412d97ed3daa65f49d42ae7e68e62e67e1f0dba674be40962989f7c9ad0eb"
+    },
+    {
+      "id": "license6468",
+      "title": "Pension-adviser licensing fee regulations · Gazette 6468",
+      "url": "https://olaw.org.il/takanot/takanot-6468.pdf",
+      "path": "research/legal-resolution-pension-advice/gazette6468.pdf",
+      "readScope": "PDF 1–2, printed 568. Supervisory authority and application of professional fees.",
+      "capture": "Original Gazette from a legal archive. Cover and operative page verified visually.",
+      "bytes": 203056,
+      "sha256": "461d57ad3e06e79df17d360d1413932522307cffd9527fef2ccf0adf23590974"
+    },
+    {
+      "id": "form1301",
+      "title": "Israel Tax Authority · 2025 Form 1301",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "path": "research/ni-deduction/form1301-2025.pdf",
+      "readScope": "PDF 3–4. Item 53 deduction fields and item 76 credit fields.",
+      "capture": "Previously retained official form. Pension fields verified visually.",
+      "bytes": 1745508,
+      "sha256": "4a08b47df48805e1577e72c34d0d0b9bc9630499093666e0bfa1585983c87c2a"
+    }
+  ],
+  "renderedProofs": []
+}

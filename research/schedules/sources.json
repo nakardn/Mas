@@ -1,0 +1,57 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "file": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "pageCount": 165,
+      "readPages": [
+        163,
+        164
+      ],
+      "readScope": "All four schedule blocks read in extracted text and visually inspected on PDF163–164; Schedule2 paragraphs1–12 read. No comprehensive amendment/transition review. Official PDF keeps historical Schedule1 locality list unlike structured inapplicable marker.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "file": "research/schedules/amendment147-2005.pdf",
+      "url": "https://fs.knesset.gov.il/16/law/16_lsr_299994.pdf",
+      "pageCount": 62,
+      "readPages": [
+        1,
+        43
+      ],
+      "partiallyReadPages": [
+        55
+      ],
+      "readScope": "Cover/date and enacted provisions59/62 on PDF43 read; PDF43 visually inspected. PDF55 commencement80(a) read only, not full transition inventory. Other extracted/scanned pages not claimed fully reviewed.",
+      "bytes": 361878,
+      "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db"
+    },
+    {
+      "file": "research/trusts/circular03-2016.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-03-2016/he/Policy_IncomeTaxProfessionalInst_hor%203.16.pdf",
+      "pageCount": 55,
+      "readPages": [
+        4,
+        5
+      ],
+      "readScope": "Reused original official capture. Trustee definition spanning4–5 read; full pages extracted and page5 visually inspected, specifically Schedule1A treatment. Does not establish comprehensive current trust law.",
+      "bytes": 786159,
+      "sha256": "4cc1ff07a02c47ca6efb871860d8106f3a4ca758a4ffc84f795e4f62b9633062"
+    },
+    {
+      "file": "research/foreign-credit/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "pageCount": 152,
+      "readPages": [
+        123
+      ],
+      "readScope": "Reused original official capture. PDF123/printed121 treaty table extracted and visually inspected, particularly Taiwan row. Not the complete treaty/order or current treaty entitlement determination.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "scope": "Bounded schedule research. Complete regulations/orders/treaties, historical transitions, later amendments and legal applicability remain pending."
+}

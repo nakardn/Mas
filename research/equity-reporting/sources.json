@@ -1,0 +1,28 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "research/equity-reporting/reporting-2025-04.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-280425-1/he/IncomeTax_represent-info-280425-1.pdf",
+      "readScope": "Complete3page28April2025instruction read;all3pages renderedandvisuallychecked. No laterextensionordeadlinechaincertification.",
+      "bytes": 196100,
+      "sha256": "55856211f57ab2802a78114fed95bd0b65f785791e8f541a1ac6a70dd9510c8e"
+    },
+    {
+      "path": "research/equity-reporting/circular01-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/procedures-091224/he/IncomeTax_procedures-091224.pdf",
+      "readScope": "PDF1title/date;PDF5-12 read;PDF13onlysection5.3continuation;PDF21-23read. PDF12/21renderedandvisuallychecked. QuestionnairePDF14-20andintroPDF2-4notcomprehensivelyaudited. Actualdocumentdated9December2024,distinctfrom5Decemberinstructioncitedby2025letter.",
+      "bytes": 699325,
+      "sha256": "9dc3799cb2f360c14f4cd2015ac98e47c460596e1734aeac7e836acc00ab462a"
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "Onlyemployee-equitypassagestartingbottomPDF49andcontinuingtopPDF50readandvisuallycheckedincontext. Non-equitycapitalgain/mishtaxmaterialonthesepagesnotclaimedreviewed. Year2025formclassificationguidance,notautomatic2026filingspecification.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "scope": "Boundedemployeeequityreportingandplanprocessresearch;notwholesection102/legalregulationsaudit"
+}

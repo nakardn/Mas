@@ -1,0 +1,50 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      14,
+      15
+    ],
+    "scope": "Actual7(a)–(e); later statutory indirect-holding wording and higher-education inclusion preserved.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/period-form2604.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/itc2604/en/Service_Pages_Income_tax_itc2604.pdf",
+    "readPages": [
+      1
+    ],
+    "revision": "7.2021",
+    "scope": "Actual form applicant categories, related-party map, NISthousands, undertakings/30daynotification and certification/office decision. Direct fetch403; retained actual capture reused.",
+    "bytes": 278782,
+    "sha256": "2a1ac225eb3651f7bc377c9f3e736f26a563a64cdc1a2795f2269edc714ed329",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/period-instruction05-2008.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/income-tax-inst-05-2008/he/Policy_IncomeTaxInst_hor05-2008.pdf",
+    "readPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "printedDate": "2008-05-25",
+    "scope": "Dated processing, reasons, conditions, adjustments, validity/fund exception, historical transition examples and two actual approval templates. Page2direct-only wording and older category list differ from retained later law; no current automatic5year/transition/deadline preset.",
+    "bytes": 89782,
+    "sha256": "99fd5bf989245303681162810ea7f004d9384e6ba482f7c4ec264ebe6a5ef242",
+    "checked": "2026-11-09"
+  },
+  {
+    "url": "https://www.gov.il/he/service/itc2604",
+    "checked": "2026-11-09",
+    "capture": "official-indexed-text",
+    "directFetch": "403",
+    "scope": "Form2604 to actual assessing office by post,email,fax; actual decision specifies period. Complete current service/delegation review pending."
+  }
+]

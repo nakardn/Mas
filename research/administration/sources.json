@@ -1,0 +1,68 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "file": "research/administration/fx-circular-9-2004.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-9-2004-2/he/Policy_IncomeTaxInst_hoz9-2004.pdf",
+      "pageCount": 20,
+      "printedDateOrRevision": "17 June 2004, circular 9/2004",
+      "readPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "readScope": "Relevant introductory scope, general date/category conversion rules and currency/rate principles read in extracted text and official web rendering. Later source-specific examples/appendices were not individually audited. Historical CFC/foreign-profession-company references are not current classification.",
+      "bytes": 165821,
+      "sha256": "db40ab9e17501af6715aab04b2369bbfc190b8414fbf46e9726a0ee02d225e18",
+      "checked": "2026-11-06"
+    },
+    {
+      "file": "research/administration/recreation-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-140525-1/he/IncomeTax_employers-info-140525-1.pdf",
+      "pageCount": 8,
+      "printedDateOrRevision": "14 May 2025, 2025-000583",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "readScope": "All eight pages individually read in extracted text; pages6 and8 additionally rendered/visually checked. Applies to actual2025 event, with legacy2024 annual126-file wording retained onp8, not a verified2026 deduction.",
+      "bytes": 184246,
+      "sha256": "14ce1bfd9e605441a3cebe18147d48eb8adb86746e1f21d918be24b28641b4b1",
+      "checked": "2026-11-06"
+    },
+    {
+      "file": "research/administration/6111-explanation-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_6111-2025-clarification.pdf",
+      "pageCount": 19,
+      "printedDateOrRevision": "Form6111 explanation for taxyear2025 and onward",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "readScope": "Introductory duty/exceptions, power, online filing and schedule structure read in full onpages1–5; pages4–5 rendered/visually checked. Later accounting-field mappings were not audited. Contradictory print/barcode instructions and exact turnover boundary remain unresolved.",
+      "bytes": 254328,
+      "sha256": "68daaf0480d4c44d4c1e16190aab83a48f863017e3d48a3650a77a050dd97af7",
+      "checked": "2026-11-06"
+    },
+    {
+      "file": "research/administration/freedom-information-web-observed.json",
+      "url": "https://www.gov.il/he/service/request-for-information-freedom-of-information-law",
+      "printedDateOrRevision": "Live official service observed6November2026; page date not supplied",
+      "readScope": "Complete web-tool rendered service text read. This is the tool-observed response, not original webpage HTML; directHTTP403. Written request/identity/fee evidence and statutory fiscal-secrecy/privacy exceptions are distinct from automatic disclosure.",
+      "bytes": 7050,
+      "sha256": "80131883a0de9268e8724e1e932e40e2f191bb626edfe77a024a22d88fc54124",
+      "checked": "2026-11-06"
+    }
+  ]
+}

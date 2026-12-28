@@ -1,0 +1,11 @@
+{
+  "checked": "2026-11-23",
+  "sources": [
+    ["Administrative Offences Law, 1985", "Gazette 1160, PDF 3. Section 8(c) provides the 30-day direct request for trial after service of the fixed-fine notice. The original §16 used a different payment period, which Amendment 4 later changed.", "https://fs.knesset.gov.il/11/law/11_lsr_210460.PDF#page=3"],
+    ["Administrative Offences Law, Amendment 4", "PDF 2–3. Section 8 inserts §8א with a 30-day cancellation period, no payment suspension for the request, and a 30-day trial window from service of refusal. Section 14 replaces 30 with 60 days in §16(a) and states the fixed-fine trial exception.", "https://fs.knesset.gov.il/15/law/15_lsr_300590.pdf#page=2"],
+    ["Tax Authority Instruction 6/2012", "PDF 21–22, §§10.3–10.6 and §12. The instruction distinguishes notice service from refusal service, confirms the payment reference continues during cancellation, and describes handling a late cancellation request.", "https://www.gov.il/BlobFolder/policy/real-estate-tax-inst-06-2012/he/Policy_realEstateTaxationInst_horm0612.pdf#page=21"],
+    ["Tax Authority payment service", "Official service for an issued administrative fine. The actual imposition letter contains a payment code. The receipt is sent after payment.", "https://www.gov.il/he/service/penalty_for_the_tax_authority"],
+    ["Tax Authority basic-investigation procedure, 24 May 2026", "Section 2.2.4 sends a trial request after an administrative fine to the procedural instructions in §12 of Instruction 6/2012.", "https://www.gov.il/BlobFolder/generalpage/upload-hidden-files/he/IncomeTax_Basic-Investigation-Procedure.pdf#page=5"]
+  ],
+  "limits": "Ordinary fixed administrative income tax fine with separately verified service, response stage and any case-specific date. Different penalty instruments, admission of a late application, evolving payment and refund rules and a formal payment arrangement are outside the date comparison."
+}

@@ -1,0 +1,11 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {load} from 'cheerio';
+import {EXEMPTION_CLAUSES} from '../dist/exemption-catalog.mjs';
+const root=new URL('../',import.meta.url),data=JSON.parse(await readFile(new URL('dist/legal/ordinance.json',root),'utf8'));
+const section=data.entries.find(e=>e.number==='9'),dom=load(section.html);
+const anchors=dom('.law-number[id]').toArray().map(n=>dom(n).attr('id'));
+if(JSON.stringify(anchors)!==JSON.stringify(EXEMPTION_CLAUSES.map(c=>c.anchor)))throw Error('Section 9 clause inventory differs from the source');
+const entries=EXEMPTION_CLAUSES.map(c=>{const block=dom('[id="'+c.anchor+'"]').nextUntil('.law-number[id]');return {clause:c.clause,anchor:c.anchor,sourceBlockSha256:createHash('sha256').update(block.toString()).digest('hex'),englishTitle:c.title,group:c.group,snapshotStatus:c.status,officialPdfStartPage:c.pdfPage,explanation:'scoped-clause-reading-guide',calculator:'not-implemented',sourceDiscrepancy:c.clause==='18ב'?'Structured source marks repealed and cites HCJ 10042/16; official-hosted PDF retains older substantive text on pages 23–24. Judgment and authoritative applicability remain to be reconciled.':undefined,comprehensiveLegalReview:'pending',comprehensiveEffectiveDateReview:'pending',comprehensiveRegulationsReview:'pending'};});
+await writeFile(new URL('research/ordinance/section9-inventory.json',root),JSON.stringify({checked:'2026-11-06',sourceRevision:data.meta.sourceRevision.revid,scope:'All top-level section 9 clauses, not every nested condition or every exemption in the ordinance.',entries},null,2)+'\n');
+console.log(`Recorded ${entries.length} section 9 clauses (${entries.filter(e=>e.snapshotStatus!=='conditions').length} historical slots); all comprehensive review flags remain pending.`);

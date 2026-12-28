@@ -1,0 +1,23 @@
+[
+  {
+    "file": "rights-guide-2026.pdf",
+    "url": "https://www.gov.il/BlobFolder/guide/2026-filling-out-form-161d/he/Guides_IncomeTax_filling-out-form-161d-2026.pdf",
+    "sha256": "40eba7d3b5abded138edc9c0292ae5810fa740808afc30ea021c44f21d84d679",
+    "bytes": 323674,
+    "retrieved": "2026-11-06"
+  },
+  {
+    "file": "pension-exemption-2026.pdf",
+    "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-020226-1/he/IncomeTax_employers-info-020226-1.pdf",
+    "sha256": "4b94aa96b6095e14992618b0f2e2b28aa0937e4b2437e1bdd27220236936f33f",
+    "bytes": 572287,
+    "retrieved": "2026-11-06"
+  },
+  {
+    "file": "circular-2-2013.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-02-2013/he/Policy_IncomeTaxInst_hoz02-2013.pdf",
+    "sha256": "7e8e6f572c428c0c125c283095c436306fb4f2471481651827fe932ae93298cc",
+    "bytes": 558984,
+    "retrieved": "2026-11-06"
+  }
+]

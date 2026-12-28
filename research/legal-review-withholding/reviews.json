@@ -1,0 +1,2009 @@
+{
+  "checked": "2026-11-07",
+  "scope": "First49part14entries161–195inclusive; bounded source comparison.",
+  "reviews": [
+    {
+      "id": "סעיף_161",
+      "number": "161",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "The reading copy has a repeal marker while the retained print preserves former withholding text with a conditional-commencement footnote.",
+      "pdfPages": [
+        141
+      ],
+      "checks": [
+        {
+          "clause": "161 / source status",
+          "finding": "The captured entry says repealed. PDF141 instead prints the full former interest/dividend withholding provision and footnote81 conditions its repeal on interest/dividend withholding regulations.",
+          "result": "difference"
+        },
+        {
+          "clause": "161 / selected final repeal",
+          "finding": "Final Amendment147 section53, actual PDF42/printed806, expressly repeals161. Section80(יז), actual PDF60/printed824, commences that repeal on commencement of the interest/dividend withholding regulations.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "The official-hosted print is not a current-law certificate: its former body and conditional repeal footnote differ from the reading-copy marker. Neither this statutory number nor its historical repeal cancels the distinct administrative departure Form161."
+      ],
+      "amendmentChecks": [
+        "Selected final Amendment147 PDF42 section53 and PDF60 section80(יז) were directly visually inspected. The repeal and its regulatory commencement condition are separate."
+      ],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Complete implementing-regulation commencement, historical event applicability and later chain remain pending; former print rates are not offered as current withholding instructions."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_162",
+      "number": "162",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete recipient credit rule agrees.",
+      "pdfPages": [
+        142
+      ],
+      "checks": [
+        {
+          "clause": "162",
+          "finding": "Corporate withholding from interest/dividend included wholly or partly in recipient income is credited against the tax on that recipient income.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "0805486ca62d0d85a754ea1baaf28edd8c965ec20804af790ce246ede3ce7af4",
+      "snapshotHtmlSha256": "b84f275c1e26ec718af81b4c30f5e3fbf718bb99d51be585ac26e553803aedb1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_163",
+      "number": "163",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All foreign-company Israeli-income dividend relief limbs and definitions agree.",
+      "pdfPages": [
+        142
+      ],
+      "checks": [
+        {
+          "clause": "163(a)",
+          "finding": "Taxable ordinary dividend, nonresident company and proof to assessing officer of underlying Israeli income taxed under the ordinance govern proportional Israeli-dividend relief.",
+          "result": "aligned"
+        },
+        {
+          "clause": "163(b)",
+          "finding": "Relief uses the lower of underlying company tax rate and the recipient’s highest-slice rate on that Israeli dividend.",
+          "result": "aligned"
+        },
+        {
+          "clause": "163(c)–(d)",
+          "finding": "Recipient income includes relief plus dividend; the relief reduces tax for201 purposes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "163(e)",
+          "finding": "Ordinary dividend excludes the fixed gross-percentage preference element; preference-share priority/additional-participation definition agrees; tax excludes corporation tax.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8639367777eb327ed32a82da1abd8d7a634e50ee6e29290c1f1333b7ed6fa288",
+      "snapshotHtmlSha256": "c32da3b607d1ead0f967c65741cda99a1ac13ed66f5ef6de23606b0409fc6b53",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_164",
+      "number": "164",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete parent withholding obligation agrees; appended instrument summaries remain separately unverified.",
+      "pdfPages": [
+        142
+      ],
+      "checks": [
+        {
+          "clause": "164 / payment categories",
+          "finding": "Employment and taxable retirement/death grants, gambling/prizes, taxable pension capitalization,18(b) payments,2(5),3(h7),REIT64A2/64A4 distributions,88consideration,interest/dividends and Minister/Finance Committee designated income are included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "164 / timing and method",
+          "finding": "Deduction is at payment from payment under prescribed method/rates; the Minister may prescribe different gambling timing/base. The state is included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "164 / subordinate instruments",
+          "finding": "The reading copy appends many regulation/order locators and monetary/rate summaries not printed in the parent body. This comparison does not establish those instruments’ current complete versions or rates.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The long appended deduction-order/regulation summaries are editorial source notes, including old percentages and gambling exemption annotations. They are not extra operative parent-statute paragraphs certified by PDF142."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Every payment-specific deduction order/regulation, certificate, current withholding rate, gambling exemption/surcharge, payroll rule and actual reporting date remains separate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "23bf415744a97814695a9a6b2f4e6834ea3632b239242d21637a1306e0308361",
+      "snapshotHtmlSha256": "8a30e98cf62eb06c47f4f30edb68ef21cf45aef1d62a722f651e140645ffc283",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_165",
+      "number": "165",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both annual credit and controlling-holder remittance conditions agree.",
+      "pdfPages": [
+        142
+      ],
+      "checks": [
+        {
+          "clause": "165(a)",
+          "finding": "The assessing officer can choose the withholding year or following year for credit at/before assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "165(b)",
+          "finding": "A32(9)controller generally obtains credit only after actual remittance; less-than50%control plus proof of lack of knowledge OR all reasonable payment measures supplies the stated exception.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "332a142d1dccadb76350a61a6ca5828927865298c42dacc9ea979ecf3e181429",
+      "snapshotHtmlSha256": "0cd83ac7a23c76521bd6312d459beed1f64581fe91af99995664a6f743cabf00",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_166",
+      "number": "166",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "Operative remittance/reporting limbs agree; retained inactive electronic definitions and an exempt-dealer definition differ in presentation.",
+      "pdfPages": [
+        142,
+        143
+      ],
+      "checks": [
+        {
+          "clause": "166(a)",
+          "finding": "164deductor remits and reports at prescribed regulatory time and form.",
+          "result": "aligned"
+        },
+        {
+          "clause": "166(a1)",
+          "finding": "Reportable opinions under131D and positions under131E are included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "166(b)",
+          "finding": "Online0126employment and0856withholding reports are due30April after the tax year under Director131G(d)rules;131Gapplies.",
+          "result": "aligned"
+        },
+        {
+          "clause": "166(b1)–(b3)",
+          "finding": "The three repealed slots are expressly printed together and are inactive in both.",
+          "result": "aligned"
+        },
+        {
+          "clause": "166(c)(1)–(8)",
+          "finding": "Insurance commission; artists/examiners/lecturers/office/director/sports pay; authors; agriculture; construction/haulage; garment/metal/electric/electronic/haulage; diamonds; services/assets all agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "166(c) / former electronic definitions",
+          "finding": "The reading copy retains deleted Electronic Signature Law and signature/certificate definitions, not separately printed here.",
+          "result": "difference"
+        },
+        {
+          "clause": "166(c) / employee and exempt dealer",
+          "finding": "Both exclude a worker in an individual’s private household; the reading copy additionally prints exempt dealer by VAT reference, absent at the end of the printed definition list.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "PDF143 proceeds from the services/assets item and employee exclusion to167; it does not print the additional exempt-dealer definition or inactive electronic-definition slots. Their complete historical insertion/deletion chain remains pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Current126/856extensions, Director implementation and complete online-signature/exempt-dealer definition history require separate evidence."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7dbc22951670136a48fe149c45c5687b3451ba770b3fd242420925f31c7a1dac",
+      "snapshotHtmlSha256": "54408907a2cb9e604fbc740029beb859bdb2fb2409528287fcc5f16aa39a30aa",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_167",
+      "number": "167",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The whole withholding assessment and its alternative limitation periods agree.",
+      "pdfPages": [
+        143
+      ],
+      "checks": [
+        {
+          "clause": "167(a) / trigger and effect",
+          "finding": "Failure to deduct161/164, missing161/166report or reasonable grounds to doubt a report permits best-judgment deduction assessment; other liability remains and145assessment treatment applies.",
+          "result": "aligned"
+        },
+        {
+          "clause": "167(a)(1)–(2)",
+          "finding": "The later of the taxpayer’s own best-judgment assessment window and four years from tax-year end of the last annual deductions report governs.",
+          "result": "aligned"
+        },
+        {
+          "clause": "167(b)",
+          "finding": "A final recipient assessment/order does not prevent this route if it omitted the income that should have been withheld.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7bf8e9c537ef0eeebfa3bb1f22af2a185cf620ac4ef96e2cd221157f000cb25c",
+      "snapshotHtmlSha256": "4a50eb97dab802c986685d638ea1a3a5088f44ac40431a090382814c66b49939",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_168",
+      "number": "168",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The two-week objection and separate payment limb agree.",
+      "pdfPages": [
+        143
+      ],
+      "checks": [
+        {
+          "clause": "168 / objection",
+          "finding": "Written objection to167assessment is within two weeks;150–158apply as incorporated.",
+          "result": "aligned"
+        },
+        {
+          "clause": "168 / payment",
+          "finding": "The amount determined by the assessment,152(b)order or153appeal is payable within seven days of the stated notice/order/judgment event or another regulatory date. This is not the ordinary30-day objection rule.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3cd9bd5d83cb8a0adad3a2755a01f8f2a9b5fbd554c1992957f4d2f911110a0a",
+      "snapshotHtmlSha256": "e71f7ae60a9ad28eb910bc90c77befb6f7c1fdcd8b48f33b56fd0aad9a7e231a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_169",
+      "number": "169",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The repeal is individually printed.",
+      "pdfPages": [
+        143
+      ],
+      "checks": [
+        {
+          "clause": "169",
+          "finding": "Both copies expressly mark this section repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_170",
+      "number": "170",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All nonresident-payment branches, exceptions and payer definition agree.",
+      "pdfPages": [
+        143
+      ],
+      "checks": [
+        {
+          "clause": "170(a) / duty and rates",
+          "finding": "Taxable nonresident income paid to/for the recipient, excluding income already deducted under161/164, has the printed individual25agorot-per-lira rate and126/127corporate rate, unless the officer sets another written rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "170(a) / permission and payer",
+          "finding": "Officer may permit payment without withholding on proof of payment by another route; payer includes the VAT financial institution intermediary unless it holds an exemption certificate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "170(b)",
+          "finding": "The duty does not apply to a payer personally responsible for that income’s tax under108–115.",
+          "result": "aligned"
+        },
+        {
+          "clause": "170(c)",
+          "finding": "REIT64A2transfers of64A4shareholder taxable income to a nonresident use the REIT’s specified statutory tax rate.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Actual taxable source, treaty, financial intermediary certificate, exemption/rate approval and complete deduction regulations remain independent; historical currency wording is preserved."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "56b587ad31a9cbf3f5ef2ba251d5d99a0aab9ca7ee5105d7313a4b14e7ab888a",
+      "snapshotHtmlSha256": "c24a483f12b0ab9dd0004aff914be60b24c7a7c0e94e0596c1156abd98990248",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_171",
+      "number": "171",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete remittance/report rule agrees.",
+      "pdfPages": [
+        143
+      ],
+      "checks": [
+        {
+          "clause": "171",
+          "finding": "170(a)deductor remits within seven days from deduction and reports the recipient/beneficiary name and address.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8c0209c2394c5603b3091f7b2e33719da891b1bb180b405971f8a3946a277950",
+      "snapshotHtmlSha256": "c06555e0e2c3ef45f3fbc375b4901d3aea7b2f0837e0f4d7829ec9af3775e7e7",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_172",
+      "number": "172",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The collection-credit rule agrees.",
+      "pdfPages": [
+        143
+      ],
+      "checks": [
+        {
+          "clause": "172",
+          "finding": "170withholding credits, for collection, against tax on the recipient.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d594b49a8ceef9c6dff1e2a81423f13c42d75ff26e2be57ece9fcedd51acfd7c",
+      "snapshotHtmlSha256": "a0b2b5df839e2068e723dccc374ac3c8bc4d73b3f0e4f69f692e0c7b20129591",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_173",
+      "number": "173",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The separate nonresident-withholding assessment route agrees.",
+      "pdfPages": [
+        143
+      ],
+      "checks": [
+        {
+          "clause": "173 / trigger and treatment",
+          "finding": "Failure to deduct in whole/part, missing171report or reasonable grounds to doubt it permits best-judgment withholding assessment treated as145assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "173 / period and liability",
+          "finding": "The own-income best-judgment window governs; other liability remains. This section does not itself import168’s two-week rule.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "77b39260891ecfc792fdbbbe032dc9d33dfc6ea1763a273bb2a4a90ad0057374",
+      "snapshotHtmlSha256": "01eef7b106c140ec9644c49369fa8eb5066988add61b1f9881ec944775bcbc72",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_173א",
+      "number": "173א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All inspection, inquiry and safeguards agree.",
+      "pdfPages": [
+        143
+      ],
+      "checks": [
+        {
+          "clause": "173A(a)(1)",
+          "finding": "Officer/written-authorized public employee may enter relevant premises to secure withholding compliance, excluding a residence not used for business/profession, and inspect relevant books/documents.",
+          "result": "aligned"
+        },
+        {
+          "clause": "173A(a)(2)",
+          "finding": "Inquiry can address deductors, record-holders or persons whose income is subject to deduction; withholding refers to161/164/170.",
+          "result": "aligned"
+        },
+        {
+          "clause": "173A(b)–(c)",
+          "finding": "The inspected/questioned person must enable the inquiry and answer fully/truthfully; other ordinance powers are preserved.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6ae7d262f89eaff18567c48e6d5af94c92ec278fa13c08406ce77353d520cff8",
+      "snapshotHtmlSha256": "71984a9e21ff5fdb794f501d66c192176ffc5a9bfb54cec2e4fc881d421cc92f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_173ב",
+      "number": "173ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete report-date rest-day rule agrees.",
+      "pdfPages": [
+        144
+      ],
+      "checks": [
+        {
+          "clause": "173B",
+          "finding": "At least three rest days in the five preceding days moves the last report date to the fourth weekday after consecutive rest days; statutory rest days plus intermediate festival days are defined.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1bda1930afbc7fd5c452a540de81e026aa8587d65d9373d1bb3b80d52c1ebae4",
+      "snapshotHtmlSha256": "6236b1b746e037936506fad56b27c3163f12930d68e24942564c66bcdbf3a3c5",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_174",
+      "number": "174",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The determining-year definition agrees.",
+      "pdfPages": [
+        144
+      ],
+      "checks": [
+        {
+          "clause": "174",
+          "finding": "Last tax year assessed by1January of the tax year, whether or not objected, is the determining year.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "89efb7589cf99828c91f82ed39e2073a047ccf312976634d3c6eaa3e4ffd8b43",
+      "snapshotHtmlSha256": "47d995b726e7266bb25d1b80856304772d823b04e709716529843f57676aeb2b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_174א",
+      "number": "174א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Spouse aggregation and reservation agree.",
+      "pdfPages": [
+        144
+      ],
+      "checks": [
+        {
+          "clause": "174A",
+          "finding": "Spouses are one taxpayer for this advance division without derogating from66A.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "691b6c3dfcdb28676fee7a61f5239fda61d0acb8e4ad44d1b01ce33ee5667492",
+      "snapshotHtmlSha256": "8e3ad0fd90b7df9ef781a4814fcfebf5625d4c095c7f989dfdcb79ee3b4391ca",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_175",
+      "number": "175",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All advance mechanisms agree with the appropriate conditional entity wording; the sources display175(e) differently.",
+      "pdfPages": [
+        144
+      ],
+      "checks": [
+        {
+          "clause": "175(a)",
+          "finding": "Ten advances,15th of February–November, each10%of determining-year tax; special assessment period is allocated to the year in which it ends as specified.",
+          "result": "aligned"
+        },
+        {
+          "clause": "175(b)",
+          "finding": "Minister/Finance Committee can prescribe turnover-based monthly advances; determining-year turnover/tax ratio and VAT-transaction meaning exclude PartV/real-estate-tax sales, with authorized additions/exclusions/conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "175(c)",
+          "finding": "Corporate32(9)controller18(b)payments other than regular monthly wage/reimbursements are disregarded when setting the stated advance baseline.",
+          "result": "aligned"
+        },
+        {
+          "clause": "175(d)",
+          "finding": "164withholding from those controller payments reduces corporate advances.",
+          "result": "aligned"
+        },
+        {
+          "clause": "175(e)",
+          "finding": "Reading copy prints family-company25%dividend addition and a conditional transparent-company substitute. The PDF prints the transparent body and footnote83 directs use of the family-company wording pending64A1regulations.",
+          "result": "difference"
+        },
+        {
+          "clause": "175(f)",
+          "finding": "At least three rest days in the preceding five leads to the fourth weekday after the consecutive days, including intermediate festival days.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The two175(e)presentations preserve a conditional transition; a printed transparent-company body is not evidence that64A1regulations have commenced."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Actual entity-regulation commencement, applicable advance order/calendar/rate, turnover classification and any contemporary extensions remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7e514d9d4ec096f3db682ef5a09df0a9376014e117330c05865f169978119b67",
+      "snapshotHtmlSha256": "168b24a516310cc9fd8df0129d1f370ebdea5ef06b6f0c30e685e20b97390f81",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_176",
+      "number": "176",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The repeal is individually printed.",
+      "pdfPages": [
+        144
+      ],
+      "checks": [
+        {
+          "clause": "176",
+          "finding": "Both copies explicitly mark the section repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_177",
+      "number": "177",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All certified advance-offset branches agree.",
+      "pdfPages": [
+        144
+      ],
+      "checks": [
+        {
+          "clause": "177(a)",
+          "finding": "Same-year withholding under161/164–170on that year’s income counts against175advances for that income; offset in the advance tax year requires a written deduction certificate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "177(b)",
+          "finding": "Same-year181Bexcess-expense advance can offset175advances on written payment proof.",
+          "result": "aligned"
+        },
+        {
+          "clause": "177(c)",
+          "finding": "The(b)route excludes an entity subject to3(z).",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e9f353f63f8b19243eb22f98e708eef7aa1445772cbbaef4467eae2fa74c9efd",
+      "snapshotHtmlSha256": "c5db4ae4c7e27dd230edda8671924ef63bb8d84ffd33e706b26f64fc0275dcb1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_178",
+      "number": "178",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The disputed determining-year tax base agrees.",
+      "pdfPages": [
+        144
+      ],
+      "checks": [
+        {
+          "clause": "178",
+          "finding": "Use the larger of the undisputed determining-year amount and latest final unchallengeable assessment; final means no objection/appeal available.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "9688bb32d2479391c55057aec9f0b32928e7850b65301cc0ab632ab3a202c6d1",
+      "snapshotHtmlSha256": "5aeb4a42be247ffbe9ca464627012017c5ff198de5d15fa566e25ae346af1fd0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_179",
+      "number": "179",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All adjustment powers agree.",
+      "pdfPages": [
+        144
+      ],
+      "checks": [
+        {
+          "clause": "179",
+          "finding": "Ministerial order can raise/lower rates, change dates/frequency, distinguish determining years, and with Finance Committee approval differentiate instalments/classes; actual instruments must be identified.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7c75c1bd79f91a5cbdeddc2e8cedf681f7ee29e0cf4a1706496ad2ad4ce513b9",
+      "snapshotHtmlSha256": "f5097c0c4f8ee6852c953093c56d024b090fe84c2d6b018a76317e17ca584ad0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_180",
+      "number": "180",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "Ordinary reduction/increase limbs agree; the reading copy marks the2020COVID provision expired while print preserves its historical text.",
+      "pdfPages": [
+        144,
+        145
+      ],
+      "checks": [
+        {
+          "clause": "180(a)",
+          "finding": "Officer may reduce/waive advances on evidence of lower annual tax, excluding a required-books taxpayer who does not keep books.",
+          "result": "aligned"
+        },
+        {
+          "clause": "180(a1)",
+          "finding": "Reading copy says expired; PDF145prints the COVIDJanuary/February2020advance repayment regime and footnote84’s29July2020–31December2021application.",
+          "result": "difference"
+        },
+        {
+          "clause": "180(b)(1)",
+          "finding": "An in-year131return tax exceeding advances permits an increase by the difference, with authorized Ministerial uplift.",
+          "result": "aligned"
+        },
+        {
+          "clause": "180(b)(2)",
+          "finding": "Reasonable grounds for at least20%or500,000shekel excess, whichever is lower, permits increase by the difference with145objection/appeal treatment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "180(c)",
+          "finding": "A person keeping current/prior-year books but not required to keep the base-year books gets reduction to lower prior-year filed books-based tax under the stated conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The printed180(a1)has the three return/books/no-disqualification conditions, repayment plus interest/indexation, online application and60-day refund provisions. Its preserved2020text is not a fresh2026repayment offer."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c7e0f1c4dd07806d211181787af4a35fa37fe55c494d06c6adb8c71a85ec0450",
+      "snapshotHtmlSha256": "fd0ca22b7de10dd04ad1319462d46576921b9fbac6f9db781b3e5987aba3a2f3",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_181",
+      "number": "181",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All first-estimate and officer-assessment limbs agree.",
+      "pdfPages": [
+        145
+      ],
+      "checks": [
+        {
+          "clause": "181 / first taxpayer",
+          "finding": "A previously unassessed/non-taxed person with taxable income pays175/176advances from estimated tax and gives a first declaration plus another six months later.",
+          "result": "aligned"
+        },
+        {
+          "clause": "181 / officer determination",
+          "finding": "Missing/unreliable declarations permit best-judgment advance determination with145objection/appeal treatment.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "ff21b4faf74023d779b58cdfd09ad093c7f48041088cb00a4668913c8bf70cc1",
+      "snapshotHtmlSha256": "708fdef005a9105ceb34e9849513c9f0766ee2e80f1c3188539709e309b4f8f0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_181א",
+      "number": "181א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Early/excess-advance discount authority agrees.",
+      "pdfPages": [
+        145
+      ],
+      "checks": [
+        {
+          "clause": "181A",
+          "finding": "Minister/Finance Committee may prescribe discounts/rates/conditions for early or excessive advance payments generally or by taxpayer class. No automatic discount is supplied by the power itself.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b8eaf4786ad3f6b354268f75b7863ff16cb86847309942536383307682ba9dbf",
+      "snapshotHtmlSha256": "6825e705b79ef91575042ad811bbd9a6c4e8e05ad30f5e21b5ff43ce6d413b6d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_181ב",
+      "number": "181ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All excess-expense advance rules agree.",
+      "pdfPages": [
+        145
+      ],
+      "checks": [
+        {
+          "clause": "181B(a) / base and reports",
+          "finding": "Entities pay/report prescribed advances on disallowed/excess31regulation expenses or32(11)expenses and submit an annual summary.",
+          "result": "aligned"
+        },
+        {
+          "clause": "181B(a)(1)–(2)",
+          "finding": "Rate is90%for3(z)entities and45%for others; partnership exclusion applies if none of its partners is an entity subject to the section.",
+          "result": "aligned"
+        },
+        {
+          "clause": "181B(b)",
+          "finding": "Employment payments actually withheld under164are excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "181B(c)",
+          "finding": "Failure to pay/report or reasonably suspected inaccurate report permits best-judgment advance assessment with145treatment, own-income assessment window and other liability preserved.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "dfcf0b95589f80932f2c407a745f75bd9f45b9be4432d3629ad24bf72beacb31",
+      "snapshotHtmlSha256": "73ca373329368b848f022e9a2c42dd9ca2db3850c3821f38f0d4630c1c5a2240",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_181ג",
+      "number": "181ג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete future-credit/no-refund mechanism agrees.",
+      "pdfPages": [
+        146
+      ],
+      "checks": [
+        {
+          "clause": "181C",
+          "finding": "Non3(z)entity excess181Badvance over annual tax is not refunded; it carries to tax including property gain tax on the same business/profession in later years, indexed from origin-year end to offset-year end.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b7f134708ea9293d3763f8dd6f98993946a96be53572f1a59880b3629f0ec6ef",
+      "snapshotHtmlSha256": "7ff0ff264ee89d0cdd90e41aff46126e9b1116a7f7f2dcebae525049a7f69153",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_182",
+      "number": "182",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both filing-time payment branches agree.",
+      "pdfPages": [
+        146
+      ],
+      "checks": [
+        {
+          "clause": "182(a)",
+          "finding": "Entity pays its131return/133estimated-return tax at filing.",
+          "result": "aligned"
+        },
+        {
+          "clause": "182(b)",
+          "finding": "Minister can impose filing-time payment on others, excluding an individual with at least75%of income in2(2)/(5).",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "360519ef6d2c6aa8d77f8cefcc3cfc30396059bc93acbb337a1dc1a19eb32726",
+      "snapshotHtmlSha256": "437021d07520a4abef18b8508c00e8e3bdc1a67b09700b4c70b2b5e661c3da5d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_183",
+      "number": "183",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The postassessment payment limb agrees.",
+      "pdfPages": [
+        146
+      ],
+      "checks": [
+        {
+          "clause": "183",
+          "finding": "Within15days from149notice service pay balance, or undisputed balance if150objection filed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d52fdcb685394d9c8e036f1ea5fef6b05bfc61f9021135039ec190198cfe39e6",
+      "snapshotHtmlSha256": "7bca173f89492179ab56b6317a436de390ce056790032a9b0cf5f53c5881523a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_184",
+      "number": "184",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The postobjection payment limb agrees.",
+      "pdfPages": [
+        146
+      ],
+      "checks": [
+        {
+          "clause": "184",
+          "finding": "Within15days from152(a)amended notice/152(b)order service pay balance, or undisputed balance if153appeal filed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "253102a2e533ce92ba946991d69506ce3014026334e1890d5efce34e7ecc47db",
+      "snapshotHtmlSha256": "ed0147e53445909d7ccb2943bffaa50d84868f0102136e6a67e2457198c849ed",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_185",
+      "number": "185",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both postjudgment refund/shortfall limbs agree.",
+      "pdfPages": [
+        146
+      ],
+      "checks": [
+        {
+          "clause": "185(1)",
+          "finding": "After156/157judgment service an overpayment is refunded with159A(a)interest/indexation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "185(2)",
+          "finding": "Shortfall is paid within15days from service with the specified appeal-to-judgment interest/indexation unless court orders otherwise.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "PDFfootnotes85/86retain a24%interest statement and1976order locator. This parent-body comparison does not certify those notes as current rates."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a7cfc21e35258f653b922a274f97e926d288a24889ae895524f072edeaff1787",
+      "snapshotHtmlSha256": "dd27a87caa62171485eae8d87c917386a627d6f757d0e40fa29009e1dcab2df2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_186",
+      "number": "186",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "Interest-conditioned tax extension agrees, but the printed text omits the explicit advance-extension limb present in the reading copy.",
+      "pdfPages": [
+        146
+      ],
+      "checks": [
+        {
+          "clause": "186 / tax extension",
+          "finding": "Satisfactory reason permits officer extension of all/part of DivisionBtax payment time for an appropriate period, conditional on159A(a)interest/indexation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "186 / advance limb",
+          "finding": "The reading copy expressly includes all/part of the DivisionAadvance period; actual PDF146has only the words or the dates for payment before continuing with duration/interest, omitting the explicit advance phrase.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "At180dpi the printed146sentence does not contain the full reading-copy advance-payment clause. No statutory wording is silently repaired; complete enactment reconciliation remains pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "4102c7cbd14535a4d4fb2e081355ec853a9203146830e05522ce54b43c0303a5",
+      "snapshotHtmlSha256": "9c599eef07719dce246388b636fa87b65dd8d87ec02283899e7396f573aa8a1f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_187",
+      "number": "187",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All accrual periods, exclusions and deduction/advance branches agree, including a shared problematic reference.",
+      "pdfPages": [
+        146
+      ],
+      "checks": [
+        {
+          "clause": "187(a)(1)–(2)",
+          "finding": "Unpaid annual tax accrues159A(a)interest/indexation from year end to payment, special period end substituted;159A(c)debt included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "187(b)",
+          "finding": "Periods charged under185(2)/186are excluded from(a).",
+          "result": "aligned"
+        },
+        {
+          "clause": "187(c)(1)",
+          "finding": "Unwithheld/unremitted deduction accrues from14th of month before required remittance; unspecified aggregate period uses its midpoint.",
+          "result": "aligned"
+        },
+        {
+          "clause": "187(c)(2)",
+          "finding": "Proof recipient included the unwithheld amounts in the income return substitutes that tax-year end for remittance date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "187(d)",
+          "finding": "Unpaid181Badvance that could not have offset the same-year advance/tax accrues from year end to payment; both copies literally refer to59A(a).",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "187(d)reference59A(a)appears in both actual print and reading copy, rather than the surrounding159A(a). This is a shared interpretation/historical-reconciliation issue, not a between-copy difference."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "77f5794c7f9b7393b2463acf396acfa320ed4f3be3eb1199e06995f1297af315",
+      "snapshotHtmlSha256": "d7404875e5a4e5566da5dcd85814105670fdd878e9c63b1d5d077946e3b887e1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_187א",
+      "number": "187א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All early-payment fractions and reservation limbs agree.",
+      "pdfPages": [
+        146,
+        147
+      ],
+      "checks": [
+        {
+          "clause": "187A(a)(1)–(3)",
+          "finding": "Before132filing cutoff, payments by first postyear-end month get full187(a)interest/indexation relief, second month one-half, third one-quarter; special-period end follows the stated definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "187A(a1)",
+          "finding": "Minister can increase exemption fractions by order.",
+          "result": "aligned"
+        },
+        {
+          "clause": "187A(b)–(c)",
+          "finding": "Calculate(a)relief first, then the referenced187(a)(1)suffix relief from the remainder; repealed(c)expressly printed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The187A(b)reference to a suffix not obvious in the displayed187(a)(1)appears in both copies; complete historical application remains pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1eee47bee9c872329901009316049b4d71da90dbc4fa630ce251a43267c289e2",
+      "snapshotHtmlSha256": "e8f2a8824dfed79bb753136dba201f32585f58d59438932129c9ba7a0c91f9dd",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_188",
+      "number": "188",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All fine branches and indexation mechanisms agree; the reading copy adds2016nominal-year labels.",
+      "pdfPages": [
+        147
+      ],
+      "checks": [
+        {
+          "clause": "188(a)–(a1)",
+          "finding": "Late132return has500shekel monthly base; failure to detail reportable131action can attract500monthly base. Reading-copy2016year annotations are not printed here.",
+          "result": "difference"
+        },
+        {
+          "clause": "188(b)–(d)",
+          "finding": "Repealed(b)printed; late161/171reports permit200monthly base;164–166report lateness imposes200monthly base.",
+          "result": "aligned"
+        },
+        {
+          "clause": "188(e)–(f)",
+          "finding": "Month means full month; failure to give a timely withholding certificate permits100per recipient.",
+          "result": "aligned"
+        },
+        {
+          "clause": "188(g)",
+          "finding": "Late135(1)statement has200monthly base; missing an expressly extended deadline has400monthly base from that later date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "188(h)–(i)",
+          "finding": "Annual1Januaryindexation from previous-year index rise and conditional120B(b)midyear adjustment agree; repealed(i)printed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy labels the printed nominal penalty amounts2016; the print lacks those year glosses. Neither presentation independently establishes current2026indexed fine amounts."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c8e90a24c9674a72cd1bdc6c69d01c8a997717964f6eb8c3137e824af9404d94",
+      "snapshotHtmlSha256": "f040ae1d6458f6f0bf8f288ca7d44abd0f8eeac295a0ce7cb5bcf523a8224923",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_189",
+      "number": "189",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Criminal-liability and refund coordination agree.",
+      "pdfPages": [
+        147
+      ],
+      "checks": [
+        {
+          "clause": "189(a)",
+          "finding": "188fine/191Brate addition does not remove criminal liability.",
+          "result": "aligned"
+        },
+        {
+          "clause": "189(b)",
+          "finding": "Criminal nonfiling proceedings prevent188fine for same offence; paid fine refunded and acquittal adds159A(a)interest/indexation from payment to refund.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "66218fea32cbc561482a0d633e2f380abd83587a755bc46f77037c05e2362585",
+      "snapshotHtmlSha256": "a1455ac7d61d9269002cc54d5cf1e4bf3cb6e0477900dbc31b329ee37fafa4db",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_190",
+      "number": "190",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All advance-penalty periods, caps, payment order and exclusions agree.",
+      "pdfPages": [
+        147,
+        148
+      ],
+      "checks": [
+        {
+          "clause": "190(a)(1)(a)",
+          "finding": "More-than-seven-day lateness triggers159A(a)-sized charge from required date to earlier payment/year end.",
+          "result": "aligned"
+        },
+        {
+          "clause": "190(a)(1)(b)",
+          "finding": "Penalty itself then accrues interest/indexation to its payment and is195Atax debt.",
+          "result": "aligned"
+        },
+        {
+          "clause": "190(a)(1)(c)–(d)",
+          "finding": "Rest-day postponement branch and absence of specified advance date/midperiod deeming agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "190(a)(2)",
+          "finding": "Reduced advances later below filed tax trigger midpoint-to-earlier-payment/year-end interest on reduction capped at filed-tax-minus-reduced-advances; payments first satisfy remaining advances.",
+          "result": "aligned"
+        },
+        {
+          "clause": "190(a)(3)",
+          "finding": "Specified20A(a)R&D and46Adonation relief is excluded from filed-tax comparison as stated.",
+          "result": "aligned"
+        },
+        {
+          "clause": "190(a)(4)",
+          "finding": "Failure to notify134business opening/change causing no181advance/increase180charges the stated full/difference amount from midpoint of opening/change-to-year-end period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "190(a)(5)",
+          "finding": "(2)–(4)interest becomes tax debt at year/special-period end for195Aallocation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "190(b)–(d)",
+          "finding": "Both(b)/(c)repeals printed; penalty is not part of paid tax for claiming ordinance relief.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "15d53da74dda43cb21ebb89fec99b72dfac4a3d95de48356df54fe6db2b56f55",
+      "snapshotHtmlSha256": "6c75c077604f9aec41cb09e0efda6b90ac436cd2faea7af086b03ec16192d57a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_190א",
+      "number": "190א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete triple-penalty rule agrees.",
+      "pdfPages": [
+        148
+      ],
+      "checks": [
+        {
+          "clause": "190A",
+          "finding": "A withholding advance offset lacking written certificate or outside177permitted period carries three times the unlawful offset; facts/defences not determined.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6a5f503f0356fac3c1ac6dc54869e435ff2a5a0c5e0fc429bf720f74e7da8a17",
+      "snapshotHtmlSha256": "ddec683f48a2a953dc4cf7f9a8c9d74bf4786e327a0028973fc1564b7ed6f415",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_191",
+      "number": "191",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "Penalty branches agree, while the printed definition lacks the reading copy’s2029return qualification and older version.",
+      "pdfPages": [
+        148
+      ],
+      "checks": [
+        {
+          "clause": "191(a) / versions",
+          "finding": "Reading copy retains ordinary definition plus new separate81Bsurcharge definition expressly for2029-onward returns; print contains only new version without adjacent timing qualification.",
+          "result": "difference"
+        },
+        {
+          "clause": "191(b)",
+          "finding": "Deficiency greater than50%of tax plus failure to prove no negligence attracts15%of deficiency.",
+          "result": "aligned"
+        },
+        {
+          "clause": "191(c)",
+          "finding": "Reasonable grounds for deliberate evasion permits doubled(b)penalties.",
+          "result": "aligned"
+        },
+        {
+          "clause": "191(c1) / thresholds",
+          "finding": "More than500,000shekels per year AND more than50%of tax permits30%for listed causes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "191(c1)(1)–(3)",
+          "finding": "Unreported prescribed131(z)action; undisclosed departure from a reasoned explicit ruling within prior three years; undisclosed artificial or fictitious86transaction all agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "191(c1)(4)–(5)",
+          "finding": "Unreported131Dopinion and131Eposition are separately included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "191(c2)–(c3)",
+          "finding": "30%branch excludes(b)/(c)for same deficiency; indictment for those causes prevents same-act deficiency penalty, with paid-penalty refund plus159A(a)interest/indexation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "191(d)",
+          "finding": "149–152assessment treatment applies to added deficiency penalty.",
+          "result": "aligned"
+        },
+        {
+          "clause": "191(e)",
+          "finding": "Interest/indexation from later tax-year end/28February1985to payment and195Acharge type agree; reading says this section while print says this subsection.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Both copies’191(c1)(2)literally cite15Bfor tax ruling; the actual ruling chapter is158B–158F. This shared reference is not silently corrected.",
+        "Final277directly corroborates the2029return application qualification missing next to the new printed definition."
+      ],
+      "amendmentChecks": [
+        "Fresh official Gazette3343actualPDF11/printed163: final Amendment277section1(7)replaces191(a); section3(c)expressly applies the amended191to returns for2029onwards. Section2’s general1January2025commencement does not erase that specific application."
+      ],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Complete subsequent amendments, actual return year, denominator, conduct, reporting, assessment and penalty-defence facts remain independent."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment277"
+      ],
+      "capturedTextSha256": "66afcf5a8a303ebc8d02300ed2604d0f20ed6ef51dd6f963a9e48324b57a389d",
+      "snapshotHtmlSha256": "73d9b293f433cf20c6c336fa12665020b1d08d6c48ce7253e09cde3d4bbea897",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_191א",
+      "number": "191א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The reasonable-justification withholding penalty agrees.",
+      "pdfPages": [
+        148
+      ],
+      "checks": [
+        {
+          "clause": "191A",
+          "finding": "Failure without reasonable justification to deduct161/164/170tax carries15%of undeducted amount; underlying duty and facts remain to be established.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8c935b9a1376521b782a39af2c667296f6c4b8117f290e08851880208c16ce77",
+      "snapshotHtmlSha256": "ed4b1ca2f043dab1011771f9878bcd49d122f83ef84c3d1036bc6d59008a76cc",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_191ב",
+      "number": "191ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All books-based tax and advance additions agree.",
+      "pdfPages": [
+        148
+      ],
+      "checks": [
+        {
+          "clause": "191B(a)",
+          "finding": "Failure to keep required books for all/part of year or base return on them adds10%of relevant taxable income, subsequent years20%; first-obligation late start applies only to nonkept obligated period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "191B(b)",
+          "finding": "Assessment-year advances rise20%if tax addition10%,40%if addition20%; base-year addition reduces increase by twice that addition; proof of current books/no duty excludes rule.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "53ad30dcb6b4b1916a5e435049921ee67326ae258f7b7b128daa853ad8101d2e",
+      "snapshotHtmlSha256": "7c0b4ddaea00c68d10219b058e5f3259d9f631261bf7bd9f01e6c7fa673777a1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_191ג",
+      "number": "191ג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The identity-record fine mechanism agrees.",
+      "pdfPages": [
+        148
+      ],
+      "checks": [
+        {
+          "clause": "191C",
+          "finding": "Failure/falsity in130cash-buyer documentary identity record has greater of5%of affected sale or500lira; current currency/application remains independent.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "833d2b4435fcbf82aa5522e65c3b4714991501945e77baecb9c08c5a5f7ed3c7",
+      "snapshotHtmlSha256": "72308293766740013eb9ddf570e8c3f848e1a4ad5264735bc6f9044efff375cb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_192",
+      "number": "192",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "Waiver powers agree; the exclusion’s middle section reference differs.",
+      "pdfPages": [
+        148,
+        149
+      ],
+      "checks": [
+        {
+          "clause": "192 / powers",
+          "finding": "Director may reduce specified186/187/190interest/indexation and188/190/190A/191A/191Cfines, or waive on stated involuntary-cause or prefiling tax-uncertainty grounds.",
+          "result": "aligned"
+        },
+        {
+          "clause": "192 / restriction",
+          "finding": "Reading copy’s exclusion cites186/188/190; actual print149cites186/187/190. Timely advances, lawful withholding or paying filed tax alone are not the stated sufficient reason.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "A180dpi recheck confirms the printed middle reference is187, while the captured text is188. The source conflict is preserved pending final-act reconciliation; no individual waiver entitlement follows."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b96851c1b972c1c8d46d5b63fc028c7323b1c560982765bb2c2921bdd65fdb0f",
+      "snapshotHtmlSha256": "97161ca9a5948ddfe21b50de67c26a0b7cd627ae6b2117bfed72ec7ccfdd47d3",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_192א",
+      "number": "192א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The payment notice clock agrees.",
+      "pdfPages": [
+        149
+      ],
+      "checks": [
+        {
+          "clause": "192A",
+          "finding": "Interest/indexation/fine is payable within30days from dispatch of liability notice, not automatically service.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "9e220e7ed3d19286fb5505f61334a133442eeed0ef5b5eb6836cddf59289e7f5",
+      "snapshotHtmlSha256": "c433df6fb3f4f327d6cd1fa190390df0bab65226771977cf57c12c73a46c199e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_193",
+      "number": "193",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "Collection and vehicle safeguards agree; one historical office title differs.",
+      "pdfPages": [
+        149
+      ],
+      "checks": [
+        {
+          "clause": "193(a)",
+          "finding": "Officer may enforce under these provisions or Taxes Collection Ordinance excluding its12; signed arrears certificate goes to relevant district authority when officer not that authority. Reading copy’s final receiver occurrence still says governor while print uses district commissioner.",
+          "result": "difference"
+        },
+        {
+          "clause": "193(b)(1)",
+          "finding": "Public-road debtor vehicle near debtor premises is included under5(1)collection authority.",
+          "result": "aligned"
+        },
+        {
+          "clause": "193(b)(2)(a)–(c)",
+          "finding": "If not near premises, prior registry attachment plus service, real effort to notify debtor/company’s specified contacts, and no registered disabled vehicle are all required.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy brackets old governor titles in the earlier193(a)occurrences but leaves the last as governor; PDF149uses commissioner consistently with footnote87. No different present enforcement authority is inferred."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e08cc5b4e85d5362d942c5d14e34c3ee7d991afbc91d6b73f77ea3cc0914b691",
+      "snapshotHtmlSha256": "e29ecccc9bc941abe8f0bbeeffe2885c2db936fdefbe4b3496b15823b7104862",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_193א",
+      "number": "193א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Every guarantee-enforcement condition agrees.",
+      "pdfPages": [
+        149
+      ],
+      "checks": [
+        {
+          "clause": "193A / trigger and routes",
+          "finding": "Guarantee securing186extension can be enforced under collection ordinance or competent court.",
+          "result": "aligned"
+        },
+        {
+          "clause": "193A(1)–(4)",
+          "finding": "Administrative route requires193collectability, PartXchapter1debt, no Guarantee Law impediment and oral/written explanation in Director form signed by guarantor.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a286a2992a03e9e322a5888d67d882e7900d891ed99f481e1fd253ea9b3b0c6b",
+      "snapshotHtmlSha256": "068a36a70cef70f8025ec6c903b96e1ff16af098f6cf316f715c4eac4e793859",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_194",
+      "number": "194",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All urgent collection powers and judicial safeguards agree.",
+      "pdfPages": [
+        149,
+        150
+      ],
+      "checks": [
+        {
+          "clause": "194(a)(1)",
+          "finding": "Reasonable fear of noncollection from intended departure/other cause permits immediate security by written notice for already assessed/advanced income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "194(a)(2)–(3)",
+          "finding": "Unassessed income can be assessed from return or reasonable officer estimate if absent/unsatisfactory; not-yet-due return can be demanded immediately before that assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "194(b)",
+          "finding": "Notice of(a)(2)assessment makes its tax immediately payable on service.",
+          "result": "aligned"
+        },
+        {
+          "clause": "194(c)(1)–(2)",
+          "finding": "Failure to pay/give security permits competent court exparte departure restraint or attachment; actual seizure also requires reasonable noncollection fear and insufficient attachment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "194(c1)",
+          "finding": "Closely held company officers/active managers/business managers or at-least25%voting/liquidation-capital holder departure restraint needs119Aspecial collection/investigation/necessary-act conditions, court frustration finding and inability to impose suitable security.",
+          "result": "aligned"
+        },
+        {
+          "clause": "194(d)",
+          "finding": "Payer/security-provider retains150–158objection/appeal and adjustment to outcome.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7d2286d23c38363a632d6ecc5ead6563eed1b5df15df29ea2ab349e72da31680",
+      "snapshotHtmlSha256": "de0f86f6e6a03514d97d2e2038db1e198d3a2e594d468a1806883c978b6bcdfb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_194א",
+      "number": "194א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All collection-restriction application and incorporated procedure limbs agree.",
+      "pdfPages": [
+        150
+      ],
+      "checks": [
+        {
+          "clause": "194A(a)",
+          "finding": "After tax-collection proceedings start, Director can seek registrar7A(c)restrictions in debtor residence/business district; all listed tax debts already under collection must be presented and decision covers them.",
+          "result": "aligned"
+        },
+        {
+          "clause": "194A(b)",
+          "finding": "7A–7Fprocedure applies with modifications: year becomes month and an additional year from collection authorization under4is required as printed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "194A(c)–(d)",
+          "finding": "231(a)notwithstanding, needed information can be disclosed to registrar; registrar and1995collection-centre-law definitions agree.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "358fa5d2d7a61b45a0818187bc286d0cb4bba0b33d2cfc031d319cbd1a84bb9f",
+      "snapshotHtmlSha256": "7b9d23d12a351f840960d475ea21e9170c1707925fa6cfbdd5cf1f0a44472f1e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_195",
+      "number": "195",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete judicial debt-recovery route agrees.",
+      "pdfPages": [
+        150
+      ],
+      "checks": [
+        {
+          "clause": "195",
+          "finding": "Officer in official name can sue/recover tax and costs in competent court as state debt, while193collection routes remain available.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original enactment, final amendment, commencement, saving, transition and later override chain remains pending. A retained-source comparison is not a certificate of current governing law.",
+        "All applicable regulations, orders, judgments, treaties, administrative implementation and actual taxpayer facts require separate review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "900c0dcfd564ad0806d21ae9258a20c3ff7dd0b290c94d997a3f1a83147c1b51",
+      "snapshotHtmlSha256": "478e0d956d79c0967d02b8bc2a3930bdb6deb5174c2591ec4c45277a044c1522",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

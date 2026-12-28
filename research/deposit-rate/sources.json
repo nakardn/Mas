@@ -1,0 +1,59 @@
+{
+  "checked": "2026-11-07",
+  "comprehensiveLegalReview": false,
+  "sources": [
+    {
+      "id": "form116b",
+      "path": "research/deposit-rate/form116b.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/116b/he/Service_Pages_Income_tax_itc116b.pdf",
+      "bytes": 325108,
+      "sha256": "ff223bb1adb736a0b53bd8458743e8b54762ca933bd36450b970f1ed7a516788",
+      "checked": "2026-11-07",
+      "readScope": "Both actualpages extracted and rendered/read; printed12.2016 with2017amounts, cohortomission and oldinstitutionlist. No currentdynamicservice or currentnumericalauthority claimed.",
+      "proofs": [
+        {
+          "page": 1,
+          "path": "research/deposit-rate/form116b-01.png",
+          "sha256": "e1889bf130e50286e96194b771e701daab1248341008f9583890a8866b1ce866"
+        },
+        {
+          "page": 2,
+          "path": "research/deposit-rate/form116b-02.png",
+          "sha256": "823237836b5ba82e0ae21a15f170a2a6144f1aa6e202db964c47b909dc71968a"
+        }
+      ]
+    },
+    {
+      "id": "ordinance",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "checked": "2026-11-07",
+      "readScope": "Retainedreference reused; actualPDF120 rendered/read for125C.25%ceiling/highestslice,15%fixedwording and ordinary/special exceptions; lower15%/age60interaction notcertified.",
+      "proofs": [
+        {
+          "page": 120,
+          "path": "research/deposit-rate/law-120.png",
+          "sha256": "a095cafb83b323d476b27834c026972ad2514b8ffe9e9b5714d687b4b1740c37"
+        }
+      ]
+    },
+    {
+      "id": "annual2025",
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "checked": "2026-11-07",
+      "readScope": "Retainedofficial2025annualguide reused; actualPDF42 rendered/read forbank/savings15/25 treatment, post2012 versus historical accrual,867gross/withheld records and separate exemptindexation. Age60/fixed15 interaction remains unresolved.",
+      "proofs": [
+        {
+          "page": 42,
+          "path": "research/deposit-rate/annual-042.png",
+          "sha256": "ab60e2704c85f347ccaa50fba89f4188566e09cf0dc9de3ff33b577f8da3acb4"
+        }
+      ]
+    }
+  ]
+}

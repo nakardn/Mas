@@ -1,0 +1,29 @@
+# Section 3 catalog and selected employee-loan valuation
+
+Checked 7 November 2026. This increment is part of the active all-parts expansion, not completion of the ordinance.
+
+The catalog maps all 21 top-level section 3 units, in exact captured statutory order, to a lay explanation, concrete checks and original Hebrew anchors. The deleted ה1 slot stays visible. Other inclusion, timing, employer-contribution, exercised-right, shareholder-withdrawal, lender, debt, insurance and institutional computations remain unfinished. Source text and prior source-comparison outcomes are unchanged.
+
+## Evidence and calculation contract
+
+`employee-loans/sources.json` records exact bytes, hashes, source URLs, hosting provenance and reading scope. The newly retained official-hosted 1985 interest regulations were read in full; page 1 was rendered and inspected. The original 2025 rate notice is a primary Gazette document retained from the identified OLaw mirror, not an official-hosted download. Both Tax Authority booklets were independently checked on PDF15: 2025 6.69%/₪8,640; 2026 6.53%/₪8,640. Section 3(ט) and its distinct control and classification branches were read in the captured text and checked against official-hosted PDF11–12. Source consolidation does not prove every historical commencement or current applicability.
+
+The component supports one employee, one employer, one month in 2025/2026, with no other relevant employer loans. It takes independently reconciled statutory principal-days and individual/aggregate peaks. Above the conditional ceiling, or where the employee controls the employer, it applies the selected annual rate /365 to the verified exposure. The CPI route consumes independently verified statutory CPI accrual; the daily-index helper only interpolates the specified published indices. It does not fetch CPI or invent future values. Contractual interest includes linkage and is accrued rather than simply cash paid. Per-loan positive differences and independently verified regulation4(d) additions are traced separately. Excess contractual interest and negative CPI do not become a wage deduction or offset another loan.
+
+The tool does not reconstruct statutory balances from repayments, allocate principal/interest, establish period endpoints/day counts, automate regulation4(d) opening-balance corrections, or resolve regulation5 payroll payment dates. Those are input preparation requirements, prominently disclosed and confirmed. The aggregate exposure must fit the aggregate peak/calendar; individual exposures and peaks must also reconcile. Mixed employers, exercised-right spreading, service-provider, controller nonemployment, lender, shareholder-withdrawal and international-loan regimes are outside this component. No automatic salary, pension, insurance, withholding, tax-payable or refund change occurs.
+
+## Independent constructed arithmetic
+
+- January2026: constant statutory ₪20,000 ×31days ×6.53% /365 = ₪110.92054794520548 before contractual accrual/correction. This is noncash employment income, not tax.
+- Changing statutory balance: ₪20,000 ×15days +₪10,000 ×16days =460,000principal-days; selected accrual ₪82.2958904109589.
+- Two ₪5,000 loans with ₪10,000 aggregate peak use the annual route, although each loan separately falls below ₪8,640. The threshold is not subtracted from a larger balance.
+- A verified CPI-route accrual of ₪20 on a qualifying ₪5,000 loan, with zero contractual accrual/correction, gives ₪20 of selected benefit. The example does not claim an actual observed CPI movement.
+- 100 and101 published indices, calendar day15 in a30-day month, interpolate to100.5. This alone does not calculate a changing-balance period.
+
+## Verification and remaining work
+
+Pure tests cover year rates, threshold/control, aggregate exposure, changing balances, accrued-interest/correction inputs, per-loan floors, negative CPI, calendar/index validation, missing evidence, full-precision/formula-inert CSV, all21 original anchors, Hebrew/English search and source hashes. Browser checks exercise annual/CPI results, actual downloaded CSV, source jumps, responsive layout and unchanged salary baseline. Exact final counts/publication and observed browser checks are recorded below when complete.
+
+Section3 moves from reading-only to a limited component; the rest of the section remains explicitly unfinished. No comprehensive legal, effective-date or regulatory review flag closes. Current engineering coverage:70limited /326workflow /185reading-only, with52reading-only calculation-needed entries,34workflow-needed,19instrument-review,1applicability-review,11reference and68historical. These counts classify entries, not completed statutes or reviewed subclauses. There are36reading paths,105form/service cards and134tool destinations (43limited calculations,86preparation paths,5finders).
+
+Final verification: 770 tests pass; diff whitespace check passes. Browser annual-rate example produces ₪110.92, verified CPI input produces ₪20.00, and signed prescribed/contractual accruals −10/−20 produce a positive ₪10 component. A month change clears the old result and confirmations; inconsistent February exposure fails visibly. Add/remove/example controls work. Daily-index helper gives100.48387097 for100/101, day15/31. Final CSV download was inspected on disk: full precision and month/control/denominator metadata are present. Desktop,390px and320px layouts have no horizontal document overflow. Sticky salary summary is suppressed on the dedicated loan route, avoiding a misleading nearby cash result. Salary baseline remains ₪13,404. Directory finds the new route, Hebrew/English clause filters work, the loan anchor highlights סעיף_3.ט, and the return button restores catalog focus. Source disclosures distinguish the official-hosted booklets/regulations from the Gazette mirror.

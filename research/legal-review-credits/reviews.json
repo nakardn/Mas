@@ -1,0 +1,1763 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Manual captured-source comparison for all36credit/donation/pension entries33A–48A. All current displayed operative clauses compared; annotations/historical missing slots and complete law chains remain separately scoped.",
+  "reviews": [
+    {
+      "number": "33א",
+      "id": "סעיף_33א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both definitions agree for the displayed operative point mechanism; nominal and indexed annotations are kept separate.",
+      "pdfPages": [
+        42
+      ],
+      "checks": [
+        {
+          "clause": "33א opening",
+          "finding": "The definitions apply to this chapter.",
+          "result": "aligned"
+        },
+        {
+          "clause": "33א credit point",
+          "finding": "Annual amount offsets tax for that year and is indexed by120A; PDF prints2904 with footnote39 identifying2026.",
+          "result": "aligned"
+        },
+        {
+          "clause": "33א allowance point",
+          "finding": "Value is tied to credit-point value on31December1996, adjusted under120B for allowance points and divided by twelve.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy retains nominal504 and year-specific2904/242 annotations and a simulator link. The PDF prints the indexed2026credit-point amount; those added annotation dates/links are not additional operative sentences."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "866d7e727622664acfb1016f73f19f02e8654c5d48d8826483e0bc4d24ca306b",
+      "snapshotHtmlSha256": "c1e94d180df83412eeb1f4def0c8de9ad818c79f182864f5dbda44c1f5c171a8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "34",
+      "id": "סעיף_34",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The entire two-point resident rule agrees.",
+      "pdfPages": [
+        42
+      ],
+      "checks": [
+        {
+          "clause": "34",
+          "finding": "An individual who was Israeli resident in the tax year receives two credit points in the tax computation.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1707b0c0ec236951110ee7ba3da8a5b11665e91cb7d4f3fd0c3bb95f9afbdfb8",
+      "snapshotHtmlSha256": "905f273e3651732f0ec3e3788c05dd02097fff9b76dd616936acb38492f03437",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "35",
+      "id": "סעיף_35",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The current54-month immigrant stages and the stated historical42-month footnote agree with the retained reference.",
+      "pdfPages": [
+        42,
+        43
+      ],
+      "checks": [
+        {
+          "clause": "35(א)(1)",
+          "finding": "For the2022-and-later cohort,1/12point for each of the first twelve arrival months.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(א)(1א)",
+          "finding": "Thereafter1/4point for each of eighteen months.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(א)(2)",
+          "finding": "Then1/6point for each of twelve months.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(א)(3)",
+          "finding": "Then1/12point for each of twelve months.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35 historical footnote40",
+          "finding": "PDF footnote40 gives first-arrival1January2022commencement of this version; pre2022cohort uses18months at1/4then12at1/6then12at1/12, with42rather than54references.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(ב)",
+          "finding": "Combined registered-spouse calculation includes the other immigrant spouse, but the stated five-times-credit low-income exception excludes that other spouse’s income and the named credits.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(ג)",
+          "finding": "All/part-year eligibility follows actual Israeli-residence months within the window and first immigrant status only; on request a continuous absence of at least six months and no more than three years is excluded from the clock.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(ד) immigrant",
+          "finding": "Visa/certificate and temporary-residence alternatives, ministerially designated classes and the CitizenshipLaw10(d)exclusion agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(ד) returning resident",
+          "finding": "The16May2010–30September2012return window, six continuous foreign-residence years and Ministry certificate presumption agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(ה)(1)",
+          "finding": "Treasury with FinanceCommittee approval may set relief rules for former immigrants.",
+          "result": "aligned"
+        },
+        {
+          "clause": "35(ה)(2)",
+          "finding": "The same delegated power can set different starting/continuity provisions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Source-only references to the Vietnam-refugee regulation and special immigrant rules are annotations; their complete operative instrument chain is not established by this comparison."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Actual status, presence, partial-month treatment, earlier uses, requested absence exclusions and special1977/1980instruments remain independently established."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "af1677d41258a71c7be6034242aac52ba66266eedd03f87c012aef656f144ccc",
+      "snapshotHtmlSha256": "e32974e5daabc3abdf62f5920658c6c646c9154550dadd6a7183adafc5961bf4",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "35א",
+      "id": "סעיף_35א",
+      "checked": "2026-11-06",
+      "result": "inconclusive",
+      "summary": "The reading copy retains a repealed35A slot, but this reference does not separately print it.",
+      "pdfPages": [
+        42,
+        43
+      ],
+      "checks": [
+        {
+          "clause": "35א retained slot",
+          "finding": "Reading copy saysבוטל; inspected PDF42–43 goes from35to36without a separately printed35Aentry. Its historical repeal status is not independently corroborated from an unexplained gap.",
+          "result": "inconclusive"
+        }
+      ],
+      "observations": [
+        "No current operative rule is restored and no missing historical text is invented."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Locate the original35Aenactment/repeal and applicable history before certifying this deleted-slot record."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "36",
+      "id": "סעיף_36",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The resident travel-credit quarter point agrees.",
+      "pdfPages": [
+        43
+      ],
+      "checks": [
+        {
+          "clause": "36",
+          "finding": "An Israeli-resident individual receives1/4credit point as a travel credit.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "16e641d76630c82f8fe6cf1fe1b4836cac8cbb9fc8dbaab88aff2a25d9c2cb24",
+      "snapshotHtmlSha256": "8f755ba7fc1ae8e70f644609602e4bfed72364f3ebb43d0c641b14bbfcd0d161",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "36א",
+      "id": "סעיף_36א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The half-point rule for a woman agrees.",
+      "pdfPages": [
+        43
+      ],
+      "checks": [
+        {
+          "clause": "36א",
+          "finding": "The tax computation for a woman includes1/2credit point; no additional residence condition is inserted into this sentence.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f39dc09fc782d1e639f29e3310c8ff11fdcf0947b6ab3ac25190ff6d820bc104",
+      "snapshotHtmlSha256": "880d1031f360d3192978af57f345d59cfa7b0dfc879749d5e0e4bc1e9428a081",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "37",
+      "id": "סעיף_37",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The dependent-spouse point and favored-individual definition agree.",
+      "pdfPages": [
+        43
+      ],
+      "checks": [
+        {
+          "clause": "37 opening",
+          "finding": "Favored Israeli-resident individual must prove to the officer that spouse support was on that individual in the tax year; one point.",
+          "result": "aligned"
+        },
+        {
+          "clause": "37 favored individual",
+          "finding": "Either individual or spouse has reached retirement age, or either is blind/disabled under9(5)(a)or(a1); the alternatives and cross-references agree.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1acb876f89d97a216da413cb44b8a42b2036b00fce6976916898288c9476fc32",
+      "snapshotHtmlSha256": "62549d4b3585d9f045caa8ba04c20a3dc31de3df5c2cf69604accc998b6e87c0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "38",
+      "id": "סעיף_38",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both retained law copies use the same combined-spouse credit and the same problematic registered-spouse exclusion wording.",
+      "pdfPages": [
+        43
+      ],
+      "checks": [
+        {
+          "clause": "38(א) scope",
+          "finding": "Registered resident spouse’s taxable income includes the partner’s qualifying personal-exertion business/profession/employment income, including definition1paragraphs1–6; officer satisfaction required.",
+          "result": "aligned"
+        },
+        {
+          "clause": "38(א) points",
+          "finding": "Quarter travel point plus1.5or1.75depending on40(a)allowance entitlement; an eligible37point is added for a favored individual.",
+          "result": "aligned"
+        },
+        {
+          "clause": "38(ב)",
+          "finding": "Where nonregistered-spouse income does not exceed five times the relevant credit fractions, both copies literally say registered-spouse income is not included and the fractions are not credited. This wording is preserved rather than silently rewritten.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The retained law copies agree with each other on the registered-spouse wording in38(b). Existing detailed guide evidence uses the nonregistered-income exclusion; that interpretive/base conflict remains under review, not resolved by text agreement."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Combined-family income attribution, actual credit capacity and38(b)base interpretation remain unresolved for a universal calculation."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c7ef2a18a4476a3e3ce811cec0aec083f6bb22118c9f4c277dae98129d9335d4",
+      "snapshotHtmlSha256": "672b87c3e4b102aad563528e13786805aee73b7496c001fbcc11d20059d40601",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "39",
+      "id": "סעיף_39",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The assisting-spouse hours, duration, points and alternative election agree.",
+      "pdfPages": [
+        43
+      ],
+      "checks": [
+        {
+          "clause": "39 assistance",
+          "finding": "Spouse assists in business/profession income at least24hours each week within nine months of the tax year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39 points",
+          "finding": "1.5or1.75points depend on40(a)allowance entitlement; favored37point is additional.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39 no duplication",
+          "finding": "When38also applies because of the spouse, taxpayer chooses credits under one of the two sections.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "118e00a13b8aeb3f62b7ae612b75681e96a38c7be5fac6aa7ebd33d0f0f001b9",
+      "snapshotHtmlSha256": "abbcf0cc75a0f72b6b752c3e05fef870b0ad7720246da81aa7ac4791969238bd",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "39א",
+      "id": "סעיף_39א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The36-month discharge calendar and male/female service thresholds agree.",
+      "pdfPages": [
+        43
+      ],
+      "checks": [
+        {
+          "clause": "39א opening",
+          "finding": "Personal-exertion tax only; monthly fractions for the first36months following the month regular service ended.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39א(1)",
+          "finding": "1/6point monthly for a man with at least23full months or a woman with at least22full months of regular service.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39א(2)",
+          "finding": "1/12point monthly below the respective23/22month thresholds.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39א definitions",
+          "finding": "Discharged soldier and regular service use the DischargedSoldiersAbsorptionLaw1994definitions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Actual military/national/civil-service classification, qualifying duration and complete referenced-law cohorts remain separate checks."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6d70b41f2f99ee063e696ae2d426ee811d2421fe462e5fb3f5947be5dd6b26b0",
+      "snapshotHtmlSha256": "fbc26080fda1095490ece97dc90457b2b37b32425a7f2b6fa9a129f6e9910b9d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "39ב",
+      "id": "סעיף_39ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The source’s ordinary rule and2026–2027temporary replacement match the PDF’s body/footnote presentation.",
+      "pdfPages": [
+        43
+      ],
+      "checks": [
+        {
+          "clause": "39ב(א) prior year",
+          "finding": "Combatant reserve days are counted in the preceding tax year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39ב ordinary(1)",
+          "finding": "Ordinary rule:0.75point from20days; reading copy presents it in the body, PDFfootnote41prints the1January2028replacement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39ב ordinary(2)",
+          "finding": "Ordinary rule adds0.25per five days beyond20, capped at4points.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39ב temporary(1)",
+          "finding": "During2026–2027:30–39days gives0.5point.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39ב temporary(2)",
+          "finding": "40–49days gives0.75point.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39ב temporary(3)",
+          "finding": "50or more days gives1point.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39ב temporary(4)",
+          "finding": "Additional0.25per five days beyond50, capped at4points.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39ב(ב)",
+          "finding": "Combatant status follows military orders under MilitaryJusticeLaw; reserve service follows ReserveServiceLaw2008.",
+          "result": "aligned"
+        },
+        {
+          "clause": "39ב footnote41",
+          "finding": "Reference footnote starts the provision1January2026, distinguishes2026–2027table and1January2028ordinary replacement.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy places the ordinary formula and temporary alternatives inline; the PDF places the temporary formula in its main body and ordinary formula in footnote41. They are different layouts of the same compared date/rate cohorts."
+      ],
+      "amendmentChecks": [
+        {
+          "sourceId": "combatant-guidance",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "finding": "Official16December2025instruction cites final Amendment283/Gazette3461of23November2025and reproduces both date-specific tables and1January2026start. This is inspected official guidance, not an independently captured final283act."
+        }
+      ],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Final Amendment283and every subsequent temporal change were not independently reconstructed here; actual combatant certification and prior-year days remain externally established."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "combatant-guidance"
+      ],
+      "capturedTextSha256": "0edc3213642791ba0254dc78f88329479c13013542c75e03fca9e2c31066f631",
+      "snapshotHtmlSha256": "2dce81a4cb1fbe942fc0384406a57ca290bc0f2ea9986384bbb766948bbdf36e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "40",
+      "id": "סעיף_40",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "Child credit rules agree; the expired/repealed label for subsection(c) differs.",
+      "pdfPages": [
+        44
+      ],
+      "checks": [
+        {
+          "clause": "40(א)",
+          "finding": "Resident child allowances refer to old NIsection109and payment by NI; these are distinct from tax credit points.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ב)(1) eligibility",
+          "finding": "Single-parent resident with dependent children under19and no37point; children in that parent’s care.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ב)(1) ages",
+          "finding": "2.5birth-year;0.5at18;4.5at1–2;3.5at3;2.5at4–5;2at6–17.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ב)(1א) priority",
+          "finding": "Other qualifying single-parent father’s personal-exertion tax, with resident mother not eligible under(1)receiving the alternative points instead of father.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ב)(1א)(א)–(ג)",
+          "finding": "Alternative set:2.5birth-year;4.5at1–2;3.5at3;2.5at4–5;1at6–17.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ב)(1א1)",
+          "finding": "Mother may elect one birth-year point in birth year or next year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ב)(1ב)",
+          "finding": "One-parent child: additional personal-exertion point and the alternative(1א)points in addition to qualifying(1)points.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ב)(2)",
+          "finding": "Parents living apart: additional point to qualifying parent; other parent receives one point or fraction according to maintenance-expense share.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ב)(3)",
+          "finding": "One-parent child’s deceased/unknown parent definition, deleted toddler marker, birth-year and adulthood-year18definitions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40(ג)",
+          "finding": "Reading copy saysפקע; PDF44printsבוטלand footnote42gives1January2022–31December2023. Both retain an inactive slot, without resolving the complete status chain.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "40(c): expiry labelפקעin reading copy versus repeal labelבוטלin reference PDF44. No live extra child-credit entitlement is inferred."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Actual custody/family status, birth-year elections, maintenance shares, separate/combined assessment and full prior cohort enactments require independent verification."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "21f37be3f8891c5844033163881618a3877b026ad93318399e94a506903a2abf",
+      "snapshotHtmlSha256": "6dd8f399c72f0d23d28caec6a8da1251cc052f6b9ea531c711fd62d82fdedd44",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "40א",
+      "id": "סעיף_40א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The remarried-divorcee maintenance point agrees.",
+      "pdfPages": [
+        44
+      ],
+      "checks": [
+        {
+          "clause": "40א",
+          "finding": "A divorcee who or whose spouse pays maintenance to a former spouse, while married to another spouse, receives one point.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "877c4405695cf862eebaa59d77c9b2cc909274a2970d116ecf711d45e1cdb39d",
+      "snapshotHtmlSha256": "d208a9929791f59f80c812eb2957c8472764d73a50668357469b76a2f7003b1d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "40ב",
+      "id": "סעיף_40ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The age16-to-under18point agrees.",
+      "pdfPages": [
+        44
+      ],
+      "checks": [
+        {
+          "clause": "40ב",
+          "finding": "Individual or spouse has reached16but not18; one point. Actual age-year allocation is not inferred here.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "281280cd971465468212af682c451ff76581128cb5204b44af48d5367501cb36",
+      "snapshotHtmlSha256": "ea13a15e39278ac47609e2ce306508fddc843211d87c8283770567b9d0e4dda6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "40ג",
+      "id": "סעיף_40ג",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All current academic-credit clauses agree; historical2014–2022versions require their own source chain.",
+      "pdfPages": [
+        44,
+        45
+      ],
+      "checks": [
+        {
+          "clause": "40ג(א)",
+          "finding": "Resident individual:1point for recognized first degree,0.5for recognized second degree from qualifying higher-education institution.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ג(ב)",
+          "finding": "Credit years follow academic study years, maximum3for first degree and2for second.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ג(ג)",
+          "finding": "Current first/second-degree relief begins in the tax year after completion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ג(ג1)",
+          "finding": "Required-internship choice between after degree and after internship, with internship starting no later than the year after academic completion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ג(ד)(1)",
+          "finding": "Medicine/dentistry doctorate:three years at1point then two at0.5, from year after doctorate completion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ג(ד)(2)",
+          "finding": "Direct doctorate: first-degree benefit follows actual first-degree completion and its(b)year count; doctorate benefit is0.5for two years after doctorate completion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ג(ה)",
+          "finding": "One first degree and one second degree only, with completion/entitlement evidence to the officer.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ג(ו)",
+          "finding": "CouncilLaw1958, qualifying institution and recognized academic-degree definitions agree.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy embeds historical2014–2022one-year/election versions. PDF44–45prints the current restored multi-year clauses without those full alternate paragraphs. Actual Form119revision11.2024corroborates selected cohort explanations but is not the full final historic enactment chain."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "All historical degree/cohort transitions, special direct-program and medical prior-use interactions remain incomplete."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "form119"
+      ],
+      "capturedTextSha256": "427c4f0efbc45558ff03b98209e094b14360ddbd603ca35a76ea29021ae187d7",
+      "snapshotHtmlSha256": "e66df41403d820e8de9947c693427d342043d715e85511901f8e37836cfae74e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "40ד",
+      "id": "סעיף_40ד",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The operative professional-credit mechanism agrees apart from an explicit word absent in the reading copy.",
+      "pdfPages": [
+        45
+      ],
+      "checks": [
+        {
+          "clause": "40ד(א)",
+          "finding": "PDF saysנקודת זיכוי אחת; reading copy saysנקודת זיכויwithoutאחת. Both require completed professional study, entitlement and evidence; no changed numerical entitlement is inferred.",
+          "result": "difference"
+        },
+        {
+          "clause": "40ד(ב)",
+          "finding": "Current study-year count with maximum three tax years agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ד(ג)",
+          "finding": "Current relief starts in year after completion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ד(ד)",
+          "finding": "Professional study is at least1700higher-education-equivalent hours; professional certificate recognized by a government ministry.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "40D(a): explicitאחתin PDF45is absent from the reading-copy sentence. This literal finding does not establish a different point amount.",
+        "Historical one-year versions are marked2018–2022in the reading copy; Form119’s explanation uses broader2014–2022shorthand. Full earlier-year amount/transition law is not certified by that shorthand."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "form119"
+      ],
+      "capturedTextSha256": "60de8521a26703c89c0fb627e25a69cafc800908befbf71fe0a83848462d577e",
+      "snapshotHtmlSha256": "04ba6513752165f75e49fca2ef7fdb83892d5146dfc5f315f659fd40b52b56c6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "40ה",
+      "id": "סעיף_40ה",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The academic/professional alternative-credit election agrees.",
+      "pdfPages": [
+        45
+      ],
+      "checks": [
+        {
+          "clause": "40ה eligibility",
+          "finding": "Individual meets both40C/40Dconditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "40ה choice",
+          "finding": "Choose applicable1/0.5academic credit or professional credit; do not duplicate the two alternatives.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "da5846b818de21ef23230083902a3cd3aa2c68dbb920bd11d7f7ed71d87eee9a",
+      "snapshotHtmlSha256": "5482d75182f44fe3bae4f884d86372f42ddae168bb04e853370a4bd855d59c2f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "40ו",
+      "id": "סעיף_40ו",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The inactive label differs while both retained sources describe a historical slot.",
+      "pdfPages": [
+        45
+      ],
+      "checks": [
+        {
+          "clause": "40ו",
+          "finding": "Reading copy saysפקע; PDF45saysבוטל, with footnote43limiting the provision to2005and2006.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Expiry versus repeal wording is preserved; no modern returning-to-work credit is reopened."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "675659c9e537aa32547899bdce63564725fc95f391efb45aac02a6d73d1d344d",
+      "snapshotHtmlSha256": "b9eec2145e79f66e03eea9fc0c5be10f42da0581c179b3d082177ed35173e425",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "41",
+      "id": "סעיף_41",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The part-year nonregistered-spouse point fractions agree.",
+      "pdfPages": [
+        45
+      ],
+      "checks": [
+        {
+          "clause": "41 opening",
+          "finding": "Nonregistered spouse married for part of the tax year is the specified person.",
+          "result": "aligned"
+        },
+        {
+          "clause": "41(1)",
+          "finding": "Unmarried months:1/12of credits34/36/40(b)/40Bmultiplied by months unmarried.",
+          "result": "aligned"
+        },
+        {
+          "clause": "41(2)",
+          "finding": "Married months:1/12of66credits multiplied by months married.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Actual month/status classification, partial-month treatment and other credit interactions remain independently established."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d4c3eb5ff7b5474086746b62d146807e6ad6b9a7458ad0d31cc3fd8298a53f75",
+      "snapshotHtmlSha256": "785eb94de5319432a74060f5cbf4a075479bdc30917e54bd41e028f4fffa5aa4",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "41א",
+      "id": "סעיף_41א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The identified historical study/reporting obligation agrees.",
+      "pdfPages": [
+        45
+      ],
+      "checks": [
+        {
+          "clause": "41א",
+          "finding": "From commencement of the2018efficiency law: TreasuryDGandDirector consult academic bodies, review family credits and report findings to FinanceCommittee by30June2019; no rolling annual deadline is created.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "96b96d86f2fde80fc284fcd235577ee7ab54f94461cb15417ce4ce1858ae7edb",
+      "snapshotHtmlSha256": "74e8d2ead329c6996f479f87fdba2245fc49ec907840188d939495a4e650b05c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "42",
+      "id": "סעיף_42",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The printed repeal marker agrees.",
+      "pdfPages": [
+        45
+      ],
+      "checks": [
+        {
+          "clause": "42",
+          "finding": "Both retained sources explicitly mark42repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "43",
+      "id": "סעיף_43",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The printed repeal marker agrees.",
+      "pdfPages": [
+        45
+      ],
+      "checks": [
+        {
+          "clause": "43",
+          "finding": "Both retained sources explicitly mark43repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "44",
+      "id": "סעיף_44",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "Payment arithmetic and listed relatives agree, but the opening payer wording differs.",
+      "pdfPages": [
+        45
+      ],
+      "checks": [
+        {
+          "clause": "44 opening",
+          "finding": "Reading copy saysשהוא או בן זוגו שילם; PDF45opening saysששילם. The later amount clause in both separately includes payment by the individual or spouse.",
+          "result": "difference"
+        },
+        {
+          "clause": "44 persons",
+          "finding": "Listed child/spouse/parent with complete paralysis, permanent confinement, blindness or specified mental condition, and child with intellectual-developmental disability in special institution.",
+          "result": "aligned"
+        },
+        {
+          "clause": "44 credit",
+          "finding": "35%of qualifying amounts paid by individual/spouse above12.5%of claimant taxable income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "44 delegation",
+          "finding": "Treasury may set eligibility conditions by regulation.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy adds the spouse-payment alternative in the opening clause, while the PDF opening names only an individual who paid. Both later amount clauses expressly sayשהוא או בן זוגו שילם; no actual claim-eligibility consequence is inferred.",
+        "The1996regulation reference and188000/301000income-ceiling annotations are not operative amounts in this enabling statutory paragraph; actual updated regulation/relative-income conditions require separate evidence."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Institution/medical/relationship/dependency status, actual claimant/payment attribution, regulation amendments and allocation remain external. The arithmetic alone does not certify a claim."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "97847e9220b82d7b08ae44b432bb549c0036c4a34f818e32d44d68642d113874",
+      "snapshotHtmlSha256": "f612c820846145c05ab1dfbaa45308a256475f092583b213943961b476695e21",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "45",
+      "id": "סעיף_45",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The two-point child rule,44exclusion and delegated conditions agree.",
+      "pdfPages": [
+        45,
+        46
+      ],
+      "checks": [
+        {
+          "clause": "45(א)",
+          "finding": "Resident individual with specified child or spouse’s child:two points in individual’s or spouse’s computation per qualifying child.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45(ב)",
+          "finding": "Both retain repeal marker.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45(ג)",
+          "finding": "No points for the same child where44credit was received.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45(ד)",
+          "finding": "Treasury may establish eligibility conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Source-only1996regulation and indexed relative-income-ceiling notes do not themselves establish every current regulation, medical condition, guardian status or child/spouse allocation."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b556abaf755153bd2d61f2d6d141aed64cbc5ab22ff58b3642855588236ac896",
+      "snapshotHtmlSha256": "db0ec0280f9fb1ba88746d4bafe29035e748859605d873d997150abcabebcec8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "45א",
+      "id": "סעיף_45א",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The payment/credit mechanisms agree; the PDF has a literal insured-income spelling difference in the mixed privileged branch.",
+      "pdfPages": [
+        46
+      ],
+      "checks": [
+        {
+          "clause": "45א(א)(1)",
+          "finding": "25%of individual/spouse life-insurance payments under specified residency/insurer condition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(א)(2)",
+          "finding": "Deleted slot agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ב)",
+          "finding": "35%for pension payments, specified public-body pension-right preservation and survivor-pension insurance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ב1)",
+          "finding": "Privileged member’s qualifying adult-child payments require age18or more and the referenced payment conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ג)",
+          "finding": "Life and survivor insurance exclude savings; survivor inclusion distinction,47definitions and deleted comprehensive-pension definition agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ד) opening",
+          "finding": "Nonprivileged payment ceiling is greater of specified minimum and lower-of-payments/percentage capacity.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ד)(1)",
+          "finding": "PDF prints2268with2026index footnote44; reading copy retains1632nominal and indexed annotations.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ד)(2)(ב)(1)",
+          "finding": "No employment:5%qualifying income; survivor-premium pool limited1.5%of qualifying income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ד)(2)(ב)(2)",
+          "finding": "Employment:7%qualifying income, survivor1.5%, combined life/survivor/nonemployment pool no more5%of qualifying income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ה) opening",
+          "finding": "Privileged ceiling retains greater-of-minimum and lower-of-payments/cap structure.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ה)(2)(ב)(1)",
+          "finding": "No insured income:5%taxable income up to twice47qualifying wage amount; survivor1.5%qualifying-income restriction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ה)(2)(ב)(2)(א)",
+          "finding": "With insured income:7%qualifying insured income, survivor1.5%and named life/survivor5%restrictions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "45א(ה)(2)(ב)(2)(ב)",
+          "finding": "Uninsured5%taxable-income branch with double qualifying ceiling minus the lower of qualifying single amount or insured income; survivor1.5%of uninsured taxable income. PDF spellsthe insured-income subtractionהמובטחתwhere reading copy hasהמבוטחת.",
+          "result": "difference"
+        },
+        {
+          "clause": "45א(ו)",
+          "finding": "35%credit on otherwise uncredited own pension payments up to0.5%business/professional income capped at twice qualifying amount less insured income, only if no32(14)(b)preferred disability-insurance deduction.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "45A(e)(2)(b)(2)(b): officialPDF46printsהכנסתו המובטחת; reading copy usesהכנסתו המבוטחת. The formulas/percentages compare as stated; the apparent literal transposition is preserved rather than silently repaired."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Actual membership, product/payment eligibility, spouse/adult-child pools, allocation, age50rules, precise threshold rounding, pension-right preservation and full mixed-income credit/deduction ordering remain separate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c3e09cdfdd44c715ae8ca0a8371493b92e0ccf61928aa64103000c349c549e1c",
+      "snapshotHtmlSha256": "049ce94973405ac56a3a9c2473417760fd30b34e041aed10078eab090a7a4e27",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "45ב",
+      "id": "סעיף_45ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The printed repeal marker agrees.",
+      "pdfPages": [
+        46
+      ],
+      "checks": [
+        {
+          "clause": "45ב",
+          "finding": "Both explicitly mark45B repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "46",
+      "id": "סעיף_46",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All displayed donation-credit clauses, thresholds and institutional powers agree within their captured versions.",
+      "pdfPages": [
+        46,
+        47
+      ],
+      "checks": [
+        {
+          "clause": "46(א) qualifying donor",
+          "finding": "Donations exceeding the statutory minimum to the specified national funds or approved public institution9(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "46(א) rates",
+          "finding": "35%for individual and126(a)rate for body of persons.",
+          "result": "aligned"
+        },
+        {
+          "clause": "46(א) ceiling",
+          "finding": "Lower of30%taxable income and indexed absolute ceiling; PDF prints207/10354816with2026footnote45, versus nominal/indexed annotation structure in reading copy.",
+          "result": "aligned"
+        },
+        {
+          "clause": "46(א) excess",
+          "finding": "Principal above ceiling can be credited under the same rules in the next three consecutive tax years, each subject to ceiling.",
+          "result": "aligned"
+        },
+        {
+          "clause": "46(א1)",
+          "finding": "Treasury may cancel institutional approval after two consecutive missing annual reports, improper books or substantial nonpublic-purpose activity.",
+          "result": "aligned"
+        },
+        {
+          "clause": "46(א2)",
+          "finding": "Renewal after(a1)cancellation requires FinanceCommittee approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "46(ב)",
+          "finding": "Repealed marker agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "46(ג)",
+          "finding": "Four named national funds agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "46(ד)",
+          "finding": "Director may cancel after final unacceptable-books finding; institution must notify public in prescribed way/time.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "PDF footnote46records delegation of the Minister’s46power to the TaxAuthorityDirector in2014; that cited delegation instrument was not separately captured here. The statutory wordexceeding is retained; no exactly207entitlement is inferred from any contrary guide shorthand."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Actual approved-institution status, noncash/foreign gifts, spouse allocations, prior-year excess, full approval/delegation chain and relief against additional tax remain separate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8dcfe94fe4880fabc94e59c31d4a2be2038ab984cbf8af0c5c459138ff3dd915",
+      "snapshotHtmlSha256": "7f8a41bc84a0f327fbcc59f01ede6e4a31a029cc4786b06f3f739f5f8522b55b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "46א",
+      "id": "סעיף_46א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The combined donation/R&D ceiling and its income definition agree.",
+      "pdfPages": [
+        47
+      ],
+      "checks": [
+        {
+          "clause": "46א combined ceiling",
+          "finding": "Aggregate base for46donation credit and named third-party R&D deduction schemes is capped50%of taxable income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "46א definition",
+          "finding": "Taxable income here is before the R&D participation deduction.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a100ee8ef136407cc9f8b341bf9ad958ec0c01c449334507d313fbf13b775625",
+      "snapshotHtmlSha256": "8ee6a5e9395e7f35054a7337b50dd35ea422cb425ad17f59ef1fcf9ca5859e43",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "46ב",
+      "id": "סעיף_46ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The advance-base add-back sentence agrees; the memorial-relief text is explicitly an external-law annotation.",
+      "pdfPages": [
+        47
+      ],
+      "checks": [
+        {
+          "clause": "46ב",
+          "finding": "Tax relieved through46or other donation credit law is added to the tax amount forming the175advance base.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Reading-copy note describes30%memorial spending relief under section4of the1962AmendingLaw. It is not another operative sentence in46B and the external law’s full current applicability was not independently reviewed."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7ddea25951ec65d1c9387518f4158b7e26e60e9b28ff39a4d76ea2042d2791c6",
+      "snapshotHtmlSha256": "9c5eeb4e13c88f6ab9749fa8bff62a2867fc210009a4afc63037766b0d5ed376",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "46ג",
+      "id": "סעיף_46ג",
+      "checked": "2026-11-06",
+      "result": "inconclusive",
+      "summary": "The reading copy retains a repealed46Cslot not separately printed in the reference page.",
+      "pdfPages": [
+        47
+      ],
+      "checks": [
+        {
+          "clause": "46ג",
+          "finding": "Reading copy saysבוטל; inspected PDF47goes from46Bto47without an individual46Cslot or an explicit repeal group covering it.",
+          "result": "inconclusive"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "The46Coriginal/repeal and historic status need direct enactment evidence; absence from the reference is not treated as confirmation."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "47",
+      "id": "סעיף_47",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "Deduction formulas agree; the average-wage definition cross-reference differs between the two retained copies.",
+      "pdfPages": [
+        47,
+        48
+      ],
+      "checks": [
+        {
+          "clause": "47(א)(1) opening",
+          "finding": "Qualifying income is taxable income before47and47A deductions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(א)(1)(1)–(3)",
+          "finding": "Employment-only116400; no employment164400; mixed wage-first capacity and subtraction of lower wage/single wage cap. PDF2026footnote47corresponds to source nominal/indexed annotations.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(א)(2)",
+          "finding": "Deleted provident-fund definition marker agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(א)(3)",
+          "finding": "Own-member income:total before47/47A capped at single qualifying wage amount less insured income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(א)(4)",
+          "finding": "Insured employment includes employer pension contribution base and work with statutory/contract pension entitlement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(א)(5)",
+          "finding": "Additional income is lower of capped uninsured income and2.5times single-cap total income less higher of insured income or single qualifying amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(א)(6)",
+          "finding": "Deleted individual-member marker agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(א)(7)",
+          "finding": "Privileged member:payments for that income reach at least16%of annual average wage. Source year-specific rounded thresholds are separate annotations.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(א)(8)",
+          "finding": "Reading copy references3(ה3)(2); PDF47prints3(ה3)(3)for the average-wage definition. The reference difference is preserved without choosing a governing version.",
+          "result": "difference"
+        },
+        {
+          "clause": "47(ב) scope",
+          "finding": "Nonprivileged individual/spouse pension or named public-body rights-preservation payments for either, including specified charitable testamentary instruction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(ב)(1)",
+          "finding": "7%nonemployment qualifying income, plus excess above12%up to4%additional deduction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(ב)(2)",
+          "finding": "Employment deduction limited by lower of5%qualifying uninsured wage and5%total wage up to2.5times single cap less insured income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(ב1) scope",
+          "finding": "Privileged own/spouse payment for member, or own qualifying payment for child age18or more.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(ב1)(1)",
+          "finding": "11%of own-member income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(ב1)(2)",
+          "finding": "Second layer7%additional income with excess-above12%up to4%; amounts not already deducted in first layer and16%average-wage exclusion retained.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(ב2)",
+          "finding": "Mutual exclusion of ordinary and privileged deduction routes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(ג)",
+          "finding": "Payments deducted under either route are not counted again for45Acredit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47(ד)",
+          "finding": "Treasury/FinanceCommittee may set higher ordinary deduction rates for defined classes and conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "47(a)(8):3(ה3)(2)in the reading copy versus3(ה3)(3)in officialPDF47. The actual average-wage definition is separately present in the structured3(e3)(2)block, but that does not alone complete the governing amendment/correction chain.",
+        "Year-specific average-wage and rounded16%membership figures, plus the1980higher-deduction regulation reference, are source annotations and not a universal membership or rounding decision."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Current definition/correction chain for47(a)(8), exact membership/rounding, mixed source/spouse/adult-child treatment and full regulations remain unfinished. Actual calculator bases/membership are independently established rather than inferred from the disputed citation."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "19231c2ba8e1d9d955c2367ff05a0fc393746179209b6e24b9e40f97be8786d3",
+      "snapshotHtmlSha256": "cbe8685a6fdee0489d50314be6538f02f4e6f80c7732e451d14c20a27d403228",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "47א",
+      "id": "סעיף_47א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The52%payment/refund mechanism and its2025application agree with the separately checked final266provisions.",
+      "pdfPages": [
+        48
+      ],
+      "checks": [
+        {
+          "clause": "47א(א)",
+          "finding": "Nonemployment NI/parallel-tax actual payments:52%deduction, excluding179(a)addition and capped at pre-deduction taxable income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47א(ב)",
+          "finding": "Employer not legally liable, and employee legally liable, is the specified employment exception; nonpayment alone is not substituted for nonliability.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47א(ב1) netting",
+          "finding": "Prior-year NI overpayment refund362received this year reduces actual current-year payments before52%deduction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47א(ב1) excess",
+          "finding": "Refund above current-year payments produces52%of excess as business/professional gain at receipt.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47א(ב1) exclusions",
+          "finding": "Refund amount excludes362addition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47א(ג)",
+          "finding": "Specified medical—not dental—insurance deduction is linked to parallel-tax exemption, approved body and hypothetical parallel-tax cap.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47א(ד)",
+          "finding": "Parallel-tax provisions only through31December1996; no general modern private-health-premium deduction inferred.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        {
+          "sourceId": "amendment266",
+          "pdfPages": [
+            31
+          ],
+          "finding": "Final Amendment266section40 inserts47A(b1), with52%netting/excess gain and362addition exclusion."
+        },
+        {
+          "sourceId": "amendment266",
+          "pdfPages": [
+            32
+          ],
+          "finding": "Specificsection41applies this47Aamendment to determination of taxable income fromtax2025onward; general1July2023commencement elsewhere does not replace this specific application."
+        }
+      ],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment.",
+        "Actual NI receipt/principal/offset classifications, cap allocation, pension coordination, employer-liability status, microbusiness interaction and all later law remain independently reviewed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment266"
+      ],
+      "capturedTextSha256": "aace10fdc5012fb5c41fdc37c24c6ea6e944eab07265ed019cb40c908b9ca9d2",
+      "snapshotHtmlSha256": "36682cc8aabd288344adf59a7375dd7c0409bfe3777f07a4667978aed7aa90b2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "47ב",
+      "id": "סעיף_47ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The printed repeal marker agrees.",
+      "pdfPages": [
+        48
+      ],
+      "checks": [
+        {
+          "clause": "47ב",
+          "finding": "Both explicitly mark47B repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "47ג",
+      "id": "סעיף_47ג",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The conditional pension-adviser payment power and definition agree.",
+      "pdfPages": [
+        48
+      ],
+      "checks": [
+        {
+          "clause": "47ג(א)",
+          "finding": "Treasury may establish conditions treating adviser fees/expense reimbursements as contributions for3(e3),17(5A),45Aand47, with referenced limits applied mutatis mutandis; this is not automatic existing relief.",
+          "result": "aligned"
+        },
+        {
+          "clause": "47ג(ב)",
+          "finding": "Adviser definition follows the named2005financial-services law.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f3b57ef0dd3aa2ff2c218ad0c6a808d8074de5f8421f65198b973c1c44ada6f6",
+      "snapshotHtmlSha256": "e3bdf747e8b580ed04f3f1879373c50ad573653ea59a712f9c382d45026d8822",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "48",
+      "id": "סעיף_48",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The power to extend named credits to defined area residents agrees.",
+      "pdfPages": [
+        48
+      ],
+      "checks": [
+        {
+          "clause": "48 power",
+          "finding": "Treasury with FinanceCommittee approval can extend34/36/37in whole/part, with changes, to some/all non-Israeli-citizen area residents.",
+          "result": "aligned"
+        },
+        {
+          "clause": "48 definitions",
+          "finding": "Area,resident andcitizen meanings are imported from3A.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy’s1995area-resident credit order reference is an annotation; this review did not independently reconcile its complete operative versions/conditions."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "ba27bb1369faa7b01f00ddc21f56fed4c5e4d2ed84f02d96e48911b1b53d8233",
+      "snapshotHtmlSha256": "395b66a9d2fe253f2a59a993675791d4f6f3e70aa38609b4e3f1b6d55a098a9e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "48א",
+      "id": "סעיף_48א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The foreign-worker credit restriction power and definition agree.",
+      "pdfPages": [
+        48
+      ],
+      "checks": [
+        {
+          "clause": "48א power",
+          "finding": "Treasury may exclude or partially apply chapter credits to foreign workers/classes subject to prescribed conditions, even if treated as resident for the Ordinance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "48א definition",
+          "finding": "Foreign worker is defined through the named1991ForeignWorkersLaw.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy’s2014foreign-worker regulation link is source annotation, not an enacted paragraph authorizing every employer to deny all points. Complete current subordinate rules remain pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original and final amendment, commencement, saving and transition chain, historical versions and later overrides remain pending.",
+        "All related regulations, orders, judgments and actual eligibility/allocation conditions require separate applicable-version review. This retained-source comparison is not a current-law certificate or a complete tax assessment."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b0c55d70df8cd13fbb0a31415e1744bd433058b4a0ffd170957b18d6514fc607",
+      "snapshotHtmlSha256": "c16c99f3987a19961baaa4b07e4c13b6340eb2f6ffa01cb389ff02a0dc135ef7",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

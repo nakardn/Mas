@@ -1,0 +1,703 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Manual comparison of every captured operative clause against the identified consolidated reference pages; selected supplementary official evidence only.",
+  "sourceRevision": 3080806,
+  "reviews": [
+    {
+      "number": "6",
+      "id": "סעיף_6",
+      "checked": "2026-11-06",
+      "officialPdfPages": [
+        14
+      ],
+      "textComparison": {
+        "status": "aligned",
+        "scope": "Entire single operative sentence; actual tax-year/taxable-income/that-year relationship compared.",
+        "method": "Structured entry and original wikitext read against rendered official PDF14; no byte-equality claim."
+      },
+      "summary": "The entire annual-income rule agrees between the captured reading text and the reference PDF.",
+      "clauses": [
+        {
+          "reference": "6",
+          "result": "aligned",
+          "check": "Tax for each tax year is imposed on the person’s taxable income in that year; no additional recognition method is inserted."
+        }
+      ],
+      "differences": [],
+      "temporalReview": {
+        "status": "pending",
+        "checked": [],
+        "pending": [
+          "Original enactment, complete amendment/search chronology, historical versions and all applicable overrides have not been reconstructed."
+        ]
+      },
+      "relatedRulesReview": {
+        "status": "pending",
+        "pending": [
+          "Recognition rules, special periods and cross-referenced definitions require their own applicable-version review."
+        ]
+      },
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "result": "aligned",
+      "pdfPages": [
+        14
+      ],
+      "checks": [
+        {
+          "clause": "6",
+          "finding": "Tax for each tax year is imposed on the person’s taxable income in that year; no additional recognition method is inserted.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Original enactment, complete amendment/search chronology, historical versions and all applicable overrides have not been reconstructed.",
+        "Recognition rules, special periods and cross-referenced definitions require their own applicable-version review."
+      ],
+      "capturedTextSha256": "391996a3458ba7b4d4963e2a4f672cfc14bdb9e5ce540c076c8c669c9b4188d1"
+    },
+    {
+      "number": "7",
+      "id": "סעיף_7",
+      "checked": "2026-11-06",
+      "officialPdfPages": [
+        14,
+        15
+      ],
+      "textComparison": {
+        "status": "aligned",
+        "scope": "All of(a)–(e), every(a)(1)–(5) category and final(e) continuation on PDF15.",
+        "method": "Read original wikitext/structured entry against both rendered official pages; differing editorial amendment labels recorded separately."
+      },
+      "summary": "All operative eligibility, consent, adjustment, condition and cancellation clauses agree. Amendment annotations differ and their history is not certified.",
+      "clauses": [
+        {
+          "reference": "7(a)",
+          "result": "aligned",
+          "check": "Director may determine, on listed taxpayers’ request, twelve consecutive months beginning other than1January despite6."
+        },
+        {
+          "reference": "7(a)(1)",
+          "result": "aligned",
+          "check": "Joint-investment trust fund and printed1961statute reference retained."
+        },
+        {
+          "reference": "7(a)(2)",
+          "result": "aligned",
+          "check": "Government company and1975statute definition reference."
+        },
+        {
+          "reference": "7(a)(3)",
+          "result": "aligned",
+          "check": "Listed company/recognized exchange condition and printed1961reference."
+        },
+        {
+          "reference": "7(a)(4)",
+          "result": "aligned",
+          "check": "At least51%share capital AND voting power, direct/indirect foreign listed-company holding; alternative at least51%profit entitlement."
+        },
+        {
+          "reference": "7(a)(5)",
+          "result": "aligned",
+          "check": "Higher-education institution’s twelve-month financial report beginning1October and9(29)definition."
+        },
+        {
+          "reference": "7(b)",
+          "result": "aligned",
+          "check": "Direct/indirect special relations with an(a)(2)–(5)entity and taxpayer consent."
+        },
+        {
+          "reference": "7(c)",
+          "result": "aligned",
+          "check": "Just/reasonable Director adjustments when special period determined."
+        },
+        {
+          "reference": "7(d)",
+          "result": "aligned",
+          "check": "Conditions and possible refusal where related taxpayer lacks corresponding special period."
+        },
+        {
+          "reference": "7(e)",
+          "result": "aligned",
+          "check": "Reasonable-ground cancellation with/without request, appropriate adjustments, and nonrequested cancellation effective at end of the special period in which cancelled; continuation checked onPDF15."
+        }
+      ],
+      "differences": [
+        {
+          "kind": "source-annotation",
+          "location": "Section7amendment header",
+          "structured": "תשמ״ז, תשס״ה־4, תש״ע־8, תשע״ד־7",
+          "officialPdf": "תשמ״ז, התשס״ה(מס׳3), התש״ע(מס׳8), התשע״ד(מס׳5)",
+          "effect": "Editorial within-year labels differ. No operative discrepancy established; complete original amendment mapping remains pending."
+        }
+      ],
+      "temporalReview": {
+        "status": "pending",
+        "checked": [
+          "Current linked Form2604 revision7.2021 expressly requests approval under7; revision is not inferred from download year."
+        ],
+        "pending": [
+          "Original enactments behind1987/2005/2010/2014annotations and their commencement/application clauses.",
+          "Complete later-amendment and historical chronology."
+        ]
+      },
+      "relatedRulesReview": {
+        "status": "pending",
+        "pending": [
+          "Full Instruction05/2008, actual approval/conditions/cancellation practice, incorporated institution/fund definitions and judgments."
+        ]
+      },
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "form2604"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "result": "aligned",
+      "pdfPages": [
+        14,
+        15
+      ],
+      "checks": [
+        {
+          "clause": "7(a)",
+          "finding": "Director may determine, on listed taxpayers’ request, twelve consecutive months beginning other than1January despite6.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(a)(1)",
+          "finding": "Joint-investment trust fund and printed1961statute reference retained.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(a)(2)",
+          "finding": "Government company and1975statute definition reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(a)(3)",
+          "finding": "Listed company/recognized exchange condition and printed1961reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(a)(4)",
+          "finding": "At least51%share capital AND voting power, direct/indirect foreign listed-company holding; alternative at least51%profit entitlement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(a)(5)",
+          "finding": "Higher-education institution’s twelve-month financial report beginning1October and9(29)definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(b)",
+          "finding": "Direct/indirect special relations with an(a)(2)–(5)entity and taxpayer consent.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(c)",
+          "finding": "Just/reasonable Director adjustments when special period determined.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(d)",
+          "finding": "Conditions and possible refusal where related taxpayer lacks corresponding special period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "7(e)",
+          "finding": "Reasonable-ground cancellation with/without request, appropriate adjustments, and nonrequested cancellation effective at end of the special period in which cancelled; continuation checked onPDF15.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Section7amendment header: תשמ״ז, תשס״ה־4, תש״ע־8, תשע״ד־7 / תשמ״ז, התשס״ה(מס׳3), התש״ע(מס׳8), התשע״ד(מס׳5). Editorial within-year labels differ. No operative discrepancy established; complete original amendment mapping remains pending."
+      ],
+      "amendmentChecks": [
+        "Current linked Form2604 revision7.2021 expressly requests approval under7; revision is not inferred from download year."
+      ],
+      "pending": [
+        "Original enactments behind1987/2005/2010/2014annotations and their commencement/application clauses.",
+        "Complete later-amendment and historical chronology.",
+        "Full Instruction05/2008, actual approval/conditions/cancellation practice, incorporated institution/fund definitions and judgments."
+      ],
+      "capturedTextSha256": "93886140e28e98c7a9adcbcb346e9cd18e8953db3a933b0ca34202272cc34ba9"
+    },
+    {
+      "number": "8",
+      "id": "סעיף_8",
+      "checked": "2026-11-06",
+      "officialPdfPages": [
+        15
+      ],
+      "textComparison": {
+        "status": "aligned",
+        "scope": "All(a)–(d),(c)(1)–(3), death/liquidation alternatives and final advance/withholding proviso.",
+        "method": "Every operative clause compared against rendered PDF15 and original wikitext; supplementary final2017amendment checked narrowly."
+      },
+      "summary": "The categories and spreading conditions agree. A final amendment independently verifies the design addition, while full historical and administrative scope remains pending.",
+      "clauses": [
+        {
+          "reference": "8(a)",
+          "result": "aligned",
+          "check": "Director permission for key money/building-contribution premium under2(6)or similar payment over lease/other determined period."
+        },
+        {
+          "reference": "8(b)",
+          "result": "aligned",
+          "check": "Inventor’s patent/model/design or creator’s copyright sale, Director-determined period, exclusion of2(9)income."
+        },
+        {
+          "reference": "8(c)",
+          "result": "aligned",
+          "check": "Request by taxpayer OR heirs; treatment for calculating tax as if received in specified periods."
+        },
+        {
+          "reference": "8(c)(1)",
+          "result": "aligned",
+          "check": "Salary/pension arrears assigned to relevant years, at most six ending with receipt year; pension definition9(6F)and personal-exertion definition1(2)–(3A)."
+        },
+        {
+          "reference": "8(c)(2)",
+          "result": "aligned",
+          "check": "Employee vacation redemption in equal annual parts, at most six ending with receipt and no more than years worked."
+        },
+        {
+          "reference": "8(c)(3)",
+          "result": "aligned",
+          "check": "Specified personal-exertion definition1(5)/(6), equal parts/work or pension-right period, six-year backward ordinary rule; Director may permit another period including future years subject to conditions/advance."
+        },
+        {
+          "reference": "8(d)main and alternatives",
+          "result": "aligned",
+          "check": "Death/company liquidation before permitted period ends accelerates future allocated income; heirs/estate executor may seek new backward allocation, or heirs may request future shares subject to security."
+        },
+        {
+          "reference": "8(d)final proviso",
+          "result": "aligned",
+          "check": "Lawfully paid advance under8(c)(3)/9A(d)or withholding164attributable to postdeath years is treated as tax due; no proviso omitted."
+        }
+      ],
+      "differences": [
+        {
+          "kind": "source-annotation",
+          "location": "Section8amendment header",
+          "structured": "תשל״ז, תשס״ה־4, תשע״ב־5, תשע״ז־20",
+          "officialPdf": "התשל״ז, התשס״ה(מס׳3), התשע״ב(מס׳5), התשע״ז(מס׳10)",
+          "effect": "Editorial within-year labels differ; operative wording aligns. The final2017Designs provision is separately verified rather than deriving chronology from these labels."
+        }
+      ],
+      "temporalReview": {
+        "status": "partial",
+        "checked": [
+          "FinalDesignsLaw2017§115, PDF25printed1199, amends8(b)to adddesign; original Knesset bytes captured.",
+          "FinalDesignsLaw§128(a)PDF28printed1202sets one year from publication7Aug2017;128(b)exceptions do not include115, supporting7Aug2018commencement for this insertion.",
+          "Circular2/2022cover dated2Jun2022 expressly includes7Apr2024update; official8Apr2024notice and circular7A distinguish prior-year NIreserve-benefit attribution from statutory text amendment."
+        ],
+        "pending": [
+          "Full1977/2005/2012enactment and commencement chain; all historical variants and later changes.",
+          "CompleteDesignsLawapplication/transitions and all Director permissions, pension-definition chronology,9A(d)cross-reference applicability and judgments."
+        ]
+      },
+      "relatedRulesReview": {
+        "status": "pending",
+        "pending": [
+          "Circular2/2022only cover,PDF2arrears andPDF14reserve/deathselected scope reviewed; no full22pageadministrative-rule certification.",
+          "Actualcategory, Form116C, tax-year returns, pension/grant entitlements, death/liquidation elections and complete regulations/judgments."
+        ]
+      },
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "designs-law-2017",
+        "circular-2-2022",
+        "reserve-update-2024"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "result": "aligned",
+      "pdfPages": [
+        15
+      ],
+      "checks": [
+        {
+          "clause": "8(a)",
+          "finding": "Director permission for key money/building-contribution premium under2(6)or similar payment over lease/other determined period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8(b)",
+          "finding": "Inventor’s patent/model/design or creator’s copyright sale, Director-determined period, exclusion of2(9)income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8(c)",
+          "finding": "Request by taxpayer OR heirs; treatment for calculating tax as if received in specified periods.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8(c)(1)",
+          "finding": "Salary/pension arrears assigned to relevant years, at most six ending with receipt year; pension definition9(6F)and personal-exertion definition1(2)–(3A).",
+          "result": "aligned"
+        },
+        {
+          "clause": "8(c)(2)",
+          "finding": "Employee vacation redemption in equal annual parts, at most six ending with receipt and no more than years worked.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8(c)(3)",
+          "finding": "Specified personal-exertion definition1(5)/(6), equal parts/work or pension-right period, six-year backward ordinary rule; Director may permit another period including future years subject to conditions/advance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8(d)main and alternatives",
+          "finding": "Death/company liquidation before permitted period ends accelerates future allocated income; heirs/estate executor may seek new backward allocation, or heirs may request future shares subject to security.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8(d)final proviso",
+          "finding": "Lawfully paid advance under8(c)(3)/9A(d)or withholding164attributable to postdeath years is treated as tax due; no proviso omitted.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Section8amendment header: תשל״ז, תשס״ה־4, תשע״ב־5, תשע״ז־20 / התשל״ז, התשס״ה(מס׳3), התשע״ב(מס׳5), התשע״ז(מס׳10). Editorial within-year labels differ; operative wording aligns. The final2017Designs provision is separately verified rather than deriving chronology from these labels."
+      ],
+      "amendmentChecks": [
+        "FinalDesignsLaw2017§115, PDF25printed1199, amends8(b)to adddesign; original Knesset bytes captured.",
+        "FinalDesignsLaw§128(a)PDF28printed1202sets one year from publication7Aug2017;128(b)exceptions do not include115, supporting7Aug2018commencement for this insertion.",
+        "Circular2/2022cover dated2Jun2022 expressly includes7Apr2024update; official8Apr2024notice and circular7A distinguish prior-year NIreserve-benefit attribution from statutory text amendment."
+      ],
+      "pending": [
+        "Full1977/2005/2012enactment and commencement chain; all historical variants and later changes.",
+        "CompleteDesignsLawapplication/transitions and all Director permissions, pension-definition chronology,9A(d)cross-reference applicability and judgments.",
+        "Circular2/2022only cover,PDF2arrears andPDF14reserve/deathselected scope reviewed; no full22pageadministrative-rule certification.",
+        "Actualcategory, Form116C, tax-year returns, pension/grant entitlements, death/liquidation elections and complete regulations/judgments."
+      ],
+      "capturedTextSha256": "587f03f81d0c4e27754f15286a0fe6eded53b41785c4cef0ce457df5e3def64a"
+    },
+    {
+      "number": "8א",
+      "id": "סעיף_8א",
+      "checked": "2026-11-06",
+      "officialPdfPages": [
+        15
+      ],
+      "textComparison": {
+        "status": "aligned",
+        "scope": "All(a)definitions,(b)(1)–(3),(c)(1)definitions and(c)(2)(a)–(c).",
+        "method": "Read all operative definitions, thresholds, reporting/certification and owner-building conditions against rendered PDF15 and original wikitext."
+      },
+      "summary": "The complete long-work and owner-building text agrees, including distinct25%income/50%loss gates. The PDF’s amendment header omits a raw-source annotation.",
+      "clauses": [
+        {
+          "reference": "8A(a)long work",
+          "result": "aligned",
+          "check": "Duration over one year, includes customer-contracted construction, excludes owner’s own building."
+        },
+        {
+          "reference": "8A(a)income definition",
+          "result": "aligned",
+          "check": "2(1)business income from performance or sale."
+        },
+        {
+          "reference": "8A(b)(1)",
+          "result": "aligned",
+          "check": "At least25%financial or chosen quantitative completion, estimated income and consistent original measurement basis, final total-result less previously reported income."
+        },
+        {
+          "reference": "8A(b)(2)",
+          "result": "aligned",
+          "check": "Precompletion loss recognized only after at least50%financial or quantitative completion; claim-year financial measure."
+        },
+        {
+          "reference": "8A(b)(3)",
+          "result": "aligned",
+          "check": "CPA-approved report with131return explaining income/loss and completion calculation."
+        },
+        {
+          "reference": "8A(c)(1)",
+          "result": "aligned",
+          "check": "Owner-built over-one-year building, electricity connection OR conditions for completion certificate,2(1)sale-income definition."
+        },
+        {
+          "reference": "8A(c)(2)(a)",
+          "result": "aligned",
+          "check": "First usable year reports all prior/current building income; later years report that year’s income."
+        },
+        {
+          "reference": "8A(c)(2)(b)",
+          "result": "aligned",
+          "check": "Sold-area/whole-building-area cost share per planning permit; sold parking area excluded from sold-area numerator."
+        },
+        {
+          "reference": "8A(c)(2)(c)",
+          "result": "aligned",
+          "check": "No building loss before the year building becomes usable."
+        }
+      ],
+      "differences": [
+        {
+          "kind": "source-annotation",
+          "location": "Section8Aamendment header",
+          "structured": "תשמ״ב־4, תשמ״ה־3",
+          "officialPdf": "התשמ״ב(מס׳4)only",
+          "effect": "PDFheader does not separately list raw1985annotation. Operative clauses, including owner-building regime, align. Actual1982/1985amendment chain remains pending."
+        }
+      ],
+      "temporalReview": {
+        "status": "pending",
+        "checked": [],
+        "pending": [
+          "Original1982/1985enactment, commencement/application, complete subsequent amendments and historical reconstruction."
+        ]
+      },
+      "relatedRulesReview": {
+        "status": "pending",
+        "pending": [
+          "Actualconstruction/performance classification, completion evidence, allocation under18(d), accounting instructions, recognition exceptions and judgments."
+        ]
+      },
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "result": "aligned",
+      "pdfPages": [
+        15
+      ],
+      "checks": [
+        {
+          "clause": "8A(a)long work",
+          "finding": "Duration over one year, includes customer-contracted construction, excludes owner’s own building.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8A(a)income definition",
+          "finding": "2(1)business income from performance or sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8A(b)(1)",
+          "finding": "At least25%financial or chosen quantitative completion, estimated income and consistent original measurement basis, final total-result less previously reported income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8A(b)(2)",
+          "finding": "Precompletion loss recognized only after at least50%financial or quantitative completion; claim-year financial measure.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8A(b)(3)",
+          "finding": "CPA-approved report with131return explaining income/loss and completion calculation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8A(c)(1)",
+          "finding": "Owner-built over-one-year building, electricity connection OR conditions for completion certificate,2(1)sale-income definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8A(c)(2)(a)",
+          "finding": "First usable year reports all prior/current building income; later years report that year’s income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8A(c)(2)(b)",
+          "finding": "Sold-area/whole-building-area cost share per planning permit; sold parking area excluded from sold-area numerator.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8A(c)(2)(c)",
+          "finding": "No building loss before the year building becomes usable.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Section8Aamendment header: תשמ״ב־4, תשמ״ה־3 / התשמ״ב(מס׳4)only. PDFheader does not separately list raw1985annotation. Operative clauses, including owner-building regime, align. Actual1982/1985amendment chain remains pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Original1982/1985enactment, commencement/application, complete subsequent amendments and historical reconstruction.",
+        "Actualconstruction/performance classification, completion evidence, allocation under18(d), accounting instructions, recognition exceptions and judgments."
+      ],
+      "capturedTextSha256": "d32a279ccd668d3a61e8a99d0974ebf614b1843086e5a49a88e1e977e641179b"
+    },
+    {
+      "number": "8ב",
+      "id": "סעיף_8ב",
+      "checked": "2026-11-06",
+      "officialPdfPages": [
+        15,
+        16
+      ],
+      "textComparison": {
+        "status": "aligned",
+        "scope": "Entire operative paragraph, including final interest/indexation continuation on PDF16.",
+        "method": "Original wikitext and structured entry compared with both rendered reference pages."
+      },
+      "summary": "Actual-receipt inclusion, later-expense deduction, fallback assessment amendment and the interest/indexation carveout all agree.",
+      "clauses": [
+        {
+          "reference": "8Breceipt",
+          "result": "aligned",
+          "check": "2(6)/(7)income included in taxable income in actual receipt year even if advance income."
+        },
+        {
+          "reference": "8Blater expenses",
+          "result": "aligned",
+          "check": "Later-tax-year production expenses deductible from any source in year incurred."
+        },
+        {
+          "reference": "8Bfallback",
+          "result": "aligned",
+          "check": "If expenses cannot be deducted in incurred year, deduction in income-receipt year with assessment deemed amended."
+        },
+        {
+          "reference": "8Bfinal proviso",
+          "result": "aligned",
+          "check": "No resulting159Ainterest/indexation payment obligation; continued text onPDF16read."
+        }
+      ],
+      "differences": [],
+      "temporalReview": {
+        "status": "pending",
+        "checked": [],
+        "pending": [
+          "Original1982enactment, commencement and full subsequent/historical chain."
+        ]
+      },
+      "relatedRulesReview": {
+        "status": "pending",
+        "pending": [
+          "Actualincome category, receipt timing, allowed expenditure, rental exemptions/special routes, assessment mechanics and complete judgments/regulations."
+        ]
+      },
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "result": "aligned",
+      "pdfPages": [
+        15,
+        16
+      ],
+      "checks": [
+        {
+          "clause": "8Breceipt",
+          "finding": "2(6)/(7)income included in taxable income in actual receipt year even if advance income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8Blater expenses",
+          "finding": "Later-tax-year production expenses deductible from any source in year incurred.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8Bfallback",
+          "finding": "If expenses cannot be deducted in incurred year, deduction in income-receipt year with assessment deemed amended.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8Bfinal proviso",
+          "finding": "No resulting159Ainterest/indexation payment obligation; continued text onPDF16read.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Original1982enactment, commencement and full subsequent/historical chain.",
+        "Actualincome category, receipt timing, allowed expenditure, rental exemptions/special routes, assessment mechanics and complete judgments/regulations."
+      ],
+      "capturedTextSha256": "ef940d9cf153d013b75aeacd7d2678791fa1f5038ce46618c5804025504cf0a5"
+    },
+    {
+      "number": "8ג",
+      "id": "סעיף_8ג",
+      "checked": "2026-11-06",
+      "officialPdfPages": [
+        16
+      ],
+      "textComparison": {
+        "status": "aligned",
+        "scope": "Entire single operative sentence.",
+        "method": "Original wikitext and structured entry compared with rendered referencePDF16."
+      },
+      "summary": "The FX-difference accrual override agrees, including its application despite cash-basis reporting.",
+      "clauses": [
+        {
+          "reference": "8Caccrual",
+          "result": "aligned",
+          "check": "A person’s FX-difference income is treated as income in the tax year accrued."
+        },
+        {
+          "reference": "8Ccash-basis override",
+          "result": "aligned",
+          "check": "Applies even when reporting is on cash basis."
+        }
+      ],
+      "differences": [],
+      "temporalReview": {
+        "status": "pending",
+        "checked": [],
+        "pending": [
+          "Original1982enactment, commencement and full later/historical chain."
+        ]
+      },
+      "relatedRulesReview": {
+        "status": "pending",
+        "pending": [
+          "Definition/measurement of FXincome, exemptions, losses, securities and accounting/judgment context; no automatic security-gain classification."
+        ]
+      },
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "result": "aligned",
+      "pdfPages": [
+        16
+      ],
+      "checks": [
+        {
+          "clause": "8Caccrual",
+          "finding": "A person’s FX-difference income is treated as income in the tax year accrued.",
+          "result": "aligned"
+        },
+        {
+          "clause": "8Ccash-basis override",
+          "finding": "Applies even when reporting is on cash basis.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Original1982enactment, commencement and full later/historical chain.",
+        "Definition/measurement of FXincome, exemptions, losses, securities and accounting/judgment context; no automatic security-gain classification."
+      ],
+      "capturedTextSha256": "771e00b6291f43f91ab484e3b55d97499c60f004a4ed52a799bfd8a69f7f70dc"
+    }
+  ]
+}

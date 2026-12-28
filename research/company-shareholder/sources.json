@@ -1,0 +1,126 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "circular07-2025-updated2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-191025/he/IncomeTax_professional-directives-080226.pdf",
+      "date": "2026-02-08",
+      "pages": 23,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "hosting": "official",
+      "bytes": 401995,
+      "sha256": "69a89debfd3f4760d333025a7e1b900138da952f03299c36587774a15f1ada4b"
+    },
+    {
+      "file": "circular01-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-200126-1/he/IncomeTax_professional-directives-200126-1.pdf",
+      "date": "2026-01-20",
+      "pages": 13,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "hosting": "official",
+      "bytes": 588352,
+      "sha256": "45f8734e7277842d0da189787bf58ac78aaf2fd862d39e8a0f887248a50dfb16"
+    },
+    {
+      "file": "circular02-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-250126-1/he/IncomeTax_professional-directives-250126-1.pdf",
+      "date": "2026-01-25",
+      "pages": 48,
+      "readPages": [
+        1
+      ],
+      "hosting": "official",
+      "bytes": 1126532,
+      "sha256": "72c686020c9fda4c51076916eab614102a82491205ef331af03cd73fccdc1350"
+    },
+    {
+      "file": "instruction09-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-09-2026/he/IncomeTax_inst-09-2026.pdf",
+      "date": "2026-09-15",
+      "pages": 39,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        17,
+        18,
+        19,
+        20
+      ],
+      "hosting": "official",
+      "bytes": 2202941,
+      "sha256": "3d8b4fb49b6bc01ae0a478ff3f42237302bef96ec4354f9a5d9a36553d89ac4c"
+    }
+  ],
+  "webEvidence": {
+    "file": "hub-evidence.json",
+    "url": "https://www.gov.il/he/pages/undistributed-profits-131026",
+    "updated": "2026-10-26",
+    "access": "Direct browser reading succeeded; web-tool HTTP access returned 403."
+  },
+  "law": {
+    "file": "../../dist/legal/income-tax-ordinance-btl.pdf",
+    "pages": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      82,
+      83,
+      84
+    ],
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+  },
+  "sourceConflicts": [
+    "Hub labels linked 1/2026 and 2/2026 PDF documents as 1/2025 and 2/2025.",
+    "Circular 7/2025 update PDF p.10 uses >10% loss in the statutory statement but at least 10% in clarification; ordinary component uses strict statutory comparison and flags equality.",
+    "Example 4 p.23 prints a nominal 50% qualifying distribution while statute requires more than 50%; base fixtures do not assert equality qualifies.",
+    "Statutory lifetime exempt-profit method is definition paragraph (1), while the circular calls it its second alternative; use substantive method names, not first/second shortcut.",
+    "Statutory equity definition and circular descriptions require fuller interpretation review; the worksheet accepts an independently verified complete asset-protection amount.",
+    "64A/64A1 conditional commencement/regulations linkage has not been comprehensively reconciled."
+  ],
+  "limits": [
+    "Complete intercompany dividend regulations and 48-page circular 2/2026 remain pending; capture is not complete review.",
+    "2025–2030 transitions are described in the source but not computed; an independently confirmed ordinary 2026 route is required.",
+    "62A statutory text and selected current reporting instructions were read; complete eligibility/attribution is routed to the official simulator.",
+    "Not all 39 instruction pages or 13 classification-circular pages have been comprehensively reviewed; readPages records the actual scoped reading."
+  ]
+}

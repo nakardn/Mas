@@ -1,0 +1,44 @@
+✔ Every captured numbered provision and all four schedules now have their own explanation and retained pending reviews (8.9391ms)
+✔ Schedule lookup, depth/status filters, reading paths and English search use stable IDs rather than empty numbers (67.7816ms)
+✔ All twelve second-schedule provisions survive while enactment signature, glossary and site navigation are excluded (8.8238ms)
+✔ Actual-event ordering is chronological, stable for equal dates and keeps undated records without inventing deadlines (7.8301ms)
+✔ Event validation rejects malformed/impossible calendars, out-of-range dates and unknown categories (0.7148ms)
+✔ All nineteen routes identify real provisions and keep preparation separate from actual legal outcomes (0.54ms)
+✔ Eleven original or observed source records retain exact hashes and declared path bases (19.0514ms)
+✔ Version and interpretation differences remain visible rather than changing salary, fine or eligibility rules (0.2708ms)
+✔ New finder cards label the closed procedure and preserve existing route membership (0.5115ms)
+✔ 2025 annual category references match the guide independently of tax capacity (0.9144ms)
+✔ each month contributes one twelfth, including the half point, from the final proration rule (0.2391ms)
+✔ tax capacity caps usage without turning unused face value into a refund (0.1239ms)
+✔ zero months and zero tax capacity preserve distinct meanings (0.0958ms)
+✔ unknown categories or half-point positions do not become automatic zero-credit denials (0.1015ms)
+✔ every cumulative fact and evidence note gates the component (0.1285ms)
+✔ unsupported years, categories, month fractions and unconfirmed scope are rejected (0.36ms)
+✔ money and evidence inputs reject malformed values rather than propagating NaN (0.1883ms)
+✔ records preserve supplied evidence and receive no automatic legal decision (0.1599ms)
+✔ CSV retains unresolved conditions, facts, provenance and spreadsheet-safe references (0.4795ms)
+✔ directory and reading path expose the bounded 2025 component from the actual section (0.1409ms)
+✔ workspace has distinct labels, records reset, confirmation, export and route binding (30.1266ms)
+✔ all581 entries have an explicit implementation class without being declared complete (1.9784ms)
+✔ reading-only definitions do not conceal missing substantive calculations (0.3379ms)
+✔ historical classification preserves annotated and time-bound context without rewriting source status (1.0322ms)
+✔ implementation filters intersect correctly with sections, parts and existing tool/evidence search inputs (1.3948ms)
+✔ future tool additions and missing/unknown entries fail visibly instead of silently keeping a stale classification (0.9179ms)
+✔ implementation export covers the entire filtered set and retains scope and review limits (1.6503ms)
+✔ generated public inventory and coverage plan exactly match the model while every comprehensive review stays pending (18.2295ms)
+✔ every provision-linked destination is discoverable once, with its original section provenance (1.6255ms)
+✔ directory labels preserve partial calculation and preparation distinctions (0.387ms)
+✔ exact section searches do not accidentally match similarly numbered provisions (1.2383ms)
+✔ layman searches support English, Hebrew, niqqud, subparagraph shorthand and combined terms (0.7037ms)
+✔ topic and capability filters intersect, and impossible combinations have a real empty state (0.1739ms)
+✔ pagination includes every result without duplication and clamps stale pages (0.2286ms)
+✔ unknown or unsafe guide routes fail visibly instead of publishing a silent fallback card (0.3805ms)
+✔ directory form routes have actual selectable goals, and accessibility targets exist (33.335ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 586.9041

@@ -1,0 +1,17 @@
+# Cooperative and provident-fund rental components
+
+Added three selected destinations under129and129B. The full Ordinance goal and all comprehensive legal/regulatory/effective-date reviews remain active and pending.
+
+The actual official-hosted law PDF122–123 was rendered/read. The cooperative member minimums and51%condition, actual dealings/predominance, three income categories, strict>90%own-agriculture test,20%rate and ordinary3%-turnover cap are distinct. Actual original relieved-profit basis/rates govern later restoration. Provident-fund rental business requires the actual fund-built building with construction commencing1991or later.
+
+Official-hosted2020District Court judgment PDF5/11was rendered/read. It distinguishes17(9)/62from129and explicitly says129conditions were NOT met in that case; it does not approve these examples. The retained Tax Authority2025form1214PDF2was rendered/read, including ordinary23%income and separate62transferred-income field062. It supplies reporting context, not a129/129Bworked example. Actual source hashes and capture/review limits are in sources.json.
+
+Implemented selected member-number checks, income/cap/rate comparison, original-rate restoration ledger with disjoint earlier basis/current payments, and building classification/tax components. Actual membership/candidature, legal materiality and predominance, operative orders, alternative entity/member regimes, expenses/losses and taxable bases, old profit/rate/distribution histories and building facts remain external prerequisites. No status/relief approval, complete final tax, loss, refund, operative deadline, filing or payment is issued.
+
+Validation:35new meaningful tests;1482full-suite tests pass. Tests cover all membership types/minima, exact51%andstrict90%boundaries, combined turnover cap, ordinary remainder, historical rate differences, pool reuse, mapped payment excess,1990/1991construction boundary, necessary versus unnecessary unknown facts, duplicate buildings, invalid inputs, source hashes, directory coverage and UI binding.
+
+Browser QA verified221000selected cooperative tax (300000at20%and700000at23%), rejection of50%agricultural-member case,3000restoration at23–20versus16000at independently supplied36–20, and20000selected rental tax on100000covered income while60000older-building income stays separately classified. Unknown necessary construction timing blocked output; add/remove cleared stale results and confirmations; CSV download completed. At320px, document width305px; the185pxbuilding-table container held650pxcontent with horizontal scrolling. Final desktop screenshot saved outside the repository as mas-fund-entity-local.png.
+
+Inventory:127limited-calculation-backed /334workflow-backed /120reading-only entries;57reading paths;210destinations(104calculation /97preparation /9forms),208provision-linked routes and18directory pages. All581entries retain explanations. Mutual-fund129Cremains calculation-needed; its fund-level regulations, special rates, foreign/loss/expense interactions and complete fund accounting are not disguised as implemented by these tools.
+
+Remaining work includes complete current/historical classifications and source/instrument review, operative ceiling orders, all alternative17(9)/62/9(3)coordination, tax bases/losses, original restoration/profit/distribution histories and dates/interest/payments, provident-fund/other-law status and other taxes/credits, mutual-fund regime, full assessment and comprehensive reviews.

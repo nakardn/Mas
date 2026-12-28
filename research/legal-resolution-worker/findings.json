@@ -1,0 +1,1467 @@
+{
+  "checked": "2026-11-10",
+  "scope": "Foreign-worker/area-credit source status and dated guide findings; comprehensive reviews remain pending.",
+  "findings": [
+    {
+      "id": "סעיף_48א",
+      "number": "48א",
+      "checked": "2026-11-10",
+      "question": "What do the actual Tax Authority guide and dated instruction say about foreign-worker credits?",
+      "result": "supported",
+      "conclusion": "The2025guide distinguishes lawful nursing workers(2.25points for men /2.75for women) from other lawful workers(1point,with an additional halfpoint for women), proportionate to months of stay. These are the guide’s categories, not a decision that a particular person qualifies.",
+      "scope": "Selected dated source findings only; no permit/residence determination, credit award, current regulation certificate or complete tax calculation.",
+      "basis": [
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            97
+          ],
+          "reference": "2025annualguide · PDF97 / printed95",
+          "finding": "Actual48Arow states the three categories and month proration. No nationality or job title alone establishes the regulatory class."
+        },
+        {
+          "sourceId": "instruction2018",
+          "pdfPages": [
+            10
+          ],
+          "reference": "Instruction9/2018 ·3.15",
+          "finding": "Actual dated instruction states halfpoint for non-nursing lawful workers in2017,onepoint from2018, and separately retains nursing34/36/36A. Its old return codes and2018letter are not current presets."
+        }
+      ],
+      "temporalLimits": [
+        "The annual guide describes2025. Instruction9/2018 concerns2017returns and its stated later rule. Neither independently certifies all law applicable in2026.",
+        "A draft commencement date and a proposed policy application year are not an enacted effective date."
+      ],
+      "remaining": [
+        "Original2014regulations,2007rule repeal and2017/2018amendments have now been read as disclosed third-party Gazette reproductions. Retrieve official-hosted matching copies and complete later/current history.",
+        "Independently establish the actual worker definition, lawful stay/employment, permit, expert/lecturer exclusions, nursing category, months, income scope and current-year credit/tax allocation."
+      ],
+      "sources": [
+        "guide2025",
+        "instruction2018"
+      ],
+      "capturedTextSha256": "b0c55d70df8cd13fbb0a31415e1744bd433058b4a0ffd170957b18d6514fc607",
+      "snapshotHtmlSha256": "c16c99f3987a19961baaa4b07e4c13b6340eb2f6ffa01cb389ff02a0dc135ef7"
+    },
+    {
+      "id": "סעיף_48א",
+      "number": "48א",
+      "checked": "2026-11-10",
+      "question": "Do the2017draft and2024policy proposal prove an operative change to2026credit entitlement?",
+      "result": "not-established",
+      "conclusion": "No. The captured2017document is a draft with a comment deadline; the2024programme proposes amending the regulations to abolish credits from2025. Those documents alone do not prove a final enactment, repeal or current entitlement. The2025Authority guide still describes credit categories; complete current history must be reconciled.",
+      "scope": "Selected dated source findings only; no permit/residence determination, credit award, current regulation certificate or complete tax calculation.",
+      "basis": [
+        {
+          "sourceId": "draft2017",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Published draft · comments by14October2017",
+          "finding": "Proposes extending3(c)proration to the added point and2018application. Final publication was not established."
+        },
+        {
+          "sourceId": "proposal2024",
+          "pdfPages": [
+            153,
+            154
+          ],
+          "reference": "30October2024programme · proposed directions and explanation",
+          "finding": "Proposes regulatory abolition and an area-credit order repeal. These are proposed directions; no final regulation/order body is supplied by these pages."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            97
+          ],
+          "reference": "2025annualguide ·48Arow",
+          "finding": "The later guide still describes credits and month proration. This is substantive administrative evidence, not proof that no later change exists."
+        }
+      ],
+      "temporalLimits": [
+        "The annual guide describes2025. Instruction9/2018 concerns2017returns and its stated later rule. Neither independently certifies all law applicable in2026.",
+        "A draft commencement date and a proposed policy application year are not an enacted effective date."
+      ],
+      "remaining": [
+        "Final2014/2017/2018Gazette reproductions are now captured: the actual2018proration amendment commences1Jan2019,not the draft’s proposed2018date. Complete later/current instruments and any2025–2026changes remain open.",
+        "No zero-credit rule, universal2.25point profile or historical2017rate is made a2026preset."
+      ],
+      "sources": [
+        "draft2017",
+        "proposal2024",
+        "guide2025"
+      ],
+      "capturedTextSha256": "b0c55d70df8cd13fbb0a31415e1744bd433058b4a0ffd170957b18d6514fc607",
+      "snapshotHtmlSha256": "c16c99f3987a19961baaa4b07e4c13b6340eb2f6ffa01cb389ff02a0dc135ef7"
+    },
+    {
+      "id": "סעיף_48",
+      "number": "48",
+      "checked": "2026-11-22",
+      "question": "Was the area-resident credit order repealed after the October 2024 proposal?",
+      "result": "not-established",
+      "conclusion": "The 2016 draft proposed replacing the 1995 order. The January 2017 hearing closed without a vote. The October 2024 programme separately proposed repeal. The January 2025 payroll circular gives the monthly value of one point but no individual entitlement. A published repeal following the 2024 proposal remains unverified.",
+      "scope": "Selected dated source findings only; no permit/residence determination, credit award, current regulation certificate or complete tax calculation.",
+      "basis": [
+        {
+          "sourceId": "area-order-draft2016",
+          "pdfPages": [
+            1,
+            2,
+            3
+          ],
+          "reference": "2016 Finance Ministry submission with draft, sections 1–5",
+          "finding": "The draft proposes replacing the 1995 order and lowering the section 34 points, with a further reduction for 2017–2018."
+        },
+        {
+          "sourceId": "area-order-committee2017",
+          "webPages": [
+            1
+          ],
+          "reference": "Finance Committee transcript 625, chair’s closing remarks",
+          "finding": "The meeting closed without voting on this proposal."
+        },
+        {
+          "sourceId": "proposal2024",
+          "pdfPages": [
+            154
+          ],
+          "reference": "Programme · section2explanation",
+          "finding": "Describes the 1995 order and proposes its repeal. The separate Gazette capture establishes the original order. These programme pages contain no published repeal."
+        },
+        {
+          "sourceId": "area-payroll-2025",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Circular 01-25 of 22 January 2025",
+          "finding": "Gives the wage tax brackets from January 2025 and a monthly value of ₪242 per point. It does not cite §48, name the order or give individual point entitlements."
+        }
+      ],
+      "temporalLimits": [
+        "The payroll circular concerns wage income from January 2025. The proposed application year is distinct from an enacted effective date."
+      ],
+      "remaining": [
+        "Locate any later published repeal or amendment and establish its commencement, transition and effect for the year in question.",
+        "Actual3Aarea-residence/citizenship/category, current payroll directions and any claimed credit remain independently established."
+      ],
+      "sources": [
+        "area-order-draft2016",
+        "area-order-committee2017",
+        "proposal2024",
+        "area-payroll-2025"
+      ],
+      "capturedTextSha256": "ba27bb1369faa7b01f00ddc21f56fed4c5e4d2ed84f02d96e48911b1b53d8233",
+      "snapshotHtmlSha256": "395b66a9d2fe253f2a59a993675791d4f6f3e70aa38609b4e3f1b6d55a098a9e"
+    },
+    {
+      "id": "סעיף_48",
+      "number": "48",
+      "capturedTextSha256": "ba27bb1369faa7b01f00ddc21f56fed4c5e4d2ed84f02d96e48911b1b53d8233",
+      "snapshotHtmlSha256": "395b66a9d2fe253f2a59a993675791d4f6f3e70aa38609b4e3f1b6d55a098a9e",
+      "checked": "2026-11-22",
+      "question": "Who issues the payslip from January 2025 and what is a recorded point worth in 2026?",
+      "result": "supported",
+      "scope": "Construction payroll responsibility from January 2025 and the general 2026 value of a point already established by payroll.",
+      "conclusion": "The construction procedure assigns wage calculation and payslip issuance to the employer from the January 2025 wage month. The Tax Authority’s 2026 payroll booklet sets the general value at ₪242 per credit point per month. This can value a point count established for that month.",
+      "basis": [
+        {
+          "sourceId": "area-employer-payroll2025",
+          "pdfPages": [
+            14,
+            15
+          ],
+          "reference": "Construction procedure 9.1.1001, ט.11–ט.13",
+          "finding": "The employer calculates wages, income tax and other payroll components, issues the payslip and then reports results to the Employer Service Division."
+        },
+        {
+          "sourceId": "area-point2026",
+          "pdfPages": [
+            12
+          ],
+          "reference": "April 2026 payroll booklet, Chapter C(A)",
+          "finding": "The 2026 row for the credit point under section 33א gives ₪242 per month."
+        }
+      ],
+      "temporalLimits": [
+        "The employer procedure refers to wage months from January 2025. The cited point amount is for 2026."
+      ],
+      "remaining": [
+        "Establish the worker’s entitlement, the applicable sector and their actual payroll record. The worksheet requires the income tax balance before application of the recorded 2026 points."
+      ],
+      "sources": [
+        "area-employer-payroll2025",
+        "area-point2026"
+      ]
+    },
+    {
+      "id": "סעיף_48א",
+      "number": "48א",
+      "checked": "2026-11-10",
+      "question": "What does the captured published regulation chain establish, and does the proration draft match the final date?",
+      "result": "supported",
+      "conclusion": "The reproduced final2014regulations apply from2015; the reproduced2017amendment gives the non-nursing lawful-worker halfpoint for2017and onepoint from2018; the reproduced2018amendment extends3(c)proration to the added point from1January2019. The2017draft’s proposed2018proration date is not the final amendment’s commencement. These are bounded contents of reproduced Gazette pages,not a complete current-law certificate.",
+      "scope": "Actual published-page contents read directly from four disclosed third-party reproductions. The official-hosted guide corroborates later credit/month treatment; no actual worker status or2026entitlement determined.",
+      "basis": [
+        {
+          "sourceId": "regulations2014",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Gazette7430 ·7October2014 ·p14 · regulations1–4",
+          "finding": "Foreign worker definition adds the actual visa/required-visa connection. Lawful-worker conditions are cumulative: lawful stay/employment,not an expert or guest lecturer under the named regulations,and actual B/1visa/licence. Nursing has its own permit and3A(b)extension condition.3(a)/(b)credits,original(a)or(b)proration and3(d)chapter restriction are distinct;4applies from2015."
+        },
+        {
+          "sourceId": "repeal2007",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Gazette7430 ·7October2014 ·p15 · repeal1–2",
+          "finding": "Expressly repeals the2007eligible-foreign-resident point rules and commences1January2015for income produced/accrued on or after that date. This does not establish every transition or special exception."
+        },
+        {
+          "sourceId": "amend2017",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Gazette7754 ·1January2017 ·p472 · amendment1–3",
+          "finding": "Adds3(a1)onepoint from1January2018for income2018onward. Separately gives a halfpoint on2017income in addition to points under the principal regulations. No automatic partial-year proration of(a1)is inferred from the old(a)or(b)cross-reference."
+        },
+        {
+          "sourceId": "amend2018",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Gazette8059 ·12August2018 ·p2656 · amendment1–2",
+          "finding": "Changes3(c)from(a)or(b)to(a)through(b),including(a1). Actual commencement is1January2019and application to income2019or later. The2017draft proposed2018but was not the final-date authority."
+        }
+      ],
+      "temporalLimits": [
+        "2014instrument signed5October2014;published7October2014;applies to income2015or later.",
+        "2017instrument signed27December2016;published1January2017;temporary2017halfpoint and substantive2018onepoint are distinct.",
+        "2018instrument signed18July2018;published12August2018;commencement1January2019/income2019onward.",
+        "Third-party capture/access dates and secondary article update dates are not enactment dates."
+      ],
+      "remaining": [
+        "Obtain matching official-hosted original publication copies and verify the complete subsequent amendment/repeal/saving/current chain,including2025–2026developments.",
+        "Establish actual regulatory worker/permit/nursing/expert/lecturer facts,income scope,months/timing,other relief, tax capacity,payroll and any administrative/judicial exceptions. No status,credit award or final liability."
+      ],
+      "sources": [
+        "regulations2014",
+        "repeal2007",
+        "amend2017",
+        "amend2018"
+      ],
+      "capturedTextSha256": "b0c55d70df8cd13fbb0a31415e1744bd433058b4a0ffd170957b18d6514fc607",
+      "snapshotHtmlSha256": "c16c99f3987a19961baaa4b07e4c13b6340eb2f6ffa01cb389ff02a0dc135ef7"
+    },
+    {
+      "id": "סעיף_48",
+      "number": "48",
+      "capturedTextSha256": "ba27bb1369faa7b01f00ddc21f56fed4c5e4d2ed84f02d96e48911b1b53d8233",
+      "snapshotHtmlSha256": "395b66a9d2fe253f2a59a993675791d4f6f3e70aa38609b4e3f1b6d55a098a9e",
+      "checked": "2026-11-14",
+      "question": "What did the 1995 area-resident credit order apply, when did it take effect, and what does the 2024 construction payroll procedure show?",
+      "result": "supported",
+      "conclusion": "The published order applies sections 34, 36 and 37 to area residents who are not Israeli citizens within the defined categories. It was signed on 13 March 1995 and published on 6 April 1995. The order contains no special start date, so 6 April is the commencement date under the ordinary publication rule. The 2024 construction payroll procedure lists 2 base points, one-quarter travel point, the separate section 36א half-point for a woman and the section 37 spouse credit. It states a 2024 monthly point value of ₪242.",
+      "basis": [
+        {
+          "sourceId": "areaorder1995",
+          "pdfPages": [
+            1,
+            4
+          ],
+          "reference": "Gazette 5674 cover and printed 1356, clause 1",
+          "finding": "The order names 34, 36 and 37. The signature is 13 March and the issue was published 6 April. It contains no express commencement clause."
+        },
+        {
+          "sourceId": "gazette-start-rule",
+          "pdfPages": [
+            39
+          ],
+          "reference": "Attorney General Guideline 2.3100, section 20.1, printed page 35",
+          "finding": "Quotes section 17 of the Interpretation Ordinance. Legislative regulations take effect on publication in the Gazette unless a different commencement rule applies. Applying that default to the single-clause order gives 6 April 1995."
+        },
+        {
+          "sourceId": "areapayroll2024",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "reference": "Procedure 9.1.1003, edition 9, sections 2.8.2–2.8.3",
+          "finding": "Identifies the selected payroll components and ₪242 point value. The half-point under 36א is listed independently of the 1995 order."
+        }
+      ],
+      "temporalLimits": [
+        "The 1995 date concerns the commencement of the order. The selected payroll arithmetic covers one 2024 wage month under the cited procedure. A later repeal or replacement remains unverified."
+      ],
+      "remaining": [
+        "Locate a final repeal or other later instruments and verify commencement, later-year applicability and administrative guidance. Independently establish statutory status, the actual employment route, all supported-spouse conditions, and remaining tax."
+      ],
+      "sources": [
+        "areaorder1995",
+        "gazette-start-rule",
+        "areapayroll2024"
+      ]
+    },
+    {
+      "id": "סעיף_48",
+      "number": "48",
+      "checked": "2026-11-14",
+      "capturedTextSha256": "ba27bb1369faa7b01f00ddc21f56fed4c5e4d2ed84f02d96e48911b1b53d8233",
+      "snapshotHtmlSha256": "395b66a9d2fe253f2a59a993675791d4f6f3e70aa38609b4e3f1b6d55a098a9e",
+      "question": "How do union dues interact with the 2025 wage check?",
+      "result": "supported",
+      "conclusion": "The permitted deduction is 50% of a qualifying treatment fee paid by a nonmember, or 50% of its verified equivalent for a union member. Apply it to taxable wages before this deduction. The 2025 payroll circular distinguishes the deduction rule from the separate dues ceiling.",
+      "scope": "2025 illustrative wage calculation using payroll-confirmed amounts and one ordinary monthly tax base.",
+      "basis": [
+        {
+          "sourceId": "union-dues-7079",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Regulation 2(7) and withholding regulation 9(a)(18)",
+          "finding": "Defines the distinct treatment-fee bases and allows the deduction in wage withholding within the expense regulation’s conditions."
+        },
+        {
+          "sourceId": "area-payroll-2025",
+          "pdfPages": [
+            1
+          ],
+          "reference": "2025 circular · organizational fees",
+          "finding": "States a 50% deduction from treatment fees from 2023 and separately gives a membership dues ceiling."
+        }
+      ],
+      "temporalLimits": [
+        "The worksheet applies the January 2025 circular to one 2025 wage month."
+      ],
+      "remaining": [
+        "Check whether payroll already deducted this amount and obtain the qualifying treatment-fee basis from payroll. The calculator leaves eligibility and organization-specific fees open."
+      ],
+      "sources": [
+        "union-dues-7079",
+        "area-payroll-2025"
+      ]
+    },
+    {
+      "id": "סעיף_35",
+      "number": "35",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "af1677d41258a71c7be6034242aac52ba66266eedd03f87c012aef656f144ccc",
+      "snapshotHtmlSha256": "e32974e5daabc3abdf62f5920658c6c646c9154550dadd6a7183adafc5961bf4",
+      "result": "supported",
+      "question": "Which rules cover service, study and special immigrant status?",
+      "conclusion": "Rule 3 of the 1977 Gazette excludes regular military service and study at a postsecondary institution from the then 42-month count when the taxpayer asks. Rule 2 treats three specific categories as immigrants for section 35(a) and (b), including someone who left Israel under age 18 and returned after at least five years. A separate 1980 regulation treats a person who left Vietnam and entered Israel under an Israeli government decision as an immigrant from entry. The 2025 Tax Authority guide tells claimants to attach the immigrant certificate and the relevant evidence of study, absence or regular service when requesting extra time. It also asks for Ministry confirmation for the returning-minor route.",
+      "scope": "Original delegated rules and related Tax Authority return guidance.",
+      "basis": [
+        {
+          "sourceId": "immigrant-gazette3769",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Rules 1-5, Gazette 3769",
+          "finding": "Defines a minor as under 18, sets out three special categories, and provides the service and study exclusion on request."
+        },
+        {
+          "sourceId": "immigrant-gazette4169",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Regulation 1, Gazette 4169",
+          "finding": "Sets the status and entry-date rule for a person who entered under the specified Israeli government decision."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            69
+          ],
+          "reference": "2025 return guide item 69, paragraphs 4-5 and notes 114-115",
+          "finding": "Explains the returning-minor evidence, the requested service/study exclusion and the documents to attach."
+        }
+      ],
+      "temporalLimits": [
+        "The 1977 rules apply from tax year 1975 under rule 4. The 1980 regulation refers to the qualifying person's date of entry."
+      ],
+      "remaining": [
+        "Verify actual status, first eligibility and the required evidence. Resolve partial months and any claim for credit during a period requested as an exclusion."
+      ],
+      "sources": [
+        "immigrant-gazette3769",
+        "immigrant-gazette4169",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_35",
+      "number": "35",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "af1677d41258a71c7be6034242aac52ba66266eedd03f87c012aef656f144ccc",
+      "snapshotHtmlSha256": "e32974e5daabc3abdf62f5920658c6c646c9154550dadd6a7183adafc5961bf4",
+      "result": "supported",
+      "question": "Who moved to a 54-month credit period in 2022?",
+      "conclusion": "Amendment 262 applies to income produced or accrued to a person who first became an immigrant from 1 January 2022. It adds an opening 12-month stage at one twelfth of an annual point per month, followed by the 18-, 12- and 12-month stages. It also updates the period referenced in subsections (c) and (e)(2). The 2025 return guide applies the requested service and study exclusion to the 42- or 54-month period as appropriate.",
+      "scope": "Enacted commencement and application rule with selected 2025 return guidance.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment262",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Amendment 262, sections 1-2",
+          "finding": "Changes the stages and period references and states the first-time immigrant and income application language."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            68,
+            69
+          ],
+          "reference": "2025 return guide item 69",
+          "finding": "Shows the distinct schedules and explains how a request can exclude service or study months from the appropriate period."
+        }
+      ],
+      "temporalLimits": [
+        "Published 5 July 2022. The Act gives 1 January 2022 as the commencement date."
+      ],
+      "remaining": [
+        "Confirm the legal date of first immigrant status and the months eligible for the selected tax year."
+      ],
+      "sources": [
+        "immigrant-amendment262",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_35",
+      "number": "35",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "af1677d41258a71c7be6034242aac52ba66266eedd03f87c012aef656f144ccc",
+      "snapshotHtmlSha256": "e32974e5daabc3abdf62f5920658c6c646c9154550dadd6a7183adafc5961bf4",
+      "question": "How does the immigrant credit interact with working-spouse points in a joint assessment?",
+      "result": "supported",
+      "conclusion": "When the nonregistered spouse is the immigrant, section 35(b) compares that spouse's annual income with five times the combined money value of the section 35(a) and applicable section 38 points. At or below the threshold the income is excluded from the registered spouse's taxable base. The 2025 Tax Authority table confirms that the applicable immigrant and working-spouse credits are left out as well. Above the threshold these components enter the joint computation, subject to the remaining assessment and credit rules.",
+      "scope": "Enacted section 35(b) and the 2025 return guide. The comparison assumes that the joint assessment and point amounts are already established.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment89",
+          "pdfPages": [
+            1,
+            2,
+            5
+          ],
+          "reference": "Amendment 89, sections 3 and 24",
+          "finding": "Section 3 sets the five-times test, includes equality and identifies the nonregistered spouse's income. Section 24 sets application from tax year 1993."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            66,
+            94
+          ],
+          "reference": "2025 rights guide, return item 62 and table rows 35 and 38",
+          "finding": "The printed section 35 row uses five times the value of the applicable points, includes equality and identifies the two excluded credit components."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 89 applies from tax year 1993. MAS calculates this comparison for 2024-2026."
+      ],
+      "remaining": [
+        "Confirm the actual assessment route, spouse roles, relevant income and both credit amounts. Other credits, source allocation and final tax require the full return."
+      ],
+      "sources": [
+        "immigrant-amendment89",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_38",
+      "number": "38",
+      "checked": "2026-11-26",
+      "capturedTextSha256": "c7ef2a18a4476a3e3ce811cec0aec083f6bb22118c9f4c277dae98129d9335d4",
+      "snapshotHtmlSha256": "672b87c3e4b102aad563528e13786805aee73b7496c001fbcc11d20059d40601",
+      "question": "Whose income does the low-income clause exclude, and does it include equality?",
+      "result": "conflicting",
+      "conclusion": "Section 38(b) compares the nonregistered spouse’s income with five times the applicable point value and removes those points at or below the threshold. The 1992 government bill proposed repealing §38(b) and handling a distinct threshold in §65. The text presented for final readings reinstated §38(b) and excluded the nonregistered spouse’s income. The Gazette as published instead names the registered spouse, as does the retained Ordinance. The detailed 2024 and 2025 annual guides preserve the nonregistered-spouse exclusion and include equality. The 2025 summary uses stricter-looking wording. MAS illustrates both income bases and leaves the actual filing amount open.",
+      "scope": "Clean section 38(b) comparison without the distinct section 35(b) immigrant-credit interaction.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment89-first-bill",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Government Bill 2115, §§5(2) and 11(c)",
+          "finding": "Would repeal §38(b), with a separate threshold in the proposed combined-assessment provision. This was the initial proposal."
+        },
+        {
+          "sourceId": "immigrant-amendment89-plenum",
+          "pdfPages": [
+            72
+          ],
+          "reference": "Knesset appendix, printed p. 3919, point 5(2)",
+          "finding": "The text for final readings reinstates §38(b), expressly excluding the nonregistered spouse’s income from the registered spouse’s taxable income."
+        },
+        {
+          "sourceId": "immigrant-amendment89",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Amendment 89, section 5(2)",
+          "finding": "The enacted exclusion phrase names the registered spouse. The threshold clause says the nonregistered spouse's income does not exceed the comparison amount."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            43
+          ],
+          "reference": "Retained Ordinance, section 38(a) and (b)",
+          "finding": "Preserves the original exclusion wording. The section 38 fractions are one quarter plus 1.5 or 1.75, before any separately available section 37 point."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            66,
+            67,
+            94
+          ],
+          "reference": "2025 return guide item 62 and section 38 summary",
+          "finding": "The detailed instructions give the two five-times thresholds and describe excluding the other spouse's income. The summary has strict-looking wording."
+        },
+        {
+          "sourceId": "spouse-guide-2024",
+          "pdfPages": [
+            64
+          ],
+          "reference": "2024 annual guide, printed p. 62",
+          "finding": "The detailed example uses the inclusive five-times boundary and instructs the registered spouse to leave out the other spouse’s income."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 89 applies from tax year 1993. The cited Tax Authority guides are for tax years 2024 and 2025. The MAS illustrations support 2024–2026 in the clean combined-assessment case."
+      ],
+      "remaining": [
+        "Verify whether an authoritative correction or ruling governs the difference. Confirm the actual treatment with the assessing office. Check §35(b) separately for an eligible nonregistered immigrant spouse."
+      ],
+      "sources": [
+        "immigrant-amendment89-first-bill",
+        "immigrant-amendment89-plenum",
+        "immigrant-amendment89",
+        "family-ordinance",
+        "immigrant-guide2025",
+        "spouse-guide-2024"
+      ]
+    },
+    {
+      "id": "סעיף_39",
+      "number": "39",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "118e00a13b8aeb3f62b7ae612b75681e96a38c7be5fac6aa7ebd33d0f0f001b9",
+      "snapshotHtmlSha256": "abbcf0cc75a0f72b6b752c3e05fef870b0ad7720246da81aa7ac4791969238bd",
+      "question": "What evidence supports the helping-spouse credit, and can it be added to section 38?",
+      "result": "supported",
+      "conclusion": "Section 39 calls for help producing business or professional income for at least 24 hours in each relevant week over nine qualifying months. The section gives 1.5 points or 1.75 points according to the section 40(a) allowance condition, with a separate section 37 interaction. If both sections 38 and 39 are available for the spouse, the taxpayer chooses one. Section 66(c)(2) excludes section 39 in a separate assessment.",
+      "scope": "Weekly work test, point fractions and the assessment and election interaction.",
+      "basis": [
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            43,
+            67
+          ],
+          "reference": "Sections 39 and 66(c)(2)",
+          "finding": "Sets the weekly and month tests, the point fractions, the election and the separate-assessment restriction."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            94
+          ],
+          "reference": "2025 guide, section 39 table row",
+          "finding": "Lists the two point fractions and states the election where the requirements of both sections are met."
+        }
+      ],
+      "temporalLimits": [
+        "The guide is for tax year 2025."
+      ],
+      "remaining": [
+        "Confirm the qualifying business or professional work, the actual weekly records and qualifying months, and any applicable section 37 component."
+      ],
+      "sources": [
+        "family-ordinance",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_41",
+      "number": "41",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "d4c3eb5ff7b5474086746b62d146807e6ad6b9a7458ad0d31cc3fd8298a53f75",
+      "snapshotHtmlSha256": "785eb94de5319432a74060f5cbf4a075479bdc30917e54bd41e028f4fffa5aa4",
+      "question": "How does a nonregistered spouse divide credits in a year of marriage?",
+      "result": "supported",
+      "conclusion": "The nonregistered spouse uses separate credit baskets for unmarried and married months. For the unmarried months, section 41 refers to sections 34, 36, 40(b) and 40B. For the married months, it refers to the applicable section 66 credits. Each basket is multiplied by its own number of months and divided by 12. The Tax Authority guide illustrates the married period in a separate assessment.",
+      "scope": "Part-year point baskets. Each month is classified from actual records before applying the rule.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment89",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Amendment 89, section 10",
+          "finding": "The replacement section 41 names the eligible spouse, the two point baskets and the twelfths formula."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            45
+          ],
+          "reference": "Retained Ordinance, section 41",
+          "finding": "Retains the allocation between unmarried and married months."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            95
+          ],
+          "reference": "2025 guide, section 41 table row",
+          "finding": "Explains the month-based treatment and gives examples of point categories. The enacted section supplies the complete cross-reference."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 89 applies from tax year 1993. The example guidance is for tax year 2025."
+      ],
+      "remaining": [
+        "Verify the month classifications and the credits in each basket, including part-month treatment and family-credit allocation."
+      ],
+      "sources": [
+        "immigrant-amendment89",
+        "family-ordinance",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_64ב",
+      "number": "64ב",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "76ba26dc60f5cd6a582e31577821d4416e1c87fef662ec87f2cd153044350ef9",
+      "snapshotHtmlSha256": "34686bdbcbe58203f86772b006e9b442bc5131204ebba6634e768bbad0600983",
+      "question": "Which income year and threshold apply to each registered-spouse rule?",
+      "result": "supported",
+      "conclusion": "The officer's section 64B(a) designation uses taxable income from two years before the first tax year at issue and requires more than half of combined taxable income. If neither spouse has taxable income in that year, section 64B(c) lets the officer designate either. A joint choice under section 64B(b) uses the year before the couple's notice and requires at least 25% of the other spouse's income. Under section 64B(d)(2), the officer may review an elected spouse whose income is strictly below 25% of the other's in the very tax year being reviewed. The exclusion for shared-source income that fails section 66(d) applies to the latter two tests.",
+      "scope": "Statutory income comparisons, including equality and zero-income treatment.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment89",
+          "pdfPages": [
+            3,
+            5
+          ],
+          "reference": "Amendment 89, sections 14 and 24",
+          "finding": "Inserted section 64B and applied the amendment from tax year 1993."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            66
+          ],
+          "reference": "Retained Ordinance, section 64B(a)-(e)",
+          "finding": "Provides the three comparisons, their distinct reference years, the five-year continuity rule and exceptions."
+        }
+      ],
+      "temporalLimits": [
+        "The original amending Act applies from tax year 1993. The worksheet illustrates the retained wording."
+      ],
+      "remaining": [
+        "Check the actual first tax year, statutory income figures, notices and existing registration. For a real future-year case, recheck the applicable law."
+      ],
+      "sources": [
+        "immigrant-amendment89",
+        "family-ordinance"
+      ]
+    },
+    {
+      "id": "סעיף_64ב",
+      "number": "64ב",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "76ba26dc60f5cd6a582e31577821d4416e1c87fef662ec87f2cd153044350ef9",
+      "snapshotHtmlSha256": "34686bdbcbe58203f86772b006e9b442bc5131204ebba6634e768bbad0600983",
+      "question": "Which notice process applies after an officer initiates a change?",
+      "result": "conflicting",
+      "conclusion": "The Act describes an ordinary joint written choice at least three months before the tax year and measures income in the year before the couple's notice. Form 4435 describes the income year as the year before the choice year. The February 2023 instructions for officer-initiated changes outside file opening describe a separate response period: 45 days from the letter date for a current-year change, and the later of that period and the 30 September cutoff in model notice A for a next-year change. Model notice B also refers to income from either of the two preceding years for the current-year case. Use the actual notice and confirm its treatment with the office.",
+      "scope": "Differences between the enacted ordinary election, the declaration and the administrative response to an officer's change.",
+      "basis": [
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            66
+          ],
+          "reference": "Section 64B(b) and (d)",
+          "finding": "Defines the income reference year by the couple's notice and sets the ordinary advance notice rule and continuity limits."
+        },
+        {
+          "sourceId": "family-form4435",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Form 4435 declaration",
+          "finding": "Refers to the year preceding the choice year and calls for both signatures."
+        },
+        {
+          "sourceId": "family-officer2023",
+          "pdfPages": [
+            1,
+            2,
+            3
+          ],
+          "reference": "13 February 2023 instructions and model notices",
+          "finding": "Covers an existing-file officer change, describes date-based response periods and gives a current-year model notice with its own description of the evidence year."
+        }
+      ],
+      "temporalLimits": [
+        "Administrative instructions dated 13 February 2023. Their scope is changes initiated outside file opening."
+      ],
+      "remaining": [
+        "Verify the exact notice, the applicable response timetable and the income evidence the assessing office requires. The worksheet compares the calendar references from the model notices. Verify the operative deadline separately."
+      ],
+      "sources": [
+        "family-ordinance",
+        "family-form4435",
+        "family-officer2023"
+      ]
+    },
+    {
+      "id": "סעיף_66א",
+      "number": "66א",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "98d843c434d5988fa14047173fb140cb66a3fa67a7ec97cf7b21bef5a8616609",
+      "snapshotHtmlSha256": "189ea1e5def8c16441baeb2e572e68e87d2ed18aefe6ce32e295de3c23c1f6ef",
+      "question": "Which notice matters after one spouse files an objection or appeal?",
+      "result": "supported",
+      "conclusion": "The nonregistered spouse can object or appeal concerning their share of income. When one spouse already objects or appeals, section 66A(a)(2) refers to 30 days from the date the assessing officer notifies both spouses of the first filing for the same tax year. Section 66A(c) separately requires notice to the nonregistered spouse of actions that may affect their tax and refers to receipt for the procedural periods it covers. The worksheet records these events individually.",
+      "scope": "Section 66A(a) and (c). The 30-day calendar reference applies to the other spouse's filing in the same tax year.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment89",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Amendment 89, section 17",
+          "finding": "Creates the second-spouse right and the two notice provisions, with distinct wording about notification and receipt."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            68
+          ],
+          "reference": "Retained Ordinance, section 66A",
+          "finding": "The retained text preserves both triggers and the same-tax-year limitation."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 89 applies from tax year 1993 under section 24."
+      ],
+      "remaining": [
+        "Verify the actual service and receipt records, the type and stage of the proceeding, and any adjusted or extended deadline."
+      ],
+      "sources": [
+        "immigrant-amendment89",
+        "family-ordinance"
+      ]
+    },
+    {
+      "id": "סעיף_66א",
+      "number": "66א",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "98d843c434d5988fa14047173fb140cb66a3fa67a7ec97cf7b21bef5a8616609",
+      "snapshotHtmlSha256": "189ea1e5def8c16441baeb2e572e68e87d2ed18aefe6ce32e295de3c23c1f6ef",
+      "question": "Can changing the registered spouse affect collection or refunds from the marriage period?",
+      "result": "supported",
+      "conclusion": "Section 66A(b) applies the Ordinance's collection and penalty rules to the nonregistered spouse regarding their share of income. It provides a conditional protection for duties placed on the registered spouse, requiring proof of lack of knowledge and reasonable preventive steps. After a joint choice under section 64B(b), section 66A(d) identifies the taxpayer and former or current registered spouses for collection of marriage-period tax debt. It applies corresponding treatment to refunds.",
+      "scope": "Selected statutory rules on collection, penalty protections and corresponding refund treatment.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment89",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Amendment 89, section 17",
+          "finding": "Introduces the income-share rule, the conditional penalty protection and the collection and refund rule after a joint choice."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            68
+          ],
+          "reference": "Retained Ordinance, section 66A",
+          "finding": "Identifies the affected parties and preserves the limitation to debts arising during marriage."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 89 applies from tax year 1993 under section 24."
+      ],
+      "remaining": [
+        "Verify the actual year, income share, choice history, debt or refund record and any facts needed for a penalty defense."
+      ],
+      "sources": [
+        "immigrant-amendment89",
+        "family-ordinance"
+      ]
+    },
+    {
+      "id": "סעיף_65",
+      "number": "65",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "646e3e13f7904bd486b33c4efce24e4bddf558f746141524728ad3a83635d921",
+      "snapshotHtmlSha256": "23067aff2429a09bbf4ef832c780163d9cb25ef85731add28f1e93ddcd102faf",
+      "result": "supported",
+      "question": "How does the registered-spouse base interact with separate calculation?",
+      "conclusion": "Section 65 generally treats the spouses' income as income of the registered spouse. Section 66 changes the allocation when the conditions for separate calculation are met. The Tax Authority's filing guide distinguishes separate calculation from separate return submission. The provisions dealing with specified minor-child income require their own source and exception review.",
+      "scope": "General allocation framework before applying the exceptions in section 66.",
+      "basis": [
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            66,
+            67
+          ],
+          "reference": "Retained Ordinance, sections 65 and 66(a) and (b)",
+          "finding": "Establishes the registered-spouse starting point and expressly provides separate calculation and property exceptions."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            16
+          ],
+          "reference": "2025 guide, explanation of joint and separate calculation",
+          "finding": "Explains distinct reported income and the special allocation for property."
+        }
+      ],
+      "temporalLimits": [
+        "The return guide is for tax year 2025."
+      ],
+      "remaining": [
+        "Establish the actual assessment route, the spouses' statuses and any minor-child income classification."
+      ],
+      "sources": [
+        "family-ordinance",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_66",
+      "number": "66",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "02da23719f63930e7cf76e4d31662f7615d88d2727486dc7b81c6b529a555b42",
+      "snapshotHtmlSha256": "46c51d645ed51536194f2400fb4e1f02cb48d94812a8f84c0adadf2379f43734",
+      "result": "supported",
+      "question": "Which spouse is allocated property or investment income in separate calculation?",
+      "conclusion": "Section 66(a)(2) adds ordinary taxable nonpersonal income to the spouse with higher taxable personal-exertion income. When neither has taxable personal-exertion income it goes to the registered spouse. A positive tie is not expressly addressed by this wording. Under section 66(b), an accepted separate claim for property owned one year before marriage or inherited during marriage keeps its income with the owner. This is added to that spouse's other separately assessed income. The Tax Authority guide requires the original qualifying asset and distinguishes it from exchanged assets or purchases made with inheritance money.",
+      "scope": "Spouses' taxable nonpersonal and separate-property income. Amounts and status are independently supplied.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment89",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "reference": "Amendment 89, section 16",
+          "finding": "Sets out the separate calculation framework and the protected-property route."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            67
+          ],
+          "reference": "Retained Ordinance, sections 66(a)(2) and 66(b)",
+          "finding": "Contains the higher-income and no-personal-income branches, the ownership and inheritance conditions, and the separate-income addition."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            16,
+            37
+          ],
+          "reference": "2025 guide, property income and reporting columns",
+          "finding": "Explains assignment to the higher personal-exertion income, reporting for the owner and the requirement to trace the actual original property."
+        }
+      ],
+      "temporalLimits": [
+        "The filing guide describes the 2025 return. The worksheet covers the statutory allocation for verified 2024-2026 amounts."
+      ],
+      "remaining": [
+        "Confirm the treatment of positive ties and the ownership, dates and separate claim. Special rates, losses, other reliefs and minor-child income require their own review."
+      ],
+      "sources": [
+        "immigrant-amendment89",
+        "family-ordinance",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_65",
+      "number": "65",
+      "checked": "2026-11-25",
+      "capturedTextSha256": "646e3e13f7904bd486b33c4efce24e4bddf558f746141524728ad3a83635d921",
+      "snapshotHtmlSha256": "23067aff2429a09bbf4ef832c780163d9cb25ef85731add28f1e93ddcd102faf",
+      "question": "Which investment income of a child is included, and when does the source of the asset change the result?",
+      "result": "supported",
+      "conclusion": "Section 65 attributes listed income of a child who has not reached 18 in the tax year to the registered spouse. The list covers statutory transparent-company income, interest (including discount and indexation differences), income transferred from a real estate investment fund and capital gains. For the last three categories, the provision excludes income from underlying assets acquired by inheritance or sourced from bodily-injury compensation or insurance proceeds. The exception sentence does not name transparent-company income.",
+      "scope": "Attribution of one verified source under §65 and separately evidenced portions of the same category by origin.",
+      "basis": [
+        {
+          "sourceId": "family-amendment147",
+          "pdfPages": [
+            12,
+            55
+          ],
+          "reference": "Amendment 147, section 12 and general commencement in §80(a)",
+          "finding": "Replaces the prior preferential-income tail with the broader list and identifies the types of underlying assets subject to the exception."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            66
+          ],
+          "reference": "Retained Ordinance, section 65",
+          "finding": "Gives the registered-spouse rule, age condition, four categories and exception wording."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            85
+          ],
+          "reference": "Retained Ordinance, sections 82–84",
+          "finding": "Section 83 attributes the income to the living assignor when a lifetime assignment provides income to an unmarried person under 20 at the start of the tax year. Sections 82 and 84 can still matter if the section 83 conditions fail."
+        },
+        {
+          "sourceId": "hcj8193-transparent",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "HCJ 8193/17, paragraphs 2–5",
+          "finding": "The judgment records that the transparent-company regulations had not been made by December 2018. This evidence is dated; confirm operative regulations and status for the relevant tax year."
+        },
+        {
+          "sourceId": "family-amendment132",
+          "pdfPages": [
+            13,
+            14,
+            52
+          ],
+          "reference": "Amendment 132 §§19–20 and §89",
+          "finding": "The initial ordinary investment rules used defined preferred interest and preferred capital gains, with inherited assets excluded inside those definitions. Section 66(a)(3) cross-referenced both definitions. General application begins with income for 2003. Section 64A1 commencement has its own condition."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            42,
+            43
+          ],
+          "reference": "2025 annual guide · taxable interest and the income-tested deduction",
+          "finding": "The guide tells readers to include interest of children under 18 and repeats this for the income-tested deduction. It gives no origin-exception example for separate calculation."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 132 generally applies to income from 1 January 2003. Amendment 147 was published on 10 August 2005 and generally starts on 1 January 2006. Its §§12–13 replace the old investment wording.",
+        "The origin worksheet covers 2024–2026. The annual guide cited here is for 2025."
+      ],
+      "remaining": [
+        "Verify the income and asset history, child relationship and actual assessment. Separate-calculation exceptions and actual filing may require additional review. For an assignment, review overlapping attribution provisions. For transparent-company income, establish operative commencement regulations and status in the actual case."
+      ],
+      "sources": [
+        "family-amendment147",
+        "family-ordinance",
+        "hcj8193-transparent",
+        "family-amendment132",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_66",
+      "number": "66",
+      "checked": "2026-11-25",
+      "capturedTextSha256": "02da23719f63930e7cf76e4d31662f7615d88d2727486dc7b81c6b529a555b42",
+      "snapshotHtmlSha256": "46c51d645ed51536194f2400fb4e1f02cb48d94812a8f84c0adadf2379f43734",
+      "question": "Does section 66(a)(3) restate the child-asset exceptions in section 65?",
+      "result": "not-established",
+      "conclusion": "The separate-calculation clause lists statutory transparent-company and real estate investment fund income, interest and capital gains, and refers to section 65 for the meaning of interest. It does not repeat the inheritance or bodily-injury exception. The worksheet applies the ordinary attribution wording for verified ordinary sources and leaves protected-origin cases open for review under both sections. The 2002 enactment used a different cross-reference: it imported both preferred-income definitions, which themselves excluded inherited assets. The 2005 amendment removed that definition structure. The 2025 guide states the ordinary interest inclusion and leaves the separate protected-origin case unanswered.",
+      "scope": "Interaction between the separate-calculation clause and the express §65 exceptions, including the change in cross-references.",
+      "basis": [
+        {
+          "sourceId": "family-amendment147",
+          "pdfPages": [
+            12,
+            55
+          ],
+          "reference": "Amendment 147, sections 12-13 and general commencement in §80(a)",
+          "finding": "The same Act amends the adjacent sections, putting the exception in section 65 and a definition cross-reference in section 66(a)(3)."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            66,
+            67
+          ],
+          "reference": "Retained Ordinance, sections 65 and 66(a)(3)",
+          "finding": "The separate-calculation text retains the interest definition reference and does not expressly restate the exception."
+        },
+        {
+          "sourceId": "family-amendment132",
+          "pdfPages": [
+            13,
+            14,
+            52
+          ],
+          "reference": "Amendment 132 §§19–20 and §89",
+          "finding": "The initial ordinary investment rules used defined preferred interest and preferred capital gains, with inherited assets excluded inside those definitions. Section 66(a)(3) cross-referenced both definitions. General application begins with income for 2003. Section 64A1 commencement has its own condition."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            42,
+            43
+          ],
+          "reference": "2025 annual guide · taxable interest and the income-tested deduction",
+          "finding": "The guide tells readers to include interest of children under 18 and repeats this for the income-tested deduction. It gives no origin-exception example for separate calculation."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 132 generally applies to income from 1 January 2003. Amendment 147 was published on 10 August 2005 and generally starts on 1 January 2006. Its §§12–13 replace the old investment wording.",
+        "The origin worksheet covers 2024–2026. The annual guide cited here is for 2025."
+      ],
+      "remaining": [
+        "Establish applicable interpretation for protected-origin child assets in separate calculation and trace the source for the actual case."
+      ],
+      "sources": [
+        "family-amendment147",
+        "family-ordinance",
+        "family-amendment132",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_66",
+      "number": "66",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "02da23719f63930e7cf76e4d31662f7615d88d2727486dc7b81c6b529a555b42",
+      "snapshotHtmlSha256": "46c51d645ed51536194f2400fb4e1f02cb48d94812a8f84c0adadf2379f43734",
+      "result": "supported",
+      "question": "When can spouses with a shared income source use separate calculation?",
+      "conclusion": "Amendment 199 replaced the former shared-source rules for income produced from 1 January 2014. Section 66(d) requires necessary personal work from each spouse and income directly proportionate to each one's contribution. If the income is produced at the spouses' home, the source must regularly operate there and most of its activity must take place there. The 2025 tax return distinguishes no shared source from shared sources that meet or fail the conditions.",
+      "scope": "Shared-source separate calculation and the 2025 return declaration.",
+      "basis": [
+        {
+          "sourceId": "family-amendment199",
+          "pdfPages": [
+            14
+          ],
+          "reference": "Amendment 199, sections 3 and 5",
+          "finding": "Replaces section 66(d), repeals section 66(e) and sets application for income produced from 1 January 2014."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            68
+          ],
+          "reference": "Retained Ordinance, section 66(d)",
+          "finding": "Defines source dependence and gives the cumulative requirements, with the home conditions applying when income is produced there."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            16,
+            20
+          ],
+          "reference": "2025 Tax Authority guide, separate calculation and shared income",
+          "finding": "Explains dependence, the additional conditions and the home branch."
+        },
+        {
+          "sourceId": "family-form1301-2025",
+          "pdfPages": [
+            1
+          ],
+          "reference": "2025 Form 1301, shared income source",
+          "finding": "Has distinct answers for no shared source, meeting the conditions and failing them."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 199 was published 31 December 2013. Section 5 applies it to income produced from 1 January 2014."
+      ],
+      "remaining": [
+        "Verify each spouse's actual role, contribution and compensation, and where the source's activities occur. Review the return for the actual tax year."
+      ],
+      "sources": [
+        "family-amendment199",
+        "family-ordinance",
+        "immigrant-guide2025",
+        "family-form1301-2025"
+      ]
+    },
+    {
+      "id": "סעיף_67",
+      "number": "67",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "8269fac116b2e31b1099f61c0417b77462c70c74e20332011c94c3c667db6ac0",
+      "snapshotHtmlSha256": "fd12905cbaa90e38843201c0ef00808d56f1c41dabde1bcdda3868b232fb1428",
+      "result": "supported",
+      "question": "Which rules apply to personal work by spouses on a farm?",
+      "conclusion": "For the farm income described in section 67, Amendment 199 replaced the former allocation reference with a reference to section 66(d). It also repealed section 67(b). The current rule asks whether the shared-source conditions are met, including proportional compensation based on each spouse's contribution.",
+      "scope": "Selected section 67 cross-reference and transition.",
+      "basis": [
+        {
+          "sourceId": "family-amendment199",
+          "pdfPages": [
+            14
+          ],
+          "reference": "Amendment 199, sections 4 and 5",
+          "finding": "Changes section 67(a) to refer to section 66(d), repeals section 67(b), and sets the application date."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            68
+          ],
+          "reference": "Retained Ordinance, section 67",
+          "finding": "Identifies agricultural personal-work income chargeable under section 2(8) and preserves the section 66(d) cross-reference."
+        }
+      ],
+      "temporalLimits": [
+        "The change applies to income produced from 1 January 2014."
+      ],
+      "remaining": [
+        "Verify the farm income classification, the spouses' actual work and compensation, and any home-production facts."
+      ],
+      "sources": [
+        "family-amendment199",
+        "family-ordinance"
+      ]
+    },
+    {
+      "id": "סעיף_174א",
+      "number": "174א",
+      "checked": "2026-11-17",
+      "capturedTextSha256": "691b6c3dfcdb28676fee7a61f5239fda61d0acb8e4ad44d1b01ce33ee5667492",
+      "snapshotHtmlSha256": "8e3ad0fd90b7df9ef781a4814fcfebf5625d4c095c7f989dfdcb79ee3b4391ca",
+      "question": "When do spouses count as one taxpayer for income-tax advances?",
+      "result": "supported",
+      "conclusion": "Section 174A treats spouses as a single taxpayer for the advance-payment division. It expressly preserves section 66A. In reconciling a verified common advance file, compare the gross demand for the same period with distinct cash payments and credits already posted to it. A copy of the same transaction in each spouse's records is still one payment.",
+      "scope": "Scope of the spouse deeming rule and practical reconciliation of posted advance records.",
+      "basis": [
+        {
+          "sourceId": "immigrant-amendment89",
+          "pdfPages": [
+            5
+          ],
+          "reference": "Amendment 89, sections 22 and 24",
+          "finding": "Inserts section 174A, preserves section 66A and applies the Act from tax year 1993."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            144
+          ],
+          "reference": "Retained Ordinance, Part X, Chapter Two, advance-payment division",
+          "finding": "Locates the spouse rule within the advances division and retains the section 66A cross-reference."
+        },
+        {
+          "sourceId": "immigrant-guide2025",
+          "pdfPages": [
+            118,
+            119,
+            120
+          ],
+          "reference": "Tax Authority guide, advance-payment methods and documentary offsets",
+          "finding": "Explains the advance demand and distinct eligible withholding offsets. A statement or unposted amount does not establish the posted credit used in the worksheet."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 89 applies from tax year 1993. Use the actual demand and postings for the period being reconciled."
+      ],
+      "remaining": [
+        "Verify the actual file, period, posted record and eligibility of any pending withholding credit. Reconcile conflicting entries and confirm the official balance."
+      ],
+      "sources": [
+        "immigrant-amendment89",
+        "family-ordinance",
+        "immigrant-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_48א",
+      "number": "48א",
+      "checked": "2026-11-22",
+      "question": "Can tax residence or a temporary stay permit establish the ordinary resident credit for a foreign worker?",
+      "result": "supported",
+      "conclusion": "The courts treated §48א and the worker-credit regulations as governing the credits in the cases they heard. Tax residence or a lengthy stay did not by itself replace the regulatory tests. A temporary stay permit under §2(a)(5) did not meet the B/1 requirement in the 2016–2018 withholding case.",
+      "scope": "Scope of the cited judgments and their credit questions. Permit status and eligibility for an individual still depend on the applicable rules and evidence.",
+      "basis": [
+        {
+          "sourceId": "hcj-8421-14",
+          "reference": "PDF pages 2–3, paragraphs A–E. Published judgment reproduced by a third party.",
+          "finding": "The Court upheld the Minister’s authority under §48א and rejected the treaty challenge before it. It treated the distinction for the temporary workers in the case as residence-based and addressed the China and Thailand treaty arguments in that setting.",
+          "pdfPages": [
+            2,
+            3
+          ]
+        },
+        {
+          "sourceId": "district-7425-07-22",
+          "reference": "Paragraphs 29–30.2 and 36–39. Published copy hosted by the Tax Authority.",
+          "finding": "The Court struck the general claim that long-term foreign workers could claim resident credits on that basis. Paragraph 39 left concrete claims about particular workers and calculation disputes available subject to ordinary procedural rules.",
+          "pdfPages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "sourceId": "district-54158-02-22",
+          "reference": "Judgment ¶¶1–5, 24–29 and 37. Published copy hosted by the Tax Authority.",
+          "finding": "For the 2016–2018 withholding dispute, the court applied the cumulative tests in regulation 2. The holders of §2(a)(5) temporary stay permits in the case lacked the B/1 visa and licence required by regulation 2(3).",
+          "pdfPages": [
+            6,
+            9,
+            10,
+            11,
+            17
+          ]
+        }
+      ],
+      "temporalLimits": [
+        "The High Court addressed the 2014 regulations and the 2017 transition. The two District Court cases concern earlier withholding or assessment years."
+      ],
+      "remaining": [
+        "Verify the operative regulations, permits, treaty provisions and any later decisions for the case and year under review."
+      ],
+      "sources": [
+        "hcj-8421-14",
+        "district-7425-07-22",
+        "district-54158-02-22"
+      ],
+      "capturedTextSha256": "b0c55d70df8cd13fbb0a31415e1744bd433058b4a0ffd170957b18d6514fc607",
+      "snapshotHtmlSha256": "c16c99f3987a19961baaa4b07e4c13b6340eb2f6ffa01cb389ff02a0dc135ef7"
+    },
+    {
+      "id": "סעיף_165",
+      "number": "165",
+      "checked": "2026-11-22",
+      "capturedTextSha256": "332a142d1dccadb76350a61a6ca5828927865298c42dacc9ea979ecf3e181429",
+      "snapshotHtmlSha256": "0cd83ac7a23c76521bd6312d459beed1f64581fe91af99995664a6f743cabf00",
+      "question": "When can an employee or a controlling holder credit tax already withheld?",
+      "result": "supported",
+      "conclusion": "Section 165(a) credits actual withholding in the withholding year or the following tax year at the officer’s choice. Section 165(b) ordinarily requires remittance for a controlling holder. The exception requires less than 50% control and proof accepted by the officer that the holder was unaware of the missing remittance or took all reasonable measures to secure payment.",
+      "scope": "One independently verified deduction under §165 and its matched assessment records.",
+      "basis": [
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            142
+          ],
+          "reference": "Ordinance §165(a)–(b)",
+          "finding": "Sets the alternative tax years and the remittance rule, with a strictly less-than-50% exception for controlling holders satisfying the proof condition."
+        },
+        {
+          "sourceId": "employee-withholding-credit",
+          "webPages": [
+            1
+          ],
+          "reference": "Council of Certified Public Accountants worked solution, answer 1(3)(b)",
+          "finding": "Confirms that the ordinary employee in the example can ask the officer to credit actual withholding even where the employer has not remitted it."
+        }
+      ],
+      "remaining": [
+        "Verify actual withholding, included income, controlling-holder status, the officer’s chosen year and any existing credit against the same balance. Determine any refund from the full assessment."
+      ],
+      "sources": [
+        "family-ordinance",
+        "employee-withholding-credit"
+      ]
+    },
+    {
+      "id": "סעיף_166",
+      "number": "166",
+      "checked": "2026-11-22",
+      "capturedTextSha256": "7dbc22951670136a48fe149c45c5687b3451ba770b3fd242420925f31c7a1dac",
+      "snapshotHtmlSha256": "54408907a2cb9e604fbc740029beb859bdb2fb2409528287fcc5f16aa39a30aa",
+      "question": "When were the original annual withholding reports treated as submitted on time?",
+      "result": "supported",
+      "conclusion": "Section 166(b) gives the 30 April statutory reference. The 2023 and 2024 notices treat completed transmission and online approval through 30 June of the following year as timely with proof. The 28 May 2026 notice moves the 2025 statutory-date extension to 30 June 2026 and the timely-approval cutoff to 30 July 2026. The 31 July 2025 relief for 2024 concerns the monetary sanction for late submission.",
+      "scope": "The original Forms 126 and 856 and the verified general windows for tax years 2023–2025.",
+      "basis": [
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            142
+          ],
+          "reference": "Ordinance §166(b)",
+          "finding": "Identifies Forms 126 and 856, online submission and 30 April of the following year."
+        },
+        {
+          "sourceId": "annual-withholding-notices",
+          "webPages": [
+            1
+          ],
+          "reference": "Tax Authority notices and filing service",
+          "finding": "The later 2025 notice expressly requires successful transmission, online approval and proof. The earlier years and 2024 monetary-sanction relief are documented in the linked research record and worksheet."
+        }
+      ],
+      "remaining": [
+        "Check the actual timely approval and correct file, any later year-specific notice, case-specific extension or replacement report, and periodic payments separately."
+      ],
+      "sources": [
+        "family-ordinance",
+        "annual-withholding-notices"
+      ]
+    },
+    {
+      "id": "סעיף_48א",
+      "number": "48א",
+      "checked": "2026-11-26",
+      "capturedTextSha256": "b0c55d70df8cd13fbb0a31415e1744bd433058b4a0ffd170957b18d6514fc607",
+      "snapshotHtmlSha256": "c16c99f3987a19961baaa4b07e4c13b6340eb2f6ffa01cb389ff02a0dc135ef7",
+      "question": "What do the 2026 sources establish about the points used in the foreign-worker worksheet?",
+      "result": "supported",
+      "conclusion": "The 2026 payroll booklet gives ₪242 for each confirmed point-month. The Knesset committee asked the Ministry of Finance and Tax Authority in July 2026 to review the policy. Convert reconciled monthly amounts into one point-month total, and apply the documented monthly value within the relevant remaining tax.",
+      "scope": "Selected 2026 point value and policy-review record. The worksheet accepts independently confirmed amounts for each month.",
+      "basis": [
+        {
+          "sourceId": "worker-point-value-2026",
+          "pdfPages": [
+            12
+          ],
+          "reference": "2026 payroll booklet · monthly point amount",
+          "finding": "The point value is ₪242 per month."
+        },
+        {
+          "sourceId": "committee-credit-review-2026",
+          "webPages": [
+            1
+          ],
+          "reference": "Knesset committee press release · closing request",
+          "finding": "The committee calls for a review of foreign-worker credits and their effect on revenue. Its reported tax collection figures are for 2024."
+        }
+      ],
+      "remaining": [
+        "Establish the underlying 2026 legal conditions and operative instruments for the particular worker. Reconcile coincident payroll credits with the actual coordination before counting a month."
+      ],
+      "sources": [
+        "worker-point-value-2026",
+        "committee-credit-review-2026"
+      ]
+    },
+    {
+      "id": "סעיף_48א",
+      "number": "48א",
+      "checked": "2026-11-26",
+      "capturedTextSha256": "b0c55d70df8cd13fbb0a31415e1744bd433058b4a0ffd170957b18d6514fc607",
+      "snapshotHtmlSha256": "c16c99f3987a19961baaa4b07e4c13b6340eb2f6ffa01cb389ff02a0dc135ef7",
+      "question": "How can the documented monthly foreign-worker categories be totaled for the 2019–2025 component?",
+      "result": "supported",
+      "conclusion": "The enacted change extends the regulation 3(c) monthly proration to the non-nursing point from 2019. The 2025 Tax Authority annual guide describes 2.25 or 2.75 nursing points and 1 or 1.5 non-nursing points, prorated by qualifying months. For months whose applicable category and half-point position have been confirmed, each counts once at one twelfth of its associated annual point value.",
+      "scope": "Arithmetic from reconciled whole-month categories and the verified remaining tax on relevant income. The sources do not settle a disputed category change or competing payer treatment.",
+      "basis": [
+        {
+          "sourceId": "amend2018",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Gazette 8059 · amendment of regulation 3(c)",
+          "finding": "Extends proration to the additional regulatory category from 1 January 2019."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            97
+          ],
+          "reference": "Tax Authority 2025 annual guide, entry on §48א",
+          "finding": "Identifies the full-year nursing and non-nursing references and prorates by stay months."
+        }
+      ],
+      "remaining": [
+        "Verify actual permit, employment, exclusions, qualifying months, category changes, coordination and recent-year law from the relevant records. The 2026 tool requires independently documented points."
+      ],
+      "sources": [
+        "amend2018",
+        "guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_65",
+      "number": "65",
+      "checked": "2026-11-26",
+      "capturedTextSha256": "646e3e13f7904bd486b33c4efce24e4bddf558f746141524728ad3a83635d921",
+      "snapshotHtmlSha256": "23067aff2429a09bbf4ef832c780163d9cb25ef85731add28f1e93ddcd102faf",
+      "question": "What evidence can establish a child’s ownership and when might a child be assessed independently?",
+      "result": "supported",
+      "conclusion": "Circular 16/2003 treats ownership as a legal question and cites an inheritance order, judgment or binding agreement as examples of evidence to rebut its assumption about an account in a minor’s name. It separately instructs independent treatment for a child without parents or removed from parental custody. The worksheet holds potentially affected amounts for review.",
+      "scope": "Dated administrative guidance based on Amendment 132. The current worksheet uses it as a review checkpoint.",
+      "basis": [
+        {
+          "sourceId": "family-disability-circular16-2003",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Circular 16/2003 §3, account evidence and item (5)",
+          "finding": "Distinguishes proof of account ownership from the stated independent-child cases."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            66
+          ],
+          "reference": "Retained Ordinance §65",
+          "finding": "The attribution text concerns listed income of a child of the registered spouse under the stated age test."
+        }
+      ],
+      "remaining": [
+        "Verify ownership, custody, household status and applicable assessment for the year. Check later enactments, guidance and the filing route before treating a particular child as independently assessed."
+      ],
+      "sources": [
+        "family-disability-circular16-2003",
+        "family-ordinance"
+      ]
+    },
+    {
+      "id": "סעיף_66",
+      "number": "66",
+      "checked": "2026-11-26",
+      "capturedTextSha256": "02da23719f63930e7cf76e4d31662f7615d88d2727486dc7b81c6b529a555b42",
+      "snapshotHtmlSha256": "46c51d645ed51536194f2400fb4e1f02cb48d94812a8f84c0adadf2379f43734",
+      "question": "What happens to an owner’s disability exemption when their income is attributed to the registered spouse?",
+      "result": "supported",
+      "conclusion": "Circular 16/2003 states that attributed income keeps the taxable or exempt character it has in the hands of the person legally entitled to it. It gives a qualifying child or nonregistered spouse as examples and refers to the applicable owner’s exemption ceiling. The calculation starts with verified taxable income after any applicable exemption.",
+      "scope": "Dated administrative guidance based on Amendment 132. The current worksheet uses it as a review checkpoint.",
+      "basis": [
+        {
+          "sourceId": "family-disability-circular16-2003",
+          "pdfPages": [
+            1,
+            2,
+            3
+          ],
+          "reference": "Circular 16/2003 §§2–3, including items (1)–(4)",
+          "finding": "Describes the personal exemption, ownership of income and the treatment of attributed income in its stated context."
+        },
+        {
+          "sourceId": "family-ordinance",
+          "pdfPages": [
+            67
+          ],
+          "reference": "Retained Ordinance §66(a)(3)",
+          "finding": "Lists the covered income and refers to §65 for the meaning of interest."
+        }
+      ],
+      "remaining": [
+        "Apply current-year §9(5) conditions and amounts to the owner. The circular predates Amendment 147 and does not establish its effect on protected-origin income in a separate calculation."
+      ],
+      "sources": [
+        "family-disability-circular16-2003",
+        "family-ordinance"
+      ]
+    }
+  ]
+}

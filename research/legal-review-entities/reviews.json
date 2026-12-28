@@ -1,0 +1,2184 @@
+{
+  "checked": "2026-11-07",
+  "scope": "Exactly the first 40 entries of law.entries.filter(e => e.partId === part-04).slice(0, 40), sections 49 through 65A including insurance, kibbutzim, partnerships, companies, REITs and spouse rules.",
+  "counts": {
+    "entries": 40,
+    "checks": 194,
+    "aligned": 35,
+    "difference": 5,
+    "inconclusive": 0
+  },
+  "reviews": [
+    {
+      "number": "49",
+      "id": "סעיף_49",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        49
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "49(a), (a)(1)",
+          "finding": "General insurance company, wholly or partly Israeli profit; gross premiums, interest and other Israeli receipts or receivables less refunded premiums and reinsurance premiums.",
+          "result": "aligned"
+        },
+        {
+          "clause": "49(a)(2)",
+          "finding": "Closing unexpired-risk reserve deducted and opening reserve added, using the company-wide percentage subject to a reasonable and appropriate maximum.",
+          "result": "aligned"
+        },
+        {
+          "clause": "49(a)(3)(a)–(c)",
+          "finding": "Actual losses net of reinsurance recoveries, Israeli management and agency expenses, and fair proportional foreign head-office expenses all preserved.",
+          "result": "aligned"
+        },
+        {
+          "clause": "49(b)",
+          "finding": "Actual cessation of a type of Israeli insurance business during the year or preceding year prevents that reserve deduction.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "bf9344836d2c14421d42ba02020eca0f8f55ec93ea612d6f45742fea6603500d",
+      "snapshotHtmlSha256": "637de118d7bea6bce7b3c0693edc47c3822fed596d2c7a056aa7343a1c1dca5d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "50",
+      "id": "סעיף_50",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        49
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "50, complete paragraph",
+          "finding": "Life-only or mixed insurer uses section 49 with actuarial reserves and necessary modifications; reserves capped by a reasonable and appropriate actuarial calculation basis.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "059e53f212732d33c058733ee374d463ceb10051249c9d880b41652162705b40",
+      "snapshotHtmlSha256": "afc0ab3b23c1d2cc46be2a3245fae1ec08556223cfe0e6c590a856d7b25066d0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "51",
+      "id": "סעיף_51",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        49
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "51, complete paragraph",
+          "finding": "Life-contract acquisition expenses including agent payments allocated to the year incurred or credited to the agent, whether or not charged to that year in the company profit-and-loss account.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "08deeb7109cbdec588dbf87ed51389fd41672f49d010ed7c03d6fac9bbc645b4",
+      "snapshotHtmlSha256": "e424f51ab7ee4f76610dc9b05180d332c769766d69acf588537ed827c69df5c8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "52",
+      "id": "סעיף_52",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        49
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "52, complete paragraph",
+          "finding": "For life insurer receiving most premiums abroad: greater of the Israel-premium proportion of total investment income and actual Israeli investment income, less local branch or agency and fair foreign head-office expenses.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "4ece4b376448ce697718f6062f946264bebf99b193ab0bf30c61fcc612623baf",
+      "snapshotHtmlSha256": "66fa612fff84b9f96b0dd2e27245c4b9103333ba92bedbfdf9147ed0d7359256",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "53",
+      "id": "סעיף_53",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        49
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "53, scope and deemed-profit rule",
+          "finding": "Nonresident insurance business; premiums for Israeli property, events possible only in Israel, or Israeli resident insured persons; absence of authorized Israeli branch or policy-issuing representative; deemed Israeli profit at 10% of the specified premiums.",
+          "result": "aligned"
+        },
+        {
+          "clause": "53, proviso",
+          "finding": "A profit report submitted to the assessing officer and satisfactory to the Director replaces the deemed rule with sections 49 or 50–52 as appropriate.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b9b8fc81507a6b7ba40c50359add5f8f9f11a87067e10bfc79e42a7256e5b2dc",
+      "snapshotHtmlSha256": "389ea8cceb5c6a383ddad44b809fa500b3bc7575824c4b11a210b6818c7a3b11",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "53א",
+      "id": "סעיף_53א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        49
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "53A, operative paragraph",
+          "finding": "Sections 9(16B), 17(5A), 45A and 47; reservist or spouse served during October 7–December 31, 2023; business or professional income; 2024 own-account independent-member training or pension contributions; request to institutional body to attribute all or part to 2023; first-payment date January 1, 2024 for section 9(16B).",
+          "result": "aligned"
+        },
+        {
+          "clause": "53A, all four definitions",
+          "finding": "Spouse refers to Real Estate Taxation Law; institutional body to Insurance Financial Services Supervision Law, 1981; self-employed training fund to 17(5A); reserve service to Reserve Service Law, 2008.",
+          "result": "aligned"
+        },
+        {
+          "clause": "53A, reference footnote 49",
+          "finding": "The PDF footnote states commencement on August 1, 2024 and application to amounts paid in 2024; this footnote is not part of the structured operative body.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Amendment 273, sections 1 and 2",
+          "finding": "Final Gazette PDF 2, printed page 1124, directly confirms the complete inserted 53A text. Section 2(a) supplies August 1, 2024 commencement and 2024 payment application; section 2(b) requires the request from commencement through the end of tax year 2024. The request-window condition is outside the codified 53A body.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Historical 2023/2024 attribution provision. Presence in the current reading library does not create a fresh 2026 request window.",
+        "Tax Authority August 5, 2024 instruction, PDF 1 paragraphs A(1)–(5), corroborates attribution for tax benefits only, no duplicate 2024 benefits, request no later than December 31, 2024, and no change in insurance coverage. This is a selected administrative check, not a whole-instruction review."
+      ],
+      "amendmentChecks": [
+        {
+          "source": "amendment273",
+          "scope": "Both pages visually inspected; section 1 inserted text and section 2 commencement, application and request window directly read.",
+          "result": "aligned"
+        }
+      ],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment273",
+        "reserve-deposits-2024"
+      ],
+      "capturedTextSha256": "854fd178aeb54ae567d80a581c49127d4e958c30dbbfaac5e9ae8ca9106af588",
+      "snapshotHtmlSha256": "654e6b7b2c646c292a0d1f13ad4dcf7822ff68f341808aadd798784367e6e12d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "54",
+      "id": "סעיף_54",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        50
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "54(a), member definition",
+          "finding": "Year-end cooperative-kibbutz rights and duties including membership candidate; renewing-kibbutz member aged 21 or more, excluding economically independent member under mutual-guarantee regulation 10.",
+          "result": "aligned"
+        },
+        {
+          "clause": "54(a), renewing kibbutz (1)",
+          "finding": "Cooperative classification and earlier-of majority-of-year classification or specified bylaw provisions under classification regulation 2(5)(B).",
+          "result": "aligned"
+        },
+        {
+          "clause": "54(a), renewing kibbutz (2)",
+          "finding": "Cooperative kibbutz request to Director before tax year for renewing-kibbutz treatment; request irrevocable.",
+          "result": "aligned"
+        },
+        {
+          "clause": "54(a), remaining definitions",
+          "finding": "Cooperative-kibbutz classification excluding the electing body; exact titles and years of classification regulations, 1995, and mutual-guarantee regulations, 2005.",
+          "result": "aligned"
+        },
+        {
+          "clause": "54(b)",
+          "finding": "Express preservation of section 9(2).",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "41a5d32371639e549ae98107ace4df6b4f00a642cbb66d29a90e45006edce443",
+      "snapshotHtmlSha256": "cf80d915935ae0ffb89798340123e1cde62cbb482c6c42c5b0980bf2abff0f8e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "55",
+      "id": "סעיף_55",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        50
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "55(a)",
+          "finding": "Kibbutz and member assessments governed by this sign despite other Ordinance provisions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "55(b)",
+          "finding": "Member income not transferred to cooperative kibbutz assessed separately without reuse of rates or credits used in kibbutz assessment or kibbutz losses.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6157c77e1752651ff8b4f620f69a6c86e24b2cc5e78fc72086e5bd5abd50a9b3",
+      "snapshotHtmlSha256": "de36412a5b98f8a277c128aaa58c0c29dd5ffc4ddf2aecb1b5a6e72c07fea545",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "56",
+      "id": "סעיף_56",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        50
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "56, complete paragraph",
+          "finding": "Membership-based maintenance supplied to members, spouses and nonmember children is part of kibbutz taxable income and not members income.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "4bf28b30320a1f2b097518ee2d3ad391bccb7c6cdabcc5a8749bca84e654fbf2",
+      "snapshotHtmlSha256": "6ac6f4a1233278d6be4b5c2df2bfeac2c7c510f25a07a8677515ef84a40c9478",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "57",
+      "id": "סעיף_57",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        50
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "57(a)",
+          "finding": "Equal allocation of all kibbutz taxable income as members sole taxable income; sections 34–46A and 47 and Part IV chapter 3 except 66; family composition; pension-entitled outside income excluded for section 47 deductions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "57(b)(1)(a)–(c) and closing sentence",
+          "finding": "Optional separate computation requires both spouses main work to be qualifying, each necessary for income, and accurate all-member internal and external work records; eligible amount excludes income other than section 2(1) or 2(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "57(b)(2), (2A)",
+          "finding": "Section 66(c) applies to separate computation despite (a); sections 38 and 39 do not apply to income for which it is claimed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "57(b)(3) and definitions",
+          "finding": "Finance Minister with Finance Committee approval can prescribe conditions and adjustments, including worker categories and section 66(c); qualifying work covers 2(1) income or 2(2) employment and excludes direct or indirect member maintenance; kibbutz refers to 54.",
+          "result": "aligned"
+        },
+        {
+          "clause": "57(c)",
+          "finding": "Cooperative kibbutz must electronically file section 131 report detailing income.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "2420412cc3fe4a10a5878a71b5e38eab042004302a012ff9cf0339dd4170e1e9",
+      "snapshotHtmlSha256": "c3358f9fdd76e7d8522048ca84fc8bc3af8fd6e272ca8234639acb5f58a06aec",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "58",
+      "id": "סעיף_58",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        50
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "58, complete paragraph",
+          "finding": "Cooperative kibbutz entitled to credits its members would receive under section 38 if responsible for supporting their children.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8d234bf20eea2817d276a42c2985824671369574face7880116118be493eade6",
+      "snapshotHtmlSha256": "adb2bbb5521b194d4955287c17f59f47410a6e6e1bc4d9fe43ffb4897776489c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "58א",
+      "id": "סעיף_58א",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All displayed operative text was compared with the identified PDF pages. A separately identified annotation or presentation difference is recorded below; no operative wording discrepancy was found in this comparison.",
+      "pdfPages": [
+        50,
+        51
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "58A(a)",
+          "finding": "Training-fund payments in member names deductible after subtracting 2.5% of determining income; deductible amounts capped at 4.5% of that income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "58A(b)",
+          "finding": "Member receipts from the training fund treated as income under this sign when received; section 9(16A) applied with necessary modifications as though member were employee.",
+          "result": "aligned"
+        },
+        {
+          "clause": "58A(c), determining income",
+          "finding": "Taxable income before (a) deduction capped at nominal NIS 156,000 per qualifying member for whom payment is made.",
+          "result": "aligned"
+        },
+        {
+          "clause": "58A(c), all other definitions and conditions (1)–(3)",
+          "finding": "Member as in 54, at least 21 and under 70 during tax year, no additional training-fund deposits, regular permanent kibbutz work or work on its behalf; cooperative kibbutz and member training fund definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "58A(c), amount annotation",
+          "finding": "Reading copy adds 1996 nominal-year label, NIS 283,905 for 2023 and NIS 293,397 for 2024–2027. Reference page 51 prints only NIS 156,000 without these year annotations. This is an indexed-amount presentation difference; the added amounts were not independently certified by this comparison.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Do not replace the nominal statutory amount with a current indexed amount solely on the basis of this source comparison. Annual adjustment and freeze enactments require separate reconciliation."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a541f7a99c84e03f84780614f5fc4662b0538d47a85ee635924e0a5aa016f958",
+      "snapshotHtmlSha256": "848a936a7c1e1fc3a0123b25689af05daae5fb21fd078dc4dccbccabc3c1a1d2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "59",
+      "id": "סעיף_59",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        51
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "59, entire entry",
+          "finding": "The official page explicitly prints this individual section as repealed; the structured entry also says repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "60",
+      "id": "סעיף_60",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        51
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "60, entire entry",
+          "finding": "The official page explicitly prints this individual section as repealed; the structured entry also says repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "60א",
+      "id": "סעיף_60א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        51
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "60A(a), taxable income and (1)–(3)",
+          "finding": "Includes members taxable non-kibbutz-work income and untransferred exempt income; prevents duplicate budget recognition, excludes work for another member from kibbutz framework, and deducts lawful pension, training and life-insurance amounts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60A(a), benefit, residual income and member budget",
+          "finding": "Cash, money worth, product or service benefit; residual taxable income less grossed budgets; member or nonmember-relative receipts, employer or kibbutz benefits; general benefits and individually exempt receipts excluded; no additional exemption in member budget for exempt kibbutz-asset income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60A(a), grossed member budget",
+          "finding": "Budget plus attributable National Insurance, health insurance and tax necessary to leave net budget as sole income; amounts computed by actual member income source and applicable rates.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60A(b)(1), (2)",
+          "finding": "Special assessment rule and unreported member-income exception, with no reuse of rates, credits or kibbutz losses.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60A(b)(3), (4)",
+          "finding": "Member section 130 books and 131 filing duties preserved; kibbutz assessment pays tax on budget and reported income; failure to report all income requires full report including allocated residual and distributed taxable profit, crediting tax paid.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60A(c)(1), (2)",
+          "finding": "Kibbutz tax equals aggregated member tax: own grossed budget by source/rate, then equal residual income and loss allocation by source/rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60A(d)(1)",
+          "finding": "Electronic 131 report plus Director-form declaration with member names, addresses, source-based entitlement and assigned rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60A(d)(2)",
+          "finding": "Missing known required member information produces maximum 121 and 121B rates on that member residual share plus taxable profit paid; kibbutz bears burden of proving lack of knowledge.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "2df2d34687f86af6327cd2d262156dec6f26c16da9b0613a0da91681d73d8ae9",
+      "snapshotHtmlSha256": "c5eddeb7a9b5b318df7ed1ac4c0b6263556642035721169b5b3b95af46f9d64a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "60ב",
+      "id": "סעיף_60ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        51,
+        52
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "60B(a)",
+          "finding": "Member-income definition excludes income from kibbutz assets.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60B(b)(1), (2), (c)",
+          "finding": "Alternative to 60A requires general assembly decision and written majority consent; notification to assessing officer irrevocable; member income assessed to member.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60B(d)",
+          "finding": "Work, service and mutual-guarantee-regulations 2/3 payments treated under 2(2) or 2(5); kibbutz treated as payer for 164.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60B(e)",
+          "finding": "Certified member payments for needs under mutual-guarantee-regulations 2/3 deductible on 131 or 160 claim subject to Director rules; filing-exempt member may request kibbutz report; deducted sums become kibbutz income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60B(f)(1), (2)",
+          "finding": "Electronic 131 asset-income report and declaration of names, addresses, source-based shares and rates; missing member details trigger maximum 121 and 121B on asset income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60B(g)",
+          "finding": "Asset-income rates use Part IV chapter 3, member income under (c)/(d) and allocated share; personal exemptions/credits used only once; sources proportionately attributed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "60B(h)",
+          "finding": "Member assessment corrected where allocated asset-income tax did not correspond to actual member income data.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e9676f9167b15f6a7b77a0478ed1f51d6c594b691158b55beedbe37071e87e6b",
+      "snapshotHtmlSha256": "9db22f6f47d69606c50236d030e0ebe0a7bcdd1c11cb4e4af708d55c0225deb1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "61",
+      "id": "סעיף_61",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        52
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "61(a)",
+          "finding": "Director discretion to apply sign A to collective moshavim or agricultural settlement cooperatives and members on proof their business administration resembles cooperative or renewing kibbutz as appropriate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "61(b)",
+          "finding": "Separate Director power for urban kibbutz and members on resemblance to cooperative kibbutz; urban-kibbutz definition uses cooperative classification regulations, 1995.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e87a9f32c83499dc3acf988c3dc9307767402aa2361981dbb677e2d293ee5d78",
+      "snapshotHtmlSha256": "ccb17203a7518521034e51e59e83f8b1096951fa4d2d2f0594aef261ed12773d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "62",
+      "id": "סעיף_62",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        52
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "62, entire operative paragraph",
+          "finding": "Agricultural cooperative classification for stamp-duty purposes; annual partnership treatment upon 131 return with member names, addresses and taxable-income shares; general assembly decision under bylaws and written majority consent.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "5ff8ee9c1b3c7193fef728c7a5da32a22ffe25497254ef0faed88accd61e480d",
+      "snapshotHtmlSha256": "dbc3a377f2ec87a9af64d50be24e8b616286bde967fb4291c48ae2ed61bb7768",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "62א",
+      "id": "סעיף_62א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        52,
+        53,
+        54
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "62A(a), opening and (1)",
+          "finding": "Closely held company, partnership-attributed-income exclusion and foreign professional-company exclusion; controlling individual officeholder/management services attribution under 2(1), 2(2) or 2(10); related-side inclusion and 25% control exception.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(a)(2), (3)",
+          "finding": "Employee-like activities; 70% income or taxable-income concentration excluding defined special income/profits; individual, relative or employees, direct/indirect services including related company; same customer/relative for 22 months in three years; retrospective attribution from service start for tax only; both special-income and special-profit definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(a)(4), (5)(a), (b)",
+          "finding": "Paragraph (4) explicitly deleted in both; four-worker exception; no more than four hours counts half, part-year proportion, individual and specified relative count as one.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(a1)(1)(a), (b)",
+          "finding": "Personal-effort taxable income reduced by 25% of income less related-company payments; active-shareholder proportional 2(1) attribution; income below NIS 30 million times controlling holders counted with relatives, profitability above 25%.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(a1)(2)(a), (b)(1), (2)",
+          "finding": "Avoid duplicate (a) attribution; partnership shares at least 10% bring in proportional partnership income and expense; under 10% uses (a2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(a1)(2)(c)(1), (2) and both definitions",
+          "finding": "Substantial-holder exception and alternative cumulative no-other-controlled-company plus NIS 750,000 accumulated-profit tests; inactive-company/no-profit exclusion; defined profit-holding person and 30% substantial holder including together-with-another reference. The counterintuitive not-exceeding wording in the profit-holding definition is also printed in the PDF; no editorial correction inferred.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(a2)",
+          "finding": "55% of attributed partnership taxable income, less controlling holder employment/business remuneration paid by company; personal-effort and under-10% partnership-share conditions; allocation by profit rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(a3)",
+          "finding": "55% dividend attribution where controlling holder active in dividend-paying company but recipient company not controlling payer; separate active-holder definition includes management, excludes director-only role.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(b), (c)",
+          "finding": "175 advance-payment turnover aggregation and collection from company or individual.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(c1)",
+          "finding": "Only expenditure incurred to obtain special income deducted under 17; where unidentifiable, proportional production expenses by special-to-total income ratio.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(c2)(1)–(5)",
+          "finding": "Company recognizes payment, deemed individual service income and corresponding company expense, previously personally taxed distributed profit disregarded; same-year dividend election offsets proportionate corporation tax and dividend withholding against individual liability, preserving Companies Law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(d), control and holder definitions",
+          "finding": "Means of control 88(1)–(4); active shareholder resident individual 30% or personally productive holder including management but not director-only; control reference 75B(a)(3), with company included for (a3).",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(d), other income (1)–(6), both personal-effort definitions",
+          "finding": "Interest/indexation/discount, dividends including capital profits, rent, asset-sale consideration, inventory securities and domestic or foreign-equivalent land/right association sales; personal-effort income is residual and personal-effort taxable income the attributable portion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(d), company, relations, officeholder, related party and partner",
+          "finding": "Section 76 company excluding foreign professional/controlled, preferred/benefited and approved enterprises; 85A(b) special relations; company/nonprofit/parallel officeholder branches; related party 103; partner profit/capital entitlement and loss participation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "62A(d), profitability and related-company payments (1)–(3)",
+          "finding": "Profitability numerator adds related-company payments to personal-effort taxable income, denominator personal-effort income; related-company deductible-payment definition, avoidance purpose or missing declaration or Finance Committee-approved minister designation.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The PDF includes the expanded personal-effort, partnership and dividend attribution regime. It must not be treated as only the older officeholder or one-customer rule. No actual company attribution calculator was verified by this research-only batch."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "ccbdc9d3b4a227c092f3cca7d76907c938dcffbfb6d1a0add109c9a2920e75af",
+      "snapshotHtmlSha256": "c3a707584f0587f29ef49aa3a17a1be2e285bae8f96a7e51d974e1379338e433",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "63",
+      "id": "סעיף_63",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All displayed operative text was compared with the identified PDF pages. A separately identified annotation or presentation difference is recorded below; no operative wording discrepancy was found in this comparison.",
+      "pdfPages": [
+        54
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "63(a)(1)",
+          "finding": "Partnership activity to assessing-officer satisfaction; annual profit share treated as each partners income and reported in individual return.",
+          "result": "aligned"
+        },
+        {
+          "clause": "63(a)(2), (3)",
+          "finding": "First named resident partner or acting principal partner reports on request with all names, addresses and shares; if none resident, Israeli attorney, agent, manager or broker; nonfiling/information provisions apply.",
+          "result": "aligned"
+        },
+        {
+          "clause": "63(b), (c)",
+          "finding": "If partnership not proven, officer may assess selected person entitled to profits and partnership not body of persons for 162; discretion appeal under 153–158 preserved.",
+          "result": "aligned"
+        },
+        {
+          "clause": "63(d)",
+          "finding": "Finance Minister may designate partnership types as companies with distributions as dividends; defined publicly offered and exchange-traded partnership including other minister-designated exchange.",
+          "result": "aligned"
+        },
+        {
+          "clause": "63(e)(1), (2)",
+          "finding": "Director designated limited business partnerships and qualifying limited partners, whole or partial capital-gain classification for up to 183 days with conditions; definitions from Partnership Ordinance, 1975; minister with committee may extend by regulations.",
+          "result": "aligned"
+        },
+        {
+          "clause": "63(d), order publication annotation",
+          "finding": "Reading copy adds a sentence identifying the 2017 Income Tax Order on partnership types treated as companies. No such publication sentence is printed on official PDF page 54. It is an instrument locator rather than an additional operative condition; that order itself was not reviewed here.",
+          "result": "difference"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b8236a6a1f17f718b77db1ab532aa1f54c2041084b55b563473242c88c4ab65a",
+      "snapshotHtmlSha256": "47a515cafd159da5083466d49428f0763a27f52b849f96e6dc94e5c20b149090",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64",
+      "id": "סעיף_64",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        54,
+        55,
+        56
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64(a), all six definitions",
+          "finding": "Taxable income includes land gain; right refers to 103; house company to (b); profits include exempt income net benefit-year losses and company-paid uncharged shareholder tax; benefit years and transparent entity definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(b)(1)(a), (b)(1), (2)",
+          "finding": "Section 76 company, at most 20 shareholders; transparent-entity look-through; specified relatives and members of named kibbutz/moshav classifications count as one.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(b)(2)(a), (b)",
+          "finding": "No annually elective transparent holder; agricultural cooperative written 30-day fixed partnership-status election and consequences of reversal while holding or after sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(b)(3)(a)–(d)",
+          "finding": "From six months after incorporation only specified buildings/land, permitted cash, qualifying-company shares or acquired land-association shares above 50%; five-year build, discretionary two-year extension, 70% buildable-area completion; 12-month investment-cash limit and qualifying retained-profit cash.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(b)(4)–(7)",
+          "finding": "Only qualifying property holding; foreign company transparent in residence states; Investment Encouragement exclusion with limited chapter 7(1) individual benefits; unanimous election within three months of incorporation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(c), (1)–(4)",
+          "finding": "Income/loss allocation from incorporation by profit rights; personally taxed distributions disregarded; 175 advance base; collection from entity or holders to proportionate liability; pre-benefit shareholder loss exclusion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(c)(5)(a), (b)",
+          "finding": "Share sale adjusts seller consideration and buyer basis for personally taxed undistributed profit, including company-acquired/allotted shares; 94B and Real Estate Taxation Law 71A excluded for those profits.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(c)(5)(c)(1), (2)",
+          "finding": "Assigned negative net benefit-year losses increase seller consideration; unused qualifying 28 or 92 losses may offset real gain or real land gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(d)(1), (2)",
+          "finding": "Failed condition ends house status from year start; building-sale/no-remaining-assets exception if qualifying property or shares bought next year or company liquidated next year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(e), (f)",
+          "finding": "Unanimous withdrawal no later than month before year start, status ends following tax year; no re-entry.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(g)(1), (2)",
+          "finding": "Shareholder assessment or correction within later of ordinary limit or two years after entity assessment year; entity appeals assessment and holder appeals attribution/effect only, references 150 and 153.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64(h)",
+          "finding": "Part V2 excluded except 104, 104A, 104B(a)–(c), 104D–104G.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f06ee27e3116973602fe966fd16825f9cfe0cd741de8154cf8a01caae797eb9a",
+      "snapshotHtmlSha256": "20165cb0aac19463ba85ae071d97dd5314416ac2080c5701dc30d9c6ef77beae",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א",
+      "id": "סעיף_64א",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All displayed operative text was compared with the identified PDF pages. A separately identified annotation or presentation difference is recorded below; no operative wording discrepancy was found in this comparison.",
+      "pdfPages": [
+        56,
+        57
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A(a), opening",
+          "finding": "Family company members within 88 relative paragraphs (1)/(2); taxable income includes land gain and losses; request within three months of incorporation; attribution to greatest-profit-right holder or nominated tied greatest holder with written consent.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(a)(1), (2)",
+          "finding": "Benefit-period and (a3)-taxed dividend profit distributions disregarded including later distribution; definition includes exempt income net benefit-year losses and company-paid uncharged taxpayer tax; (2) explicitly deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(a)(3)–(6)",
+          "finding": "Retirement/death grants for family-company years neither expense nor member income; fund-payment and salary restriction for 47; combined advances; entity or taxpayer collection; pre-benefit losses excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(a)(7)(a), (b)",
+          "finding": "Seller consideration and buyer basis reduce by proportional undistributed profits; complete profit and purchaser definitions including (a3) dividends; no 94B for benefit years.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(a)(7)(c)(1), (2)",
+          "finding": "Negative net losses assigned since 2014 increase seller consideration; exception if attributed taxpayer died before sale; unused 28/92 losses offset real gain or real land gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(a)(8)",
+          "finding": "Specified disability, newcomer/returning resident, capital and nonresident advantages only to taxpayers proportional profit interest, references 9(5), 14(a)/(c), 97(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(a1), (a2)",
+          "finding": "Qualifying replacement taxpayer notification within 60 days; missed notification or company failure ends eligible family status from year start.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(a3)(1), (2) and definitions",
+          "finding": "Dividend in loss-of-status year taxed under 125B(3), no 126(b); death or acquisition of 25% by unrelated person uses 126(b); related party 103 and purchase includes allotment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(b)(1), (2)",
+          "finding": "Withdrawal notice no later than month before tax year start, effect from following tax year; no re-entry.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A(c), (d)",
+          "finding": "Company status retained for 9(14), 19 and Industry Encouragement (Taxes) Law except chapter 5; Part V2 exclusion and exact 104-series exceptions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A, conditional-repeal annotation",
+          "finding": "Reading copy prefixes a note making repeal conditional on commencement of regulations under 64A1. Official PDF pages 56–57 print the operative section without this prefixed note. This is an effective-date annotation difference, not evidence that 64A is currently repealed.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Current commencement status and final amendment 132 transition chain were not conclusively established in this comparison. Do not infer that a printed 64A1 regime is presently electable."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "374f6f8c9dcfe5794af35bf206f6fb1fc6704a320c0e896d3085d82829acc7bd",
+      "snapshotHtmlSha256": "82c068ad518384911da042a884716273772bd94763bc33898622837593f8b651",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א1",
+      "id": "סעיף_64א1",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All displayed operative text was compared with the identified PDF pages. A separately identified annotation or presentation difference is recorded below; no operative wording discrepancy was found in this comparison.",
+      "pdfPages": [
+        57,
+        58
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A1(a), shareholder, taxable income and benefit years",
+          "finding": "Shareholder is transparent-company member; taxable income includes land gain; benefit years are years of transparent-company status.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(a), company conditions (1)–(4)",
+          "finding": "Israeli resident private company with no public conversion under articles; at most 50 holders or Director-approved higher number; spouse/children, heirs and involuntary transferees aggregation; all resident individuals; one economic share class and only voting-right variation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(a), company conditions (5)–(8)",
+          "finding": "Profit rights solely by shares and same as liquidation entitlement; not VAT-law financial institution; unanimous request within 60 days of incorporation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(b), (1), (2)",
+          "finding": "Income, dividends and loss pass-through by profit rights for tax/rates/loss/exemption purposes; distributed taxable profits not income; distribution definition adds exempt income and subtracts company-paid uncharged holder tax.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(b)(3)(a)–(c), (4)",
+          "finding": "Current losses first against same-company income, previous assigned losses only holder income; (3)(c) explicitly deleted; source retained and personal-effort status requires active holder role.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(b)(5)–(7)",
+          "finding": "Proportional foreign-tax credit using 199; 175 advance-turnover allocation includes dividends/losses; collection from company and holders to proportional liability.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(b)(8)(a)–(c)",
+          "finding": "Proportional undistributed-profit seller/buyer adjustments; profit net loss floor at zero and purchaser definition; no 94B benefit years; negative net assigned losses reduce adjusted original cost up to that cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(b)(9), (10)",
+          "finding": "Holder sale notification within 90 days; Part V2 except its third chapter excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(b)(11)(a), (b)",
+          "finding": "Liquidation assets transferred by rights exempt under Ordinance/land law absent change of use under 85/100/land 5(b); 0.5% purchase tax where land gain exempt; minister/committee exception, basis/date/value, losses, income-allocation and appreciation rule powers.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(c)(1), (2)",
+          "finding": "Minister/committee cessation rules with no re-entry; Director-approved liquidation request within year after breach year and deemed liquidation-start date at breach.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(d)(1), (2)",
+          "finding": "Later-of-two-year/ordinary holder assessment period; company assessment appeals and holder attribution/effect-only appeals, references 150/153.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1(e)(1)–(10)",
+          "finding": "Delegated rules for basis, consideration, assessment, appeals, company advances and 181B excess-expense advances, profit allocation and rounding, midyear sales, returns, loss restrictions and active-role conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A1, conditional-commencement annotation",
+          "finding": "Reading copy prefixes commencement conditional on regulations under this section. The official PDF pages 57–58 print the body without this prefixed warning. Current commencement is a separate unresolved question, not an operative wording conflict.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "The library must preserve the conditional warning. Presence of statutory wording in either source is insufficient to establish that this regime is available to a company today."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "ae22decf6df9e779dd86f6693f5056648fc1e6a659bc849ff68c6fa4a6d00df7",
+      "snapshotHtmlSha256": "0961c05d8a2be3c61cb4ec12504f0072b4c3af9153eee25ab5aa5159a5dde5bb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א2",
+      "id": "סעיף_64א2",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All displayed operative text was compared with the identified PDF pages. A separately identified annotation or presentation difference is recorded below; no operative wording discrepancy was found in this comparison.",
+      "pdfPages": [
+        58,
+        59,
+        60
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A2(a), control/cost/relative/gain references and additional-rights request",
+          "finding": "Five terms refer to 88; complete planning application definition, residential and employment/commercial planning references 62A/62A2 and 83A1 acceptance conditions, all for long-term rental.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), depreciation income and taxable income",
+          "finding": "Depreciation-deduction amount under Ordinance or Inflation Adjustments Law for income property; taxable income includes land gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), exceptional income (1), (2)(a)–(c)",
+          "finding": "Inventory sale; other income above 5% except qualifying property, construction, rental and existing-building-right income, exchange securities/state loans/deposits and inflation-law section 7 business income; paragraph (4) rental sales within 20 years excluded from permitted rental income unless sale to lessor.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), exceptional income (3), (4) and closing definition",
+          "finding": "Paragraph (4) housing sales within 20 rental years except qualifying lessor sale; construction-acquired property sold within four rental years; income includes land gain but excludes specified urban-renewal sales under 49KB, 49LG and 49LG1.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), long-term rental, government company, planning law and first listing",
+          "finding": "Written contract containing planning-law schedule 6 long-term-rental definition (1)–(4); government decision 770 of October 9, 2013; Planning and Building Law 1965; first listing refers to 64A3(a)(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), sale to lessor",
+          "finding": "All specified paragraph (4) rented dwellings sold to one buyer committed to at least ten further rental years, after at least ten rental years before sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), tax, real estate and construction property",
+          "finding": "Tax includes land gain under land-law 6/7; foreign real estate included but association right excluded unless 64A7C; uncompleted property intended for income use with enabling plan on purchase date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), short-held property (1), (2)",
+          "finding": "Ordinary property sold in under four years from purchase including exempt sale; rental housing sold within four years of becoming income property, except housing-definition paragraph (4).",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), rental-housing-property opening",
+          "finding": "Acquisition window June 7, 2016–December 31, 2033; ordinary five-year and Negev/Galilee or timely additional-rights-request seven-year conversion windows; earlier-of formulation; Director extension up to three years or seven for more than 250 units, recorded special reasons.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), rental-housing-property (1)–(3)",
+          "finding": "State or government-company tender with at least half units rental for at least 15 years and only rental units/common share eligible; approved plan by December 31, 2033; government-company marketing and purchase agreement securing at least 15 years rental.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), rental-housing-property (4)(a)–(c)",
+          "finding": "Initial and annual government-company long-term-rental approvals; 20 contiguous units purchased/built in five years or seven with timely additional rights; special tender/seven-year branch with no permit obtainable within 30 months; 15 contiguous Negev/Galilee units and seven-year construction branch.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), income property and plan (a), (b)",
+          "finding": "Rental/ancillary 2(1) or 2(6) income ignoring temporary gaps, at least 70% buildable area and direct-use movables; specified managed-use and business-inventory exclusions; Israeli planning-law or foreign applicable plan definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), income rental housing and asset",
+          "finding": "June 7, 2016–December 31, 2033 acquisition and residential-only letting with housing-definition (1)–(4); asset includes domestic/foreign realty, movables, rights and benefits.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), issuance/proceeds assets (1)–(3)",
+          "finding": "State loan, deposit or cash held from first Israeli listed issuance for two years, later issuance for one year, or property-sale consideration for one year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2(a), REIT, rental plan and determining period; (b)",
+          "finding": "REIT refers to 64A3; at least 15-year residential plan may include ancillary uses; determining period seven years from Amendment 222 commencement; other terms adopt Real Estate Taxation Law absent contrary provision.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A2, date gloss and punctuation",
+          "finding": "Reading copy adds June 7, 2016 in parentheses after the determining-period definition; the PDF page 60 has no parenthetic date. It also has an isolated ASCII opening quotation mark before the rental-housing definition body not present on PDF page 59. These are annotation/transcription artifacts rather than additional eligibility terms.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "The retained official consolidation already contains the expanded rental-property windows and 2033 end date. Prior 2018 circulars are historical support and cannot substitute for this wording. A full final Amendment 285 and transition-chain review is still pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "968e01e5c0e65327f9f94f607ff049c633ba823cd482690c7012414ea67f899f",
+      "snapshotHtmlSha256": "eec551a13ef2607c2da8adb79e779900b62351aa89943faa0b8438caa8c36f5e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א3",
+      "id": "סעיף_64א3",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        60,
+        61
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A3(a)(1)–(4), including (3A)",
+          "finding": "Israeli incorporation, management and control; 24-month first listing or 48-month rental-property branch with 30% tests at 24/36 months; prelisting permitted activity only, continuing Israeli trading, no Part V2 or land section 70 asset transfer.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(a)(5)(a)–(d)",
+          "finding": "June 30/December 31 prelisting tests: qualifying assets at least 95%, construction actual cost at most 20%, specified receivables, cash and securities; deleted (b)/(d); Israeli income/rental property at least 75% of relevant real estate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(a)(5A)(a), (b)",
+          "finding": "Postlisting same dates and (5) tests; income/rental/issuance assets at least 75% and NIS 200 million; leverage 60% ordinary income property plus 80% rental property plus 20% other assets.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(a)(6)(a)–(c)",
+          "finding": "Five-or-fewer holders under 70% from three years after listing, under 50% from five; individual cap 30% then 20% after three more years; fund/insured/unit-holder look-through, relatives aggregation, Securities Law holding definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(a)(7), (8)",
+          "finding": "Income transfer from listing under 64A9; annual 131 accountant certificate for conditions (1)–(7) from incorporation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(b)(1), (2), (c)",
+          "finding": "Annual all-asset election between adjusted historic cost and unencumbered willing-buyer value, less unused-land improvements until rental income; unutilized-land definition; minister/committee valuation and inclusion powers.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(c1)",
+          "finding": "Minister/committee power to prescribe minimum rental-property holdings and limits for housing-specific benefits.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(c2)(1)–(4)",
+          "finding": "Excess single-holder shares lose rights and become dormant under Companies Law 308; if collective concentration still failed, substantial holders dormant proportionately, floor 9.99% of nondormant shares.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(d)(1)–(3)",
+          "finding": "Loss of condition ends status; (5A) limited cure within three months maintained continuously one year, otherwise retrospective to first failed test; liquidation ends status.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A3(d)(4)(1), (2) and definitions",
+          "finding": "Elective cessation later of selected date or 90 days; general-assembly approval with three quarters disinterested/noncontrolling votes excluding abstentions and Companies Law 276 disclosure, or opposing votes at most 2%; control 268 and personal-interest definitions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3f4f3c4dc4c4d0a5045771a002c5fb35f0b239bce5ac00dc865567c176652b96",
+      "snapshotHtmlSha256": "6af2dd38ba254671a256945af3923593c836ffd936e0d67e1348492f2b18c755",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א4",
+      "id": "סעיף_64א4",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        61,
+        62
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A4(a), (b)",
+          "finding": "Transferred taxable income under 64A9 attributed to holders for tax, rates and loss use; tax at transfer time.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A4(c)(1)–(3)",
+          "finding": "Exceptional income 70% without exemption/deduction/credit/offset; short-held property under 121/126; qualifying non-short-held rental income and real land gain 20%.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A4(d)(1)–(3)",
+          "finding": "Source follows fund; no personal-effort classification; depreciation amount and transfer beyond income plus 64A9(b) depreciation treated as capital/land gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A4(e)(1)–(3)",
+          "finding": "Unattributed fund income: short-held gain at 126, exceptional income 60%, other income under general law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A4(f)(1), (2)",
+          "finding": "Qualified retirement fund or public institution with half land-sale-tax exemption, references 9(2); treaty-country analogous retirement/long-term savings and pension funds with exempt residence-state retirement profits; exceptional and specified short-held housing-sale income excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A4(g)–(i)",
+          "finding": "Foreign taxes deducted from relevant income without credit to fund/holders; fund losses not passed to holders; Investment Encouragement chapter 7(1) excluded.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7fd5b7c22a11953fcde74a4f157e804dad6da64f32e83dd29b2aa6c68b604ed1",
+      "snapshotHtmlSha256": "f88a1c0560fdede3105ac2b120d1ea77699bc8fe3ef8bfd371bfd5a05265b0cc",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א5",
+      "id": "סעיף_64א5",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        62
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A5(a), (1), (1A)",
+          "finding": "Fund or Director-approved bank/exchange member withholds; gain and depreciation under 91 or land-law 48A with short-held/housing exclusions; qualifying rental income/gain at 20%.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A5(a)(2), (3)",
+          "finding": "Exceptional income 70%; other income maximum 121 or approved minister rate, or 126(a), as relevant.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A5(a)(4)(a)–(c)",
+          "finding": "Exempt mutual fund final-tax treatment despite 129C with no tax relief/offset; ordinary gain no withholding, exceptional 60%, other 126(a); short-held gain exception preserved.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A5(b)",
+          "finding": "No withholding for 64A4(f) holder except exceptional or specified short-held housing-sale income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A5(c)(1), (2)",
+          "finding": "Fund income already taxed under 64A4(e) becomes dividend on transfer, ordinary/substantial-holder dividend withholding, no holder credit for fund tax.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A5(d), (e)",
+          "finding": "Officer written waiver/reduction for lower or exempt liability; withheld amounts paid on prescribed date with prescribed report.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "def0c716cf870482e3bf30ca2b2f5a6b63510e0aa9b432cff6820d7935141447",
+      "snapshotHtmlSha256": "db75352d6859f9a51fa589a62925344005b4b0f5b6f31e8211931ccd3063a35f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א6",
+      "id": "סעיף_64א6",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        62
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A6(1)",
+          "finding": "Assessing officer or land-tax Director can assess fund income and tax after holder transfer under applicable assessment law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A6(2)",
+          "finding": "Only fund challenges its own assessment; holder can challenge effect on own income but not fund assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A6(3)",
+          "finding": "Assessment-related additional tax collected only from fund and refunds made only to fund.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fc871ec6d836096a3a1471be909e8a3846a0fce9babd4625e333a2582328c87a",
+      "snapshotHtmlSha256": "1d3633f3c3f44c24224bc6a3b0c42d37285e445e00e64ada80599d94a7602468",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א7",
+      "id": "סעיף_64א7",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        62,
+        63
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A7(a), transfer conditions (1)–(4)",
+          "finding": "Qualifying property to future REIT for shares with optional other consideration; proportional value, before listing, all rights transferred and prior Director approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7(a), all other definitions",
+          "finding": "Share-exchanged portion only; founder substantial-holder timing including earlier of 180 days from formation or transfer and rental-specific from-transfer branch; allotted shares and qualifying income/rental property.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7(b)",
+          "finding": "Other terms here and 64A7A–C adopt Part V or Real Estate Taxation Law absent express contrary provision.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7(c)(1)–(3)",
+          "finding": "No land-gain tax on share-exchanged transfer; later share sale uses Part V and carried proportional original cost, acquisition day and adjusted cost under land-law 47.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7(d)(1), (2)",
+          "finding": "Failure to list under 64A3(a)(2) or founder substantial-holder status recaptures deferred tax from transfer date with interest/indexation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7(e)(1)",
+          "finding": "Company purchase tax 0.5%; if nonshare consideration exceeds half, reduced rate only share-exchanged part and ordinary rate on other part.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7(e)(2), (3)",
+          "finding": "Listing failure recaptures purchase-tax difference with interest/indexation; company carries proportional property basis and founder acquisition day.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a0b092c3b7136d9a3dc23b776f8c6f0db34564a5b052520d6117b75097d430d1",
+      "snapshotHtmlSha256": "2b5ebe7118592c40f0388720139021f484dd292cbf62d619b1ef3c73c2deeec8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א7א",
+      "id": "סעיף_64א7א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        63
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A7A(a), (1)–(3)",
+          "finding": "0.5% purchase tax for qualifying rental housing/income housing; recapture with indexation/interest if no listing, no income use within five/seven-year regional/additional-rights windows or Director extension, or short-held classification.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7A(b)",
+          "finding": "Director determines purchase value where only part of planned dwellings are rental housing.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f5cf040d55aa93195bd8474ca3c794a1b3b8972382e989932ccd19fcdfeef23e",
+      "snapshotHtmlSha256": "0dcd08f1120c594dde05e5044590b93b89372bfd3992d91301f577535e33b1a7",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א7ב",
+      "id": "סעיף_64א7ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        63,
+        64
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A7B(a), transfer (1)–(4)",
+          "finding": "Qualifying property to listed REIT for proportionate allotted shares within determining period; all rights, after listing and approved trustee custody, other consideration permitted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7B(a), all remaining definitions",
+          "finding": "Share-exchanged portion, earlier of actual share sale and 60-month deferral end, transferor not substantial holder immediately after transfer, allotted shares, qualifying property and Director-approved trustee; end value averages closing price on preceding 30 trading days.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7B(b)(1)–(3)(a)–(c)",
+          "finding": "Deferred land gain on share-exchanged portion; Part V deemed sale at earlier date, actual proceeds or end value, carried proportional basis, acquisition day and adjusted acquisition cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7B(c), (d)",
+          "finding": "Individual share-sale rate under land-law 48A; fund property basis is immediate post-transfer value and acquisition day fund acquisition date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7B(e)(1), (2)",
+          "finding": "Post-deferral actual share sale uses deemed reacquisition at end date and deemed consideration as original cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7B(f)(1), (2)",
+          "finding": "Trustee written notice of deferral end and sale withholding under (b)/(c), remitted within seven days.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "9bf2c8906befae19934c1dfafde94fb1316d753253e0b69c27c432fe1b790ca7",
+      "snapshotHtmlSha256": "d6fa7d3f43f038d5b104e85296b099613c3afe44de2db5fbdf60283065deefd9",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א7ג",
+      "id": "סעיף_64א7ג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        64,
+        65
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A7C(a), association definition and (1)",
+          "finding": "Includes foreign-equivalent land association and formerly listed association delisted before purchase; at most ten shareholders.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(a)(2)(a)(1), (2), (b), transparent entity",
+          "finding": "Resident association not transparent unless from formation with restrictions on annually elective holders; family-company and agricultural-cooperative 30-day locked election branches, no post-sale changed election; transparent entity income attributed to owners. The reference to formation/purchase of a house company in the cooperative branch is also present in the PDF; no corrective substitution made.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(a)(3)–(5), purchase date",
+          "finding": "Only direct land rights; no present/past Investment Encouragement treatment; no Part V2/land 70; acquisition date first satisfaction of (b)(1).",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(b)(1), (2)",
+          "finding": "At least 50% control acquired other than allotment without Part V2/land 70 and retained; foreign association prior Director approval and transparent in residence jurisdictions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(c)(1)–(4)",
+          "finding": "Fund proportionate pass-through income/loss/assets/liabilities from purchase; prorated acquisition year; old losses only against same association; new foreign losses use 29.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(c)(5), undistributed-profit definition",
+          "finding": "Pre-purchase accumulated profits passed to holders as dividends under 125B or 126; definition includes taxed/exempt-equivalent profits less tax, distributed dividend and unused association loss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(c)(6)–(9), loss/benefit-year definitions",
+          "finding": "Association-right purchase creates no property depreciation/gain step-up; original asset basis/day retained; foreign tax 64A4(g); assigned negative net benefit-year losses added on association-share sale; cessation ends pass-through and restores ordinary applicable laws.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(d), (e)(1), (2)",
+          "finding": "Other holders subject to (c)(3)/(4) and (e); proportional taxable income/loss pass-through; personally taxed distribution disregarded and advance base under 175.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(e)(3), (4)",
+          "finding": "Other holders pre-purchase 125B dividend profits deemed distributed on transition; four-year tax deferral without interest/indexation, then 159A(a) accrual after deferral end.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(e)(5)(a), (b)",
+          "finding": "Sale of pre-transition assets: individual, foreign entity and 9(2) holder subject to time-apportioned pre-transition maximum 121 or 126(a), and post-transition 91(b)(1)/(2), land 48A(b)(1)/(1A) or 126(a).",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(e)(6)(a)–(c), (7)",
+          "finding": "Share sale reduces seller consideration/buyer cost by proportionate personally taxed undistributed profit; no 94B/land 71A; negative net assigned losses added; complete purchaser, loss and benefit-year definitions; pre-purchase holder loss cannot offset association-sourced income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A7C(f)(1), (2)",
+          "finding": "Holder assessment within later of normal limit and two years from association-assessment year; association challenges under 150/153, holder challenges attribution/effect but not association assessment.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "297f2fd6247c614543793641ad360b0970c307dea62a70ca0dfed2cbf7fe4638",
+      "snapshotHtmlSha256": "4977bac0f39fbecf339c982b6072087e1748244e3af54e80c24d95b8c0bcfa28",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א8",
+      "id": "סעיף_64א8",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        65
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A8, complete paragraph",
+          "finding": "Same-year loss on fund-share sale offset under 92 or against fund income transferred to holder that year except exceptional income.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e00b5ae1a69fb27805342b55c16020c9a42d74720374b3674c319871db3da700",
+      "snapshotHtmlSha256": "dabda5bec1cdde8b788ebf3083f1c6d0742c926212200c66a7e423d135fe921f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א9",
+      "id": "סעיף_64א9",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        66
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A9(a)(1)",
+          "finding": "At least 90% taxable income excluding gain on income-property sale, plus exempt income less nondeductible expenses, transferred by following April 30.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A9(a)(2)(a), (b)",
+          "finding": "Gain on income-property sale transferred within 12 months; exempt replacement-property gain under land chapter 5(3) excluded if qualifying replacement within statutory period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A9(b)(1), (2)",
+          "finding": "Despite Companies Law 302(b) profit definition, depreciation-income distribution permitted by following April 30; amount reduces future distributable profits and gain on same income property.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f9095bac51ad65a48ad14167aff018d87f4d6075adf59ec327779a14edb673cb",
+      "snapshotHtmlSha256": "b465d70144ea233a35b1b10f047f08238ccea340ec377f52675065cafbd4d911",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א10",
+      "id": "סעיף_64א10",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        66
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A10(1), (2)",
+          "finding": "Special chapter continues for pre-cessation income transferred by following April 30; no special chapter for post-cessation income; cessation-day definition.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "9989e36952f3edf29bb153d117f06835ec5c2992bc22abb278351bb5337767b8",
+      "snapshotHtmlSha256": "9ce71d261288f8336874def7c064671010cee074a0b9aa9567400d0bcdba2c6f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א10א",
+      "id": "סעיף_64א10א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        66
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A10A(a)",
+          "finding": "Sale to lessor of definition (4) dwellings before 20 rental years: purchaser 15% purchase tax unless government housing company certifies at least ten residential-rental years and annual actual use except temporary gaps.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A10A(b)",
+          "finding": "Ordinary qualifying purchase tax paid by land-law 90A deadline plus Director-satisfactory security for possible 15% tax.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "31fa874b9c4afc6e0b18e8a3e215d4c2bc4527b383a318ce274a56b72e8eea32",
+      "snapshotHtmlSha256": "aabe1008d19beec22c09708aec12b2c0cdc97c42b4bd998ec8381c78c51757fb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64א11",
+      "id": "סעיף_64א11",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        66
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64A11 opening and (1)",
+          "finding": "Finance Minister/committee powers for REIT and holder income including land gain; income relating to another holders period, possible no exemption, rates and withholding despite 64A5.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64A11(2)–(4)",
+          "finding": "Reclassifying share capital gain under Part II with conditions, distribution order and source/profit/land-gain attribution and loss restrictions, other implementation and post-REIT adjustments.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "032143c4494f8e1eb860d8b6b4c030929cdd11a0ad18c0c18f8868c099af1268",
+      "snapshotHtmlSha256": "d02372dd616107a7a314e348ed0a8704c221765cb5de642ae2371850b8e1eea3",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "64ב",
+      "id": "סעיף_64ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        66,
+        67
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "64B(a)",
+          "finding": "Officer may designate registered spouse whose taxable income two years before first relevant year exceeded half combined taxable income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64B(b)",
+          "finding": "Joint written election at least three months before year start, elected spouse preceding-year income at least 25% of other; common-source income excluded where 66(d) conditions fail, including for (d)(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "64B(c)",
+          "finding": "If neither had taxable income in reference year officer may select, preserving joint-election right.",
+          "result": "aligned"
+        },
+        {
+          "clause": "64B(d)(1), (2), (e)",
+          "finding": "Designation/election lasts at least five years except no longer spouses or Director decision; elected spouse under 25% in actual year permits redesignation that year; Director rulemaking power.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "76ba26dc60f5cd6a582e31577821d4416e1c87fef662ec87f2cd153044350ef9",
+      "snapshotHtmlSha256": "34686bdbcbe58203f86772b006e9b442bc5131204ebba6634e768bbad0600983",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "65",
+      "id": "סעיף_65",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        67
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "65, opening and aggregation",
+          "finding": "Spousal income charged to registered spouse; aggregation of transparent-company 64A1 income, interest/discount/indexation, REIT 64A2 income and capital gain of minor child under 18.",
+          "result": "aligned"
+        },
+        {
+          "clause": "65, exception",
+          "finding": "Exception for assets yielding interest, REIT income or gain that were inherited or arose from compensation/insurance for bodily injury.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Transparent-company cross-reference is literal printed wording; it does not resolve the separate conditional commencement of section 64A1."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "646e3e13f7904bd486b33c4efce24e4bddf558f746141524728ad3a83635d921",
+      "snapshotHtmlSha256": "23067aff2429a09bbf4ef832c780163d9cb25ef85731add28f1e93ddcd102faf",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "65א",
+      "id": "סעיף_65א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All displayed operative text, nested conditions, definitions, cross-references and any explicit inactive slots were compared with the identified PDF pages; no operative discrepancy was found.",
+      "pdfPages": [
+        67
+      ],
+      "comparisonMeaning": "Manual bounded source comparison against the retained official-hosted consolidation. Aligned does not mean byte equality, independent current-law certification, verification of every cited instrument or comprehensive effective-date review.",
+      "checks": [
+        {
+          "clause": "65A(a)",
+          "finding": "Assessing-officer file concerning spousal income must bear both spouses names.",
+          "result": "aligned"
+        },
+        {
+          "clause": "65A(b)",
+          "finding": "Historical until-end-of-1998 exception for files opened before January 1, 1989, unless Director decision or written request by either/both spouses.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The displayed 1998 transition is a historical retained clause, not a new present-day exception."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment, amendment, commencement, saving, transition, historical and judgment reconciliation remains pending.",
+        "Applicable subordinate instruments, approvals, classifications, elections, forms and cross-referenced substantive provisions require separate review.",
+        "This comparison does not determine final tax, make an election, file a return or establish eligibility for an actual person or entity."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d5bf410f68bb474be0ab154f0c55c3b04c8dd725eb95d4c1bb963a44caa24511",
+      "snapshotHtmlSha256": "32a76b043b6ad8746f91c27274e1dd9f8974c6dcdb1ca70cce461283c2d4a86b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

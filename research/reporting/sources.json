@@ -1,0 +1,129 @@
+[
+  {
+    "file": "research/reporting/form1346-2025.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/itc1346/he/Service_Pages_Income_tax_Income-tax-1346-2025.pdf",
+    "sha256": "05591160140e71a5a1ecf87041de328b858f8fd6f2dfc1f1f9408f87863f9016",
+    "bytes": 586098,
+    "pageCount": 4,
+    "readPages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "readMethod": "pypdf extracted text, individually inspected; unlisted pages not claimed read",
+    "printedTaxYear": 2025,
+    "printedRevision": "1.2026",
+    "capturedDate": "2026-11-06"
+  },
+  {
+    "file": "research/reporting/positions-2025.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/tax-report-station-2025/he/ReportStation_2025_1.pdf",
+    "sha256": "6070295e85f406fb90ad7ea8465451d73afa51a3aa470c5cad5ddd3e1e1800d7",
+    "bytes": 699212,
+    "pageCount": 54,
+    "readPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      14,
+      15,
+      38,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "readMethod": "pypdf extracted text, individually inspected; unlisted pages not claimed read",
+    "printedTaxYear": 2025,
+    "printedRevision": null,
+    "capturedDate": "2026-11-06"
+  },
+  {
+    "file": "research/reporting/form1345-2024.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2024_itc1345-2024.pdf",
+    "sha256": "d083fa45dc1db52b8557c38e3ef45cb22e6b2ed910ef1531657ec902910fd21c",
+    "bytes": 218178,
+    "pageCount": 1,
+    "readPages": [
+      1
+    ],
+    "readMethod": "pypdf extracted text, individually inspected; unlisted pages not claimed read",
+    "printedTaxYear": null,
+    "printedRevision": "9.2022",
+    "capturedDate": "2026-11-06"
+  },
+  {
+    "file": "research/reporting/form1345-individual-2022.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2022_annual-singular-report-2022_1345-2022.pdf",
+    "sha256": "96494a731e889e235b26b0a745440148c82f2d2a76cbc7982fb533171ac7a2a4",
+    "bytes": 199875,
+    "pageCount": 1,
+    "readPages": [
+      1
+    ],
+    "readMethod": "pypdf extracted text, individually inspected; unlisted pages not claimed read",
+    "printedTaxYear": null,
+    "printedRevision": "9.2022",
+    "capturedDate": "2026-11-06"
+  },
+  {
+    "file": "research/reporting/form1347-2023.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2023_itc1347-2023.pdf",
+    "sha256": "4806610a2652000e04efde395e8c423063799539bb22511fd7e78c58303d237c",
+    "bytes": 571679,
+    "pageCount": 2,
+    "readPages": [
+      1,
+      2
+    ],
+    "readMethod": "pypdf extracted text, individually inspected; unlisted pages not claimed read",
+    "printedTaxYear": 2023,
+    "printedRevision": "10.2023",
+    "capturedDate": "2026-11-06"
+  },
+  {
+    "file": "research/reporting/form1213-2022.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2022_1213-2022.pdf",
+    "sha256": "112bfc70f3a2a51f84533ed7a186c4b14d7d0b84ee4c3fbf9048a8a94e93c3a5",
+    "bytes": 378991,
+    "pageCount": 3,
+    "readPages": [
+      1,
+      2,
+      3
+    ],
+    "readMethod": "pypdf extracted text, individually inspected; unlisted pages not claimed read",
+    "printedTaxYear": null,
+    "printedRevision": "1.2018",
+    "capturedDate": "2026-11-06"
+  },
+  {
+    "file": "research/reporting/form1346-annual-legacy.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_itc1346.pdf",
+    "sha256": "9320247b32ba87bcf8c6213cae1d3a6bc01bf8147e3b6826191c24a0a2c96b00",
+    "bytes": 454724,
+    "pageCount": 4,
+    "readPages": [
+      1,
+      4
+    ],
+    "readMethod": "pypdf extracted text, individually inspected; unlisted pages not claimed read",
+    "printedTaxYear": 2021,
+    "printedRevision": "3.2023",
+    "capturedDate": "2026-11-06"
+  },
+  {
+    "file": "research/reporting/service1345-observed.txt",
+    "url": "https://www.gov.il/he/service/itc1345",
+    "sha256": "0567eb4345d7247862036aa1cb10c8c7d710d1f6ef9d190068685b0241517321",
+    "readMethod": "normal browser full accessibility state",
+    "readScope": "full visible service contents",
+    "serviceUpdated": "2023-01-02",
+    "capturedDate": "2026-11-06"
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "checked": "2026-11-07",
+  "comprehensiveLegalReview": false,
+  "sources": [
+    {
+      "id": "ordinance",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "scope": "Section 9(5), physical PDF page 18; page 19 checked for continuation. Retained BTL consolidation, not an enactment-chain certificate.",
+      "proofs": [
+        {
+          "path": "research/disability-exemption/law-018.png",
+          "page": 18,
+          "bytes": 446063,
+          "sha256": "02f39c136ca8020bab42bb388397b4fc8b3290bd442bd60ac365188b7d7f9fe9",
+          "visualInspection": true
+        }
+      ],
+      "capture": "Reused retained official PDF",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "annual-2025",
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "scope": "Physical PDF page 51 (printed page 49), section 41; top of physical page 52 continuation checked.",
+      "proofs": [
+        {
+          "path": "research/disability-exemption/annual-051.png",
+          "page": 51,
+          "bytes": 548120,
+          "sha256": "bf627bb69dc9ca7e240958c4e2696826be15f5a62ed1747e26908bc66e727846",
+          "visualInspection": true
+        }
+      ],
+      "capture": "Reused retained official PDF",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "payroll-2026",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "scope": "Physical PDF page 13; current ceiling table only.",
+      "proofs": [
+        {
+          "path": "research/disability-exemption/payroll-013.png",
+          "page": 13,
+          "bytes": 235226,
+          "sha256": "c649e85e342549f0bd099bd5fba42ebb366c9898620cf74f7f5fb992fdf02449",
+          "visualInspection": true
+        }
+      ],
+      "capture": "Reused retained official PDF",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "instruction-2022-02-07",
+      "path": "research/disability-exemption/instruction070222.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-070222/he/IncomeTax_%C2%A0represent-info-070222.pdf",
+      "scope": "Both pages, all numbered paragraphs; 2022 categories, monthly ceiling changes and transitions.",
+      "proofs": [
+        {
+          "path": "research/disability-exemption/instruction-1.png",
+          "page": 1,
+          "bytes": 298839,
+          "sha256": "70bc2771baa4747c02cf1fc6f8b803bb4975c62aca249e87317b967fa477cfa1",
+          "visualInspection": true
+        },
+        {
+          "path": "research/disability-exemption/instruction-2.png",
+          "page": 2,
+          "bytes": 320519,
+          "sha256": "2a85dd86eece6c020b39ca2a56ce72975eed4ea521f093c7f519d68d9a4aa149",
+          "visualInspection": true
+        }
+      ],
+      "capture": "New direct official PDF download",
+      "bytes": 407763,
+      "sha256": "c934a2de34b98f6207a3fbfde271e5c60d1da0feb12398b3d38d7054c2a6179c",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "instruction-2022-01-04",
+      "path": "research/disability-exemption/instruction040122.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info--040122/he/IncomeTax_employers-info-040122.pdf",
+      "scope": "One page, full employer instruction.",
+      "proofs": [
+        {
+          "path": "research/disability-exemption/employers-01.png",
+          "page": 1,
+          "bytes": 267563,
+          "sha256": "2b53860c4cb94ed0ff192911dfbd249400432c7fd68aeb08f722f9e9b6cb3fc0",
+          "visualInspection": true
+        }
+      ],
+      "capture": "New direct official PDF download",
+      "bytes": 365484,
+      "sha256": "09ff669a41d4455fd41534cacd0fd50523c91fe58d003eaae2705ac2dbcd2a66",
+      "checked": "2026-11-07"
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "current-guide-2026",
+      "url": "https://www.gov.il/he/pages/tax-return-application-guide?chapterIndex=6",
+      "status": "Official search-index excerpts inspected; direct HTML capture returned Cloudflare HTTP 403. Full current chapter was not audited.",
+      "observation": "Indexed excerpt confirms ordinary disabled/blind 445200 and monthly specified-benefit category 684000."
+    },
+    {
+      "id": "interest-current-guide",
+      "url": "https://www.gov.il/he/pages/guide-to-taxes-on-income-from-deposits-and-savings-and-tax-relief-programs?chapterIndex=3",
+      "status": "Official search-index excerpt inspected only; full live chapter not captured/audited.",
+      "observation": "Indexed text describes combined 337200 injury-funded-interest ceiling, including personal exertion income below that ceiling; this cautions against imposing an invariant 81960 gate on the special interest limb."
+    }
+  ]
+}

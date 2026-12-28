@@ -1,0 +1,178 @@
+{
+  "checked": "2026-11-06",
+  "officialTable": {
+    "source": "Knesset MMM15July2025 PDF2 table1; law35/2025guide confirm fractions",
+    "valueYear": 2025,
+    "annualPointValue": 2904,
+    "stages": [
+      {
+        "count": 12,
+        "fraction": [
+          1,
+          12
+        ],
+        "totalPoints": 1,
+        "nominal": 2904
+      },
+      {
+        "count": 18,
+        "fraction": [
+          1,
+          4
+        ],
+        "totalPoints": 4.5,
+        "nominal": 13068
+      },
+      {
+        "count": 12,
+        "fraction": [
+          1,
+          6
+        ],
+        "totalPoints": 2,
+        "nominal": 5808
+      },
+      {
+        "count": 12,
+        "fraction": [
+          1,
+          12
+        ],
+        "totalPoints": 1,
+        "nominal": 2904
+      }
+    ],
+    "totalMonths": 54,
+    "totalPoints": 8.5,
+    "totalNominal": 24684
+  },
+  "constructed": [
+    {
+      "arrival": "2022-09",
+      "pauses": [],
+      "yearRows": [
+        {
+          "year": 2022,
+          "pointMonths": 4,
+          "annualPointsFraction": [
+            1,
+            3
+          ],
+          "nominalAt2904": 968
+        },
+        {
+          "year": 2023,
+          "pointMonths": 20,
+          "annualPointsFraction": [
+            5,
+            3
+          ],
+          "nominalAt2904": 4840
+        },
+        {
+          "year": 2024,
+          "pointMonths": 36,
+          "annualPointsFraction": [
+            3,
+            1
+          ],
+          "nominalAt2904": 8712
+        },
+        {
+          "year": 2025,
+          "pointMonths": 26,
+          "annualPointsFraction": [
+            13,
+            6
+          ],
+          "nominalAt2904": 6292
+        },
+        {
+          "year": 2026,
+          "pointMonths": 14,
+          "annualPointsFraction": [
+            7,
+            6
+          ],
+          "nominalAt2904": 3388
+        },
+        {
+          "year": 2027,
+          "pointMonths": 2,
+          "annualPointsFraction": [
+            1,
+            6
+          ],
+          "nominalAt2904": 484
+        }
+      ]
+    },
+    {
+      "arrival": "2021-12",
+      "pauses": [],
+      "yearRows": [
+        {
+          "year": 2021,
+          "pointMonths": 3,
+          "nominalAt2904": 726
+        },
+        {
+          "year": 2022,
+          "pointMonths": 36,
+          "nominalAt2904": 8712
+        },
+        {
+          "year": 2023,
+          "pointMonths": 29,
+          "nominalAt2904": 7018
+        },
+        {
+          "year": 2024,
+          "pointMonths": 17,
+          "nominalAt2904": 4114
+        },
+        {
+          "year": 2025,
+          "pointMonths": 5,
+          "annualPointsFraction": [
+            5,
+            12
+          ],
+          "nominalAt2904": 1210
+        }
+      ],
+      "totalPoints": 7.5
+    },
+    {
+      "arrival": "2022-09",
+      "pauses": [
+        {
+          "from": "2023-01",
+          "through": "2024-12",
+          "reason": "Externally verified requested full-month service/study exclusion; no credit claimed in excluded months"
+        }
+      ],
+      "yearRows": [
+        {
+          "year": 2025,
+          "pointMonths": 20,
+          "annualPointsFraction": [
+            5,
+            3
+          ],
+          "nominalAt2904": 4840
+        },
+        {
+          "year": 2026,
+          "pointMonths": 36,
+          "annualPointsFraction": [
+            3,
+            1
+          ],
+          "nominalAt2904": 8712
+        }
+      ]
+    }
+  ],
+  "scope": "Constructed calendar examples are independent arithmetic from statutory stages, NOT published official worked scenarios. Hypothetical2904value across historical/futureyears is reference arithmetic, not actual historical/futureentitlement or rate."
+}

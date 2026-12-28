@@ -1,0 +1,157 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance, official-hosted consolidation",
+      "readScope": "Complete target printed text on PDF pages 67–79 compared manually. Pages 65–80 rendered and visually inspected; pages 65–66 and 80 are boundary context, not additional entry review.",
+      "capture": "Existing retained original reused unchanged and rehashed; not a fresh download.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "title": "Unofficial structured reading copy, revision 3080806",
+      "readScope": "All forty entries in part-04 slice(40,80), sections 66 through 75K, read in full. Whole-file hash is snapshot identity, not whole-ordinance verification.",
+      "capture": "Existing unchanged snapshot reused.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "amendment272",
+      "path": "research/legal-review-exemptions/amendment272.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law272/he/LegalInformation_kesher_%D7%A1%D7%A4%D7%A8%20%D7%94%D7%97%D7%95%D7%A7%D7%99%D7%9D-3205.pdf",
+      "title": "Final Amendment 272, Gazette 3205, selected transition locator",
+      "readScope": "Actual rendered pages 2–4 visually read: sections 1–3 and 12–13 for adaptation-year references, outside-target trust notice changes and distinct transition/cohort rules. Not a complete amendment-chain review.",
+      "capture": "Official original captured on 6 November 2026 reused unchanged; official URL rediscovered in current government search on 7 November 2026.",
+      "bytes": 216567,
+      "sha256": "66380f3fa933a6e726a0bc9400a3db7dafe28e01bc988ab8053c0e6d7967d80a"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-international/law-065.png",
+      "bytes": 437688,
+      "sha256": "3279f158e83e652dd8bb39e96b30e38d323ea94e27196b9d39cac26aeefac2d7",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-066.png",
+      "bytes": 423210,
+      "sha256": "dc58a7ba5f0b1996c3948553d5b3061a3630e4b1027c6a0ca5068592d01911f6",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-067.png",
+      "bytes": 406771,
+      "sha256": "aa8db42a343fc918df553acfad22f1c6d79320200f831fa7e29eac660e6f2e2f",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-068.png",
+      "bytes": 329819,
+      "sha256": "9b3b1907b2e9ef8c30b642c09246a72c2fd682c6d2713f381868dc28d0e4d226",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-069.png",
+      "bytes": 401628,
+      "sha256": "60469ebc717b28310da6d4cb03fcdfafb803f6acc2aa63a79207a9508162bb87",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-070.png",
+      "bytes": 381369,
+      "sha256": "174e5ec67f6882a6cca138d1db1e0ce6c6f40c3af98896d6c3d3f70af65bc920",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-071.png",
+      "bytes": 363569,
+      "sha256": "7ee5a3dd649e37bf7ec4b8a7865ce0a0517a3b213cc6653d8275b73818c91410",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-072.png",
+      "bytes": 377152,
+      "sha256": "bf202988f60966a2bda07c4cc1fa422a988ecdbe52722b2e91f141fce78d1143",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-073.png",
+      "bytes": 454226,
+      "sha256": "514e2b20e4c86275d16b3b65da1b61b2e1b38328c98549c384b5774173421d84",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-074.png",
+      "bytes": 423767,
+      "sha256": "3b7fa643e65f717c5ee0741566ae791d36623e397dd40ca6f1e46d464045fec9",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-075.png",
+      "bytes": 381483,
+      "sha256": "cf26d6654fe4f223a040fe5bb36b5158b186545501e59039bebda7bfd0a8f99b",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-076.png",
+      "bytes": 378355,
+      "sha256": "1a7ea17728db20c430ca5aebe64deb531f5f0709934a0c01fb401c521a374c62",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-077.png",
+      "bytes": 442973,
+      "sha256": "0bab47d660e14105c0ff0f2f6df031fbd15418e23cd09f05bca3aa79da005b01",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-078.png",
+      "bytes": 450941,
+      "sha256": "6baee35470e21fee9aafabcb5ead9d1c8137dc2c3a71a277c70ef83576844887",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-079.png",
+      "bytes": 440089,
+      "sha256": "bd8b742aed040006cde053f17241f2788b3498d516c56e20c90df6986ba1c527",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-international/law-080.png",
+      "bytes": 389176,
+      "sha256": "a277f4b18f0518837dfb447bb274ec27b4e224baa9417c68492fa8641f4100bc",
+      "scope": "Freshly rendered and visually inspected. Target text is pages 67–79; other pages are boundary context."
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-2.png",
+      "bytes": 152979,
+      "sha256": "d65220e85c2633cebd56c2147574c0e6b6b53a7047e6bead10328b5a4e96d490",
+      "scope": "Previously rendered image reused and visually inspected for selected transition scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-3.png",
+      "bytes": 167234,
+      "sha256": "ebdd72e4fda4aa72ece61ab6c9d8156ad172bd929fec492b75a0a58e952fcbde",
+      "scope": "Previously rendered image reused and visually inspected for selected transition scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-4.png",
+      "bytes": 106536,
+      "sha256": "05bb129fb3043bcf49422d46568ee85c11048b0eb373fee814eff1d3d25a6ac9",
+      "scope": "Previously rendered image reused and visually inspected for selected transition scope."
+    }
+  ],
+  "locatorOnly": [
+    "research/cfc.md",
+    "research/trusts.md",
+    "research/cross-border.md"
+  ],
+  "limitations": "Existing subject research was navigation and impact context only; its circular/form readings are not newly claimed as performed in this batch. No comprehensive legal, effective-date or subordinate-instrument review."
+}

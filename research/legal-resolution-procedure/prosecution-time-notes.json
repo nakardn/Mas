@@ -1,0 +1,11 @@
+{
+  "checked": "2026-11-23",
+  "sources": [
+    ["Original Income Tax Ordinance, 1961", "PDF 46, printed page 165, §225. The original text sets six years and ten years for §220, from the tax year in which the offence occurred.", "https://fs.knesset.gov.il/4/SecondaryLaw/4_scl_ei_546697.pdf#page=46"],
+    ["Current Ordinance, National Insurance Institute consolidation", "PDF 159, §225. The initial six- and ten-year wording agrees with the original.", "https://www.btl.gov.il/Laws1/00_0103_000000.pdf#page=159"],
+    ["State v. Caprice Jewellery, Haifa Magistrates’ Court", "PDF 5–6, case 35910-07-20. The court counts from the end of the offence tax year and discusses the continuing offence and case investigation separately.", "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/decision35910-07-20/he/35910-07-20.pdf#page=6"],
+    ["Criminal Procedure Amendment 87, Gazette 2780", "PDF 2–4 and 7, printed pages 238–240 and 243. The enacted changes to §9 address the additional investigation period, authorised extensions, indictment or court steps, excluded time and transition. Section 8 sets commencement nine months after publication and a specific older-case transition.", "https://fs.knesset.gov.il/20/law/20_lsr_528391.pdf#page=2"],
+    ["Attorney General Guideline 4.1202", "PDF 3–4, §2. Describes the change from the prior restart rule to a capped additional period following an investigation, the 10 October 2019 commencement and the separate requirements governing handling time.", "https://www.gov.il/BlobFolder/generalpage/adm-dep-stock-3/he/4.1202_time_procedure.pdf"]
+  ],
+  "limits": "The calendar comparison uses the independently established end of the tax year in which the offence occurred. The tool does not select an offence date for continuing or multi-period conduct, infer the effect of §9 or calculate a final date for legal action. Any separate case date requires case-specific confirmation."
+}

@@ -1,0 +1,3 @@
+# Captured evidence and its manifests must retain their recorded byte hashes.
+/research/** -text
+/dist/legal/** -text

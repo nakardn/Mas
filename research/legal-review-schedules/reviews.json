@@ -1,0 +1,282 @@
+{
+  "checked": "2026-11-07",
+  "scope": "All four schedules; bounded retained-source comparison only.",
+  "reviews": [
+    {
+      "id": "תוספת_1",
+      "number": "",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "The reading copy retains only an explicitly inapplicable slot; the printed reference preserves the older locality list. No current locality entitlement is inferred.",
+      "pdfPages": [
+        163
+      ],
+      "checks": [
+        {
+          "clause": "Schedule 1",
+          "finding": "The captured heading expressly says inapplicable and the body has only an amendment marker; the printed page has a First Schedule linked to section11.",
+          "result": "difference"
+        },
+        {
+          "clause": "Schedule 1 / Part A",
+          "finding": "The printed historical locality list is present in Part A while no locality names are retained in the captured body. This is a source-version/presentation difference, not evidence that the old list is current.",
+          "result": "difference"
+        },
+        {
+          "clause": "Schedule 1 / Part B",
+          "finding": "The printed Part B lists the Eilot regional council, Beit Shean, Hatzor HaGlilit, central Arava regional council and Arad. The reading copy omits the historical list.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "The retained official-hosted consolidation prints the historical A/B list; the unofficial source instead marks the whole slot inapplicable. Do not infer current section11 entitlement from either presentation alone."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving and historical application chains remain pending; agreement with a retained consolidation is not certification of current governing law.",
+        "Applicable orders, regulations, treaties, judgments, actual taxpayer classification and legal consequences remain independently pending.",
+        "The complete 2016 locality reform, separate transition annex and actual year-specific section11 tables/conditions remain separate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "605dd8db48f712aa96f855ebc439c208c0212e486a7d4cae1bc7cb232c9a4061",
+      "snapshotHtmlSha256": "ffca419950571e3806503e7657f65d7bb74e01d2e587cc4fbdb191ddb859c203",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "תוספת_1א",
+      "number": "",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All three legal-form/jurisdiction items and their section75C connection agree with the retained printed schedule.",
+      "pdfPages": [
+        163
+      ],
+      "checks": [
+        {
+          "clause": "Schedule 1A",
+          "finding": "Both headings identify First Schedule A and the section75C connection.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 1A(1)",
+          "finding": "FOUNDATION is listed under the laws of the Netherlands, Liechtenstein, Panama, Bahamas or Netherlands Antilles. No successor jurisdictions or arbitrary similarly named entities are added.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 1A(2)",
+          "finding": "ESTABLISHMENT is listed under Liechtenstein law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 1A(3)",
+          "finding": "REG. TRUST is listed under Liechtenstein law.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Final Amendment147 section62, actual PDF43/printed807, inserts the same three trust-form items and renames the earlier territorial schedule A1. Section59 separately updates196(c).",
+        "Actual PDF55 section80(a) gives the general1January2006 commencement unless expressly otherwise; PDF56 section80(d) contains separate trust transitional rules. This selected check does not reconcile the complete historical chain."
+      ],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving and historical application chains remain pending; agreement with a retained consolidation is not certification of current governing law.",
+        "Applicable orders, regulations, treaties, judgments, actual taxpayer classification and legal consequences remain independently pending.",
+        "Actual governing legal form, operative extension orders, historical jurisdiction treatment and full75C trustee/classification rules are not decided by a matching name."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "638086d83926e723728d8ff436e9b7d50a6859fc80044999a107850a4b5dca8c",
+      "snapshotHtmlSha256": "39d671b65aeafc1828a3883a76827042212270a78113c9f488f2011dbc9f1a4b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "תוספת_1א1",
+      "number": "",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "The sole territory and section196 connection agree; the English parenthesis has a literal spelling difference.",
+      "pdfPages": [
+        163
+      ],
+      "checks": [
+        {
+          "clause": "Schedule 1A1",
+          "finding": "Both headings identify First Schedule A1 linked to section196.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 1A1(1)",
+          "finding": "Both identify the separate customs territory of Taiwan, Penghu, Kinmen and Matsu in Hebrew.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 1A1(1) / English parenthesis",
+          "finding": "The printed English parenthesis spells Seperate; the reading copy spells Separate. Territory identity is unchanged and no substantive effect is inferred.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Literal English spelling differs: printed Seperate versus captured Separate. Neither the schedule nor the spelling establishes a treaty entitlement, rate or foreign credit."
+      ],
+      "amendmentChecks": [
+        "Final Amendment147 sections59/62, actual PDF43, separately update196(c) and rename the old territorial schedule A1 while inserting the trust-form schedule A."
+      ],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving and historical application chains remain pending; agreement with a retained consolidation is not certification of current governing law.",
+        "Applicable orders, regulations, treaties, judgments, actual taxpayer classification and legal consequences remain independently pending.",
+        "Actual treaty/order, amendments, residence, income article and relevant-year entitlement remain independently pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "55defa21e268ef9874776b282a4c8c2757555d7c85db67e181fdee5e1a43bcf8",
+      "snapshotHtmlSha256": "b11ab2da969f8e95663c9febd189f4aeca116d67261e3ab6829f688eba8cab04",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "תוספת_2",
+      "number": "",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All twelve paragraphs, five opening definitions and the three separate release consequences agree with the retained print.",
+      "pdfPages": [
+        163,
+        164
+      ],
+      "checks": [
+        {
+          "clause": "Schedule 2(1) / custodian",
+          "finding": "The statutory custodian is the enemy-property appointee under section2 of the1939 ordinance or the absentee-property custodian under the1950 law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(1) / invoking laws",
+          "finding": "The enemy-trading/absentee laws and other relevant laws are included; references to property/income held include holdings to the custodian’s order.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(1) / property",
+          "finding": "Property has the1939 section9 or1950 absentee-property meaning.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(1) / blocked property",
+          "finding": "Blocked property is money or property in the custodian’s hands.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(1) / blocked income and owner",
+          "finding": "Blocked income is payable to the custodian and would otherwise enter a person’s taxable income for that tax year; that person is the income owner.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(2)",
+          "finding": "Blocked income is the owner’s taxable income and the custodian may be assessed as the owner would have been for the same year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(3)",
+          "finding": "If assessed under paragraph2 or receiving income subject to withholding, relief is available on proof to the assessing officer of the owner’s entitlement absent the invoking laws, by repayment or otherwise.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(4)",
+          "finding": "On the stated information basis, the assessing officer may assess the individual’s nonblocked income without an assessment notice. It is not a general blocked-income rule.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(5)",
+          "finding": "Tax assessed on the custodian under paragraph2 is paid directly or through another from held owner funds.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(6) / demand and deemed payment",
+          "finding": "Subject to an express schedule exception, the custodian pays demanded tax due from the individual for any assessment/tax year from held funds; payment counts as the individual’s payment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(6) / contested assessment",
+          "finding": "The demand may include tax whose assessment is or may become the subject of objection or appeal. No automatic stay is stated.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(7) / release trigger",
+          "finding": "The release condition concerns all held property to which the person would have been entitled absent the invoking laws, released to the person, for their benefit or to the legal representative.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(7)(1)",
+          "finding": "Released income is attributed to the person whose income it would have been for ordinance purposes absent the invoking laws.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(7)(2)",
+          "finding": "Tax paid by withholding or otherwise and relief given to the custodian for that income are treated as paid by/given to that person.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(7)(3)",
+          "finding": "The person or legal representative may object/appeal against the custodian’s income assessment as if personally assessed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(8)",
+          "finding": "After assessment and transfer/release before or after it, the assessed portion the custodian cannot pay becomes state debt of the specified income owner/legal representative or recipient, and the custodian ceases responsibility for that portion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(9)",
+          "finding": "Despite ordinary time limits, paragraph2/4 assessments and objections/appeals/relief claims may be made before a date set by the Finance Minister. No concrete date is printed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(10)",
+          "finding": "For paragraphs2–4 the ownership presumption from3September1939 is rebuttable; the owner’s name is specified in a paragraph2 assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(11)",
+          "finding": "The specified source/year accrual case is treated as available income paid to the custodian despite no distributable income from that source that year, if otherwise taxable absent the invoking laws.",
+          "result": "aligned"
+        },
+        {
+          "clause": "Schedule 2(12)",
+          "finding": "Application starts with the assessment year beginning1April1947 and subsequent assessment/tax years. The historical start alone does not repeal this schedule.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The separate locality transition annex starts after Schedule2 paragraph12 on PDF164. It is not an additional Schedule2 paragraph. The structured body now ends at its retained twelve-paragraph boundary."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving and historical application chains remain pending; agreement with a retained consolidation is not certification of current governing law.",
+        "Applicable orders, regulations, treaties, judgments, actual taxpayer classification and legal consequences remain independently pending.",
+        "Actual invoking custody law/order, owner and asset facts, assessments/demands, release/recipient/liability, stays and any Minister-set paragraph9 cutoff require independent review."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "09f640f6edbfde53ef2db56fd0552a5c8774a6d5873d3dc91530a134cc6a07b7",
+      "snapshotHtmlSha256": "170ee7ea50370e982e2c715b6953a5f83ae4daae3d37ad0841a0834fcfa5effb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

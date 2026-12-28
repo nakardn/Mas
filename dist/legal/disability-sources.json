@@ -1,0 +1,92 @@
+{
+  "checked": "2026-11-07",
+  "scope": "Selectedapprovedpersonal-exertionperiodcomponent, nofullqualificationorlegalchaincertificate.",
+  "sources": [
+    {
+      "id": "ordinance",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Section 9(5), physical PDF page 18; page 19 checked for continuation. Retained BTL consolidation, not an enactment-chain certificate.",
+      "checked": "2026-11-07",
+      "retained": "legal/income-tax-ordinance-btl.pdf"
+    },
+    {
+      "id": "annual2025",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Physical PDF page 51 (printed page 49), section 41; top of physical page 52 continuation checked. Also: Retainedoriginalbytes reused; actualPDF51/printed49 text and renderedpage inspected. Formula/ceiling guidance, not an independent monetary workedassessment.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/deposit-annual2025.pdf"
+    },
+    {
+      "id": "payroll2026",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "Physical PDF page 13; current ceiling table only.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/deposit-payroll2026.pdf"
+    },
+    {
+      "id": "instruction-2022-02-07",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-070222/he/IncomeTax_%C2%A0represent-info-070222.pdf",
+      "bytes": 407763,
+      "sha256": "c934a2de34b98f6207a3fbfde271e5c60d1da0feb12398b3d38d7054c2a6179c",
+      "readScope": "Both pages, all numbered paragraphs; 2022 categories, monthly ceiling changes and transitions.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/disability-instruction-2022-02-07.pdf"
+    },
+    {
+      "id": "instruction-2022-01-04",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info--040122/he/IncomeTax_employers-info-040122.pdf",
+      "bytes": 365484,
+      "sha256": "09ff669a41d4455fd41534cacd0fd50523c91fe58d003eaae2705ac2dbcd2a66",
+      "readScope": "One page, full employer instruction.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/disability-instruction-2022-01-04.pdf"
+    },
+    {
+      "id": "form1516",
+      "url": "https://www.gov.il/BlobFolder/service/itc1516/he/Service_Pages_Income_tax_itc1516.pdf",
+      "bytes": 209691,
+      "sha256": "ad8a670e968bb45ff25046c8b06a220ec7d8407a15e4e38f6201b6dc63ce1631",
+      "readScope": "Newdirectofficialdownload; allonephysicalpage extracted/rendered/read. Printedrevision6.2022; update/coordination/refund/correctionprocess, abbreviatedeligibilitylistnotfulllegalqualification.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/disability-form1516.pdf"
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "current-guide-2026",
+      "url": "https://www.gov.il/he/pages/tax-return-application-guide?chapterIndex=6",
+      "status": "Official search-index excerpts inspected; direct HTML capture returned Cloudflare HTTP 403. Full current chapter was not audited.",
+      "observation": "Indexed excerpt confirms ordinary disabled/blind 445200 and monthly specified-benefit category 684000."
+    },
+    {
+      "id": "interest-current-guide",
+      "url": "https://www.gov.il/he/pages/guide-to-taxes-on-income-from-deposits-and-savings-and-tax-relief-programs?chapterIndex=3",
+      "status": "Official search-index excerpt inspected only; full live chapter not captured/audited.",
+      "observation": "Indexed text describes combined 337200 injury-funded-interest ceiling, including personal exertion income below that ceiling; this cautions against imposing an invariant 81960 gate on the special interest limb."
+    },
+    {
+      "url": "https://www.gov.il/en/pages/guide-to-tax-rights-for-people-with-disabilities",
+      "status": "Indexedofficialsearchexcerptread; directwebopenzeroreadablelines; directofficialPowerShellHTTP403. Nofullbodycapture.",
+      "observations": [
+        "Indexed2025/2026ceilingsmatch445200/684000/81960/337200;statespersonalexertionincomerelieffirst. No independentmonetaryworkedexamplefound."
+      ]
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc1516",
+      "status": "Indexedofficialservicebodyread; directwebandPowerShell403. OriginallinkedPDFdownloadsuccessrecordedseparately.",
+      "observations": [
+        "Introductionusesabove90%, body90%andabove; neitherreplacesactualstatutorymedicalapprovalconditions."
+      ]
+    },
+    {
+      "url": "https://www.gov.il/he/pages/tax-return-application-guide?chapterIndex=6",
+      "status": "Indexedofficialexcerptread; directweb403. No fullcurrentguidebodycapture."
+    }
+  ]
+}

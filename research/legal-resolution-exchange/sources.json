@@ -1,0 +1,62 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "amendment207",
+      "title": "Final Amendment 207 · Gazette 2509, 26 November 2015",
+      "path": "research/legal-resolution-exchange/amendment207.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_316627.pdf",
+      "bytes": 90386,
+      "sha256": "043da7a6332cbc67c8445e88ef5e712f514af5262a61ec73971b19139d429800",
+      "readScope": "All four actual PDFpages rendered/visually inspected: cover, entire two-page Act body onPDF2–3 and publication footer. Sections1–3read, especially197insertion and1January2016commencement. This does not certify all later exchange law.",
+      "capture": "Fresh direct official Knesset binary download7November2026. Third-party tracker supplied exact official locator; web-reader and direct download succeeded. A previously located mirror copy was not used as the governing source."
+    },
+    {
+      "id": "gazette2511",
+      "title": "Final 2015/2016 Economic Efficiency Act · selected online-reporting Amendment 210",
+      "path": "research/legal-resolution-exchange/gazette2511.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_316719.pdf",
+      "bytes": 434026,
+      "sha256": "6c99d23c7d2521bd8691d5cc7b62c43eca6d76fec27f8ee0d2958dfee9c50797",
+      "readScope": "ActualPDF1,22,24freshly rendered/visually inspected. Cover and section15heading distinguish multiple Income Tax amendment numbers. Section15(10)–(11)and16(a)read directly; other clauses on selected pages context only, not a full44-page Act audit.",
+      "capture": "Fresh direct official Knesset binary download7November2026. Web-reader redirected to geographic maintenance, but direct official binary download succeeded and was verified as44-page Gazette2511."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-resolution-exchange/amendment207-1.png",
+      "bytes": 39466,
+      "sha256": "49fc97abd9e212da0ace9635f9f3c8a4c956ca87e3b55f7d163b76f41704338c"
+    },
+    {
+      "path": "research/legal-resolution-exchange/amendment207-2.png",
+      "bytes": 152833,
+      "sha256": "2679307e61a860c46ad7544b5e581569159c1e2cbf2493b33757f337732399b4"
+    },
+    {
+      "path": "research/legal-resolution-exchange/amendment207-3.png",
+      "bytes": 128668,
+      "sha256": "fa2c42668aeb23f6b0da27b5524666cd49a4b06db4605b303e6e75deb11937da"
+    },
+    {
+      "path": "research/legal-resolution-exchange/amendment207-4.png",
+      "bytes": 11351,
+      "sha256": "57efd3a441ea91e2c1780bc8aba48aa1d600017a7e7069a64d726961bd3d6462"
+    },
+    {
+      "path": "research/legal-resolution-exchange/gazette2511-01.png",
+      "bytes": 150070,
+      "sha256": "99c94350b1cef45daec0d4f99510cbbf39aebd12f4774ae2fdc8547e3ae880f5"
+    },
+    {
+      "path": "research/legal-resolution-exchange/gazette2511-22.png",
+      "bytes": 161096,
+      "sha256": "b6b7f243e67d5cd2258f957bc7f0b74a3f2d52d4396c3fb773b97461a4627d1a"
+    },
+    {
+      "path": "research/legal-resolution-exchange/gazette2511-24.png",
+      "bytes": 201044,
+      "sha256": "0d885ada5e9663092ab40570cc3aa26630b9a14e0922179d280c1752955d64ff"
+    }
+  ]
+}

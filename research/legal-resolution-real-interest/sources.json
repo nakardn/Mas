@@ -1,0 +1,46 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette6227",
+      "title": "Partial indexation regulations · Gazette 6227",
+      "url": "https://olaw.org.il/takanot/takanot-6227.pdf",
+      "path": "research/legal-resolution-real-interest/mas-ri-6227.pdf",
+      "readScope": "PDF 1 and 9, printed 525. Authority, four categories and commencement.",
+      "capture": "Original Gazette scan hosted by a legal archive. Selected pages inspected visually.",
+      "bytes": 722757,
+      "sha256": "bd172fdcafcc52f4c1f3f1bcb776a4817e7bb051440eb3ef8759da649758d7b6"
+    },
+    {
+      "id": "gazette6377",
+      "title": "Partial indexation regulation amendment · Gazette 6377",
+      "url": "https://olaw.org.il/takanot/takanot-6377.pdf",
+      "path": "research/legal-resolution-real-interest/mas-ri-6377.pdf",
+      "readScope": "PDF 1 and 8, printed 568. Added index definition and cited powers.",
+      "capture": "Original Gazette scan hosted by a legal archive. Selected pages inspected visually.",
+      "bytes": 167622,
+      "sha256": "7225eec238366cf5f819254cc6d683e275f007b55749b1fc1dbc536d053fe39e"
+    },
+    {
+      "id": "amendment132",
+      "title": "Ordinance Amendment 132 · Gazette 1863",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf",
+      "path": "dist/legal/evidence/amendment-132.pdf",
+      "readScope": "PDF 8 and 52, original §15ב and general commencement.",
+      "capture": "Official publication. Selected provision pages inspected visually.",
+      "bytes": 760785,
+      "sha256": "30319a9527aed0a624d811ed6ea9433957970d8f0dfd8497d1ca9356ca830b72"
+    },
+    {
+      "id": "amendment147",
+      "title": "Ordinance Amendment 147 · Gazette 2023",
+      "url": "https://www.gov.il/BlobFolder/reports/multi-annual-tax-plan-committee-report-2005/he/Publications_CommitteesReports_multi-annual-tax-plan-committee-report-2005_taxesplanlow147.pdf",
+      "path": "dist/legal/evidence/followup-deposit-history-amendment147.pdf",
+      "readScope": "PDF 2–3 and 55, §3(ה6), §9(13), amended §15ב, general commencement.",
+      "capture": "Official publication. Selected provision pages inspected visually.",
+      "bytes": 361878,
+      "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db"
+    }
+  ],
+  "renderedProofs": []
+}

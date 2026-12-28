@@ -1,0 +1,84 @@
+{
+  "checkedOn": "2026-11-06",
+  "method": "Independent arithmetic from printed officialexample and actual1320form formulas; no product imports/calls. Component figures, not complete tax/refund.",
+  "fixtures": [
+    {
+      "id": "published-guide-vehicle-2025",
+      "kind": "published-official-component-example",
+      "source": "Annualguide2025PDF78/printed76",
+      "scope": "M1ordinarypassengerpricegroup2firstregisteredbefore2010, businessuseall2025; not universal2026vehicleexample",
+      "input": {
+        "vehicleCostIncludingDepreciation": 50000,
+        "annualUseValue": 40920,
+        "percentage": 0.45
+      },
+      "expected": {
+        "costLessUse": 9080,
+        "percentageCandidate": 22500,
+        "allowed": 22500,
+        "disallowed": 27500
+      }
+    },
+    {
+      "id": "constructed-profit-reconciliation",
+      "kind": "constructed-independent-arithmetic-not-official-assessment",
+      "input": {
+        "income": 300000,
+        "openingInventory": 10000,
+        "purchases": 60000,
+        "closingInventory": 15000,
+        "otherBookExpenses": 45000,
+        "fullVehicleExpense": 50000,
+        "allowedVehicleExpense": 22500,
+        "otherDepreciation": 10000,
+        "additionalDepreciation": 0
+      },
+      "expected": {
+        "costOfSales": 55000,
+        "bookExpenses": 160000,
+        "bookProfit": 140000,
+        "vehicleAddback": 27500,
+        "taxBasisExpenses": 132500,
+        "taxBusinessComponent": 167500,
+        "alreadyNetAllowedModeAddback": 0,
+        "wrongDoubleAddbackResult": 195000
+      }
+    },
+    {
+      "id": "constructed-capital-not-current-expense",
+      "kind": "constructed-boundary-example",
+      "input": {
+        "ordinaryIncome": 100000,
+        "capitalEquipmentPayment": 12000,
+        "independentlyEstablishedAnnualDepreciation": 3960
+      },
+      "expected": {
+        "currentExpenseForFullAcquisition": 0,
+        "selectedDepreciation": 3960,
+        "selectedIncomeAfterDepreciation": 96040
+      },
+      "limit": "The3960allowance is externally established, not a universal33%machine rule; price and depreciation never both deducted."
+    },
+    {
+      "id": "allocation-threshold-boundaries",
+      "kind": "constructed-arithmetic-from-officialdedicatedVATinstruction",
+      "input": {
+        "dates": [
+          "2025-08-01",
+          "2026-01-01",
+          "2026-06-01"
+        ],
+        "thresholdsExVat": [
+          20000,
+          10000,
+          5000
+        ]
+      },
+      "expected": {
+        "equalityDoesNotExceed": true,
+        "oneAgoraAboveExceeds": true
+      },
+      "limit": "ActualVATcomponent, buyerregisteredstatus/request, invoiceandpaymentdates/exceptions must be separately established;32(18)frompayments1Aug2025;31May2026sourceconflictrequiresreview."
+    }
+  ]
+}

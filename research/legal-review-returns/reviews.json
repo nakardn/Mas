@@ -1,0 +1,1949 @@
+{
+  "checked": "2026-11-07",
+  "scope": "All38part12entries;bounded retained-source comparisons,not comprehensive legal certification.",
+  "reviews": [
+    {
+      "id": "סעיף_130",
+      "number": "130",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All books-management powers, review routes and special unacceptability limbs agree.",
+      "pdfPages": [
+        123,
+        124
+      ],
+      "checks": [
+        {
+          "clause": "130(a)(1)",
+          "finding": "Director may prescribe business/profession accounting records/methods and counterpart identification, generally or for classes; ordinary commencement is three months after Gazette publication or later, with earlier cancellation/relaxation permitted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(a)(2)",
+          "finding": "Individual variation may be approved on conditions/period; rejection can be taken to the146committee within three months.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(a)(3)",
+          "finding": "The specified145A microbusiness exemption needs a request, appointed committee opinion and published physical/mental/illiteracy criteria; committee composition publication is required.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(a)(4)",
+          "finding": "Public institution9(2), professional organization9(2A) and VAT nonprofit recordkeeping powers include counterparty identification and the separate three-month/later/relaxation commencement rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(a)(5)",
+          "finding": "Director may require managing companies to keep records of money deposited in managed provident funds.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(b)–(c1)",
+          "finding": "Material deviations/defects permit nonacceptance; notification must give reasons; institutional decisions need Director approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(d)",
+          "finding": "Appeal to books committee is within30days of receipt; its interval is excluded from145/152(c)periods.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(e)–(f)",
+          "finding": "Rejected committee appeal establishes unacceptability for assessment appeal; a152(b)order based on rejected/disqualified books waits for notice, appeal window and any committee decision.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(g)–(i)",
+          "finding": "Books appeal does not replace150objection; absent committee appeal the(c)decision can be appealed with153assessment appeal; specified safeguards extend to147Director decisions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(j)",
+          "finding": "Recordkeeping instructions do not compel professional secret disclosure.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(k)(1)(a)",
+          "finding": "False/no-supply invoice or invoice amount not reflecting actual price leads to unacceptable books unless satisfactory reason; invoice definition includes the stated VAT invoice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(k)(1)(b)–(c)",
+          "finding": "Material omitted income and private/no-purchase/wrong-price expenses reducing income/increasing loss are separate grounds, subject to satisfactory reason.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130(k)(2)",
+          "finding": "Reconsideration request within30days of receipt; rejection appeal as152(b)order within60days from decision or with that-year assessments; assessing officer excludes assistant/chief collector.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Publication locators for1973bookkeeping instructions,1981special microbusiness rules and1992institution instructions are editorial notes; this comparison does not audit their complete applicable versions."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "0cb029477d0971c3f6d3e289f3b8684acc1064e5fa06fbfe2e6b8367ddd5ad4f",
+      "snapshotHtmlSha256": "050fed65a5e9fcc2201c9d716378656464c3efe324bf7811cb82855a0b142a9e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_130א",
+      "number": "130א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All foreign-currency accounting branches and prescribed-rule powers agree.",
+      "pdfPages": [
+        124,
+        125
+      ],
+      "checks": [
+        {
+          "clause": "130A(a)",
+          "finding": "Diamond business books may be kept in foreign currency under Finance Minister/Committee rules including exit conditions; diamond dealer includes processor/trader/broker and32(9)controller.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130A(a) / diamond business",
+          "finding": "Business includes processing/trading/brokerage and specified controller acts affecting company assets/liabilities/invested or received capital.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130A(b)",
+          "finding": "Foreign permanent establishment outside the3Aarea must keep its required books in foreign currency under prescribed rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130A(c)(1)",
+          "finding": "Wholly foreign-resident partnership with all investments/loans in foreign currency needs Director approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130A(c)(2)–(3)",
+          "finding": "53Hforeign-investment company and at-least90%-international-shipping/aviation-income company are separate permitted categories.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130A(c)(4)",
+          "finding": "Government/wholly government-company-held entity with dollar/euro functional currency needs the stated Director consultation and prescribed-rule compliance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "130A(d)",
+          "finding": "Rules may prescribe income, expenses, depreciation, tax/payment/linkage/interest methods for the(a)/(b)/(c)branches despite other law.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Gemstone extension order and diamond/control/foreign-investment bookkeeping regulations are appended source locators; their full substantive current versions are not established by this comparison."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1535efcb42cadce0976899e24e1057b118decb371a23cc02f928f4ae1bd9968e",
+      "snapshotHtmlSha256": "5b3efdbe5dcdde675a92ebf86d2e5f52c7d936c9d0c8a01da9b531612996b9cd",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_131",
+      "number": "131",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All filing categories, trust/control particulars and attachment powers were compared; nominal minor threshold and online-version presentation differ.",
+      "pdfPages": [
+        125,
+        126
+      ],
+      "checks": [
+        {
+          "clause": "131(a)(1)–(2)",
+          "finding": "Resident adult from beginning of tax year files; registered spouse may omit spouse income on separate return or signed separate-report declaration; declaring other spouse files.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(3)",
+          "finding": "Reading copy prints nominal7200lira and annual annotation, while PDF125prints12000shekels as the minor-income threshold, each with prescribed-other-amount power. Neither independently certifies the current indexed threshold.",
+          "result": "difference"
+        },
+        {
+          "clause": "131(a)(4)–(5)",
+          "finding": "Nonresident with taxable income and body of persons with income have separate duties.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(5A)",
+          "finding": "Specified taxable real-estate/right/entity disposal without maximum real-gain tax triggers its own return category.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(5B)(1)",
+          "finding": "Resident/resident-testamentary trustee reports subject to settlor/representative assessment choices.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(5B)(2)–(4)",
+          "finding": "Trustee with Israeli income/assets regardless residence, electing settlor/beneficiary and representative settlor/beneficiary are separate categories.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(5B)(5)",
+          "finding": "Beneficiary receiving a distribution reports even if not taxable, subject to the exact non-Israeli-asset/foreign-trust/foreign-beneficiary/testamentary exceptions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(5B)(6)–(7)",
+          "finding": "75H1(d)(3)trustee duty is separate; resident beneficiary age25+known status and year-end trust assets at least500000needs status reporting without displacing other duties; asset definition includes cash/deposits/securities/real estate globally.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(5C)–(5D)",
+          "finding": "Foreign professional/CFC controller and reportable-transaction participant categories agree, with literal cross-references preserved.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(5E)",
+          "finding": "Individual rebutting statutory residence presumption files supporting-facts/documents report without displacing nonresident-taxable-income duty; spouse/children, specified regulation categories and48Aforeign worker exceptions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(5F)",
+          "finding": "Resident transferring at least500000abroad during12months reports first transfer year of the amount or part and following year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(a)(6)–(a1)",
+          "finding": "Officer-demanded return can apply despite no other duty; combined spouse income requires each spouse signature for their portion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(b)(1)–(3)",
+          "finding": "Return states income/year/required details and attaches double-entry balance/profit-loss, other-books computation, or no-books turnover/expense/profit estimate and support respectively.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(b1)–(b1A)",
+          "finding": "Return identifies reportable transactions and131Dopinion/131Eposition reports separately.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(b2)(1) / versions",
+          "finding": "Reading copy retains former individual online-return text plus Minister-order future text; printed PDF126uses revised individual/corporate wording with conditional commencement footnote73. The reading future sentence ends singular יחול versus printed יחולו.",
+          "result": "difference"
+        },
+        {
+          "clause": "131(b2)(2)–(4)",
+          "finding": "Failure to submit required online return counts as no return; ordinary return provisions continue unless otherwise; Minister/Committee may exempt classes on corporate activity/scale and individual economic/income/health/special criteria.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(c)",
+          "finding": "Corporate return except partnership requires CPA approval/tax adjustment; cooperative supervision official may act for the stated affiliated cooperative.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(c1)(1)",
+          "finding": "Resident/selected-trust return identifies all settlors,beneficiaries,trustee,protector,residences and individual controllers; contribution/income/assets and distribution particulars/dates all agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(c1)(2)",
+          "finding": "Other trustee reporting uses the same parties/control particulars but the specified Israeli contribution/income/distribution asset scope.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(c1)(3)",
+          "finding": "Controller definition uses135B(1)/(2); property particulars include88cost/remaining-cost/date and real-estate purchase value/date/remaining value under47.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(c2)",
+          "finding": "Foreign professional company controller attaches audited Israeli-GAAP financials, or treaty-state tax return/accounts under its law in the specified reporting/assessment case.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(c3)",
+          "finding": "Body-of-persons return identifies all year-long controllers and residences under135Bdefinition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(d)–(e)",
+          "finding": "Minister/Committee can require partnership CPA-approved/adjusted return; Minister can prescribe approval/adjustment wording by order.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(f)",
+          "finding": "Missing(b)attachments or(c)approval/adjustment counts as no return for145(b)/158A(c), unless officer permits later submission.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(g)",
+          "finding": "Minister/Committee may prescribe reportable acts/method/scope; act includes transaction/sale and real-estate-law cases.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131(h)",
+          "finding": "Minister/Committee can prescribe controller identification,records,documentation,retention and registers for(c1)/(c3)reporters.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The7200lira versus12000shekel opening threshold is a literal nominal-source difference; appended2022/2023values and online-exemption annotations require their own current instruments.",
+        "The online-return amendment body and conditional commencement are presented differently; current operation is not established by reading either consolidation alone.",
+        "131(a)(5C)foreign-professional-company definition reference to section5 is shared by both retained copies; no silent cross-reference correction is made."
+      ],
+      "amendmentChecks": [
+        "Final Amendment272actualPDF2–3section4adds individual controller particulars in131(c1),135Bdefinition reference,131(c3)corporate controller details and131(h)recordkeeping power. ActualPDF4section12(b)applies section4to returns required for tax year2025onward. This differs from the newcomer-cohort transition in12(a)."
+      ],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment272"
+      ],
+      "capturedTextSha256": "73e5c8e268c18f6f0f290db3ab5dacb7e157236eb743a858c9573151a6cc9245",
+      "snapshotHtmlSha256": "e853b6b70f37aaefeb2ae7ae312da938ac34a0237e715a0050265d7a8c11e58a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_131א",
+      "number": "131א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Additional-report regulation power agrees.",
+      "pdfPages": [
+        126
+      ],
+      "checks": [
+        {
+          "clause": "131A",
+          "finding": "Minister may prescribe extra reports to accompany131(a)(5)corporate and resident131(a)(5B)trust returns.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The appended1963corporate-report regulations locator is not a full current-regulation review."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "24e6724610409462aa7c9c6daed934261e8ed3ed918fdf97cf4292d1d3209c89",
+      "snapshotHtmlSha256": "687937b4484ade32745540ffe59f2d908e5e7b948541f6975d7017aa96ebcd87",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_131ב",
+      "number": "131ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Written auditor-scope demand and all definitions agree.",
+      "pdfPages": [
+        127
+      ],
+      "checks": [
+        {
+          "clause": "131B / demand",
+          "finding": "On reasonable ground, officer can require written report of audit scope/findings for specified particulars from approving CPA/cooperative official.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131B(1)",
+          "finding": "Approved balance means Companies Ordinance109report or cooperative20audit, according to entity type.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131B(2)–(3)",
+          "finding": "Officer excludes assistant/chief collector; supervision official refers to131.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3ae83a6a1696783d711610e78439612f8f80c01c88f5363328b4a096e4418423",
+      "snapshotHtmlSha256": "3b9cda93c213d4545a6d63b64aee8e4c42b738657ba9bd92aabb014610894515",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_131ג",
+      "number": "131ג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All online-filing definitions,powers,exceptions,signature and nonfiling effects agree.",
+      "pdfPages": [
+        127
+      ],
+      "checks": [
+        {
+          "clause": "131C(a)",
+          "finding": "Online submission is electronic-message return/document/form; electronic-signature-law and message definitions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131C(b)–(c)",
+          "finding": "Additional mandatory sole-online methods and optional electors can be prescribed with Committee approval, with exempt-reporting-class power.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131C(d)(1)–(4)",
+          "finding": "Director rules cover identity,submission method,extensions and required forms/messages.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131C(e)",
+          "finding": "Rule-compliant submission counts as signed despite electronic-signature-law2(a).",
+          "result": "aligned"
+        },
+        {
+          "clause": "131C(f)",
+          "finding": "Mandatory online report not submitted that way counts as not submitted.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Reading-copy locators include2020annual-withholding and2026wealth-report rules. The latter selected rules were separately read; they do not commence every other listed filing branch."
+      ],
+      "amendmentChecks": [
+        "Actual Gazette12479PDF1–2rules1–7were visually read from an identified publication-scan mirror: scope is an individual135(1)(a)wealth report; identification,representative certificate,transmission,infected-file rejection,approval/signature and receipt-confirmation completion are distinct."
+      ],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "capital-statement-rules2026"
+      ],
+      "capturedTextSha256": "0897fd823490119864767ef02104964e3d2d8d178e5b1e5e9126163baf066be4",
+      "snapshotHtmlSha256": "0ab7e3ad719f9f876f9844c75649f85a7a1a0acc9c95afe99e2279c0240bbada",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_131ד",
+      "number": "131ד",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All reportable-opinion definitions,thresholds,exceptions and timing agree.",
+      "pdfPages": [
+        127,
+        128
+      ],
+      "checks": [
+        {
+          "clause": "131D(a) / opinion",
+          "finding": "Written signed direct/indirect opinion enabling/intended tax advantage requires contingent fee or shelf-plan limb.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131D(a) / advantage and fee",
+          "finding": "Advantage includes tax/event/advance reduction or avoidance,withholding/expense/loss obligation avoidance and payment deferral; agreed maximum-saving fee threshold is at least100000.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131D(a) / shelf(1)",
+          "finding": "Substantially uniform same-topic opinion to at least three unrelated/noncontrolled persons within two years,not mainly individual facts,subject to(g);88relative and85Acontrol definitions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131D(a) / shelf(2)",
+          "finding": "Advisor-initiated opinion with recipient secrecy obligation is a separate shelf branch.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131D(b)",
+          "finding": "Return131/166for year advantage recognized reports receipt,transaction/asset and type of issue only,not the opinion itself; issue categories/delegation agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131D(c)–(d)",
+          "finding": "No report counts as no131/166return; shelf(1)without(f)notice and same-year opinion during assessment/objection/appeal have specified exceptions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131D(e)–(f)",
+          "finding": "Post-return opinion reported within60days of receipt; advisor gives shelf notice to third/later recipients.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131D(g)",
+          "finding": "Public institution9(2)excluded; otherwise ordinary income exceeding3million or capital89income exceeding1.5million with related opinion triggers scope.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "5434cb75d5c203ca12dd7a096ebb2ba899b9abe5ebd246dc9f9317bec9689631",
+      "snapshotHtmlSha256": "05822e3eae6aa9faf5a04afdd81786fd5b30fcf8cef3f259918d120bafd2fcfb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_131ה",
+      "number": "131ה",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All contrary-position thresholds,publication safeguards and reporting effects agree.",
+      "pdfPages": [
+        128
+      ],
+      "checks": [
+        {
+          "clause": "131E(a)",
+          "finding": "Contrary published-end-of-year position and advantage exceeding5million in year or10million over at most4years jointly define reportable position.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131E(b)(1)–(2)",
+          "finding": "Separate website publication follows reasonable professional-body hearing opportunity; wording must be clear/understandable.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131E(b)(3)",
+          "finding": "Ordinary annual50positions limit with Committee extra-number approval;2016/2017special100limit agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131E(c)–(e)",
+          "finding": "131/166return declares position; form within60days after return deemed timely; untimely/noncompliant reporting counts as no return.",
+          "result": "aligned"
+        },
+        {
+          "clause": "131E(f)",
+          "finding": "9(2)public institution excluded; ordinary income over3million or89capital income over1.5million scope agrees.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e74937ab9b4139dbabb209009939fa3e1fcae12c34b556699135036f5910eb99",
+      "snapshotHtmlSha256": "2ba41b0b8e9db5d7400ae7d35e4030aed9c8a437fda1b1f7e9023091edb967ed",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_132",
+      "number": "132",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All ordinary and special-period statutory return dates agree.",
+      "pdfPages": [
+        128
+      ],
+      "checks": [
+        {
+          "clause": "132(a)",
+          "finding": "Ordinary131return due by30April each year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "132(b)(1)–(1A)",
+          "finding": "Double-entry return and mandatory individual/corporate online return use31May,with stated after-tax-year wording.",
+          "result": "aligned"
+        },
+        {
+          "clause": "132(b)(2)",
+          "finding": "Special assessment period return within five months after its end.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Actual year-specific general/representative extensions and individualized service/report duty are separate; no live deadline follows from these base dates alone."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "4028e5e00d37b3272c1effe3c71cea53cc92e9b4f3392f292b6ff8a3424ad937",
+      "snapshotHtmlSha256": "42c48b7cfa9ef6e985cb8a53092ed02fdd1302a6c0ea54fea593ec837c611194",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_132א",
+      "number": "132א",
+      "checked": "2026-11-07",
+      "result": "inconclusive",
+      "summary": "The captured repealed slot lacks an individual or explicit grouped printed counterpart on the inspected page.",
+      "pdfPages": [
+        128
+      ],
+      "checks": [
+        {
+          "clause": "132A / absence",
+          "finding": "Reading copy retains an explicit repealed132Aentry. ActualPDF128passes from132to133without an individual132Amarker or explicit covering repeal range. Comparison cannot verify its historical repeal wording from absence.",
+          "result": "inconclusive"
+        }
+      ],
+      "observations": [
+        "No historical wording is reconstructed and no match is inferred from numbering absence."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Original insertion/repeal publication and exact historical132Achain remain unresolved."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_133",
+      "number": "133",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Conditional extension and estimated return requirement agree.",
+      "pdfPages": [
+        128
+      ],
+      "checks": [
+        {
+          "clause": "133",
+          "finding": "Officer may extend132(a)/(b)filing on satisfactory reason but recipient submits best-estimate income return by the corresponding original date.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f604f71abc93f7c2b774aea137aedff0f0193b3dd60b5d443afb2a2b89ac65fa",
+      "snapshotHtmlSha256": "bf650eb76df3a1c277348631c75513721581db0236a33dbf48f07ba86b4e19cc",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_134",
+      "number": "134",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All business-opening/change notification triggers and timing agree.",
+      "pdfPages": [
+        128
+      ],
+      "checks": [
+        {
+          "clause": "134",
+          "finding": "Starting business/profession,additional/new premises or changed type requires written notice to territorial officer no later than the start/change day.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6427148d968975d71769e8857676d5dcf9d4784984a59256b9b0d4d402324cd4",
+      "snapshotHtmlSha256": "6ed8d1e8f1617024b1fdaad849ed4d7e9f496451c2200679a0c55af22e134244",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_134א",
+      "number": "134א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All six delegated filing-exemption categories agree.",
+      "pdfPages": [
+        128,
+        129
+      ],
+      "checks": [
+        {
+          "clause": "134A(1)–(2)",
+          "finding": "Minister/Committee may exempt with/without conditions primarily wage/pension/122income and nonwork/nonbusiness income within three times34/36credit-point amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "134A(3)–(5)",
+          "finding": "Nonresident,fully withheld/exempt income not otherwise creating duty,and trustee with only stated exempt/fully withheld Israeli income/assets are separate delegated categories.",
+          "result": "aligned"
+        },
+        {
+          "clause": "134A(6)",
+          "finding": "87Bmicrobusiness is sixth delegated class; categorization is not itself proof that operative exemption conditions are met.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "1988filing-exemption regulation locator is not a full current-regulation determination."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6a2469bc06bcefc6ff93b19b546bb38292e1494c45ed81481272c7faee84f081",
+      "snapshotHtmlSha256": "4643441c25d12a3fb06f00bca5eefc38367a165d90dca0e4d4bffc2ff7e1976c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_134ב",
+      "number": "134ב",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "The reading copy retains earlier newcomer-exemption text with a2026cohort note; the print has a repealed marker and transition pointer.",
+      "pdfPages": [
+        129
+      ],
+      "checks": [
+        {
+          "clause": "134B / presentation",
+          "finding": "ActualPDF129prints repealed and footnote74points to Amendment272section12(a); reading copy retains ten-year foreign-income/asset-source reporting exemption with opt-out/gift-date exceptions and a2026cohort repeal note.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Historical body versus current repeal presentation is preserved. This does not grant a blanket reporting exemption to2026arrivals or repeal the separate income-tax exemption."
+      ],
+      "amendmentChecks": [
+        "Final272section5onPDF3repeals134B; section12(a)onPDF4applies this and the expressly enumerated newcomer changes to first/veteran-returning residents from1January2026."
+      ],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed.",
+        "Exact arrival/adaptation-year status,earlier cohorts,later guidance and all actual reporting facts still require separate review."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment272"
+      ],
+      "capturedTextSha256": "bbd001b0c02c0d08a13ce29576b70b7d4b5afc3dafcc7a117543c64959a0cb33",
+      "snapshotHtmlSha256": "198a50ddbe142badbdb0c26433d0b406fefe2df164b7b2a24b8a89dbfa780eb6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135",
+      "number": "135",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All investigative powers and safeguards were compared; online commencement and newcomer-history presentation differ.",
+      "pdfPages": [
+        129
+      ],
+      "checks": [
+        {
+          "clause": "135(1)(a) / demand and spouse",
+          "finding": "Written demand can cover income,wealth,spouse/credit-entitled children and trustee-held property; spouse signed separate-report declaration substitutes own timely report.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135(1)(a) / minimum period",
+          "finding": "Wealth-report deadline not earlier than120days after reference date or demand,whichever later; other demanded reports use stated notice date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135(1)(a) / attendance",
+          "finding": "Attendance personally or through representative and required books/documents/details may be required; personal demand by officer excluding assistant/chief collector preserves representative choice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135(1)(a1)",
+          "finding": "Print retains Minister-order/after-rules commencement footnote75; reading copy states1January2027. Selected actual final commencement order corroborates the date for individual wealth reports.",
+          "result": "difference"
+        },
+        {
+          "clause": "135(1)(b)",
+          "finding": "Print says deleted with footnote76newcomer-cohort pointer; reading copy retains earlier ten-year foreign-wealth exemption with opt-out/gift exclusions and2026cohort deletion note.",
+          "result": "difference"
+        },
+        {
+          "clause": "135(2)",
+          "finding": "Written-authorized officer can enter business/profession premises,inspect inventory/cash/equipment/records,require explanations and location disclosure/entry to secure compliance/prevent evasion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135(3)",
+          "finding": "During(1)/(2)inspection,necessary relevant business records may be seized; removal needs proper officer order excluding assistant/chief collector,and return within three months unless prior criminal prosecution.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135(4)",
+          "finding": "Business-connected witness may be summoned/examined on oath or not with documents; trusted staff/agents only at taxpayer request,and spouse/children/parents not examined on officer own initiative.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The dated online commencement and historical newcomer wording are source-version differences,not authority to apply every online branch immediately."
+      ],
+      "amendmentChecks": [
+        "Final272section6onPDF3deletes135(1)(b); selected12(a)onPDF4governs the enumerated2026newcomer cohort.",
+        "Actual Gazette12523page2616order1,signed3September/published6September2026,starts135(1)(a1)for an individual wealth report on1January2027. Primary-publication scan retained from identified mirror,not an official-host capture.",
+        "Actual7September2026TaxAuthority instruction scan states full digital submission only from1January2027; before then lists digital,scanned-inquiry and physical channels. Actual rules6requires system receipt/date confirmation to complete online submission. These are distinct from the statutory120-day demand minimum."
+      ],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment272",
+        "capital-statement-order2026",
+        "capital-statement-rules2026",
+        "capital-statement-guidance2026"
+      ],
+      "capturedTextSha256": "26900f059b1b08465acb30479d69e3921afa70bb8f5a20837c17d760f8e84188",
+      "snapshotHtmlSha256": "c58eb2aba5a9acdc909401afd63f99aa9e528f2927239ee5a8650939d0908cab",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135א",
+      "number": "135א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Third-party business-information demand and privilege safeguards agree.",
+      "pdfPages": [
+        129
+      ],
+      "checks": [
+        {
+          "clause": "135A(a)",
+          "finding": "Business/profession owner must supply demanded business-relationship information even unnecessary for own assessment; heavy-admin-work notice within15days requires allowing officer to collect it directly.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135A(b)",
+          "finding": "Lawyer,doctor or psychologist is not compelled to disclose material subject to statutory confidentiality.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "2d316c43255e3bd81efe1301c37dfda5142931c3de334777e89379bf18cead27",
+      "snapshotHtmlSha256": "8f58daf9a95f69225e7abe7dd6e393ca842aaef72aa72d444ad8f0a5c72e8bf1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135א1",
+      "number": "135א1",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both demand minima and accounting documentation agree; cohort note is kept separate.",
+      "pdfPages": [
+        130
+      ],
+      "checks": [
+        {
+          "clause": "135A1(a)",
+          "finding": "Officer may demand131/135report/information from specified company treated nonresident due to first/veteran-returner individual/agent control;131minimum90days from demand,135minimum120days.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135A1(b)",
+          "finding": "Company maintains documentation under generally accepted accounting principles for this report.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Reading-copy2026cohort prefix is an application note; the complete operative two-subsection body matches."
+      ],
+      "amendmentChecks": [
+        "Actual272section7PDF3inserts135A1; selected12(a)PDF4applies it for specified newcomers from1January2026."
+      ],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment272"
+      ],
+      "capturedTextSha256": "0995135163882e4862204f8edb4e86cfe4338eef9c12c214b788a53e28cc012a",
+      "snapshotHtmlSha256": "956e62b8926019784255a573e67cde57e65a98e11e013dabd24bf1abad4dbc5b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135ב",
+      "number": "135ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All account-reporting definitions and nested exceptions agree with the printed reference.",
+      "pdfPages": [
+        130,
+        131
+      ],
+      "checks": [
+        {
+          "clause": "135B / USA and account holder",
+          "finding": "USA definition and registered/identified holder rule with nonfinancial nominee look-through agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / insurance holder",
+          "finding": "Before entitlement,withdrawal/beneficiary-change power controls; absent that,insured/contract holder and irrevocable payee; after entitlement all payees agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / controller(1)–(4)",
+          "finding": "Incorporated/unincorporated money-laundering-law control,trust settlor/trustee/protector/beneficiary with individual look-through,and analogous legal-arrangement persons agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / agreements",
+          "finding": "214Ainternational/exchange definitions,OECD-based implementation agreement and30June2014FATCAagreement agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / capital right",
+          "finding": "Shares/profit/similar rights,partnership equity/profits and trust settlor/beneficiary/actual-control holdings agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / insurance contract",
+          "finding": "Death,accident,illness,disability,property loss/damage or third-party liability payment with annuity exclusion agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / cash-value contract",
+          "finding": "Non-interinsurer indemnity cash-value contract with FATCA-only more-thanUSD50000converted threshold agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / cash value(1)–(2)",
+          "finding": "Greater of cancellation/end value ignoring early fees/loans and borrowable amount agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / cash exclusions(3)(a)–(c)",
+          "finding": "Injury/economic-loss indemnity,nonlife premium refund for cancellation/risk/recalculation error,and group underwriting profit participation exclusions agree; life-insurance41definition preserved.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / annuity contract",
+          "finding": "Life-based or local-law/practice fixed-period payment contract agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / FATCA and custody account",
+          "finding": "US1471–1474law reference; investment/financial-asset custody excluding insurance/annuity agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / financial account(1)–(3)",
+          "finding": "Deposit,custody and nonregularly-traded investment-entity equity/debt accounts agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / financial account(4)",
+          "finding": "Other financial entity nontraded right needs underlying US-withholding-source asset value and demonstrated reporting-avoidance class purpose.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / financial account(5)",
+          "finding": "Issued/held cash-value insurance or annuity included; pension/disability funding exclusion needs nontransferability,no yield dependence and immediate-life-annuity conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / immediate annuity",
+          "finding": "Payments begin no later than one year after first deposit,equal and at least annually; agreement-excluded accounts separately excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / regular trading",
+          "finding": "Significant ongoing supervised-exchange trading and significant annual share value; directly registered nonintermediary holding deemed account except pre1July2014registration.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / deposit account and entity",
+          "finding": "Savings/commercial/current/time/certificate/debt/similar ordinary bank accounts and guaranteed-return insurer contracts agree; entity includes body/legal arrangement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / financial institution and deposit institution",
+          "finding": "Deposit,custody,investment or specified insurer categories with Minister/Committee exclusion power; banking/postal subsidiary ordinary deposits included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / custody institution",
+          "finding": "Financial-asset custody/related income at least20%over shorter since-establishment or preceding three-year accounting period agrees.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / investment entity(a)–(c)",
+          "finding": "Client money-market/currency/derivative/security/commodity trading,portfolio management,other money management and management-by-such-entity branches agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / investment entity statutory inclusions",
+          "finding": "Licensed portfolio manager,provident fund/managing company,mutual fund/manager and licensed trading platform references all agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / specified insurer",
+          "finding": "Issuing/obliged cash-value/annuity insurance company or its holding company categories agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / Israeli institution",
+          "finding": "Resident institution excludes branch abroad/outside3Aarea; foreign-resident institution Israeli branch included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / reporting institution",
+          "finding": "Israeli institution excludes agreement-exempt financial-account reporters for applicable FATCA/implementation agreement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / nonparticipating institution",
+          "finding": "Noncomplying/nonexempt/nonagreement-state institution and agreement-state institution treated nonparticipating by US authorities are distinct categories.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135B / information and exchange rate",
+          "finding": "Information includes data,declarations,other documents; exchange rate is BankIsrael representative USD rate.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "be4bd230eba9c1a316110a94f9e066ad3218ed8f7f0297c198337653df31413b",
+      "snapshotHtmlSha256": "dae3578d728c7d709b000a45543450b0c44f2a75b441c2ae22a9dd25bd140db0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135ג",
+      "number": "135ג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All account identification/reporting powers and consultation safeguards agree.",
+      "pdfPages": [
+        132
+      ],
+      "checks": [
+        {
+          "clause": "135C(a)",
+          "finding": "Reporting institution obtains holder/entity/controller identity,tax residence/citizenship and classification evidence,performs required diligence for agreements/preparation,and Minister prescribes agreement-consistent rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135C(b)–(c)",
+          "finding": "Israeli institution identifies itself to Director/foreign authorities; reporting institution sends holder/controller/account information for foreign exchange under regulations.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135C(d)",
+          "finding": "Ministerial regulations require consultation with BankIsraelGovernor,SecuritiesAuthorityChair,JusticeMinister and FinanceCommittee approval.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "FATCA2016andCRS2019regulation publication notes are locators,not complete current due-diligence review."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b42d7dcff0c8ea1ac2d17a5c1c1f345cd45a888243b143ff2ff304016991e008",
+      "snapshotHtmlSha256": "3582371aac24246cace5a850cde06a550a9813d1a5cf3a2225e8731d4a82eed4",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135ד",
+      "number": "135ד",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All notification content and separate periods agree.",
+      "pdfPages": [
+        132
+      ],
+      "checks": [
+        {
+          "clause": "135D(a)–(b)",
+          "finding": "Minister/Committee prescribes notice of foreign residence/citizenship classification and expected account information exchange,including classification-change options under relevant agreement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135D(c)",
+          "finding": "Notice at least30days before135Cinformation delivery.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135D(d)",
+          "finding": "Additional information-exchange notice every two years to previously notified person.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "13cdf7ec26480e71cde935559be3b34b61621966ea1cbf33c4c72d0651f85f47",
+      "snapshotHtmlSha256": "c81677898110fb8c096ab176711200f351eca739f977ab7b959e5f5b90203f30",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135ה",
+      "number": "135ה",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "FATCA closure,withholding and payer-information powers agree.",
+      "pdfPages": [
+        132
+      ],
+      "checks": [
+        {
+          "clause": "135E(1)",
+          "finding": "Minister with consultations/Committee approval prescribes closure/deemed-closure for post30June2014accounts lacking required135C(a)information.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135E(2)–(3)",
+          "finding": "Rules cover withholding on US-source withholdable payments passed to nonparticipant and information to another payer.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135E / withholdable payment",
+          "finding": "Listed interest,dividend,rent,pay,premium,annuity,compensation/reward/grant and other periodic US-source payment excludes US-law nonwithholdable payment.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d2266ad13e8ed7521d233fe67665af0bb1421544218182a2749b51f175591fb7",
+      "snapshotHtmlSha256": "1103b737900519e304eb8f14df59aa4466d46943ee234db46ba7b1a5ca6c7cb9",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135ה1",
+      "number": "135ה1",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Temporary charity classification and extension mechanism agree.",
+      "pdfPages": [
+        132
+      ],
+      "checks": [
+        {
+          "clause": "135E1(a)",
+          "finding": "From1August2018to stated charity-law commencement,qualifying interest-free-credit association/public-benefit company treated9(2)public institution for named exchange agreements if reporting financial institution receives CPA annual-return certificate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "135E1(b)",
+          "finding": "Ministerial postponement under charity-law109(c)extends the period correspondingly.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Reading-copy13July2022commencement parenthesis is an editorial date gloss; current/complete charity-law commencement chain was not separately audited. The older2020institutional consultation footnote on the reference page is historical context,not a new2026rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "98e350777800e5a1eab9786f127076b949fdf610db6f6efa91d7dc842faaa242",
+      "snapshotHtmlSha256": "ced97b6b88c822b74209c9cc9f963ff56ff945d397581f6acbe8ca39d8b93d84",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135ו",
+      "number": "135ו",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Specified information-use restriction agrees.",
+      "pdfPages": [
+        132
+      ],
+      "checks": [
+        {
+          "clause": "135F(a)",
+          "finding": "Director may use135C(c)information only for135Gforeign tax authority transfer.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Print footnote78says originally published with(a)only; no missing(b)is invented."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "248bb0467ec788951b67ea8eb9b9c84f9958203dd26a105dd2d2e7645aee6b69",
+      "snapshotHtmlSha256": "1c69e1bfd73c16a572ae49fb1401dc202a2508a4236e2526f37b7ca4fadb21f5",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135ז",
+      "number": "135ז",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Foreign transfer/secrecy override agrees.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "135G",
+          "finding": "Director/authorized person sends foreign authority information as needed underFATCA/implementation agreements despite231/234secrecy;214Bapplies.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b5f87fc7ebdcfb162262086ce6d27f5ee39f9095d4c56669a7daef07a0d6bb8c",
+      "snapshotHtmlSha256": "2f8eb1009738f504b517ca556988bdb45d9cbb77ae2948e5bc375d127bbff176",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_135ח",
+      "number": "135ח",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Four-year legislative oversight period agrees.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "135H",
+          "finding": "Chief economist/state revenues commissioner reports annually to FinanceCommittee during four years from Amendment227commencement.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Reading-copy4August2016date gloss is editorial; historical oversight window is not a new taxpayer filing duty."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6b465522a673a526c70fa5c32e5b48563e6f955f735ff33aa714cf400b3efef1",
+      "snapshotHtmlSha256": "034578138d6e76b87f5ed61fc4886bb20616ca352750fded8c923700d6f5d4d7",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_136",
+      "number": "136",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Employer demand,exception and corporate roles agree.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "136(a)",
+          "finding": "Demanded employer report lists workers,residences,pay/allowances for year within notice; omission penalty exception requires officer inquiry,no other employment and no taxable income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "136(b)",
+          "finding": "Corporate manager/chief official counts as employer; directors/management count as employed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a2534db406fc1d10be0e74679fe6929e224dc2edf6c32376946201af3c61fd37",
+      "snapshotHtmlSha256": "26c7d9a54c20e82fb1289ebbfa952f4eb38add6195646b95429cc6941ca8f2a6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_137",
+      "number": "137",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Third-party receipt/payment income report agrees.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "137",
+          "finding": "Recipient/payer of another person’s taxable profit/income can be required to report true income and owner name/address,with notice at least30days after service.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8e433bf320de4be0d3854feb76d2954ec4b51da3f2e1918b7419b1b7b5e4fa08",
+      "snapshotHtmlSha256": "9967ed62ee24c2412259a9bb30118a9a77c9dfcbacf0b24725e40ee019dd14ad",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_138",
+      "number": "138",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Property occupier report power agrees.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "138",
+          "finding": "Written reasonable-time notice to property/land/industrial-building occupier can require owner name/address and true rent/other consideration.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "2f40276953c52a3aec0b236179a4495edcf1cf9e13efbf7f0c8bfc2a8439ae8c",
+      "snapshotHtmlSha256": "d00d03741a7504094b8633272b6183de056ec986fa2fcd0d86ad1c1d8e5760e2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_139",
+      "number": "139",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Occupant report and two separate periods agree.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "139",
+          "finding": "Written demand at least30days after service covers occupiers/residents in house/hotel/institution on notice day who lived there throughout preceding three months except temporary absences.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f20c588f402435202330a0b971846459e3bda454e93c6969d7af469dc31d8bd7",
+      "snapshotHtmlSha256": "1cdf341216d3c939151196021a6f5010906cebba163d4309969ad71515bc5334",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_140",
+      "number": "140",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Public-body information demand and secrecy exceptions agree.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "140 / demand",
+          "finding": "Despite other law,public-body employee supplies required known/held information within30days or stated other date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "140 / exceptions and public body",
+          "finding": "Statistics1947,Postal1986andBankIsrael2010secrecy exceptions agree; state,Comptroller-audited bodies and Minister/Committee-designated bodies define public scope.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "9580ae32c4bf2a9e4b69e09d90adcccb427facf67685037dc115ec9fa55e2200",
+      "snapshotHtmlSha256": "6f3ea673967f9bce8f71e3c05e2c003e40c810e5af6eae2d3df5ce9ca636eb46",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_140א",
+      "number": "140א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "NI-information receipt,necessity limits and transport rules agree.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "140A(a)",
+          "finding": "Director/authorized TaxAuthority employee can receiveNIincome benefits/payments and355(a1)report only as needed for assessment/audit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "140A(b)",
+          "finding": "Additional information needs FinanceMinister,Justice/Welfare consent and FinanceCommittee approval with same necessity limit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "140A(c)",
+          "finding": "Electronic-message delivery ordinarily;NI Director may direct other method where impediment found.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "98bbf04072738fe1fc6a36957cc28f0c959833a257cc2b5aa28db6a7cb09fcfb",
+      "snapshotHtmlSha256": "b0adfa769f74056c293d7982947108b696372cd90bab167097548e294b31f083",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_141",
+      "number": "141",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both net-pay contract reporters and thirty-day notice agree.",
+      "pdfPages": [
+        133
+      ],
+      "checks": [
+        {
+          "clause": "141",
+          "finding": "Wage-after164tax guaranteed net-pay agreement requires payer and recipient notice within30days,agreement/required particulars and written copy if written.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "47a543030a53d121525ec9344d8a236aeec1381a2c3eb71a744c5b8253f8b90e",
+      "snapshotHtmlSha256": "623e1c6a7e3d1c017e122d10f9e4007be8ab550764b1bd6840b998d4e2959de5",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_141א",
+      "number": "141א",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All financial-service reporting/database safeguards were compared; final tax Amendment274corroborates newer privacy wording absent from retained print.",
+      "pdfPages": [
+        133,
+        134,
+        135
+      ],
+      "checks": [
+        {
+          "clause": "141A(a) / duty",
+          "finding": "Licensed regulated-financial-service provider reports each action at least50000and counterparty/other beneficiary particulars; quarterly affirmative/no-action report by10April/July/October/January for respective preceding quarter.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(a) / action and beneficiary",
+          "finding": "Six action types:currency conversion,traveller cheques,cross-border financial assets,currency exchange,cheque/bill discounting,financial assets for currency; beneficiary is person for whose benefit action done.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(b)",
+          "finding": "Separate dedicated privacy-law database retains seven years then deletes; reading copy כהגדרתו versus printed כמשמעותו is corroborated by final274section42(1).",
+          "result": "difference"
+        },
+        {
+          "clause": "141A(c)",
+          "finding": "Privacy-minimizing design with technology alternatives; reading copy consults HeadPrivacyAuthority and defines that office,print consults old statutory Registrar. Final27442(2)corroborates update.",
+          "result": "difference"
+        },
+        {
+          "clause": "141A(d)",
+          "finding": "Director appoints TaxAuthority access officers for database management,processing and permitted transfers; no other role allowed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(e)(1)",
+          "finding": "Necessary processing/transfer only; tax-investigator criminal use requires suspicion of220,real-estate98(c2)orVAT117(b)/(b1)offence.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(e)(2)–(4)",
+          "finding": "Assessment access independently requires reasonable suspicion of over500000unreported income,transactions/unlawful-input-invoice amount,or real-estate declaration deviation under named statutory powers.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(e)(5)",
+          "finding": "Officer-originated referral needs prescribed additional-check criteria agreed with JusticeMinister,cross-match with prescribed other information and suspicion of specified misconduct.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(f)–(g)",
+          "finding": "Transfers under(e)(1)–(4)need reasoned recipient request; use restricted to(e)purposes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(h)",
+          "finding": "No further transfer except specified assessment-to-investigation suspicion or investigation-to-assessment suspicion paths under named powers.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(i)–(j)",
+          "finding": "Official/work information remains secret absent statutory/court authorization; intentional improper disclosure/use three-year/priced-fine route,negligent security-breach disclosure one-year/lower-fine route.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(k)(1)",
+          "finding": "FinanceMinister withJustice consent may mandate online reports for online-income-reporting exchangers and scale-based classes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(k)(2)",
+          "finding": "Director submission instructions and security consultation:reading copy HeadPrivacyAuthority/personal-information definition versus old Registrar/section7definition in print. Final27442(3)corroborates changes.",
+          "result": "difference"
+        },
+        {
+          "clause": "141A(k)(3)",
+          "finding": "Failure to use mandated online method counts as no report.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(l)(1)–(4)",
+          "finding": "Minister withJustice consent/ConstitutionCommittee approval prescribes report dates no more often than quarterly,action/ID particulars,linked-nearby-action aggregation and submission rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(l)(5)",
+          "finding": "Collection/retention/security consultation uses HeadPrivacyAuthority in reading copy versus Registrar in print; final27442(4)corroborates update.",
+          "result": "difference"
+        },
+        {
+          "clause": "141A(l)(6)–(7)",
+          "finding": "Rules govern permitted recipients/transfers and cross-match information.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(m)(1)–(2)",
+          "finding": "Semiannual written oversight report gives report counts by type and database transfers by recipient category.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(m)(3)",
+          "finding": "Criminal-use oversight separates originating request/officer suspicion/assessment referral,investigation/indictment/conviction outcomes and contribution to proceeding/sentence.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(m)(4)–(5)",
+          "finding": "Assessment-use oversight separates origin,actual assessments/counts/amounts/tax collected/contribution,and penalized provider counts/penalty sums.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141A(n)–(o)",
+          "finding": "Financial-services supervisor semiannual register start/end counts agree; final(o)slot explicitly repealed in both.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The retained official-hosted consolidation has pre-PrivacyAmendment13terms in(b),(c),(k)(2),(l)(5). The reading copy changes are directly corroborated by final section42,not inferred from an unofficial modernization.",
+        "The50000transaction trigger and over500000assessment-access threshold are distinct; no aggregation,actual breach or current reporting route is determined."
+      ],
+      "amendmentChecks": [
+        "Fresh official-government-host Gazette3287of14August2024,actualPDF62/printed1490,section42 (tax Amendment274)expressly changes141A(b),(c),(k)(2),(l)(5)as identified. ActualPDF67section74(a)sets general commencement one year after publication,with a separate different-law provision in74(b). Only selected clauses were reviewed; complete later chain remains pending."
+      ],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment274"
+      ],
+      "capturedTextSha256": "ee5f86df225b554180b62af6a590aec248c28bfc2d7dd7161c85dee2f4418523",
+      "snapshotHtmlSha256": "0c64998bddb4b2b57b54d3f055af0f4803460218c935caebe856e55cdea52619",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_141ב",
+      "number": "141ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Financial-sector executive-cost reporting and all definitions agree.",
+      "pdfPages": [
+        135
+      ],
+      "checks": [
+        {
+          "clause": "141B(a)",
+          "finding": "Financial corporation reports each senior officer/employee above salary-cost ceiling with calculation,combined related-company costs and each payer part under132date/form.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141B(b)–(c)",
+          "finding": "Controlling corporation reports total-cost case;copy goes to related corporations.",
+          "result": "aligned"
+        },
+        {
+          "clause": "141B(d)",
+          "finding": "Total salary cost32(17)(b),ceiling32(17)(e),financial/controlling corporation2016special-compensation-law definitions agree.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7047a483ab69be712817724628ee89455a00cbd9f3de10dd474b576f778c859c",
+      "snapshotHtmlSha256": "6ae608920e3314702ffe3fd4a9909937a4be0f94470c286ee3972799bc736ad5",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_142",
+      "number": "142",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Fuller/additional report power agrees.",
+      "pdfPages": [
+        135
+      ],
+      "checks": [
+        {
+          "clause": "142",
+          "finding": "Officer may require by written notice at any time/as often needed,within reasonable stated time,fuller/additional reports on any existing reporting matter.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "18824b563bbf8da135b6f139c8f560cb29650a4af677ca15dc6139deaabc2cde",
+      "snapshotHtmlSha256": "88025bff761a62c0fa1d5b464e3c9db092d57bcbae076b7c92cd5f92dbcd43c1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_143",
+      "number": "143",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Paid preparer declaration duty agrees.",
+      "pdfPages": [
+        135
+      ],
+      "checks": [
+        {
+          "clause": "143",
+          "finding": "Paid helper preparing a return,notice,form or other ordinance document must declare assistance on it.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8692ceccccfc9d51ce3a2998db003d74a2a6f2020d725229e759300fcd2d136f",
+      "snapshotHtmlSha256": "1c845b20bf1bf3df1a4091c79c9dbb2483ac0e5d660839e58548fbdf45500856",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_144",
+      "number": "144",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Attribution,knowledge and spouse authority presumptions agree.",
+      "pdfPages": [
+        135
+      ],
+      "checks": [
+        {
+          "clause": "144(a)",
+          "finding": "Apparently person-made/on-behalf return/statement/form deemed authorized unless contrary proven; signer deemed to know all contents.",
+          "result": "aligned"
+        },
+        {
+          "clause": "144(b)",
+          "finding": "Registered spouse sole signature deemed declaration of authority from other spouse.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "748175892cfddff5667800e92416eff39cc88a34f8377e1c01065e06e08fc9f0",
+      "snapshotHtmlSha256": "24b2dabeed96f3b314b42eb845c223aa6ca657ed15ebde11a869802631198489",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "id": "סעיף_144א",
+      "number": "144א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Income-based court-claim copy destination agrees.",
+      "pdfPages": [
+        135
+      ],
+      "checks": [
+        {
+          "clause": "144A",
+          "finding": "Taxpayer filing income-based court action supplies copy to case officer,or Director if no file.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/final enactment, later amendment, commencement, savings and historical/cohort application chain remains pending. Agreement with this retained consolidation does not certify governing law for a particular date or taxpayer.",
+        "Applicable regulations, orders, judgments, administrative implementation, actual taxpayer facts and reporting/election/service status require independent review. No comprehensive legal, effective-date or regulations review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "10e1e7298aab7d8455c0efe804b2710fbb5606f4b9ca5b9f625afb7b3d24a1f9",
+      "snapshotHtmlSha256": "21d3cf1179d1634507a4fc59f3311fdb305096ee5aa4e1fe5f25d6f4e5b9a7cc",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

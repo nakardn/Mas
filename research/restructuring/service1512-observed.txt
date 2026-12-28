@@ -1,0 +1,139 @@
+Browser tab: 1, Title: "הודעה על העברת נכסים הפטורה ממס לחברה (טופס 1512) | רשות המסים בישראל", URL: "https://www.gov.il/he/service/itc1512".
+0 AXWebArea הודעה על העברת נכסים הפטורה ממס לחברה (טופס 1512) | רשות המסים בישראל, URL: gov.il/he/service/itc1512
+	1 container
+		2 link Description: דלג לתוכן האתר, Value: gov.il/he/service/itc1512#content, ID: skip-to-site-btn
+		3 link Description: לדף הבית של Gov.il, Value: gov.il/he, ID: mainlogo-h
+		4 pop up button חיפוש שירות או מידע
+			5 text חיפוש שירות או מידע
+		6 content list topmenu
+			7 button (collapsed) שירותים, ID: tm-1, Secondary Actions: Expand
+			8 link Description: משרדים וגופי ממשל, Value: gov.il/he/departments/govil-landing-page, ID: tm-2
+			9 button (collapsed) מידע, ID: tm-3, Secondary Actions: Expand
+			10 link Description: קבלת קהל, Value: gov.il/he/government-service-branches, ID: tm-4
+		11 button (collapsed) Description: בחירת שפה, ID: lang-menu, Secondary Actions: Expand
+			12 text עברית
+			13 image
+			14 text |
+		15 link Description: לחצו לחיוג למוקד מענה ממשלתי מרכזי שמספרו 1 2 9 9, Value: tel:1299, ID: phone
+		16 link Description: כניסה לאזור האישי הממשלתי, Value: my.gov.il/, ID: private-zone
+		17 container
+			18 container Description: מיקום באתר, ID: breadcrumbs
+				19 content list
+					20 container
+						21 link Description: gov.il, Value: gov.il/he
+					22 container
+						23 link Description: מסים ותשלומים, Value: gov.il/he/subjects/economy_and_finance
+					24 container
+						25 link Description: דיווחים ואישורי מס, Value: gov.il/he/subjects/economy_and_finance/taxonomyterm7620
+					26 text הודעה על העברת נכסים הפטורה ממס לחברה (טופס 1512)
+			27 container content
+				28 container
+					29 heading הודעה על העברת נכסים הפטורה ממס לחברה (טופס 1512), Value: 1
+						30 text הודעה על העברת נכסים הפטורה ממס לחברה (טופס 1512)
+					31 heading Value: 2, השירות נועד להודיע לרשות המסים על העברת נכס לחברה, בהתאם לסעיף 104ז לפקודת מס הכנסה, בתנאים שאמורים להקנות פטור ממס. כמו כן הוא מאפשר להגיש בקשה לקבלת הפטור. 
+						32 text השירות נועד להודיע לרשות המסים על העברת נכס לחברה, בהתאם לסעיף 104ז לפקודת מס הכנסה, בתנאים שאמורים להקנות פטור ממס. כמו כן הוא מאפשר להגיש בקשה לקבלת הפטור. 
+					33 text שתפו:
+					34 content list
+						35 link Description: שתפו בטלגרם נפתח בחלון חדש, Value: t.me/share/url?url=
+						36 link Description: שתפו באימייל נפתח בחלון חדש, Value: gov.il/he/service/itc1512
+						37 link Description: שתפו בטוויטר נפתח בחלון חדש, Value: twitter.com/intent/tweet?url=, ID: TwitterURL
+						38 link Description: שתפו בלינקדאין נפתח בחלון חדש, Value: linkedin.com/shareArticle?mini=true&url=, ID: LinkedinURL
+						39 link Description: שתפו בפייסבוק נפתח בחלון חדש, Value: facebook.com/sharer.php?u=, ID: FacebookURL
+						40 link Description: שתפו בוואטסאפ נפתח בחלון חדש, Value: web.whatsapp.com/send?text=, ID: WhatsappURL_Desktop
+					41 link Description: לקבלת הטופס, Help: לקבלת הטופס - הודעה על העברת נכסים הפטורה ממס לחברה (טופס 1512), Value: gov.il/BlobFolder/service/itc1512/he/Service_Pages_Income_tax_itc1512.pdf
+					42 tab group accordion
+						43 container collapseItem1
+							44 heading מי יכול להגיש את הבקשה, Value: 3
+								45 text מי יכול להגיש את הבקשה
+							46 text כל אדם המעביר נכס לחברה, במסגרת הפרק השלישי של חלק ה2 לפקודת מס הכנסה. 
+							47 heading מה צריך לצרף לבקשה, Value: 3
+								48 text מה צריך לצרף לבקשה
+							49 container
+								50 link Description: טופס 1512ד, Value: e.newgov.gov.il/sites/default/files/groupid_910/Service_Pages/Income_tax/itc1512D.pdf
+								51 text  - חישוב המחיר המקורי של המניות שהוקצו בתמורה להעברת נכסים. 
+								52 text טופס 1513 - בקשה לאישור העברת נכס בפטור ממס בין חברות אחיות. 
+							53 heading עלות השירות, Value: 3
+								54 text עלות השירות
+							55 text השירות כרוך בתשלום אגרה ככל שמדובר בבקשה לאישור מראש מאת המנהל (בדומה למיזוג).
+							56 heading אופן התשלום, Value: 3
+								57 text אופן התשלום
+							58 container
+								59 text תשלום באמצעות 
+								60 link Description: מערכת החלטות מסוי, Value: secapp.taxes.gov.il/tmmisuyweb/startpage.aspx
+								61 text .
+							62 heading איך מגישים את הבקשה, Value: 3
+								63 text איך מגישים את הבקשה
+							64 container
+								65 text הודעה על תנאים המזכים בפטור יש למסור לפקיד השומה.
+								66 text בקשה לאישור הפטור יש להגיש באמצעות 
+								67 link Description: מערכת החלטות מסוי ותשלום אגרה, Value: secapp.taxes.gov.il/tmmisuyweb/frmAbsSearch.aspx
+								68 text .
+					69 link Description: לקבלת הטופס, Help: לקבלת הטופס - הודעה על העברת נכסים הפטורה ממס לחברה (טופס 1512), Value: gov.il/BlobFolder/service/itc1512/he/Service_Pages_Income_tax_itc1512.pdf
+					70 text u
+					71 text שימו לב, במקרה של סתירה או אי התאמה בין המידע המופיע בדף המידע לבין הוראות הדין הרלוונטיות יגברו הוראות הדין
+					72 tab group Description: קבצים מצורפים, ID: accordion-files
+						73 tab (selectable, settable, boolean) Description: קבצים מצורפים, ID: heading, קבצים מצורפים
+קבצים מצורפים
+קבצים מצורפים, Value: 0
+2
+קבצים מצורפים
+						74 button להורדת כל הקבצים
+						75 container Description: קבצים מצורפים, ID: file_collapseItems
+							76 container
+								77 container Description: קבצים מצורפים, ID: file_collapseItem0
+									78 link Description: טופס מונגש 1512ג, העברת נכס/ים ברי פחת ע"י מספר יחידים סוג הקובץ : docx משקל : 13.97 Kb, Value: gov.il/BlobFolder/service/itc1512/he/Service_Pages_Income_tax_itc1512c.docx
+								79 container Description: קבצים מצורפים, ID: file_collapseItem1
+									80 link Description: טופס 1512ד - חישוב המחיר המקורי של המניות שהוקצו בתמורה להעברת נכסים סוג הקובץ : pdf משקל : 17.37 Kb, Value: gov.il/BlobFolder/service/itc1512/he/Service_Pages_Income_tax_itc1512D.pdf
+				81 container
+					82 heading 2
+					83 heading רשות המסים בישראל, Value: 3
+						84 link Description: רשות המסים בישראל, Value: gov.il/he/departments/israel_tax_authority
+					85 heading מרכז המידע והשירותים, Value: 3
+						86 text מרכז המידע והשירותים
+					87 link Description: *4954, Value: tel:%20*4954
+					88 heading שעות מענה טלפוני, Value: 4
+						89 text שעות מענה טלפוני
+					90 content list
+						91 container
+							92 text ימים א' עד ה' בין השעות 08:15 עד 15:30
+							93 link Description: לאזור האישי באתר רשות המסים, Value: secapp.taxes.gov.il/srsherutatzmi/
+					94 container MoreOnTheSameSubject
+						95 heading עוד באותו נושא, Value: 2
+							96 text עוד באותו נושא
+						97 content list
+							98 link Description: קישור חיצוני פתיחה בדף חדש, Value: gov.il/he/service/preliminary-taxation-decisions
+		99 text דף זה עודכן לאחרונה בתאריך 06.11.2024
+		100 button (collapsed) Description: עוזר ה-AI הממשלתי, ID: chat-pill-button, Secondary Actions: Expand
+		101 button Description: חזרה לראש הדף, ID: backToTop
+		102 container footerContainer
+			103 heading מידע שימושי, Value: 5
+				104 text מידע שימושי
+			105 content list supportLinks_0
+				106 link Description: לכל השירותים, Value: gov.il/he/services
+				107 link Description: RSS, Value: gov.il/he/general/gov-rss
+				108 link Description: צרו קשר עם משרדי הממשלה, Value: gov.il/he/departments/contact
+				109 link Description: תנאי שימוש, Value: gov.il/he/general/terms_of_use
+			110 heading תמיכה, Value: 5
+				111 text תמיכה
+			112 content list supportLinks_1
+				113 link Description: התקשרו למוקד 1299, Value: tel:1299
+				114 link Description: למענה אנושי בצ'אט - מוקד 1299, Value: mygovchat.gov.il/icr/bot.aspx?l=3
+				115 link Description: תמיכה טכנית בשירותים מקוונים, Value: gov.il/he/departments/topics/online_forms1
+				116 link Description: מוקד מענה ממשלתי מרכזי, Value: gov.il/he/departments/central-government-call-center/govil-landing-page
+				117 link Description: פנייה לאבטחת מידע, Value: gov.il/he/departments/general/contact-sec
+			118 heading מידע נוסף, Value: 5
+				119 text מידע נוסף
+			120 content list supportLinks_2
+				121 link Description: אודות האתר, Value: gov.il/he/general/aboutus
+				122 link Description: הצהרת נגישות, Value: gov.il/he/general/accessibility_statement
+				123 link Description: מפת האתר, Value: gov.il/he/sitemap
+				124 link Description: חופש המידע, Value: gov.il/he/general/gov_freedom_of_information
+				125 link Description: שימוש בקבצי "cookies", Value: gov.il/he/departments/general/using_files_cookies
+			126 content list networksList
+				127 link Description: פייסבוק מערך הדיגיטל הלאומי, Value: facebook.com/israelGov
+				128 link Description: טוויטר מערך הדיגיטל הלאומי, Value: twitter.com/israelgov
+				129 link Description: יו טיוב מערך הדיגיטל הלאומי, Value: youtube.com/channel/UCqGqEABdf5Q0wlxEnc6RH5w
+				130 link Description: לינקדאין מערך הדיגיטל הלאומי, Value: linkedin.com/company/gov.il/
+				131 link Description: טלגרם מערך הדיגיטל הלאומי, Value: t.me/israelgov
+
+The focused UI element is 0 AXWebArea הודעה על העברת נכסים הפטורה ממס לחברה (טופס 1512) | רשות המסים בישראל, URL: gov.il/he/service/itc1512

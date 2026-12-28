@@ -1,0 +1,151 @@
+{
+  "checkedOn": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Shared unchanged official-hosted consolidation; personally visually read PDF48 section47A and adjacent47(c)/(b); structured47A/47/45A/17(5A)/87D and section1definition read. No whole-Ordinance audit."
+    },
+    {
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/wiki/פקודת_מס_הכנסה",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "Unofficial structured transcription; read only47A,47,45A,17(5A),87D and taxable-income definition in1. Originallaw compared for47A on PDF48; no amendment-chain certification."
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Shared unchanged official guide; personally read relevant fullNIsection54onPDF65/printed63 and pensionincome-definition paragraphPDF62/printed60, including visual originals. Read/visually checked microbusinessNIrestriction onPDF20/printed18; extractedread relevanttraining/disability paragraphsPDF61. No whole-guide audit."
+    },
+    {
+      "path": "research/credits/annual-routing-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-07-2025/he/IncomeTax_inst-07-2025.pdf",
+      "bytes": 928875,
+      "sha256": "8495a5f54cb608bb94db884ef3ea707ec58db0ca648164769f734b69460ea020",
+      "readScope": "Shared official original; personally read cover (26 March 2025, tax-year 2024) and PDF40 section9.1.1 for historical refund instruction. Publication in2025 does not make this the operative tax2025/2026 refund rule."
+    },
+    {
+      "path": "research/ni-deduction/amendment266-gazette.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_2572039.pdf",
+      "bytes": 414996,
+      "sha256": "6d90d3c4393a55874bca61b2cf7d3a57cba60ec900df57560563d1d2cc7474af",
+      "readScope": "New official download;32pages, Gazette3045dated31May2023. Personally read and visually checked amendment266section40onPDF31/printed177 and commencementsection41onPDF32/printed178. No whole32page-law audit."
+    },
+    {
+      "path": "research/ni-deduction/form1301-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "bytes": 1745508,
+      "sha256": "4a08b47df48805e1577e72c34d0d0b9bc9630499093666e0bfa1585983c87c2a",
+      "readScope": "New official original;4pages, printedrevision1.2026/taxyear2025. Personally visually checked pages1/2/3/4 with targeted reading of identity/year, income250/270row2(a), and personal-deduction54payments030/089. No form filled or fullfieldmapping certified."
+    },
+    {
+      "path": "research/ni-deduction/ni-certificates.html",
+      "url": "https://www.btl.gov.il/טפסים%20ואישורים/אישורים/Pages/default.aspx",
+      "bytes": 170095,
+      "sha256": "b4ad56421a294c32cb3e8bdcb68ece6b1f8004d16325e21cf8c2a9438b1caf5a",
+      "readScope": "New official HTMLdownload; read relevant annualpayments certificate and annualtaxcertificateinsurance/collection sections via currentwebextraction. Annualtaxcertificatewebordering temporarilyunavailable message observed; nopersonalportalaccess orcertificateordered."
+    },
+    {
+      "path": "research/ni-deduction/ni-act-insurance.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0001_000015.pdf",
+      "bytes": 447548,
+      "sha256": "0824a427a68eff32c0a900283288b95364e490e0b6aae6c1693e0ab27437dddc",
+      "readScope": "New official NIActchapterXVdownload;34pages. Personally extractedread and visually checked362(a)-(c)onPDF24and362(d)-(e)onPDF25; read relevant345(b)NIbase excerpt onPDF9and364late-payment heading onPDF25. NofullNIAct orcurrentrate audit."
+    },
+    {
+      "path": "research/ni-deduction/amendment-031.png",
+      "url": null,
+      "bytes": 337363,
+      "sha256": "a202a2c5eff7fbd7804c8adcf81397460ce002cd9bbcf18ab466703786319948",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/amendment-032.png",
+      "url": null,
+      "bytes": 80562,
+      "sha256": "8c99ee8db75377b45ac1c2e1c70074bbed3014c123952aecfaa0d41b01cb34c0",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/form1301-001.png",
+      "url": null,
+      "bytes": 590833,
+      "sha256": "546380785596c8a101b90b690a94cce4cf5ca98d3ba3161831c72894724b3604",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/form1301-002.png",
+      "url": null,
+      "bytes": 386777,
+      "sha256": "4543b4f4f27af049131943755c0724120962a312e4d41d9d2aab13cd89e8fe65",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/form1301-003.png",
+      "url": null,
+      "bytes": 481041,
+      "sha256": "24ca9a8f012abeb52fa34bbea00ba306579ee145fc6e94d8dad346b880b2fdd5",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/form1301-004.png",
+      "url": null,
+      "bytes": 344041,
+      "sha256": "39440c9f88f6c6af1b548361e8c6edfd2f29a25bb0156f88930473e4647dc77b",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/guide-020.png",
+      "url": null,
+      "bytes": 484586,
+      "sha256": "5c800a113bcc3f551ad8659ab63a392fbf8270f65f6df22190509617594b5e46",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/guide-062.png",
+      "url": null,
+      "bytes": 484033,
+      "sha256": "a4fb6ef7d710fc59d36ccc429f724a48b7fcea19fb1b2dc57b1daac59ca7918b",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/guide-065.png",
+      "url": null,
+      "bytes": 451074,
+      "sha256": "9005ab296274d0b07430e5dd6f93ab2b40e58375ce5e65167a80b2b7501136fa",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/law-048.png",
+      "url": null,
+      "bytes": 391844,
+      "sha256": "f67a039c1185873a315474bf4135d2042bcb87ea900137ba6da5d4ea68aacd61",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/ni-act-024.png",
+      "url": null,
+      "bytes": 243059,
+      "sha256": "b096a9a22e45d51ee467507e81b59c62c28753132beee06a3c5a126ad75d8041",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    },
+    {
+      "path": "research/ni-deduction/ni-act-025.png",
+      "url": null,
+      "bytes": 244194,
+      "sha256": "f06f69969769103e0c1bf0ec3c00444f4f7c095736682b57b61d1f4156456b35",
+      "readScope": "Personally visually inspected rendered original page; page number is in the filename. Scope is bounded to the relevant NI/personal-deduction or amendment text."
+    }
+  ],
+  "limits": [
+    "This is boundedNI-deduction research, not a complete assessment, NIliability calculation, regulations/judgments audit or all-amendments review.",
+    "No primary instruction resolving47A(b1)excess-refund income inclusion for30%microbusiness was found; keep that branch for review.",
+    "47Apayment cap after47is an inference fromtaxable-income definition andwording, not an official combinedworkedexample; mixed-sourceallocation mustbeexternally established."
+  ]
+}

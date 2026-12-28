@@ -1,0 +1,38 @@
+[
+  {
+    "module": "annual-ledger.mjs",
+    "name": "annualPrizeBaseline",
+    "test": "compiler-inventory.test.mjs",
+    "args": [{
+      "year": 2025, "reviewPending": false, "modeledTax": 21000,
+      "surcharge": {"totalTaxable": 175000, "capitalTaxable": 24000}
+    }]
+  },
+  {
+    "module": "holiday-reporting.mjs",
+    "name": "paymentRestDay",
+    "test": "compiler-inventory.test.mjs",
+    "args": [{"$date": "2026-04-22T00:00:00.000Z"}]
+  },
+  {
+    "module": "holiday-reporting.mjs",
+    "name": "statutoryRestDay",
+    "test": "compiler-inventory.test.mjs",
+    "args": [{"$date": "2027-05-12T00:00:00.000Z"}]
+  },
+  {
+    "module": "tax.mjs",
+    "name": "salaryFormula",
+    "test": "compiler-inventory.test.mjs",
+    "args": [
+      {"salary": 18000, "points": 2.25, "pensionRate": 6},
+      {
+        "year": 2026, "point": 242, "niLow": 7703, "niCap": 51910, "pensionCap": 679, "surchargeThreshold": 60130,
+        "brackets": [[7010, 0.1], [10060, 0.14], [19000, 0.2], [25100, 0.31], [46690, 0.35], [{"$positiveInfinity": true}, 0.47]],
+        "surchargeRate": 0.03, "pensionLimit": 0.07, "pensionRelief": 0.35,
+        "nationalLow": 0.0104, "nationalHigh": 0.07, "healthLow": 0.0323, "healthHigh": 0.0517,
+        "employerLow": 0.0451, "employerHigh": 0.076
+      }
+    ]
+  }
+]

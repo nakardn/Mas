@@ -1,0 +1,47 @@
+{
+  "checkedOn": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Personally visually read PDF43 sections37/38/39, PDF44 sections40A/40B and PDF45 section41. Relevant structured37/38/39/40A/40B/41 and66(c) read separately. No whole-PDF or amendment-chain audit."
+    },
+    {
+      "path": "dist/legal/ordinance.json",
+      "url": null,
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "Read selected37/38/39/40A/40B/41/33A and66(c). Unofficial structured transcription; not independent legislation."
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Personally visually read PDF66/67, extracted/read relevant family discussions on PDF68, youth section on PDF69 and summary tables PDF94/95. No whole-guide audit."
+    },
+    {
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "Extracted/read PDF1 revision marker April2026 and full PDF12 including point value242monthly. No whole-booklet audit."
+    },
+    {
+      "path": "research/family-credit/electronic-101-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc-application-for-electronic-101/ar/IncomeTax_employers-info-120126-1.pdf",
+      "bytes": 365540,
+      "sha256": "3faf431244704200dc177e0d7f91e52a7be3513ecfc0b1dcde612ab1050f66fc",
+      "readScope": "Newly captured official original. Read extracted PDF1,16,20,23; personally visually inspected PDF20. Bounded other-page search snippets only. 23-page instruction dated12January2026; no whole-instruction audit."
+    }
+  ],
+  "sourceConflicts": [
+    "38(b) registered-spouse income wording occurs in both consolidations; detailed officialguide67 excludes the nonregistered spouse income.",
+    "Annualguide66 no-children paragraph prints age9 while parallelwithchildren prints19; actuallaw criterion40(a)allowance entitlement retained.",
+    "Shortguide94 threshold wording differs from statutoryinclusive/detailedguide66boundary."
+  ],
+  "uncaptured": []
+}

@@ -1,0 +1,10 @@
+{
+  "checked": "2026-11-23",
+  "sources": [
+    ["Ordinance Amendment 37, Gazette 958", "PDF 5, printed page 56, §23. The enactment inserts §230א with two or more lawful attendance demands, a gap of at least 30 days and at most a year, nonattendance, and no reasonable cause communicated to the assessing officer. Only upon the officer's request may a Magistrates’ Court judge or registrar order attendance at the time and place specified. Section 26 contains no special start date for §23.", "https://fs.knesset.gov.il/9/law/9_lsr_208783.PDF#page=5"],
+    ["Interpretation Law, Gazette 1030", "§§1 and 10. Ordinary references exclude the trigger date in the day count and use the matching day or the last day of the corresponding month for years. The rule for the last day of a period depends on the context. The worksheet compares the ordinary calendar references only.", "https://fs.knesset.gov.il/9/law/9_lsr_209361.PDF#page=2"],
+    ["Interpretation Ordinance, New Version", "Section 1 defines year and month by the Gregorian calendar. Interpretation Law §1 preserves those definitions for enactments before its commencement. Former §5 also addresses calculation of days.", "https://fs.knesset.gov.il/2/SecondaryLaw/2_scl_ei_546690.pdf"],
+    ["Meir v. Eilat Assessing Officer, Be'er Sheva District Court", "PDF 59–60, paragraph 109. In a §135(a)(1) assessment context, the court treated authority and the exercise of discretion for personal attendance as substantive. This judgment does not interpret the §230א interval.", "https://www.gov.il/BlobFolder/legalinfo/law21579-01-2020/he/LegalInformation_kesher_21579-01-20.pdf#page=60"]
+  ],
+  "limits": "Use the two legally operative dates from verified records, with attendance and communicated reasons recorded separately. The worksheet does not choose dispatch, service or appointment dates as a universal trigger and does not decide lawful authority, reasonable cause, any special last-day treatment, an application or an order."
+}

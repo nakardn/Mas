@@ -1,0 +1,157 @@
+Browser tab: 1, Title: "הודעה בדבר חובת הדיווח מכח סעיף 141א לפקודת מס הכנסה – תיקון חקיקה מיום 31.3.2026 רשות המסים בישראל", URL: "https://www.gov.il/he/pages/pa071026-1".
+0 AXWebArea הודעה בדבר חובת הדיווח מכח סעיף 141א לפקודת מס הכנסה – תיקון חקיקה מיום 31.3.2026 רשות המסים בישראל, URL: gov.il/he/pages/pa071026-1
+	1 container
+		2 link Description: דלג לתוכן האתר, Value: gov.il/he/pages/pa071026-1#content, ID: skip-to-site-btn
+		3 link Description: לדף הבית של Gov.il, Value: gov.il/he, ID: mainlogo-h
+		4 pop up button שדה חיפוש
+			5 text חפשו שירות או מידע
+		6 content list topmenu
+			7 button (collapsed) שירותים, ID: tm-1, Secondary Actions: Expand
+			8 link Description: משרדים וגופי ממשל, Value: gov.il/he/departments/govil-landing-page, ID: tm-2
+			9 button (collapsed) מידע, ID: tm-3, Secondary Actions: Expand
+			10 link Description: קבלת קהל, Value: gov.il/he/government-service-branches, ID: tm-4
+		11 button (collapsed) Description: בחירת שפה, ID: lang-menu, Secondary Actions: Expand
+			140 text עברית
+			12 image
+			141 text |
+		14 link Description: לחצו לחיוג למוקד מענה ממשלתי מרכזי שמספרו 1 2 9 9, Value: tel:1299, ID: phone
+		15 link Description: כניסה לאזור האישי הממשלתי, Value: my.gov.il/, ID: private-zone
+		142 link Description: רשות המסים בישראל, Value: gov.il/he/departments/israel_tax_authority, ID: OfficeLink
+		143 container
+			144 content list officeMenu
+				145 link Description: אזור אישי רשות המסים, Value: secapp.taxes.gov.il/sr-ezor-ishi
+				146 link Description: יחידות קבלת קהל, Value: gov.il/he/government-service-branches?officeId=c0d8ba69-e309-4fe5-801f-855971774a90
+				147 link Description: זימון תור, Value: gov.il/he/service/scheduling-appointment-taxes
+				148 link Description: פנו אלינו, Value: gov.il/he/Departments/General/ta-contact-us
+				149 link Description: קו הצדק, Value: gov.il/he/service/kav-zedek
+			150 button (collapsed) קישורים נוספים, ID: MoreOfficeTopMenu, Secondary Actions: Expand
+		151 container SearchForm
+			152 text field (settable) Description: יש להזין רק אותיות ומספרים, ID: query
+			153 button Description: חיפוש באתר רשות המסים בישראל, ID: officeSearchButton
+				154 image
+		16 container content
+			17 heading הודעה בדבר חובת הדיווח מכח סעיף 141א לפקודת מס הכנסה – תיקון חקיקה מיום 31.3.2026, Value: 1, ID: contentPageHeadTitle
+				18 text הודעה בדבר חובת הדיווח מכח סעיף 141א לפקודת מס הכנסה – תיקון חקיקה מיום 31.3.2026
+			19 heading לכבוד כלל ציבור הנש"פים (נותני שירותים פיננסיים), Value: 3, ID: contentPageDescription
+				20 text לכבוד כלל ציבור הנש"פים (נותני שירותים פיננסיים)
+			21 container
+				22 container metaData_promotedData_0
+					155 text •
+					24 text סוג: 
+				25 text הודעות לציבור
+				26 container metaData_1
+					156 text •
+					28 text נושא: 
+				29 link Description: אכיפה והרתעה, Value: gov.il/he/departments/topics/enforcement_and_deterrence, ID: metaData_1_0
+				157 text , 
+				31 link Description: מידע בתי תוכנה, Value: gov.il/he/departments/targetaudience/taxes-adience-software/govil-landing-page, ID: metaData_1_1
+				158 text , 
+				33 link Description: מס הכנסה, Value: gov.il/he/departments/topics/income_tax_israel_tax_authority, ID: metaData_1_2
+				34 container metaData_3
+					159 text •
+					36 text קהל יעד: 
+				37 link Description: מייצגים במס הכנסה, Value: gov.il/he/departments/targetaudience/taxes-audience-income-tax-representative, ID: metaData_3_0
+				160 text , 
+				39 link Description: מידע לבתי תוכנה וליצרני מערכות מידע, Value: gov.il/he/departments/targetaudience/taxes-adience-software, ID: metaData_3_1
+				161 text , 
+				41 link Description: עוסקים ונישומים, Value: gov.il/he/departments/targetaudience/taxes-audience-dealers-and-taxpayer, ID: metaData_3_2
+				42 container metaData_publishDate
+					162 text •
+					44 text תאריך פרסום: 
+				45 text 07.10.2026
+			46 container Description: אפשרויות שיתוף הדף, ID: shareRow
+				47 container shareRowContent
+					48 text שתפו:
+					49 container shareRowIcons
+						50 link Description: שתפו באימייל נפתח בחלון חדש, Value: mailto:?subject=&body=https://www.gov.il/he/pages/pa071026-1, ID: shareIcon_0
+						51 link Description: שתפו בפייסבוק נפתח בחלון חדש, Value: facebook.com/sharer.php?u=https://www.gov.il/he/pages/pa071026-1, ID: shareIcon_1
+						52 link Description: שתפו בוואטסאפ נפתח בחלון חדש, Value: api.whatsapp.com/send?text=https://www.gov.il/he/pages/pa071026-1, ID: shareIcon_2
+						53 link Description: שתפו בטלגרם נפתח בחלון חדש, Value: t.me/share/url?url=https://www.gov.il/he/pages/pa071026-1, ID: shareIcon_3
+						54 link Description: שתפו בטוויטר נפתח בחלון חדש, Value: twitter.com/intent/tweet?url=https://www.gov.il/he/pages/pa071026-1, ID: shareIcon_4
+						55 link Description: שתפו בלינקדאין נפתח בחלון חדש, Value: linkedin.com/shareArticle?mini=true&url=https://www.gov.il/he/pages/pa071026-1, ID: shareIcon_5
+			56 content list
+				57 container
+					58 AXListMarker • 
+					59 text סעיף 141א(א) לפקודת מס הכנסה (נוסח חדש), התשכ"א-1961 (להלן: "הפקודה"), קובע חובת דיווח על מי שחייב ברישיון לפי חוק הפיקוח על שירותים פיננסיים (שירותים פיננסיים מוסדרים), תשע"ו-2016 (להלן: "חוק הפיקוח"), למס הכנסה, אחת לרבעון, על כל הפעולות המנויות בסעיף 141א(א).
+				60 container
+					61 AXListMarker • 
+					62 text סעיף 141א(א) לפקודה תוקן, כך ש על כלל הנש"פים  ישנה חובת הגשת דיווח ביחס לביצוע או לאי-ביצוע של "פעולה" החייבת בדיווח.
+				63 container
+					64 AXListMarker • 
+					65 text חייב ברישיון כאמור (להלן: "חלפן כספים") יגיש דיווח באופן מקוון לא יאוחר מעשירי לחודש העוקב שלאחר סיום הרבעון. בכל אחד מהחודשים: אפריל, יולי, אוקטובר וינואר, בעבור הרבעון הראשון, השני, השלישי והרביעי, בהתאמה. 
+				66 container
+					67 AXListMarker • 
+					68 text על הנש"פ לדווח במועדים שפורטו בסעיף ג' לעיל, אם ביצע  "פעולה"  החייבת בדיווח או שלא ביצע  "פעולה"  החייבת בדיווח (להלן: "דוח אי-ביצוע פעולה"). 
+				69 container
+					70 AXListMarker • 
+					71 text "פעולה"  חייבת בדיווח, כל אחת מאלה:
+					72 content list
+						73 container
+							74 AXListMarker ◦ 
+							75 text המרת מטבע של מדינה אחת במטבע של מדינה אחרת.
+						76 container
+							77 AXListMarker ◦ 
+							78 text מכירה או פדיון של המחאות נוסעים בכל סוג של מטבע.
+						79 container
+							80 AXListMarker ◦ 
+							81 text קבלת נכסים פיננסיים במדינה אחת כנגד העמדת נכסים פיננסיים במדינה אחרת.
+						82 container
+							83 AXListMarker ◦ 
+							84 text החלפת מטבע.
+						85 container
+							86 AXListMarker ◦ 
+							87 text ניכיון שקים, שטרי חליפין ושטרי חוב.
+						88 container
+							89 AXListMarker ◦ 
+							90 text מסירת נכסים פיננסיים כנגד מטבע.
+				91 container
+					92 AXListMarker • 
+					93 text מועד תחילת הדיווח הינו החל ממועד הדיווח של הרבעון השלישי בשנת 2026, דהיינו יש לדווח ביום 10/10/2026 ולהבא בגין כל רבעון בהתאם למועדים המפורטים בסעיף ג' לעיל. 
+				94 container
+					95 AXListMarker • 
+					96 text סעיף 195ב(ג) לפקודה קובע כי "היה למנהל יסוד סביר להניח כי חלפן כספים לא הגיש דוח אי ביצוע פעולה לפי סעיף 141א(א) לפקודה, רשאי הוא להטיל על המפר עיצום כספי כאמור בסעיף 195ב(א), סכום של  600 שקלים חדשים, נכון ליום 1.1.2026, בשל כל חודש מלא של פיגור בהגשת הדוח".
+				97 container
+					98 AXListMarker • 
+					99 text לפי סעיפים 195ה(ב) ו – 195ה(ג) לפקודה, סכום העיצום השנתי יתעדכן ב – 1 בינואר של כל שנה, לפי שיעור עליית המדד. הסכום המעודכן יפורסם ברשומות. 
+				100 container
+					101 AXListMarker • 
+					102 text אי הגשת דיווח, החל מיום 10/10/2026 עשויה לגרור הטלת עיצום כספי על ידי המנהל כאמור לסעיף 195ב(ג) לפקודה. 
+				103 container
+					104 AXListMarker • 
+					105 text למידע נוסף ניתן לפנות 
+					106 link Description: למייל הייעודי של יחידת הנש"פ, Value: mailto:nashap@gmail.com
+					107 text .
+		108 button Description: חזרה לראש הדף, ID: backToTop
+		109 container footerContainer
+			110 heading מידע שימושי, Value: 5
+				111 text מידע שימושי
+			112 content list supportLinks_0
+				113 link Description: לכל השירותים, Value: gov.il/he/services
+				114 link Description: RSS, Value: gov.il/he/general/gov-rss
+				115 link Description: צרו קשר עם משרדי הממשלה, Value: gov.il/he/departments/contact
+				116 link Description: תנאי שימוש, Value: gov.il/he/general/terms_of_use
+			117 heading תמיכה, Value: 5
+				118 text תמיכה
+			119 content list supportLinks_1
+				120 link Description: התקשרו למוקד 1299, Value: tel:1299
+				121 link Description: למענה אנושי בצ'אט - מוקד 1299, Value: mygovchat.gov.il/icr/bot.aspx?l=3
+				122 link Description: תמיכה טכנית בשירותים מקוונים, Value: gov.il/he/departments/topics/online_forms1
+				123 link Description: מוקד מענה ממשלתי מרכזי, Value: gov.il/he/departments/central-government-call-center/govil-landing-page
+				124 link Description: פנייה לאבטחת מידע, Value: gov.il/he/departments/general/contact-sec
+			125 heading מידע נוסף, Value: 5
+				126 text מידע נוסף
+			127 content list supportLinks_2
+				128 link Description: אודות האתר, Value: gov.il/he/general/aboutus
+				129 link Description: הצהרת נגישות, Value: gov.il/he/general/accessibility_statement
+				130 link Description: מפת האתר, Value: gov.il/he/sitemap
+				131 link Description: חופש המידע, Value: gov.il/he/general/gov_freedom_of_information
+				132 link Description: שימוש בקבצי "cookies", Value: gov.il/he/departments/general/using_files_cookies
+			133 content list networksList
+				134 link Description: פייסבוק מערך הדיגיטל הלאומי, Value: facebook.com/israelGov
+				135 link Description: טוויטר מערך הדיגיטל הלאומי, Value: twitter.com/israelgov
+				136 link Description: יו טיוב מערך הדיגיטל הלאומי, Value: youtube.com/channel/UCqGqEABdf5Q0wlxEnc6RH5w
+				137 link Description: לינקדאין מערך הדיגיטל הלאומי, Value: linkedin.com/company/gov.il/
+				138 link Description: טלגרם מערך הדיגיטל הלאומי, Value: t.me/israelgov
+		139 button (collapsed) Description: עוזר ה-AI הממשלתי, ID: chat-pill-button, Secondary Actions: Expand
+
+The focused UI element is 0 AXWebArea הודעה בדבר חובת הדיווח מכח סעיף 141א לפקודת מס הכנסה – תיקון חקיקה מיום 31.3.2026 רשות המסים בישראל, URL: gov.il/he/pages/pa071026-1

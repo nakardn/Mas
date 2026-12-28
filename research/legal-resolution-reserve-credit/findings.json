@@ -1,0 +1,42 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Enacted reserve-credit schedules, commencement and related National Insurance clause.",
+  "findings": [
+    {
+      "id": "סעיף_39ב",
+      "number": "39ב",
+      "capturedTextSha256": "0edc3213642791ba0254dc78f88329479c13013542c75e03fca9e2c31066f631",
+      "snapshotHtmlSha256": "2dce81a4cb1fbe942fc0384406a57ca290bc0f2ea9986384bbb766948bbdf36e",
+      "question": "How does Amendment 283 distinguish the ordinary and temporary reserve credit schedules?",
+      "result": "supported",
+      "conclusion": "The Act commenced on 1 January 2026. Under its temporary rule for tax years 2026 and 2027, qualifying service in the preceding year earns 0.5 point at 30–39 days, 0.75 at 40–49 and 1 at 50, plus 0.25 for each complete additional five days to a four-point cap. The ordinary text starts at 0.75 at 20 days, adds 0.25 for each complete further five days and also caps at four points.",
+      "basis": [
+        {
+          "sourceId": "gazette3461",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Clauses 1–2 and 4(a), printed 26",
+          "finding": "Enacts both schedules, uses preceding-year qualifying combatant reserve service, sets commencement and dates the temporary override."
+        },
+        {
+          "sourceId": "gazette3461",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Clauses 3 and 4(b), printed 26",
+          "finding": "Separately amends the National Insurance minimum reserve benefit from 68% to 95%, applying to benefits for periods from commencement."
+        }
+      ],
+      "temporalLimits": [
+        "Publication on 23 November 2025 precedes commencement. The temporary credit schedule runs through 31 December 2027."
+      ],
+      "remaining": [
+        "Verify qualifying days and certificate, current law for the claimed year, income-tax capacity and actual payroll or return treatment. The related National Insurance calculation is separate."
+      ],
+      "sources": [
+        "gazette3461"
+      ]
+    }
+  ]
+}

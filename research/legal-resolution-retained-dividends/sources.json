@@ -1,0 +1,126 @@
+{
+  "checked": "2026-11-17",
+  "sources": [
+    {
+      "id": "amendment277",
+      "title": "Amendment 277 · final Act, Gazette 3343",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_5396731.pdf",
+      "path": "dist/legal/evidence/amendment-277.pdf",
+      "readScope": "PDF pp. 7-13. The 2% addition, protections, advances, commencement, application and transitions.",
+      "capture": "Knesset copy of the final Gazette.",
+      "bytes": 257583,
+      "sha256": "ed0c6396e5b4a75846b81a219f9c71071aaa3761245eaa6e8362b60765ac4d18"
+    },
+    {
+      "id": "updated7",
+      "title": "Tax Authority · Circular 7/2025, update 1",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-191025/he/IncomeTax_professional-directives-080226.pdf",
+      "path": "research/company-shareholder/circular07-2025-updated2026.pdf",
+      "readScope": "PDF pp. 10-15 and 20-23. Thresholds, protections, collection, reporting, transitions and worked example 4.",
+      "capture": "Retained official PDF and page text.",
+      "bytes": 401995,
+      "sha256": "69a89debfd3f4760d333025a7e1b900138da952f03299c36587774a15f1ada4b"
+    },
+    {
+      "id": "circular02",
+      "title": "Tax Authority · Circular 02/2026 on tax-paid intercompany dividends",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-250126-1/he/IncomeTax_professional-directives-250126-1.pdf",
+      "path": "research/company-shareholder/circular02-2026.pdf",
+      "readScope": "PDF 3, 6, 10–11, 14, 18–21 and 23–26: selected thresholds, worked examples and regulation 2–5 guidance.",
+      "capture": "Retained official PDF and page text.",
+      "bytes": 1126532,
+      "sha256": "72c686020c9fda4c51076916eab614102a82491205ef331af03cd73fccdc1350"
+    },
+    {
+      "id": "gazette12040",
+      "title": "Tax-paid dividend regulations · Gazette 12040",
+      "url": "https://olaw.org.il/takanot/takanot-12040.pdf",
+      "path": "research/company-shareholder/gazette12040.pdf",
+      "readScope": "PDF 2–4: final regulations 1–7 and dated publication footers.",
+      "capture": "Final Israeli Gazette publication; copy retained from a third-party archive.",
+      "bytes": 81857,
+      "sha256": "21c633ebb1f1b0d252e428d0bb6286e14377086f7c7219e91dcab1d5d30eac53"
+    },
+    {
+      "id": "form1214",
+      "title": "Tax Authority · Form 1214 for 2025",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2026_1214-2025.pdf",
+      "path": "dist/legal/evidence/excess-form1214-2025.pdf",
+      "readScope": "PDF 2, fields 073, 167 and 169.",
+      "capture": "Retained official publication.",
+      "bytes": 901154,
+      "sha256": "54e28d14911f3b8ae6d2268ef9746ada1f844f2329a446060476a108cbd6c939"
+    },
+    {
+      "id": "form1281",
+      "title": "Tax Authority · Annex 1281, January 2026 revision",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2026_itc1281.pdf",
+      "path": "research/company-shareholder/form1281-2025.pdf",
+      "readScope": "PDF 1–2, annex Parts B, C and D.",
+      "capture": "Retained official publication.",
+      "bytes": 356510,
+      "sha256": "013e05db91d6ba0969574d681202f387760bf0a0214fa40d1c7efdccd721c074"
+    },
+    {
+      "id": "instruction9",
+      "title": "Tax Authority · Instruction 9/2026",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-09-2026/he/IncomeTax_inst-09-2026.pdf",
+      "path": "research/company-shareholder/instruction09-2026.pdf",
+      "readScope": "PDF 16, 17, 19 and 23, annual company return and Annex 1281 mapping.",
+      "capture": "Retained official publication.",
+      "bytes": 2202941,
+      "sha256": "3d8b4fb49b6bc01ae0a478ff3f42237302bef96ec4354f9a5d9a36553d89ac4c"
+    },
+    {
+      "id": "ordinance77",
+      "title": "Income Tax Ordinance · deemed dividends and assessments",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "readScope": "PDF pp. 82-84, 89-90 and 146. Deemed dividends, section 81F, definitions, assessments and interest.",
+      "capture": "Retained official publication.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "circular20",
+      "title": "Tax Authority · Circular 20/2018 on deemed dividends",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-20-2018/he/Policy_IncomeTaxProfessionalInst_hoz-20-2018-acc.pdf",
+      "path": "dist/legal/evidence/deemed-circular2018.pdf",
+      "readScope": "PDF 3–6 and 8, five-year condition, historical examples, collection and subsequent distribution and share-sale treatment.",
+      "capture": "Retained official publication.",
+      "bytes": 326281,
+      "sha256": "980ac6aa7bb8002f063abc6ac34d4b7c5edb3d0ebd030bb69327bd7c6e2db8e4"
+    },
+    {
+      "id": "hcj-amendment-277",
+      "title": "Supreme Court sitting as High Court of Justice / HCJ 35810-08-25 and 6251-11-25",
+      "url": "https://img.haarets.co.il/bs/0000019d-f373-d369-a19d-f37f5da00000/0e/a2/71381691440a969f54a5f409e355/download.pdf",
+      "path": "research/legal-resolution-retained-dividends/hcj-amendment-277.pdf",
+      "readScope": "PDF pp. 8-10, 39 and 49. The two main arrangements and the disposition.",
+      "capture": "Full court judgment in a PDF copy hosted by Haaretz.",
+      "bytes": 339872,
+      "sha256": "513f200cbb420d3ef567c83098056305b60b418271bd1c2a02ff4cf9756a810d"
+    },
+    {
+      "id": "dhcj-51150",
+      "title": "Supreme Court / DHCJ 51150-05-26",
+      "url": "https://psikan.com/rulings/%D7%93%D7%A0%D7%92%D7%A5-51150-05-26/328adfdeea804c3c87c202c4b5b612d6",
+      "path": "research/legal-resolution-retained-dividends/dhcj-51150-pages.json",
+      "readScope": "Decision pp. 2, 5-6. Procedural history, reasoning and refusal of further hearing.",
+      "capture": "Numbered court decision text as transcribed by Psikan.",
+      "bytes": 17827,
+      "sha256": "10905c5494531e9bfc8cac66438071828a13287b95d687ac7182ef3cd577d523",
+      "format": "web"
+    },
+    {
+      "id": "owner-advances-2025",
+      "title": "Tax Authority / 2025 advance payments under section 62A, 23 December 2025",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-231225-1/he/spokesman_announcment_pa231225-1.pdf",
+      "path": "research/legal-resolution-retained-dividends/tax-authority-2025-owner-advances.pdf",
+      "readScope": "PDF p. 1. Subject and reason for the two reporting alternatives.",
+      "capture": "Retained official Tax Authority PDF.",
+      "bytes": 160121,
+      "sha256": "d208972f06945cc4651df94e528f229677897e4b8966e6f7c2c2a90ed0df11a5"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "checked": "2026-11-08",
+  "scope": "Selected statutory insurance-business profit and acquisition-timing components under sections49–53. Comprehensive legal, regulatory, industry-arrangement and effective-date review remains pending.",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "PDF49: actual Hebrew49–53 read and rendered. General receipts/reserves/claims/expenses and current/prior-year cessation; actuarial adaptation; acquisition incurred/agent-credit timing; majority-abroad investment-income comparison; nonresident paid-premium OR connections, authorized-route exception,10%deemed profit and Director-satisfactory report alternative.",
+      "sourceReconciliation": "The adjacent2024military-service deposit provision and commencement footnote explicitly concern53א. The structured53entry retains an adjacent annotation. Raw Hebrew is preserved; that annotation is not used as a new commencement or substantive insurance amendment."
+    },
+    {
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "PDF70: Tax Authority personal life-insurance risk-premium relief context, distinct from savings and insurer-business profit. Supports the bridge to the existing personal45A/47tool only. Not insurer-reserve or IFRS17tax guidance."
+    },
+    {
+      "path": "dist/legal/evidence/insurer-regulator2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/news/press_0083/he/Commisioner%20Report%20Design%20B_chapter2%20ver6_digital.pdf",
+      "bytes": 2699784,
+      "sha256": "2adc0a0c6499b94ed0ecc3ef614f529a18a17d96e763d075fcbcf1f6ee983f7e",
+      "readScope": "Capital Market Authority2024annual report chapter2, PDF6 IFRS17implementation paragraph and PDF7reporting context read as text. Financial-statements implementation from2025 is regulatory/accounting context, not a Tax Authority tax-deductibility ruling. Other report subjects were not comprehensively reviewed."
+    }
+  ],
+  "captureLimits": [
+    "Tax Authority taxes-glossary official search text was located; direct browser and HTTP retrieval returned403. No retained full glossary article or comprehensive article review is claimed.",
+    "No Tax Authority IFRS17tax ruling or complete current insurer industry arrangement was established in this research. Accounting/actuarial/tax reconciliation stays external and unresolved.",
+    "pypdf emitted an XForm decoding warning for the regulator report;14page text records were written. Only the identified readable paragraphs support the accounting-context note."
+  ],
+  "comprehensiveReviews": {"legal":"pending","regulations":"pending","effectiveDate":"pending"}
+}

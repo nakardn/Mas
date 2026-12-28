@@ -1,0 +1,62 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Complete section1 on PDF5–7 freshly rendered and visually inspected against every captured definition and nested condition. Source-list footnotes and start of2 are context, not newly reviewed enactments.",
+      "capture": "Retained original reused unchanged; official URL opened7November2026."
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial reading copy · revision3080806",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "Complete section1 text and HTML read; per-entry hashes bind this comparison. Whole snapshot hash does not claim reading every entry.",
+      "capture": "Retained original reused unchanged."
+    },
+    {
+      "id": "amendment201",
+      "title": "Final employer-terminology act · Income Tax Amendment201",
+      "path": "research/legal-review-definitions/amendment201.pdf",
+      "url": "https://fs.knesset.gov.il/19/law/19_lsr_306572.pdf",
+      "bytes": 94396,
+      "sha256": "cda764185bea9314c0a2b0edb6e4747b63e9da5f78d227c94102bbe95f074846",
+      "readScope": "Cover PDF1 and actual PDF4/printed602 visually inspected; section2 inserts the employer definition. Other laws and full act/later chain not certified.",
+      "capture": "Captured directly from official Knesset host7November2026 by Invoke-WebRequest. Web-reader open returned474; the direct official binary download succeeded and was verified as a seven-page Gazette PDF."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-definitions/law-005.png",
+      "bytes": 352870,
+      "sha256": "aeacd8a7e5e392c2b47b1f029a99d8399ea9f148bd3564d8a756c12619934022"
+    },
+    {
+      "path": "research/legal-review-definitions/law-006.png",
+      "bytes": 297957,
+      "sha256": "180e26fe57955a774e13eea823323be7301cd2a361804cc02791e7259a7c99af"
+    },
+    {
+      "path": "research/legal-review-definitions/law-007.png",
+      "bytes": 327482,
+      "sha256": "a28f4b8120467a75d63cc5e79544d0686f0db8a943a52548a97ce37ffef1acdc"
+    },
+    {
+      "path": "research/legal-review-definitions/amendment201-1.png",
+      "bytes": 67522,
+      "sha256": "4c6e11f81eae3141303bd2f83a7474864ec802a0af5f527b134bd4e0e0166860"
+    },
+    {
+      "path": "research/legal-review-definitions/amendment201-4.png",
+      "bytes": 157678,
+      "sha256": "48593322c2003022305e5128016eb08efcba1302ab791a07cb8b3ed9ed6efaa1"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "payroll-2026.pdf",
+      "title": "Tax Authority April 2026 payroll booklet",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "hosting": "official",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "file": "east-july09-mirror.pdf",
+      "title": "Tax Authority 9 July eastern-locality instruction, superseded list",
+      "url": "https://www.capitax.co.il/Attachments/09072026.pdf",
+      "hosting": "third-party mirror of official document",
+      "bytes": 134804,
+      "sha256": "1254bafa165e1ba7b091ef1e58a9a306f2dee3de93a2fc4c77dd9bdbefaf8ef9"
+    },
+    {
+      "file": "east-july21-mirror.pdf",
+      "title": "Tax Authority 21 July Barkan correction",
+      "url": "https://www.capitax.co.il/Attachments/21072026.pdf",
+      "hosting": "third-party mirror of official document",
+      "bytes": 150084,
+      "sha256": "62c27b428447b699b70de738502aa4943620dc6ec0f649847702180d43475c68"
+    },
+    {
+      "file": "east-august02-mirror.pdf",
+      "title": "Tax Authority 2 August corrected coded locality list",
+      "url": "https://www.capitax.co.il/Attachments/02082026-1.pdf",
+      "hosting": "third-party mirror of official document",
+      "bytes": 164958,
+      "sha256": "429f76a62d5ec726d05693c15a24798a2aec3c955ac36df26e9e2edada2ee050"
+    },
+    {
+      "file": "shift-extension-gazette-mirror.pdf",
+      "title": "Gazette 11801 page 1420, 23 March 2025 extension",
+      "url": "https://www.capitax.co.il/Attachments/23032025.pdf",
+      "hosting": "third-party mirror of official document",
+      "bytes": 23390,
+      "sha256": "d0e13d1eefc6c4b40be223bbaf2c7698411a16caf747d2f1479c8d92f1da0992"
+    },
+    {
+      "file": "shift-instruction-mirror.pdf",
+      "title": "Tax Authority 24 March 2025 shift-extension instruction",
+      "url": "https://www.capitax.co.il/Attachments/24032025.pdf",
+      "hosting": "third-party mirror of official document",
+      "bytes": 124111,
+      "sha256": "e0da8d29ddd0e459e6a8d4d89dfd2e20498fb225876a30f087e580578d42b0de"
+    }
+  ],
+  "additionalOfficialServices": [
+    {
+      "url": "https://www.gov.il/he/service/itc1312",
+      "access": "official indexed content read"
+    },
+    {
+      "url": "https://www.gov.il/he/service/tax-relief-new-immigrants",
+      "access": "official direct text read; cohort end date differs from older indexed excerpts; no arrival dates hardcoded into product eligibility"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/pa090124-2",
+      "access": "official index excerpts read; direct fetch blocked; mirrored official circulars labelled"
+    }
+  ],
+  "comprehensiveLegalReview": "pending",
+  "comprehensiveEffectiveDateReview": "pending",
+  "comprehensiveRegulationsReview": "pending"
+}

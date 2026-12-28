@@ -1,0 +1,20 @@
+{
+  "checked": "2026-11-06",
+  "currentGuide": {
+    "url": "https://www.gov.il/he/pages/immigrant-guide-1?chapterIndex=3",
+    "discovered": "Actual annotation link in KnessetMMM PDF2 footnote7",
+    "webReader": "403Forbidden",
+    "shell": "Cloudflareblocked; no content reliedupon"
+  },
+  "specialRules": {
+    "title": "כללי מס הכנסה (זיכוי לעולים במקרים מיוחדים), תשל״ח–1977",
+    "officialHostCapture": "Notfound in observed BTLcompanion index. No actual1977gazette captured.",
+    "secondaryDiscovery": [
+      "Wikisource",
+      "Hilan",
+      "Psakdin"
+    ],
+    "primaryEvidenceUsedInstead": "2025TaxAuthorityguide PDF68–69 explicitly42/54service/study andrequestconditions",
+    "referenceFromOfficialGuide": "KovetzTakanot3769,18October1977,p415;4169,1October1980,p84"
+  }
+}

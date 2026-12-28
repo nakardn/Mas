@@ -1,0 +1,23 @@
+✔ 50%is not a majority; the first six-decimal unit above the boundary is (0.8338ms)
+✔ Largest at-most-five groups preserve individual counts rather than total holders (0.1877ms)
+✔ Actual grouped people use one supplied count; no relationship graph or double count is invented (0.2171ms)
+✔ Official example3selected nucleus keeps50/100versus60/110and its other50units explicit (0.4091ms)
+✔ Official example2preserves full20attribution,64/125and printed4-unit ownership gap (0.2342ms)
+✔ Current majority survives a supplied dilution that shows no majority (0.149ms)
+✔ No majority shown is not a negative company classification and unmapped rights are visible (0.1632ms)
+✔ 80%subsidiary boundary is inclusive and needs actual parent-company status (0.241ms)
+✔ Public-parent more-than20test applies with separate accounting and publication conditions (0.1586ms)
+✔ Listed/government branches stay distinct and bonds alone cannot create public interest (0.1439ms)
+✔ Invalid units,overlaps,precision,denominators and truthy scope coercions fail explicitly (0.2858ms)
+✔ Input records remain unchanged and CSV preserves snapshot/mapping facts and protects formulas (0.8854ms)
+✔ Actual source bytes and public links retain scoped read provenance and conflicts (16.0132ms)
+✔ 76links both limited calculations while comprehensive review remains pending (3.7773ms)
+✔ Workspace binds the actual host,clears stale scope and disables hidden exercise fields (1.4188ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 121.6937

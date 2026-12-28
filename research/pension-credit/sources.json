@@ -1,0 +1,45 @@
+{
+  "purpose": "Bounded45A pension-credit research; sources reused or captured; read scopes are intentionally limited",
+  "sources": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "scope": "Complete sections45A and47 from structured transcription; complete45A visually checked against PDF46. Section1 taxable-income definition visually checked against PDF5. No whole-Ordinance audit.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "capturedOrReusedOn": "2026-11-06"
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "scope": "PDF62–64 section47 discussion; PDF71–72 section45A discussion and examples; PDF96 summary. PDF71,72,96 visually inspected. No whole-guide audit.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "capturedOrReusedOn": "2026-11-06"
+    },
+    {
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "scope": "PDF12 limits visually inspected; no whole-booklet audit.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "capturedOrReusedOn": "2026-11-06"
+    },
+    {
+      "path": "research/pension-credit/annual-booklet-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "scope": "Cover/contents/intro and PDF12 limits; PDF12 visually inspected.2025 taxyear, updated21January2026; no whole-booklet audit.",
+      "bytes": 652237,
+      "sha256": "c86ad63b6ed736bb8429dcc7049f94533325dc27a26267aa8fd58590224e7066",
+      "capturedOrReusedOn": "2026-11-06"
+    },
+    {
+      "path": "research/pension-credit/circular04-2008.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-inst-04-2008/he/Policy_IncomeTaxInst_hor04-2008.pdf",
+      "scope": "PDF8–13 read as historical amendment153 implementation only.2007 amounts/rates are not current fixtures. No whole-circular audit.",
+      "bytes": 863785,
+      "sha256": "5c5abef2efd809402713dd5cbe8560fe9af4cc8c50b06e0209aa22869e49a9a4",
+      "capturedOrReusedOn": "2026-11-06"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "All target text195A–214D on actualPDF150–156 freshly rendered and visually inspected; preceding194A/195 and following215 are boundary context.",
+      "capture": "Retained original reused unchanged; whole-file hash identifies copy, not a new complete current-law certificate."
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial reading copy · revision3080806",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "All52target entries read in full, including all nested conditions; per-entry text/HTML hashes bind compared boundaries.",
+      "capture": "Retained original reused unchanged."
+    },
+    {
+      "id": "payroll-2026",
+      "title": "Tax Authority April2026 payroll booklet · selected administrative amounts",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "ActualPDF15freshly rendered/visually inspected for195B/195Jfive monetary rows. Other rows/pages not newly audited.",
+      "capture": "Retained original captured6November reused; current direct web open returned403. No new capture claimed."
+    },
+    {
+      "id": "amendment272",
+      "title": "Final Amendment272 · selected AMLinformation-exchange clauses and commencement",
+      "path": "research/legal-review-exemptions/amendment272.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law272/he/LegalInformation_kesher_%D7%A1%D7%A4%D7%A8%20%D7%94%D7%97%D7%95%D7%A7%D7%99%D7%9D-3205.pdf",
+      "bytes": 216567,
+      "sha256": "66380f3fa933a6e726a0bc9400a3db7dafe28e01bc988ab8053c0e6d7967d80a",
+      "readScope": "ActualPDF2–4freshly rendered/visually inspected; sections8/9/11onPDF3–4verify214B/214Cchanges and1October2024commencement. Other visible clauses are context, not a newly completed review of every reporting provision.",
+      "capture": "Retained official original captured6November reused unchanged; current direct web open returned403."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-collection/law-150.png",
+      "bytes": 294004,
+      "sha256": "fcd4cca50232e469efdaa42df27c0360747ba07c6ad1d5c455de27c5e7ca6228"
+    },
+    {
+      "path": "research/legal-review-collection/law-151.png",
+      "bytes": 285473,
+      "sha256": "0ae28e1549f9e234568090bf1c2fa41eb1bf633f372c399c0b218b141bf9291e"
+    },
+    {
+      "path": "research/legal-review-collection/law-152.png",
+      "bytes": 270145,
+      "sha256": "a2d525688f6293ded2862f16e29d237aaf6f8c1be9e80633305b0af9aaa087a4"
+    },
+    {
+      "path": "research/legal-review-collection/law-153.png",
+      "bytes": 267080,
+      "sha256": "be228e3a048140b860d4733c7918c2c3ae4711694dc437bd8acaf669f9a2a11a"
+    },
+    {
+      "path": "research/legal-review-collection/law-154.png",
+      "bytes": 286906,
+      "sha256": "2f4f0e38c617f25a03d69fa643807fd471f07714251d40516940fad47b039c48"
+    },
+    {
+      "path": "research/legal-review-collection/law-155.png",
+      "bytes": 271210,
+      "sha256": "4653d85ddcebf4207c022001da373707f1fc2bd69be97dfd36e6bed1226f674c"
+    },
+    {
+      "path": "research/legal-review-collection/law-156.png",
+      "bytes": 284711,
+      "sha256": "8b33a31b301d662d2cadc74bb6c9c621339b42a261db432e1c0675d46d2252e1"
+    },
+    {
+      "path": "research/legal-review-collection/payroll-15.png",
+      "bytes": 166824,
+      "sha256": "0d960b5fbc8fbfcd3a7ea34149509a9ea0e6842ed68b54db901b5df92281577d"
+    },
+    {
+      "path": "research/legal-review-collection/amendment272-2.png",
+      "bytes": 183127,
+      "sha256": "7eaf47a7a943d0ef4d00011d5d29cb7b239fa16412987a4ce1b665305c1a7890"
+    },
+    {
+      "path": "research/legal-review-collection/amendment272-3.png",
+      "bytes": 199979,
+      "sha256": "f9da7ebf864265daac21499a0d85c8c46085dad462d7a70f494af7d0684f44f5"
+    },
+    {
+      "path": "research/legal-review-collection/amendment272-4.png",
+      "bytes": 126369,
+      "sha256": "eed1ea93a1187c5af30a64f85335b88beaff6a15ee2ee0b3961fe0b9dabe2b5c"
+    }
+  ]
+}

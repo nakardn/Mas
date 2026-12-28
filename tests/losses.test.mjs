@@ -1,0 +1,27 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {lossRoute} from '../dist/losses.mjs';
+const established={verified:'yes',books:'yes',loss:20000,income:80000};
+test('A current domestic business loss offsets eligible salary in the same year',()=>{const r=lossRoute(established);assert.equal(r.status,'calculation');assert.equal(r.used,20000);assert.equal(r.incomeAfter,60000);assert.equal(r.remaining,0);});
+test('A prior-year loss cannot automatically offset salary',()=>{const r=lossRoute({...established,type:'carried-business'});assert.equal(r.status,'review');assert.equal(r.used,undefined);});
+test('All three cessation/salary exception conditions are necessary independently',()=>{const base={...established,type:'carried-business',noBusinessIncome:'yes',ceased:'yes',ordinaryOrigin:'yes'};assert.equal(lossRoute(base).used,20000);for(const key of ['noBusinessIncome','ceased','ordinaryOrigin']){assert.equal(lossRoute({...base,[key]:'no'}).status,'unavailable');assert.equal(lossRoute({...base,[key]:'unknown'}).status,'review');}});
+test('Carried losses can target business income or a business capital gain without the salary exception',()=>{for(const target of ['business','business-gain']){const r=lossRoute({...established,type:'carried-business',target});assert.equal(r.status,'calculation');assert.equal(r.used,20000);}});
+test('Unverified loss recognition or records never produces plausible offset numbers',()=>{for(const key of ['verified','books'])for(const value of ['unknown','no']){const r=lossRoute({...established,[key]:value});assert.equal(r.status,'review');assert.equal(r.used,undefined);assert.equal(r.incomeAfter,undefined);}});
+test('Foreign, capital and building loss routes remain distinct from domestic business arithmetic',()=>{for(const [type,section] of [['foreign','29'],['capital','92'],['building','28']]){const r=lossRoute({...established,type});assert.equal(r.status,'separate');assert.ok(r.sections.includes(section));assert.equal(r.used,undefined);}});
+test('Special investment-income targets require separate rule and election analysis',()=>{for(const type of ['current-business','carried-business'])assert.equal(lossRoute({...established,type,target:'other'}).status,'separate');});
+test('Offset is capped at eligible income and remaining principal is preserved',()=>{const r=lossRoute({...established,loss:100000,income:80000});assert.equal(r.used,80000);assert.equal(r.remaining,20000);assert.equal(r.incomeAfter,0);});
+test('Zero loss and zero income are real zero results, not validation failures',()=>{for(const [loss,income] of [[0,0],[0,80000],[20000,0]]){const r=lossRoute({...established,loss,income});assert.equal(r.status,'calculation');assert.equal(r.used,0);assert.equal(r.remaining,loss);assert.equal(r.incomeAfter,income);}});
+test('Offset arithmetic conserves both income and loss over a sweep of independent inputs',()=>{for(const loss of [0,0.01,1000,20000,1000000])for(const income of [0,.01,500,80000,2000000]){const r=lossRoute({...established,loss,income});assert.ok(Math.abs(r.used+r.remaining-loss)<1e-8);assert.ok(Math.abs(r.used+r.incomeAfter-income)<1e-8);assert.ok(r.used>=0&&r.used<=income&&r.used<=loss);}});
+test('Invalid values and unknown routes fail explicitly',()=>{for(const k of ['loss','income'])for(const v of [-1,NaN,Infinity,'100'])assert.throws(()=>lossRoute({...established,[k]:v}),RangeError);for(const args of [{type:'anything'},{target:'rent'},{ceased:true},{books:'maybe'}])assert.throws(()=>lossRoute(args),RangeError);});
+test('same-building rent uses the verified opening loss in sequence and preserves cents', async () => {
+ const {rentalLossCarryforward} = await import('../dist/losses.mjs');
+ const years = [{year:2024,income:6000.01},{year:2025,income:0},{year:2026,income:14000}];
+ const inputs = {openingLoss:17000,firstYear:2024,confirmed:true,years};
+ const result = rentalLossCarryforward(inputs);
+ assert.deepEqual(result.rows.map(r=>r.used), [6000.01,0,10999.99]);
+ assert.deepEqual(result.rows.map(r=>r.remaining), [10999.99,10999.99,0]);
+ assert.equal(result.rows.at(-1).incomeAfter, 3000.01);
+ assert.equal(result.used, 17000);
+ assert.throws(()=>rentalLossCarryforward({...inputs,years:[years[0],years[2]]}), /every year/);
+ assert.throws(()=>rentalLossCarryforward({...inputs,confirmed:false}), /same building/);
+});

@@ -1,0 +1,1600 @@
+{
+  "checked": "2026-11-06",
+  "scope": "All37captured GeneralProvisions entries(legalPartXII,internalpart-16), bounded clause-by-clause retained-source comparison; all comprehensive statuses remain pending.",
+  "reviews": [
+    {
+      "number": "229",
+      "id": "סעיף_229",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The appointment power and its stated purpose and appointee categories agree.",
+      "pdfPages": [
+        159
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "229",
+          "finding": "Finance Minister may appoint Director, assessing officers and other officials/persons as needed for proper execution of the Ordinance.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b60c526ee8bbbb61e12d0a0e35236298fed6d57615d261279d5f6135c7afb49d",
+      "snapshotHtmlSha256": "784e55591a5df172ebb5703d316bd3ee6718a8452080fdbb129c93128130de3a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "230",
+      "id": "סעיף_230",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The Director’s concurrent assessing-officer powers agree.",
+      "pdfPages": [
+        159
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "230",
+          "finding": "Assessing-officer powers are also vested in the Director; no further condition is inserted.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "0450dae66a4ff3b39828bf9b5b3b7935445f521949eb1e4fb209f7892fe66ade",
+      "snapshotHtmlSha256": "b9256f107ff842a89c60b9114c7a05617d6e09650b03244382301f5c90d1f2ea",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "230א",
+      "id": "סעיף_230א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The conditions, judicial actor and content of a compulsory attendance order agree.",
+      "pdfPages": [
+        159
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "230A prerequisites",
+          "finding": "At least two lawful requests, separated by at least30days and not more than a year; failure to attend and absence of notification of a reasonable reason.",
+          "result": "aligned"
+        },
+        {
+          "clause": "230A decision",
+          "finding": "Magistrates Court judge or registrar may act on the assessing officer’s application; power is discretionary.",
+          "result": "aligned"
+        },
+        {
+          "clause": "230A order",
+          "finding": "Order requires attendance before the assessing officer at its specified place and time.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Actual lawful demands/service, reasonable excuse, judicial procedure and the particular attendance obligation are not decided or timed by this comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6a74a908ba844144f47517e2908f9c3c76e1e0f30c62708a3441e74ea0c56c1f",
+      "snapshotHtmlSha256": "a2fb28d5ea63df1d538bff632f5a0629a5cba9a550bfd9e65d640f24458db419",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "231",
+      "id": "סעיף_231",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both confidentiality and the expressly bounded spouse-disclosure exception agree.",
+      "pdfPages": [
+        159
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "231(a)",
+          "finding": "Official performer/employee must treat specified income documents/information/returns/assessment lists and copies as confidential and a personal trust.",
+          "result": "aligned"
+        },
+        {
+          "clause": "231(b)",
+          "finding": "Spouses may obtain details of the other spouse’s131or135return and income set by the assessing officer/court only for the period married and living together.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "This exception is not a blanket public/FOI release. Actual spouse identity, period, authority, privacy and later applicable disclosure rules need separate evidence."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "bbb56ba2722ecc3e2cf02d38b03c8351b0943747671af2747aecc24f43300fb3",
+      "snapshotHtmlSha256": "5efdcc1a85475b5f34f5ea8323fdf8af1751ea4004cc26a76a2ca21c27e3409c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "232",
+      "id": "סעיף_232",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The noncompulsion rule and its tax-administration/criminal-prosecution exceptions agree.",
+      "pdfPages": [
+        159
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "232 protected person/information",
+          "finding": "Appointed or employed person is ordinarily not compelled to show tax return/document/assessment or disclose information learned in performance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "232 exceptions",
+          "finding": "Disclosure may be required to the extent needed to operate the Ordinance or institute/try an income-tax offence prosecution.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "94025ce73f06f45eeebbe293baf089710223781ea9dc7e694741c931d5a00dfe",
+      "snapshotHtmlSha256": "744b1d95851ec19227e5daa8952db6701d2d9f41d88a24a271ec91b1ed2d10bf",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "233",
+      "id": "סעיף_233",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The publication power, correction/access mechanisms and approved class exclusion agree.",
+      "pdfPages": [
+        159
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "233(a) publication",
+          "finding": "Minister may prescribe manner/place and publish taxpayer taxable income for a specified year from return, assessment or court determination.",
+          "result": "aligned"
+        },
+        {
+          "clause": "233(a) correction/access",
+          "finding": "Taxpayer-requested correction follows objection/appeal changes; public inspection at prescribed times/places and certified copies for the prescribed fee.",
+          "result": "aligned"
+        },
+        {
+          "clause": "233(b)",
+          "finding": "Finance Committee approval is required for ministerial exclusion of a taxpayer class.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Whether a publication regime/order is actually in use, current fees, access mechanisms and privacy compatibility were not determined."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "4dab0dd85b6c839527f00213cd4b86e995441b975e6446ffed7f726abc154da5",
+      "snapshotHtmlSha256": "9024161448092ee5a34a0d048b1c409f6b78be992d0d2f24f367b941f5b034a4",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "234",
+      "id": "סעיף_234",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The disclosed-secret offence wording and historical printed sanction agree across the retained copies.",
+      "pdfPages": [
+        159,
+        160
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "234 conduct",
+          "finding": "Possession/control of specified income material; unauthorized disclosure/attempt or disclosure outside the Ordinance’s purpose.",
+          "result": "aligned"
+        },
+        {
+          "clause": "234 printed sanction",
+          "finding": "Six months imprisonment or100lira is retained in both copies; it is not translated into a current fine.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "PDF160 footnote93 identifies an April1998 general disclosure permission and a later delegation publication; the underlying publications were not read here."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Current currency/penalty substitution, general criminal law, authorizations/delegations, defences and sentencing are not certified."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f7cbc7e984457a3d8daf49d94778066b51e5cf5fdbe38482e15388523b586bf0",
+      "snapshotHtmlSha256": "231f034f0e49f1bbf3761883a4a195879c03f38056576269b2c1dee124f5a6c6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "235",
+      "id": "סעיף_235",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The operative sharing exceptions agree, but the inactive235(g3)slot is labelled expired in the reading copy and repealed in the reference.",
+      "pdfPages": [
+        160
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "235(a)",
+          "finding": "Excludes ordinary disclosure obligations except the Statistics Ordinance and express provisions here.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(b)",
+          "finding": "NI information under384A/its regulations only for the named purposes and to the required extent.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(c)",
+          "finding": "Disclosure to official receiver/court follows a60A Bankruptcy Ordinance order and its specified material/conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(g1)",
+          "finding": "Fine/fee/expense collection centre information follows section9of the2017/2018Economic Efficiency Law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(g2)",
+          "finding": "Employment-service sharing follows13(c)of the2020employment encouragement grant law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(g3)",
+          "finding": "Both retain an inactive slot, but source labels differ:פקעversusבוטל.",
+          "result": "difference"
+        },
+        {
+          "clause": "235(g4)(1)",
+          "finding": "Specified Accountant General/authorized-recipient sharing uses employer166returns only as needed for10(c)estimate under the2025/2026public-service salary law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(g4)(2)",
+          "finding": "Personal-information exclusion uses the Privacy Protection Law definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(d) opening",
+          "finding": "231/232/234duties extend with required adaptations to recipients performing the named official functions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(d)(1)",
+          "finding": "NI recipient function.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(d)(2)",
+          "finding": "Bankruptcy Ordinance recipient function.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(d)(3)",
+          "finding": "ChapterB2017/2018Economic Efficiency Law function.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235(d)(4)",
+          "finding": "Public-service salary-reduction law function.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "235(g3): reading copy marks(פקע); PDF160prints(בוטל), while its footnote94gives29July2020–28February2022. This is an inactive-status annotation difference, not a restored live sharing permission.",
+        "235(g4)and(d)(4)temporary duration appears in the reading-copy annotations; PDF160footnote95records1April2025–30June2027 and the earlier privacy-definition wording until14August2025. Operative current wording otherwise agrees."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The final temporary salary-sharing enactment, Privacy Protection Amendment13transitions and later extension/repeal chain were not independently captured here.",
+        "Current insolvency terminology and all actual exchange/authorization conditions require applicable-year review. No information is released by this comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "246ecbfe94edf6f4214121651b60797e386da435a84818f23d4005d03609f05b",
+      "snapshotHtmlSha256": "cc5d48bd43f3501cb2d715ce4632e6baa5951e498390cfeb67ea8fb185297284",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "235א",
+      "id": "סעיף_235א",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The four definitions agree; the PDF’s introductory range contains its own corrective footnote.",
+      "pdfPages": [
+        160
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "235A opening",
+          "finding": "Reading copy says235B–235D; printed PDFmain text says235B–235E, with footnote96correcting it to235B–235D.",
+          "result": "difference"
+        },
+        {
+          "clause": "235A professional secret",
+          "finding": "Client/lawyer communications substantively related to the professional service, oral/written and including lawyer’s own relevant notes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235A privileged document",
+          "finding": "A document containing a professional secret.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235A court",
+          "finding": "District court covering the office of the lawyer claiming privilege.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235A judge",
+          "finding": "Court president or deputy president; PDFfootnote97notes replacement of an old judicial title.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy uses the corrected235B–235Dscope. PDF160main text prints235B–235Ebut footnote96expressly says it should be235B–235D. The retainedPDFis preserved; no extra235Eprocedure is invented."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Full enactment/correction history and all substantive privilege/waiver/court interpretation remain unreviewed; matching the corrected range does not decide privilege in a real file."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "5c8436431fd4b059f208ce594cc9cc28262e6cbdb840c1f518985966d12532c1",
+      "snapshotHtmlSha256": "14615eed129c16d5f12ed28ab000ab04789064c3fd56878c697022f71b5c55e9",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "235ב",
+      "id": "סעיף_235ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The override, inspection/seizure powers and claimed-privilege exception agree.",
+      "pdfPages": [
+        160
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "235B duty",
+          "finding": "Notwithstanding the Bar Association Law, the lawyer on an assessing-officer demand must produce possessed documents and permit examination/seizure/other authorized document action.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235B exception",
+          "finding": "No such compliance obligation where the lawyer claims the document is privileged; the following procedural provisions remain separate.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "244d0b1ba511a5a552e0328e639e58156df178cc709cd50b4e8d8df1e17f2546",
+      "snapshotHtmlSha256": "e50b5cc8d75f4cdc81d59ef390dad014eff847ba81e6952c5681a42caaf9e4ec",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "235ג",
+      "id": "סעיף_235ג",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All three claimed-privilege handling and application branches agree.",
+      "pdfPages": [
+        160,
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "235C(a)",
+          "finding": "Take without inspecting; package immediately in lawyer’s presence, seal/name client/sign and deliver to court; same-client documents together; optional lawyer signature/accompaniment and package definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235C(b)",
+          "finding": "If court delivery is impossible, deliver to a judge for transmission; special judge definition includes District and Magistrates Court judges.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235C(c)",
+          "finding": "Client or affected lawyer may apply to court no later than seven days after taking.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The taking/application clock is not the court-action clock in235D. Actual service, calendar/rules, extensions, waiver and privilege determination remain external."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "0760f23aa9f9015000f3ffbb42b36540a6b490e75800e079c410d25d84fdf108",
+      "snapshotHtmlSha256": "b3a806ddb77f0184c4921fee28d4f92062fefb2e07e145c2f96add60a8723c12",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "235ד",
+      "id": "סעיף_235ד",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All five judicial decision branches and hearing safeguards agree.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "235D(a)",
+          "finding": "Court-area judge considers application and examines within seven days after receipt, hears lawyer and may hear assessing officer without showing/disclosing the document.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235D(b)",
+          "finding": "Privileged document returns to lawyer; nonprivileged document goes to assessing officer.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235D(c)",
+          "finding": "Partly privileged document: judge-certified nonprivileged copy and original-equivalent evidentiary treatment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235D(d)",
+          "finding": "Where no235C(c)application is received, document is treated as nonprivileged and delivered to assessing officer.",
+          "result": "aligned"
+        },
+        {
+          "clause": "235D(e)",
+          "finding": "Closed hearing and stated finality.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "No actual legal deadline, privilege finding, review/appeal outcome or effect of later court rules is determined."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a5e6b66d534329e5efaa1042e3d473d73d70552a132ce30f719ce0e74b33dad2",
+      "snapshotHtmlSha256": "f5ee2bcad1bac2f007d03963ffc0e53d174d176d8aab934556077bfcf078b0d1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236",
+      "id": "סעיף_236",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All three representative categories, scope and preserved lawyer rights agree.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236 opening",
+          "finding": "Representation includes appearance before the books-admissibility committee.",
+          "result": "aligned"
+        },
+        {
+          "clause": "236(1)",
+          "finding": "Accountant under the Accountants Law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "236(2)",
+          "finding": "Individual qualified to audit cooperative books under section20of the Cooperative Societies Ordinance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "236(3)",
+          "finding": "Representing tax adviser under the2005regulatory law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "236 saving",
+          "finding": "Does not impair lawyer rights under the Bar Association Law.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Actual current representative qualification/registration/authorization and the complete2005repeal chain are not certified."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "5e0854117ad9f004c6ab628eb3f91618a09acf1f76f943cf3d4901f868f515dc",
+      "snapshotHtmlSha256": "003cf471d5ec5500abea7606f9aa5198ec0826c1e8baa48974fc33ae75641a95",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236א",
+      "id": "סעיף_236א",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236A–236Brepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236א repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236A–236Bas(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236A–236B. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ב",
+      "id": "סעיף_236ב",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236A–236Brepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ב repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236A–236Bas(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236A–236B. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ב1",
+      "id": "סעיף_236ב1",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The independently printed repealed236B1slot agrees.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ב1 repeal slot",
+          "finding": "Both copies separately mark236B1repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ג",
+      "id": "סעיף_236ג",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236C–236Irepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ג repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236C–236Ias(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236C–236I. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ד",
+      "id": "סעיף_236ד",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236C–236Irepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ד repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236C–236Ias(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236C–236I. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ה",
+      "id": "סעיף_236ה",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236C–236Irepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ה repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236C–236Ias(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236C–236I. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ו",
+      "id": "סעיף_236ו",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236C–236Irepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ו repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236C–236Ias(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236C–236I. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ז",
+      "id": "סעיף_236ז",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236C–236Irepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ז repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236C–236Ias(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236C–236I. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ח",
+      "id": "סעיף_236ח",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236C–236Irepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ח repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236C–236Ias(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236C–236I. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "236ט",
+      "id": "סעיף_236ט",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot is expressly covered by the PDF’s printed236C–236Irepeal group.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "236ט repeal slot",
+          "finding": "The reading copy has one(בוטל)slot; the reference explicitly groups236C–236Ias(בוטלו). No operative historical text is reconstructed.",
+          "result": "historical-presentation-difference"
+        }
+      ],
+      "observations": [
+        "Individual-slot versus grouped-repeal presentation: PDF161explicitly names236C–236I. This is the same repealed status, not evidence of an omitted current rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The original repealed duties,2005repeal enactment/commencement and any transitional representation rights have not been reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "237",
+      "id": "סעיף_237",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Notice signature, attendance exception and rebuttable signature presumption agree.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "237(a) ordinary notice",
+          "finding": "Signature by assessing officer/appointee; printed/written signature or officer name can suffice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "237(a) attendance exception",
+          "finding": "A notice requiring a person/witness to attend requires assessing officer or properly authorized person’s signature.",
+          "result": "aligned"
+        },
+        {
+          "clause": "237(b)",
+          "finding": "Purported appointed person’s signature is presumed authentic until disproved.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Actual signature/authentication, electronic delivery and current notice-specific rules remain externally established."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "328b7ff3d2aefdf17d088d943a3bd93899113556bd509973f4789a8cf91c277e",
+      "snapshotHtmlSha256": "4b2fca24846ff39a775f487378dfc19cce11dfb3794ee634ca649154145615b0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "238",
+      "id": "סעיף_238",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Personal/registered-post service, statutory presumptions and refusal treatment agree.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "238(a) delivery",
+          "finding": "Personal delivery or registered post to last-known business/private address.",
+          "result": "aligned"
+        },
+        {
+          "clause": "238(a) presumed date/proof",
+          "finding": "WithinIsrael sixth day after dispatch; abroad day after ordinary postal arrival; sufficient proof properly posted and addressed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "238(b)",
+          "finding": "Refusal of notice sent under(a)is treated as proper service.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "No business-day substitution, actual legal service, deemed-delivery date or objection/appeal deadline is calculated. Applicable courts/statutes and real dispatch evidence remain external."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "efaa0cf4470e479d5769697477ed993c805967eef9815ad1b91ba84f7936e6b5",
+      "snapshotHtmlSha256": "22e5a6d10e0190beede5ef97998e78598fce39eb035c0c8f20ab8c2e8b582b5b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "239",
+      "id": "סעיף_239",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The individually printed239repeal marker agrees.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "239",
+          "finding": "Both retained sources independently mark the section repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The former contents and repeal/transition enactment were not reconstructed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "240",
+      "id": "סעיף_240",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The retained whole-lira rounding sentence agrees.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "240",
+          "finding": "Taxable income and every amount payable under the Ordinance are increased/reduced to the nearest whole lira in the retained wording.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Currency replacement, current filing rounding instructions and any application-specific rule are not certified; no modern universal shekel-rounding engine follows merely from this text."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3ef36667d6410b44cc2bd3b21d218082a28a8f74139b141034434b9a7f727780",
+      "snapshotHtmlSha256": "f2d32d04fd8cefb4fe0ae119c8bea13b03a542e1d93fcd4e1790d1935d275ab4",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "240א",
+      "id": "סעיף_240א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The Director’s foreign-source conversion rulemaking scope agrees.",
+      "pdfPages": [
+        161
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "240A",
+          "finding": "Rules can translate foreign-source income, taxable income, losses, expenses and tax payments into new shekels.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy adds a marked publication annotation for the2003foreign-amount conversion rules. The reference paragraph itself contains the enabling power, not that annotation."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The full2003rules, annual rate/date/category applications, later amendments and declining-rate/foreign-credit interactions are not reviewed here."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8b8938263ae7d35f9ee110e8ba9417f68cf4a7e0ada9956bc4c5998e2624bc7b",
+      "snapshotHtmlSha256": "833682044b5e823b1cefe7eadf93cda4047ea88e66a1b7a7574ff749cdd52829",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "240ב",
+      "id": "סעיף_240ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The form, electronic-information and6111branches agree; the conditional131Cvariant is retained as a separate future-commencement annotation.",
+      "pdfPages": [
+        161,
+        162
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "240B(a)",
+          "finding": "Subject to243(1), Director sets mandatory forms, need not publish in Gazette and prescribes publication method.",
+          "result": "aligned"
+        },
+        {
+          "clause": "240B(b)",
+          "finding": "Required information/reporting must be magnetic where Director demands, under FinanceMinister/FinanceCommittee provisions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "240B(c) opening",
+          "finding": "Financial statements/balance/profit-loss/tax-adjustment6111, online as directed no later than132return filing.",
+          "result": "aligned"
+        },
+        {
+          "clause": "240B(c)(1)",
+          "finding": "Company class.",
+          "result": "aligned"
+        },
+        {
+          "clause": "240B(c)(2)",
+          "finding": "Compulsory double-entry class under130bookkeeping rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "240B(c)(3)",
+          "finding": "Computerized bookkeeping class.",
+          "result": "aligned"
+        },
+        {
+          "clause": "240B(d)(1)",
+          "finding": "Director may exempt(c)(2)/(3)online filing based on defined turnover, generally or by class.",
+          "result": "aligned"
+        },
+        {
+          "clause": "240B(d)(2)",
+          "finding": "Recorded special reasons can allow mechanized filing in TaxAuthority offices under Director conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "240B(c) conditional annotation",
+          "finding": "Reading copy sets out alternative131C(d)/131Cwording beginning on ministerial-order date; PDF162footnote99contains the same conditional change. No commencement is inferred.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "PDF162footnote99and the reading copy preserve the conditional change from“as directed”to131C(d)/131Cprocedure after applicable rules/order. The actual commencing order was not verified.",
+        "Official2025-and-onward6111explanation PDF4says no print/attachment is needed in its online flow, while PDF5still requests a signed barcode printout. These instructions are a recorded guidance/flow tension, not silently resolved as a statutory amendment."
+      ],
+      "amendmentChecks": [
+        "The actual2025-and-onward6111guide was read atPDF1,4–5. It describes online reporting from2010but is not a substitute for final original/conditional commencement instruments."
+      ],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Current commencement order, all Director powers/exemptions, exact turnover boundary and actual online/print submission flow remain to be established. No filing-duty decision is made."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "6111-guidance"
+      ],
+      "capturedTextSha256": "1d563c51b3b8161c4cc4bcae4f30e7236d0b997eda10071258af568a34d61b4a",
+      "snapshotHtmlSha256": "8dab9a66ff0257608351bba0967a5f399ff19587ab577da61ed6c821fb4368aa",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "241",
+      "id": "סעיף_241",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The special-assessment-period year-label rule agrees.",
+      "pdfPages": [
+        162
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "241",
+          "finding": "A special period is designated by the year number of the1Aprilfalling within it.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Actual approved period, interaction with7and historical calendar changes remain externally established."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1c2305189c20983c69c702657c7b4c0c53ccc61c2608962e422216dbf21cefd8",
+      "snapshotHtmlSha256": "83f5b733136a5dd2b404ce3f7b4e7d23b7e8ea86755baa09d5a5174243a93678",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "242",
+      "id": "סעיף_242",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The trigger statutes and Second Schedule reference agree.",
+      "pdfPages": [
+        162
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "242",
+          "finding": "Where1939TradingWithEnemy,1950AbsenteesProperty or another enemy/absentee trading law affects a person/income/property, Second Schedule provisions apply.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Actual custodianship, property/income status, complete external statutes and schedule timing/orders are not determined."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6bfaae34186476ab2b97a5d09605ba3def4ac8a2ea3f29309cd789a9c3b1adc8",
+      "snapshotHtmlSha256": "d9d183bf599ee6a2d5fa8de10b9e210d72c807d4fff7338185adb09d8f638da9",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "243",
+      "id": "סעיף_243",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The general regulation power and all three listed topics agree.",
+      "pdfPages": [
+        162
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "243 opening",
+          "finding": "FinanceMinister may make regulations to execute the Ordinance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "243(1)",
+          "finding": "Forms of returns/claims/declarations/notices.",
+          "result": "aligned"
+        },
+        {
+          "clause": "243(2)",
+          "finding": "Withholding/payment on state-funded remuneration/pensions, employment income or2(5)income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "243(3)",
+          "finding": "Any matter the Ordinance authorizes.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy’s marked1982return-form regulation publication note is not additional wording in the reference’s enabling paragraph."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Every instrument made under the power, approval/publication requirements and actual current forms remain separately reviewable."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e13976007fdfe9db890c5ec6fe12233edbe90fddc0b4cd9849e9cb8ea1461fca",
+      "snapshotHtmlSha256": "b72c2a5e3408a0ef46b6de29783ae7eba404f17ad64f5c18feb4d5fa55b5805e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "244",
+      "id": "סעיף_244",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The deduction/credit rate-change power and approval mechanism agree.",
+      "pdfPages": [
+        162
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "244",
+          "finding": "FinanceMinister order changing stated deduction/credit rates requires Knesset approval by resolution.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Actual orders, resolution/publication and applicable-year rates were not exhaustively reviewed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "0da11db02aa8c8e07a00634c82caf72352103f838c2e8f166d33a4a5374a10d9",
+      "snapshotHtmlSha256": "88b3868036402143c8a7f4e2a66dea3eb9f8cb1b60066057fa3890f9eb9d7a47",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "244א",
+      "id": "סעיף_244א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The special delegated-power list and approval condition agree.",
+      "pdfPages": [
+        162
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "244A approval",
+          "finding": "FinanceMinister requires FinanceCommittee approval for necessary conditions/adjustments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "244A scope list",
+          "finding": "Both retain5,29,64A1–64A10,67B–67K,68A,75C–75Q,75B,85A,91,92,100A,102andChapterIIIofPartX.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "The entire delegated-instrument chain, interactions with inserted/repealed provisions and actual application conditions remain pending. A retained old scope list does not itself create relief."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a9568d1fadade71dc9fbfa814056eec817f9765b72059dcd26f91c547de73b59",
+      "snapshotHtmlSha256": "8d145edbe458fa128853d34133a99752180c6ac48d0957a61a0d8ab7d277eba7",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "245",
+      "id": "סעיף_245",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All four legislative-authority, temporary-relief and cap branches agree.",
+      "pdfPages": [
+        162
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "245(a)",
+          "finding": "No deduction/offset/exemption/discount/other relief without explicit statute or defined statutory authority.",
+          "result": "aligned"
+        },
+        {
+          "clause": "245(b)",
+          "finding": "FinanceMinister/FinanceCommittee temporary relief regulations expire after three months; approved extension only to publication tax-year end.",
+          "result": "aligned"
+        },
+        {
+          "clause": "245(c)(1)",
+          "finding": "Annual20/20Acaps can differ by benefit type; petroleum exploration cap follows consultation with Energy/InfrastructureMinister.",
+          "result": "aligned"
+        },
+        {
+          "clause": "245(c)(2)",
+          "finding": "No regulations/approval increasing that year’s total20/20Abenefits above the ministerial annual cap.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Actual temporary instruments/extension orders, consultation, annual caps and taxpayer eligibility were not determined."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "5e7c270cb861c21146b4cb854512a673b86907d63fa2223342146611ae56c96c",
+      "snapshotHtmlSha256": "15af8b2af2ad384029dd5f870519ea3c26ef51671b1bf8d93aacb51b82096d45",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "246",
+      "id": "סעיף_246",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The2024participation’s deemed-withholding treatment and temporal note agree.",
+      "pdfPages": [
+        162
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "246 primary event",
+          "finding": "Participation under section6of the2024recreation law is treated as164withholding when2024recreation is paid.",
+          "result": "aligned"
+        },
+        {
+          "clause": "246 officeholder event",
+          "finding": "Officeholder without2024recreation: July2024salary timing.",
+          "result": "aligned"
+        },
+        {
+          "clause": "246 payment/definitions",
+          "finding": "166payment and the external law’s officeholder/participation/employee definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "246 temporal annotation",
+          "finding": "Reading-copy prefix and PDF162footnote100give18March2024–31December2029; that lifespan does not repeat a2024payment event in2026.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Original final2024enactment and entire amendment/transition chain were not read here; actual employer calculation/payment/reporting remains external."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b45571d3d4c3a117d4149d901ff250087e0aeeeb452302d20099edfc048b7d88",
+      "snapshotHtmlSha256": "d2b2ec47ea3d2bd56d38450fd1cc8bfec005f9a0678c1d0ce3c7df577e46a88b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "247",
+      "id": "סעיף_247",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The2025participation, early-full-payment/officeholder timing and temporal note agree.",
+      "pdfPages": [
+        163
+      ],
+      "comparisonMeaning": "Every displayed operative clause or expressly printed deleted-slot group for this entry was compared in the two retained versions. Alignment concerns the identified operative wording, conditions and references; it does not mean byte equality or exhaustive legal review.",
+      "checks": [
+        {
+          "clause": "247 primary event",
+          "finding": "Participation under section5of the2025recreation law is treated as164withholding when2025recreation is paid.",
+          "result": "aligned"
+        },
+        {
+          "clause": "247 alternate event",
+          "finding": "Employee already paid full recreation under3(a)(2)and officeholder without2025recreation use July2025salary timing.",
+          "result": "aligned"
+        },
+        {
+          "clause": "247 payment/definitions",
+          "finding": "166payment and external officeholder/participation/employee definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "247 temporal annotation",
+          "finding": "Reading-copy prefix and PDF163footnote101give27March2025–31December2030; this is not a recurring2026payroll reduction.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The source reading copy has a doubled colon after its temporary-duration annotation; this is punctuation, not a second operative rule.",
+        "The retained14May2025TaxAuthority guidance PDF7–8supports reporting separation but PDF8still labels annual126records2024. No new2026event or automatic correction is inferred."
+      ],
+      "amendmentChecks": [
+        "The retained official14May2025guidance’s PDF7–8was read; its reporting references are supporting guidance, not verification of the complete final enactment or a new2026deduction."
+      ],
+      "pending": [
+        "The complete original/enacted amendment chain, historical versions, commencement, saving clauses and any later overrides have not been reconstructed for this provision.",
+        "All applicable subordinate instruments, current procedural rules, judgments and actual-person/file conditions require separate review; this captured-source comparison is not a current-law certificate.",
+        "Original final2025enactment/temporary commencement and full employer calculation/relief/reporting chain remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "recreation-guidance"
+      ],
+      "capturedTextSha256": "e71f9de5e87302232f5c0fb7dfd4069dc11d92a05159bc61eae4f818e3533630",
+      "snapshotHtmlSha256": "00255dcc0733feaf4b902b0718050eb7a7adff2d5c78721cba4c9fc677d94aa7",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

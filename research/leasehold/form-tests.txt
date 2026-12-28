@@ -1,0 +1,12 @@
+✔ worker actual generated form has unique identifiers and separately labelled condition inputs (9.2619ms)
+✔ adaptation actual generated form has unique identifiers and separately labelled condition inputs (3.0445ms)
+✔ worker bindings use separate legal facts and numeric fields, then clear them for personal records (18.9488ms)
+✔ adaptation bindings read actual evidence separately and trace annual versus net exit components (14.5328ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 361.8508

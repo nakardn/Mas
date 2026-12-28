@@ -1,0 +1,46 @@
+✔ Every captured numbered provision and all four schedules now have their own explanation and retained pending reviews (9.5117ms)
+✔ Schedule lookup, depth/status filters, reading paths and English search use stable IDs rather than empty numbers (60.6608ms)
+✔ All twelve second-schedule provisions survive while enactment signature, glossary and site navigation are excluded (8.8514ms)
+✔ Actual-event ordering is chronological, stable for equal dates and keeps undated records without inventing deadlines (7.1428ms)
+✔ Event validation rejects malformed/impossible calendars, out-of-range dates and unknown categories (0.4026ms)
+✔ All nineteen routes identify real provisions and keep preparation separate from actual legal outcomes (0.3588ms)
+✔ Eleven original or observed source records retain exact hashes and declared path bases (16.056ms)
+✔ Version and interpretation differences remain visible rather than changing salary, fine or eligibility rules (0.2368ms)
+✔ New finder cards label the closed procedure and preserve existing route membership (0.4291ms)
+✔ Sukkot2025 counts the whole run then Friday as weekday3 (2.6083ms)
+✔ Passover2025 triggers at exactly3 and follows rest days beyond original date (0.2319ms)
+✔ Sukkot2026 merges Shabbat/festival overlaps without double counting (0.5776ms)
+✔ Two preceding rest days do not trigger and base date itself is excluded (0.1533ms)
+✔ Ordinary Friday/Sunday, festival eves and civil-service leave are not imported as Jewish rest days (0.1569ms)
+✔ Distinct reporting/payment contexts share only the selected holiday arithmetic (0.1834ms)
+✔ Unsupported dates, original contexts and faith calendars fail explicitly (0.4021ms)
+✔ Every supported day gives a conserved, ordered date trace without claiming an operative date (15.156ms)
+✔ 2027 published dates preserve all24 income-tax cells of the official table (0.3709ms)
+✔ Published schedule footnotes keep statutory and administrative reasons separate (0.1795ms)
+✔ No other year/report or invalid period is silently substituted into the published schedule (0.1487ms)
+✔ Inputs are detached and export retains actual scope and non-filing status (0.4923ms)
+✔ Retained law/calendar evidence matches exact bytes and every comprehensive review stays pending (8.0347ms)
+✔ Both routes are integrated with explicit evidence-access limits and the earlier source link is valid (1.9176ms)
+✔ all581 entries have an explicit implementation class without being declared complete (1.218ms)
+✔ reading-only definitions do not conceal missing substantive calculations (0.2612ms)
+✔ historical classification preserves annotated and time-bound context without rewriting source status (0.6121ms)
+✔ implementation filters intersect correctly with sections, parts and existing tool/evidence search inputs (0.8668ms)
+✔ future tool additions and missing/unknown entries fail visibly instead of silently keeping a stale classification (0.4768ms)
+✔ implementation export covers the entire filtered set and retains scope and review limits (0.9151ms)
+✔ generated public inventory and coverage plan exactly match the model while every comprehensive review stays pending (13.552ms)
+✔ every provision-linked destination is discoverable once, with its original section provenance (1.4272ms)
+✔ directory labels preserve partial calculation and preparation distinctions (0.3166ms)
+✔ exact section searches do not accidentally match similarly numbered provisions (0.8652ms)
+✔ layman searches support English, Hebrew, niqqud, subparagraph shorthand and combined terms (0.8178ms)
+✔ topic and capability filters intersect, and impossible combinations have a real empty state (0.158ms)
+✔ pagination includes every result without duplication and clamps stale pages (0.1854ms)
+✔ unknown or unsafe guide routes fail visibly instead of publishing a silent fallback card (0.3022ms)
+✔ directory form routes have actual selectable goals, and accessibility targets exist (27.1389ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 492.5881

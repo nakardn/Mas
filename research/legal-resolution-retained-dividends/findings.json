@@ -1,0 +1,643 @@
+{
+  "checked": "2026-11-17",
+  "scope": "Selected checks of the retained-profits rules, their implementation and the related decisions on Amendment 277.",
+  "findings": [
+    {
+      "id": "סעיף_81ב",
+      "number": "81ב",
+      "capturedTextSha256": "1cd038bfd060a9ac9249a009dcc653d83f4cabdeae6078ce67f444cdabba0463",
+      "snapshotHtmlSha256": "78d7d4a5d62261f5ec33a970dfb65fde75e3781e0bc0468c16c90550db46fac8",
+      "question": "When did the 2% addition first apply, and which dates govern transitional distributions?",
+      "result": "supported",
+      "conclusion": "Amendment 277 introduced §81B from 1 January 2025 and applied the new chapter to closely held company profits, including earlier accumulations. Section 5(a) supplies a separate annual transition for 2025–2030. Section 5(b) uses the 2025 distribution window for adjustments in specified later years. Section 5(c) states a separate 2025 exception with a 31 December 2025 payment condition.",
+      "basis": [
+        {
+          "sourceId": "amendment277",
+          "pdfPages": [
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "reference": "Act §§1(6), 2, 3(b), 5(a)–(c) and (f)",
+          "finding": "Establishes the addition, commencement, earlier accumulated profits and the separate transition tests and definitions."
+        },
+        {
+          "sourceId": "updated7",
+          "pdfPages": [
+            14,
+            15
+          ],
+          "reference": "Updated Circular 7/2025 §§6.9–6.11",
+          "finding": "Explains the annual and initial-distribution transitions and states that January 2026 withholding payment does not by itself disqualify the 2025 case, with interest and indexation. The Act gives 31 December 2025."
+        }
+      ],
+      "temporalLimits": [
+        "Published 31 December 2024. The statutory window in §5(b) and (c) ends 30 November 2025. The separate §5(a) annual adjustment runs through tax year 2030."
+      ],
+      "remaining": [
+        "Verify remaining profit pools, applicable bands, actual receipt and payment dates and any official position where December and January rules differ."
+      ],
+      "sources": [
+        "amendment277",
+        "updated7"
+      ]
+    },
+    {
+      "id": "סעיף_81ב",
+      "number": "81ב",
+      "capturedTextSha256": "1cd038bfd060a9ac9249a009dcc653d83f4cabdeae6078ce67f444cdabba0463",
+      "snapshotHtmlSha256": "78d7d4a5d62261f5ec33a970dfb65fde75e3781e0bc0468c16c90550db46fac8",
+      "question": "How should the ordinary threshold wording and differing guidance be read?",
+      "result": "conflicting",
+      "conclusion": "The enacted thresholds are more than 10% for current losses, more than 50% for tax-paid dividends measured against prior excess profits, and 6% or more against prior accumulated profits. MAS uses the enacted thresholds and flags equality for source review. Circular 7/2025 uses both strict and inclusive loss wording. Circular 02/2026 uses inclusive wording for the 50% comparison. The statutory definition is section-wide. The wording of updated Circular 7/2025 §3.6.2 about §126(b) should be reconciled with the qualifying election and the 50% example in Circular 02/2026 §6.4.",
+      "basis": [
+        {
+          "sourceId": "amendment277",
+          "pdfPages": [
+            7,
+            8
+          ],
+          "reference": "Enacted §81B(b)(1)–(3)",
+          "finding": "The statutory text gives the three comparison operators and defines qualifying dividends for the section, including an elected and regulated §126(b) route."
+        },
+        {
+          "sourceId": "updated7",
+          "pdfPages": [
+            10
+          ],
+          "reference": "Updated Circular 7/2025 §§3.6.1–3.6.3",
+          "finding": "The loss paragraph uses both ‘exceeds 10%’ and ‘at least 10%’. The half-excess paragraph describes exclusion of a dividend to which §126(b) applies, while the definition discussion describes the election route."
+        },
+        {
+          "sourceId": "circular02",
+          "pdfPages": [
+            3,
+            25
+          ],
+          "reference": "Circular 02/2026 §§1.6.1 and 6.4",
+          "finding": "Uses an inclusive expression in summarizing the 50% comparison and illustrates an intercompany election route for a dividend described as 50% of excess profits."
+        }
+      ],
+      "remaining": [
+        "Confirm the official handling of an equality case or disputed classification with the relevant authority. The evidence does not settle a taxpayer-specific result."
+      ],
+      "sources": [
+        "amendment277",
+        "updated7",
+        "circular02"
+      ]
+    },
+    {
+      "id": "סעיף_81ב",
+      "number": "81ב",
+      "capturedTextSha256": "1cd038bfd060a9ac9249a009dcc653d83f4cabdeae6078ce67f444cdabba0463",
+      "snapshotHtmlSha256": "78d7d4a5d62261f5ec33a970dfb65fde75e3781e0bc0468c16c90550db46fac8",
+      "question": "Which published regulations govern the main and alternative routes for dividends between companies?",
+      "result": "supported",
+      "conclusion": "Regulations 2–3 address withholding, certificates, the deemed-dividend chain, later cash and share-sale adjustments. Regulation 4 allows a documented same-year onward distribution route. Regulation 5 limits what an intermediate company can count toward its own dividend exception. Regulations 6–7 govern application and provide a notification route for dividends distributed from 1 January 2025 before commencement.",
+      "basis": [
+        {
+          "sourceId": "gazette12040",
+          "pdfPages": [
+            2,
+            3,
+            4
+          ],
+          "reference": "Gazette 12040, regulations 1–7, printed pp. 2566–2568",
+          "finding": "Publishes the final regulations and records the 15 September 2025 publication date. Regulations 6 and 7 distinguish distributions from commencement and earlier 2025 distributions subject to notification."
+        },
+        {
+          "sourceId": "circular02",
+          "pdfPages": [
+            6,
+            10,
+            11,
+            14,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "reference": "Circular 02/2026 examples and §§4–7",
+          "finding": "Explains payment and filing, allocation of withholding, the 65% balance, alternative onward routes, and the intermediate-company treatment."
+        }
+      ],
+      "temporalLimits": [
+        "Gazette publication 15 September 2025. The special notification route is limited to the stated earlier 2025 window."
+      ],
+      "remaining": [
+        "Verify company-specific applicability, filing, December-attributed onward distributions and any later orders or superseding authority before relying on a calculation."
+      ],
+      "sources": [
+        "gazette12040",
+        "circular02"
+      ]
+    },
+    {
+      "id": "סעיף_81ד",
+      "number": "81ד",
+      "capturedTextSha256": "fb64920402c6b5bbff000ed640fe1d80cf19c0c012384300ddd3223c06afa81f",
+      "snapshotHtmlSha256": "9b7911d614a5632dd80a369bc690532519dbe5af53d61aa9ec7a53a14c48bbac",
+      "question": "Can the retained-profits addition reduce taxable company income?",
+      "result": "supported",
+      "conclusion": "Section 81D disallows a deduction for the addition, whether paid or payable. An income figure already reduced by this charge needs an add-back for that amount only.",
+      "basis": [
+        {
+          "sourceId": "amendment277",
+          "pdfPages": [
+            11
+          ],
+          "reference": "Enacted §§81D and 81F(a)",
+          "finding": "Disallows the deduction and separates the addition from the calculation of ordinary corporate tax."
+        }
+      ],
+      "remaining": [
+        "Check the starting accounting figure and any adjustment already made. Other tax or expense treatment requires its own authority."
+      ],
+      "sources": [
+        "amendment277"
+      ]
+    },
+    {
+      "id": "סעיף_81ה",
+      "number": "81ה",
+      "capturedTextSha256": "a09cb51075303de263572f2d700ed1a0a4422af062bd3257e15c7ac8426baef7",
+      "snapshotHtmlSha256": "1508ed59e468f439400c38b1885adc7645aae3efe0667c88860047a2560df057",
+      "question": "Which 2025 company-return figures are used for the addition or a zero position?",
+      "result": "supported",
+      "conclusion": "Section 81E requires a calculation supporting both the amount of the addition and the absence of liability. In the published forms, field 167 is the excess before dividend deduction and field 073 is the base on which 2% is applied.",
+      "basis": [
+        {
+          "sourceId": "amendment277",
+          "pdfPages": [
+            11
+          ],
+          "reference": "Enacted §81E",
+          "finding": "Requires reporting under §131 on the amount or absence of liability and its calculation."
+        },
+        {
+          "sourceId": "form1281",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Parts B–D",
+          "finding": "Sets out the profit calculation and the separate routes and shows where the base is carried to Form 1214."
+        },
+        {
+          "sourceId": "instruction9",
+          "pdfPages": [
+            16,
+            19,
+            23
+          ],
+          "reference": "§4 and §4.1",
+          "finding": "Explains the route reporting and distinguishes the pre-dividend excess from the base after dividends."
+        }
+      ],
+      "remaining": [
+        "Use the actual online form for a zero position or special route. The worksheet does not infer a field value where an exception makes the addition zero."
+      ],
+      "sources": [
+        "amendment277",
+        "form1281",
+        "instruction9"
+      ]
+    },
+    {
+      "id": "סעיף_81ה",
+      "number": "81ה",
+      "capturedTextSha256": "a09cb51075303de263572f2d700ed1a0a4422af062bd3257e15c7ac8426baef7",
+      "snapshotHtmlSha256": "1508ed59e468f439400c38b1885adc7645aae3efe0667c88860047a2560df057",
+      "question": "Why does field 169 need a check against the filing system?",
+      "result": "conflicting",
+      "conclusion": "Instruction 9/2026 describes the amount carried into field 169 as accumulated profits at the end of the preceding year. The printed 2025 Form 1214 labels field 169 as prior-year excess profits. These amounts can differ.",
+      "basis": [
+        {
+          "sourceId": "instruction9",
+          "pdfPages": [
+            17
+          ],
+          "reference": "§4.1, Annex 1281 Part B",
+          "finding": "Specifies prior-year accumulated profits for field 169 and describes the below-₪750,000 annex rule."
+        },
+        {
+          "sourceId": "form1214",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Section C, field 169",
+          "finding": "Labels the field using prior-year excess profits."
+        }
+      ],
+      "remaining": [
+        "Confirm the applicable amount in the filing system or with the Tax Authority. The worksheet displays prior accumulated profits as a Part B reference and does not prefill field 169."
+      ],
+      "sources": [
+        "instruction9",
+        "form1214"
+      ]
+    },
+    {
+      "id": "סעיף_77",
+      "number": "77",
+      "capturedTextSha256": "a5fa32858a740ec292be96ed8f689dee02991dd433e6ff87c381df78120f0f67",
+      "snapshotHtmlSha256": "2e4cce96cb19cd43acd7cf34c8531e0ee31df49247db22c90ba17688b05e1c22",
+      "question": "How do the five-year threshold and the cap for a possible §77 direction use actual dividends?",
+      "result": "supported",
+      "conclusion": "Section 77(a) tests whether less than half of the selected year’s profit was distributed by the end of the fifth following year. The limit on a possible direction accounts for the dividends actually distributed from that year’s profits, including later payments through the review date. Amendment 277 raised the entry threshold to more than ₪10 million and the minimum retained balance at both relevant dates to ₪6 million.",
+      "basis": [
+        {
+          "sourceId": "ordinance77",
+          "pdfPages": [
+            82
+          ],
+          "reference": "§77(a)–(b)",
+          "finding": "The five-year language applies to the threshold. The maximum is separately reduced by actual dividends from those profits. Shareholder assessment and the event date follow the Director’s actual direction."
+        },
+        {
+          "sourceId": "circular20",
+          "pdfPages": [
+            3,
+            4,
+            5
+          ],
+          "reference": "Circular 20/2018 §2 and examples",
+          "finding": "The circular counts full calendar years and illustrates the calculation of half the profit less the dividends already distributed. Its monetary thresholds reflect the earlier law."
+        },
+        {
+          "sourceId": "amendment277",
+          "pdfPages": [
+            6,
+            11
+          ],
+          "reference": "Amendment 277 §§1(5), 2",
+          "finding": "Raises the monetary thresholds and gives general commencement on 1 January 2025."
+        }
+      ],
+      "temporalLimits": [
+        "The worksheet uses a calendar-year review in 2026 and the amended thresholds."
+      ],
+      "remaining": [
+        "Verify the actual cohort and applicable regime, past directions, business capacity and tax consequences, committee consultation, hearing and the Director’s decision."
+      ],
+      "sources": [
+        "ordinance77",
+        "circular20",
+        "amendment277"
+      ]
+    },
+    {
+      "id": "סעיף_80",
+      "number": "80",
+      "capturedTextSha256": "3dedbd9af9826d9b99e763c8b3937ac4883d8d47701776662aa07a211b40cc12",
+      "snapshotHtmlSha256": "bf0294cdd6c7552b24aa725d4f6549744b2c93e975f7dfc885c06f786ba775c7",
+      "question": "What treatment does the Tax Authority describe when shares are sold before the already-taxed profit is distributed?",
+      "result": "supported",
+      "conclusion": "Section 80 provides the rule for a later actual distribution of already-taxed profit. Circular 20/2018 separately states that where shares are sold before those profits are distributed, the profit already taxed under the Director’s direction reduces seller consideration and buyer original cost for the §88 calculation. The circular is the source of the paired adjustment.",
+      "basis": [
+        {
+          "sourceId": "ordinance77",
+          "pdfPages": [
+            83,
+            89,
+            90
+          ],
+          "reference": "§80 and §88 original cost and consideration definitions",
+          "finding": "Section 80 addresses later distribution. Section 88 defines the inputs used in the capital-gains calculation."
+        },
+        {
+          "sourceId": "circular20",
+          "pdfPages": [
+            6
+          ],
+          "reference": "Additional rules following the §77 examples",
+          "finding": "Describes a reduction by the taxed profit on both sides for a sale before actual distribution."
+        }
+      ],
+      "remaining": [
+        "Verify the applicable direction, assessment, remaining undistributed profit, share-lot attribution and both sides’ §88 inputs. The circular does not resolve the amount for every transfer, prior adjustment or ownership change."
+      ],
+      "sources": [
+        "ordinance77",
+        "circular20"
+      ]
+    },
+    {
+      "id": "סעיף_79",
+      "number": "79",
+      "capturedTextSha256": "dcf04f7a2b929dcd98d811a9443fa51c5add4628113398f53de78bdc821c1bd5",
+      "snapshotHtmlSha256": "cc48957da77cd11fa9cfa7d084c9d80499c057b9d5fa137b527c5476d8681b4d",
+      "question": "When does unpaid deemed-dividend tax become a debt of the originating company?",
+      "result": "supported",
+      "conclusion": "Section 79 applies to the unpaid portion of the tax assessed or amended under §77 or §78 that relates to the person’s deemed dividend and remains unpaid when due. It attributes that debt to the originating company whose non-distribution prompted the direction. The circular describes a withholding assessment against that company when the shareholder tax remains unpaid.",
+      "basis": [
+        {
+          "sourceId": "ordinance77",
+          "pdfPages": [
+            82
+          ],
+          "reference": "§79",
+          "finding": "The condition is nonpayment when due of the tax on the person’s deemed-dividend share. It identifies the originating company as debtor for the unpaid amount."
+        },
+        {
+          "sourceId": "circular20",
+          "pdfPages": [
+            6,
+            8
+          ],
+          "reference": "Additional rules and §4.7",
+          "finding": "Describes collection from the closely held company and allocation of assessment work to the company and shareholder files."
+        }
+      ],
+      "remaining": [
+        "Verify the actual assessment, due date, credits, extensions and stays for the same tax. The worksheet compares calendar dates and does not decide enforceability, interest or remedies."
+      ],
+      "sources": [
+        "ordinance77",
+        "circular20"
+      ]
+    },
+    {
+      "id": "סעיף_77",
+      "number": "77",
+      "capturedTextSha256": "a5fa32858a740ec292be96ed8f689dee02991dd433e6ff87c381df78120f0f67",
+      "snapshotHtmlSha256": "2e4cce96cb19cd43acd7cf34c8531e0ee31df49247db22c90ba17688b05e1c22",
+      "question": "Which dates should be recorded when assessing a deemed dividend?",
+      "result": "supported",
+      "conclusion": "Section 77(b) bases the shareholder assessment or correction on the date the Director assigns to the dividend. Circular 20/2018 describes prior year-end as the usual assigned date and discusses interest and indexation from the date of the decision. Sections 183 and 184 separately provide the payment period for a served notice or order in their respective routes, with special treatment of the disputed portion.",
+      "basis": [
+        {
+          "sourceId": "ordinance77",
+          "pdfPages": [
+            82
+          ],
+          "reference": "§77(b)",
+          "finding": "Assigns the deemed receipt date to the Director’s determination and permits the resulting shareholder assessment or correction."
+        },
+        {
+          "sourceId": "circular20",
+          "pdfPages": [
+            6
+          ],
+          "reference": "Additional rules following the §77 examples",
+          "finding": "Describes the usual deemed-event date and a distinct decision-date reference for interest and indexation."
+        },
+        {
+          "sourceId": "ordinance77",
+          "pdfPages": [
+            146
+          ],
+          "reference": "§§183–184 and 187",
+          "finding": "Connects the 15-day payment reference to notice service for the stated routes. The general indexation and interest provision is separate from the payment period."
+        }
+      ],
+      "remaining": [
+        "Verify the actual direction, assessment delivery, undisputed balance, extensions, holidays and the governing interest treatment. The worksheet gives a calendar reference and reports the guidance without selecting an actual interest or payment deadline."
+      ],
+      "sources": [
+        "ordinance77",
+        "circular20"
+      ]
+    },
+    {
+      "id": "סעיף_62א",
+      "number": "62א",
+      "capturedTextSha256": "ccbdc9d3b4a227c092f3cca7d76907c938dcffbfb6d1a0add109c9a2920e75af",
+      "snapshotHtmlSha256": "c3a707584f0587f29ef49aa3a17a1be2e285bae8f96a7e51d974e1379338e433",
+      "question": "What did the Supreme Court decide about expanded owner attribution under Amendment 277?",
+      "result": "supported",
+      "conclusion": "On 3 May 2026 the High Court of Justice unanimously dismissed the constitutional petitions against Amendment 277, leaving the expanded owner-attribution rules and the annual 2% addition in force. The judges agreed on the result and gave different reasons on the constitutional right to property. On 30 September 2026 the Supreme Court President refused a further hearing and explained that the judges' differing views had produced no new rule on when tax legislation infringes that right.",
+      "scope": "Constitutional challenge to Amendment 277 and the subsequent request for a further hearing.",
+      "basis": [
+        {
+          "sourceId": "hcj-amendment-277",
+          "pdfPages": [
+            8,
+            9,
+            10,
+            39,
+            49
+          ],
+          "reference": "HCJ 35810-08-25 and 6251-11-25, main opinion and final order",
+          "finding": "The main opinion describes the two tax regimes. All three judges agreed to dismiss the petitions."
+        },
+        {
+          "sourceId": "dhcj-51150",
+          "webPages": [
+            2,
+            5,
+            6
+          ],
+          "reference": "DHCJ 51150-05-26, decision of 30 September 2026",
+          "finding": "The President recounts the unanimous dismissal, applies the threshold for a further hearing and explains the effect of the different opinions on the property-right question."
+        }
+      ],
+      "temporalLimits": [
+        "Judgment pronounced 3 May 2026. Further hearing refused 30 September 2026."
+      ],
+      "remaining": [
+        "Apply the attribution conditions to the company's activities, control, income and relevant tax year before calculating an owner's liability."
+      ],
+      "sources": [
+        "hcj-amendment-277",
+        "dhcj-51150"
+      ]
+    },
+    {
+      "id": "סעיף_81ב",
+      "number": "81ב",
+      "capturedTextSha256": "1cd038bfd060a9ac9249a009dcc653d83f4cabdeae6078ce67f444cdabba0463",
+      "snapshotHtmlSha256": "78d7d4a5d62261f5ec33a970dfb65fde75e3781e0bc0468c16c90550db46fac8",
+      "question": "What did the Supreme Court decide about the annual 2% addition under Amendment 277?",
+      "result": "supported",
+      "conclusion": "On 3 May 2026 the High Court of Justice unanimously dismissed the constitutional petitions against Amendment 277, leaving the expanded owner-attribution rules and the annual 2% addition in force. The judges agreed on the result and gave different reasons on the constitutional right to property. On 30 September 2026 the Supreme Court President refused a further hearing and explained that the judges' differing views had produced no new rule on when tax legislation infringes that right.",
+      "scope": "Constitutional challenge to Amendment 277 and the subsequent request for a further hearing.",
+      "basis": [
+        {
+          "sourceId": "hcj-amendment-277",
+          "pdfPages": [
+            8,
+            9,
+            10,
+            39,
+            49
+          ],
+          "reference": "HCJ 35810-08-25 and 6251-11-25, main opinion and final order",
+          "finding": "The main opinion describes the two tax regimes. All three judges agreed to dismiss the petitions."
+        },
+        {
+          "sourceId": "dhcj-51150",
+          "webPages": [
+            2,
+            5,
+            6
+          ],
+          "reference": "DHCJ 51150-05-26, decision of 30 September 2026",
+          "finding": "The President recounts the unanimous dismissal, applies the threshold for a further hearing and explains the effect of the different opinions on the property-right question."
+        }
+      ],
+      "temporalLimits": [
+        "Judgment pronounced 3 May 2026. Further hearing refused 30 September 2026."
+      ],
+      "remaining": [
+        "Apply the profit definitions, statutory exceptions and any relevant transitional rules to establish the company's actual liability."
+      ],
+      "sources": [
+        "hcj-amendment-277",
+        "dhcj-51150"
+      ]
+    },
+    {
+      "id": "סעיף_81ג",
+      "number": "81ג",
+      "capturedTextSha256": "fd6ac963a4c4f6c2a27fae6532a3430fa0937a642cc6992f220d0b2ca4184298",
+      "snapshotHtmlSha256": "78094dec4f66c12a108edba805e157204052a8ffcede755104b76d03d3b596d6",
+      "question": "What can enter the expense protection, and what authority can change the calculation?",
+      "result": "not-established",
+      "conclusion": "Start with expenses deductible for tax purposes and exclude the acquisition costs of special assets. The Tax Authority also excludes capitalized amounts still outside profit and loss, and gives depreciation and interest on borrowing used to buy special assets as examples of costs it excludes. Section 81C(b) permits regulations on the expense calculation and exclusions. The special-asset definition also lets the Finance Minister designate another investment asset. Both powers require Finance Committee approval. The sources reviewed did not establish a published instrument exercising either power.",
+      "scope": "Enacted expense and asset powers and selected guidance in updated Circular 7/2025.",
+      "basis": [
+        {
+          "sourceId": "amendment277",
+          "pdfPages": [
+            8,
+            9,
+            10
+          ],
+          "reference": "Enacted section 81C(a)(2), definition of special assets (6), and section 81C(b)",
+          "finding": "Defines the expense comparison and the two separate powers to set rules with Finance Committee approval."
+        },
+        {
+          "sourceId": "updated7",
+          "pdfPages": [
+            11,
+            12
+          ],
+          "reference": "Updated Circular 7/2025, sections 4.3 to 4.4",
+          "finding": "Gives the Tax Authority position on deductible expenses, capitalized costs and costs linked to special-asset acquisition. It also explains the asset protection."
+        }
+      ],
+      "temporalLimits": [
+        "The new regime applies from 1 January 2025. The guidance checked is the February 2026 update."
+      ],
+      "remaining": [
+        "Check for a later published regulation or designation. Verify the expense deductions and asset classification for the relevant tax year."
+      ],
+      "sources": [
+        "amendment277",
+        "updated7"
+      ]
+    },
+    {
+      "id": "סעיף_81ו",
+      "number": "81ו",
+      "capturedTextSha256": "eed421bf0f773d20363a1862fd91fc11becf552f5a0e1bade3967daa1c9fab9c",
+      "snapshotHtmlSha256": "44315eba766e226522a3118108bdf1d09381ba87b30c70575f82c530e5e7fde2",
+      "question": "Does ordinary advance-payment guidance apply to the retained-profits addition?",
+      "result": "conflicting",
+      "conclusion": "The enacted section excludes the general advance-payment provisions in Part X, Chapter Two, Division A. Circular 7/2025 section 5.1 states the same exclusion but cites Part V. The Act lets the Finance Minister set separate advances for the addition with Finance Committee approval and extend sections 180 and 190 to those advances with adaptations. The 23 December 2025 letter concerns advances already paid on company income subject to owner attribution under section 62A. The sources reviewed did not establish an advance-payment instrument under section 81F(b).",
+      "scope": "Cross-reference and distinction between advance-payment regimes for the same amending Act.",
+      "basis": [
+        {
+          "sourceId": "amendment277",
+          "pdfPages": [
+            11
+          ],
+          "reference": "Enacted section 81F(b) and (c)",
+          "finding": "The Gazette names Part X, provides the delegated authority for separate advances, and states the independent late-payment rule."
+        },
+        {
+          "sourceId": "ordinance77",
+          "pdfPages": [
+            84
+          ],
+          "reference": "Retained consolidation, section 81F(b)",
+          "finding": "The consolidated text also names Part X."
+        },
+        {
+          "sourceId": "updated7",
+          "pdfPages": [
+            13
+          ],
+          "reference": "Updated Circular 7/2025, sections 5.1 to 5.3",
+          "finding": "Section 5.1 cites Part V for the ordinary advance-payment exclusion. The following paragraphs explain the separate deadline and late interest."
+        },
+        {
+          "sourceId": "owner-advances-2025",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Tax Authority guidance of 23 December 2025",
+          "finding": "The letter identifies section 62A and explains that company advances already paid on income attributable to individuals can create a cash-flow mismatch."
+        }
+      ],
+      "temporalLimits": [
+        "The addition applies from 1 January 2025. The advance-payment letter addresses the 2025 tax year."
+      ],
+      "remaining": [
+        "Check any later published determination under section 81F(b) and the company payment account. Confirm the applicable filing deadline and the outstanding amount separately."
+      ],
+      "sources": [
+        "amendment277",
+        "ordinance77",
+        "updated7",
+        "owner-advances-2025"
+      ]
+    },
+    {
+      "id": "סעיף_81ג",
+      "number": "81ג",
+      "capturedTextSha256": "fd6ac963a4c4f6c2a27fae6532a3430fa0937a642cc6992f220d0b2ca4184298",
+      "snapshotHtmlSha256": "78094dec4f66c12a108edba805e157204052a8ffcede755104b76d03d3b596d6",
+      "question": "How does the published asset-protection example count the held investment and which equity figures does it use?",
+      "result": "conflicting",
+      "conclusion": "Example 4 produces NIS 9 million. Its NIS 34.54 million asset total already includes the NIS 15 million qualifying held investment, so adding that investment again would double count it. The example deducts NIS 16.54 million for cash and listed shares, NIS 7 million for related-party borrowing, and NIS 2 million for share capital and premium. The NIS 3 million land inventory remains in the base on the example's qualifying building facts. Section 81C defines equity as share capital or share premium. The circular's general table also refers to other equity items, so the worksheet asks for the statutory amount.",
+      "scope": "Enacted equity wording and reconciliation of the February 2026 circular's published 2025 example.",
+      "basis": [
+        {
+          "sourceId": "amendment277",
+          "pdfPages": [
+            9
+          ],
+          "reference": "Enacted section 81C(a)(3)",
+          "finding": "Defines company assets, equity and held entities. The statutory definition of equity refers to share capital and premium."
+        },
+        {
+          "sourceId": "updated7",
+          "pdfPages": [
+            12
+          ],
+          "reference": "Updated Circular 7/2025, section 4.4",
+          "finding": "The general table refers to share capital, premium and other equity items. Verify the legal basis before including any additional amount."
+        },
+        {
+          "sourceId": "updated7",
+          "pdfPages": [
+            20,
+            22,
+            23
+          ],
+          "reference": "Updated Circular 7/2025, example 4",
+          "finding": "The balance sheet includes the qualifying held investment. The published calculation deducts cash, listed shares, the related loan and share capital/premium and keeps the investment in the base once."
+        }
+      ],
+      "temporalLimits": [
+        "The example applies to a company with the stated facts at 31 December 2025."
+      ],
+      "remaining": [
+        "Verify the classification and tax cost of each asset and reconcile the equity figure to share capital and premium before relying on the worksheet for an actual company."
+      ],
+      "sources": [
+        "amendment277",
+        "updated7"
+      ]
+    }
+  ]
+}

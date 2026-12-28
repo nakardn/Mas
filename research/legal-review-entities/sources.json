@@ -1,0 +1,188 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "title": "Income Tax Ordinance: retained official-hosted consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "All target operative text on PDF pages 49–67 compared with the 40 structured entries. All 19 pages freshly rendered and personally visually inspected; only 49 through 65A reviewed, not the later section 66 text also visible on page 67.",
+      "capture": "Existing unchanged source retained in repository and rehashed on November 7, 2026; not a fresh capture and not independently certified as governing current law."
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial structured reading copy, revision 3080806",
+      "path": "dist/legal/ordinance.json",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "readScope": "Exactly all 40 target entries read in full, including their operative text and displayed annotations; whole-file hash identifies snapshot, not whole-Ordinance review.",
+      "capture": "Existing unchanged captured snapshot reused. Entry text and HTML each separately hashed in review records."
+    },
+    {
+      "id": "official-extraction",
+      "title": "Derived official consolidation page extraction",
+      "path": "research/ordinance/official-pages.json",
+      "bytes": 1347985,
+      "sha256": "7ae49fc34883ea7b225d7a5eba52d48a0713d6020655f3f821ba052fab806dab",
+      "url": null,
+      "readScope": "Page locator and extracted text for pages 49–67. Actual rendered images controlled the comparison where extracted Hebrew ordering was unreliable.",
+      "capture": "Existing derived extraction reused; not a second legal authority."
+    },
+    {
+      "id": "amendment273",
+      "title": "Final Amendment 273, Gazette 3262 of July 25, 2024",
+      "path": "research/training-deduction/amendment273-gazette.pdf",
+      "bytes": 105319,
+      "sha256": "a6096c9962ba476d5cdfa1a504e5f80d24859ebb038b6ca4e8b9782149581f13",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_4730155.pdf",
+      "readScope": "Both rendered pages personally visually inspected; section 1 inserted 53A and section 2 commencement, payment-year application and request window directly read. This selected final act does not establish a complete subsequent amendment chain.",
+      "capture": "Existing official-hosted original reused and rehashed on November 7, 2026."
+    },
+    {
+      "id": "reserve-deposits-2024",
+      "title": "Tax Authority August 5, 2024 reserve-service contribution instruction",
+      "path": "research/training-deduction/reserve-deposits-2024.pdf",
+      "bytes": 552762,
+      "sha256": "d900a6c5d975180d2bd4a1a8bc7b3f74ac273e5fe9381a50f4c20c9444ad2029",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-050824-1/he/IncomeTax_IncomeTaxRepresentInfo_represent-info-050824-1.pdf",
+      "readScope": "Rendered PDF page 1 personally visually inspected, especially A(1)–(5) and initial administrative steps; later pages and whole instruction not newly reviewed in this batch.",
+      "capture": "Existing official-hosted original reused and rehashed on November 7, 2026."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-entities/law-049.png",
+      "bytes": 253546,
+      "sha256": "bd646387b9c578fb050c7834c163b35e1df56ee240564de3acc13567506bbfde"
+    },
+    {
+      "path": "research/legal-review-entities/law-050.png",
+      "bytes": 276092,
+      "sha256": "a3e35d808206c15f51e6771f08043a732682aa33c4c2df480476a1cbc74ff946"
+    },
+    {
+      "path": "research/legal-review-entities/law-051.png",
+      "bytes": 282874,
+      "sha256": "5e9be6b837bc9bc0ce50481378bb591ece952af975d72b99b7b310e7dd459ce5"
+    },
+    {
+      "path": "research/legal-review-entities/law-052.png",
+      "bytes": 317287,
+      "sha256": "16ebcd40ef7d13f735d40654963fa7c55a5563782e432652fe158e518ad91804"
+    },
+    {
+      "path": "research/legal-review-entities/law-053.png",
+      "bytes": 317851,
+      "sha256": "d41ddcee84ddee1ce85be719594f3873e08f884b8f4b051ed435b162985765e0"
+    },
+    {
+      "path": "research/legal-review-entities/law-054.png",
+      "bytes": 284574,
+      "sha256": "c9b40139933208632fb54c62d620fb889571c225396b69898a965726a421b94f"
+    },
+    {
+      "path": "research/legal-review-entities/law-055.png",
+      "bytes": 299869,
+      "sha256": "fd8406225d4888b66122d54365b03a79f27c9344adaf8ba175b2ba9d9cec83cf"
+    },
+    {
+      "path": "research/legal-review-entities/law-056.png",
+      "bytes": 308148,
+      "sha256": "4675246d751de9e6bd9678710c452439f29e70f113a4591ba27a80f9bd81c7ea"
+    },
+    {
+      "path": "research/legal-review-entities/law-057.png",
+      "bytes": 265279,
+      "sha256": "8f22635955775fbcbaedd63829a20fbdb373db46d6690e705337b1499c8fbbf4"
+    },
+    {
+      "path": "research/legal-review-entities/law-058.png",
+      "bytes": 288031,
+      "sha256": "373927b1e02a5547368ceaf081c450dc671602ef6894ba3f2b20bf239c2043cb"
+    },
+    {
+      "path": "research/legal-review-entities/law-059.png",
+      "bytes": 341315,
+      "sha256": "e23dfd8c03b1aac561a3bdeaac026f2d1fb7c2604601988716beb4a50b85499d"
+    },
+    {
+      "path": "research/legal-review-entities/law-060.png",
+      "bytes": 311719,
+      "sha256": "44f0322c0ad238483475aa6eb6840a2b66f25cba9a3482d5db923fcce36d5e87"
+    },
+    {
+      "path": "research/legal-review-entities/law-061.png",
+      "bytes": 315525,
+      "sha256": "1b121fb12c0403fbba482313440e698751f0ddba6fd74dd18761724c61232776"
+    },
+    {
+      "path": "research/legal-review-entities/law-062.png",
+      "bytes": 293550,
+      "sha256": "2677622aaaba939a8eb3eeea2738418f5425a0ca9a754214b609c78aef661717"
+    },
+    {
+      "path": "research/legal-review-entities/law-063.png",
+      "bytes": 301852,
+      "sha256": "55b64a0307c07f8b802691cab104dc20ddefa626955032678eed0c9a66b5e44e"
+    },
+    {
+      "path": "research/legal-review-entities/law-064.png",
+      "bytes": 313359,
+      "sha256": "17f7030cc7edd1899eb08efc7229ef9d95a5c2750e4305c4bc10aa1ff20f413b"
+    },
+    {
+      "path": "research/legal-review-entities/law-065.png",
+      "bytes": 312634,
+      "sha256": "c78bc33866c5d99efa10a416b14c9d59c30145708350db4efbf3e5a438c52f33"
+    },
+    {
+      "path": "research/legal-review-entities/law-066.png",
+      "bytes": 301210,
+      "sha256": "39602122b7af8cc4af12553dd6b2d62d9d50c08f7b067bf55bfc4dc2f810c99f"
+    },
+    {
+      "path": "research/legal-review-entities/law-067.png",
+      "bytes": 292286,
+      "sha256": "2e9031b75566a454f778bec77531a02cc7ec27d2ad8af204a694dd1759a8e813"
+    },
+    {
+      "path": "research/training-deduction/amendment273-001.png",
+      "bytes": 57767,
+      "sha256": "37aeb929048afd3fa6443aa699cfd6ca095aab99019e133b76f20b39e0f2b384"
+    },
+    {
+      "path": "research/training-deduction/amendment273-002.png",
+      "bytes": 241213,
+      "sha256": "1309b4b89c2af2b5bd0b174c2eee130788f0b2286090b85d4fd797c4e78ce80b"
+    },
+    {
+      "path": "research/training-deduction/reserve-deposits-001.png",
+      "bytes": 332479,
+      "sha256": "3443a8ba236737b14f9cde0ba0cbf738705e24e16c0593d12737eb7b7958f633"
+    }
+  ],
+  "renderCommand": "pdftoppm -f 49 -l 67 -r 100 -png dist/legal/income-tax-ordinance-btl.pdf research/legal-review-entities/law",
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-231225-1/he/spokesman_announcment_pa231225-1.pdf",
+      "result": "Official December 23, 2025 collection guidance located in search, but direct web fetch returned 403. Not used as a paragraph-comparison authority or current-law conclusion."
+    },
+    {
+      "url": "https://main.knesset.gov.il/activity/legislation/laws/pages/LawBill.aspx?lawitemid=1056856&t=LawReshumot",
+      "result": "Final Amendment 285 national legislation database locator appeared in search; direct open redirected to geographic maintenance page. No final-act text was verified from this page."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/guide/economic-plan/he/EconomicPlan_PreviousYears_2013-2014_proposed%20economic%20plan%20for%202013-2014.pdf",
+      "result": "Search located historical proposal discussing uncommenced transparent-company regulations. Proposal not treated as final legislation or proof of 2026 commencement status."
+    }
+  ],
+  "limits": [
+    "No full final-amendment, commencement, transition, subordinate-legislation, order or judgment chain is certified.",
+    "Existing entity, company-shareholder and REIT research was used only to locate issues. It did not substitute for direct comparison of target clauses on pages 49–67.",
+    "All individual deleted or repealed slots in this 40-entry scope are explicitly printed in the reference: 59, 60, 62A(a)(4), 64A(a)(2), 64A1(b)(3)(c), 64A3(a)(5)(b) and (d). No missing printed historical slot was invented.",
+    "Indexed amounts, source annotations and historical/cohort provisions are distinguished from operative wording and present availability."
+  ]
+}

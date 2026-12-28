@@ -1,0 +1,14 @@
+{
+  "module":"tax.mjs",
+  "name":"annualEstimate",
+  "args":[{"year":2026,"gross":180000,"points":2.25,"donations":250}],
+  "proposed":{"edits":[
+    {"module":"donations.mjs","key":"DONATION_RULES.minimum","expected":207,"value":300}
+  ]},
+  "axis":"0.donations",
+  "from":150,
+  "to":350,
+  "step":0.01,
+  "output":"income",
+  "higherBetter":false
+}

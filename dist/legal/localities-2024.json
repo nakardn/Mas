@@ -1,0 +1,4366 @@
+{
+  "year": 2024,
+  "scope": "Chapter H rows from the captured payroll booklet. Later corrections and special instructions require separate review.",
+  "sourceRowCount": 482,
+  "distinctNames": 482,
+  "sources": {
+    "payroll2024": {
+      "title": "Tax Authority · 2024 payroll booklet",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2024.pdf",
+      "hosting": "official",
+      "pages": "19–38"
+    }
+  },
+  "excluded": [],
+  "rows": [
+    {
+      "id": "payroll2024-001",
+      "name": "אבו סנאן",
+      "sourceName": "סנאן אבו",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-002",
+      "name": "אבו קורינאת (יישוב)",
+      "sourceName": ")יישוב )קורינאת אבו",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-003",
+      "name": "אבו תלול",
+      "sourceName": "תלול אבו",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-004",
+      "name": "אביבים",
+      "sourceName": "אביבים",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-005",
+      "name": "אבירים",
+      "sourceName": "אבירים",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-006",
+      "name": "אבן מנחם",
+      "sourceName": "מנחם אבן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-007",
+      "name": "אבן שמואל",
+      "sourceName": "שמואל אבן",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-008",
+      "name": "אבני איתן",
+      "sourceName": "איתן אבני",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-009",
+      "name": "אבנת",
+      "sourceName": "אבנת",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-010",
+      "name": "אבשלום",
+      "sourceName": "אבשלום",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-011",
+      "name": "אדורה",
+      "sourceName": "אדורה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-012",
+      "name": "אדמית",
+      "sourceName": "אדמית",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-013",
+      "name": "אודם",
+      "sourceName": "אודם",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-014",
+      "name": "אוהד",
+      "sourceName": "אוהד",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-015",
+      "name": "אום בטין",
+      "sourceName": "בטין אום",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-016",
+      "name": "אופקים",
+      "sourceName": "אופקים",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 19,
+      "aliases": "Ofakim"
+    },
+    {
+      "id": "payroll2024-017",
+      "name": "אור הגנוז",
+      "sourceName": "הגנוז אור",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-018",
+      "name": "אור הנר",
+      "sourceName": "הנר אור",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-019",
+      "name": "אורטל",
+      "sourceName": "אורטל",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-020",
+      "name": "אורים",
+      "sourceName": "אורים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-021",
+      "name": "אחוזם",
+      "sourceName": "אחוזם",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-022",
+      "name": "אחיהוד",
+      "sourceName": "אחיהוד",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-023",
+      "name": "איבים",
+      "sourceName": "איבים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-024",
+      "name": "איילת השחר",
+      "sourceName": "השחר איילת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 19
+    },
+    {
+      "id": "payroll2024-025",
+      "name": "אילון",
+      "sourceName": "אילון",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-026",
+      "name": "אילות",
+      "sourceName": "אילות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-027",
+      "name": "איתן",
+      "sourceName": "איתן",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-028",
+      "name": "אל-רום",
+      "sourceName": "רום- אל",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-029",
+      "name": "אל סייד",
+      "sourceName": "סייד אל",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-030",
+      "name": "אלומות",
+      "sourceName": "אלומות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-031",
+      "name": "אלוני הבשן",
+      "sourceName": "הבשן אלוני",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-032",
+      "name": "אלי-עד",
+      "sourceName": "עד-אלי",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-033",
+      "name": "אליאב",
+      "sourceName": "אליאב",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-034",
+      "name": "אליפז",
+      "sourceName": "אליפז",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-035",
+      "name": "אליפלט",
+      "sourceName": "אליפלט",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-036",
+      "name": "אלמגור",
+      "sourceName": "אלמגור",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-037",
+      "name": "אלקוש",
+      "sourceName": "אלקוש",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-038",
+      "name": "אמירים",
+      "sourceName": "אמירים",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-039",
+      "name": "אמנון",
+      "sourceName": "אמנון",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-040",
+      "name": "אמציה",
+      "sourceName": "אמציה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-041",
+      "name": "אניעם",
+      "sourceName": "אניעם",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-042",
+      "name": "אספר",
+      "sourceName": "אספר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-043",
+      "name": "אפיק",
+      "sourceName": "אפיק",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-044",
+      "name": "אפיקים",
+      "sourceName": "אפיקים",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-045",
+      "name": "ארגמן",
+      "sourceName": "ארגמן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-046",
+      "name": "ארז",
+      "sourceName": "ארז",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-047",
+      "name": "אשבול",
+      "sourceName": "אשבול",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-048",
+      "name": "אשבל",
+      "sourceName": "אשבל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-049",
+      "name": "אשדות יעקב (איחוד)",
+      "sourceName": ")איחוד )יעקב אשדות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 20
+    },
+    {
+      "id": "payroll2024-050",
+      "name": "אשדות יעקב (מאוחד)",
+      "sourceName": ")מאוחד )יעקב אשדות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-051",
+      "name": "אשחר",
+      "sourceName": "אשחר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-052",
+      "name": "אשכולות",
+      "sourceName": "אשכולות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-053",
+      "name": "אשל הנשיא",
+      "sourceName": "הנשיא אשל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-054",
+      "name": "אשלים",
+      "sourceName": "אשלים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-055",
+      "name": "אשרת",
+      "sourceName": "אשרת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-056",
+      "name": "באר אורה",
+      "sourceName": "אורה באר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-057",
+      "name": "באר מילכה",
+      "sourceName": "מילכה באר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-058",
+      "name": "בארי",
+      "sourceName": "בארי",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-059",
+      "name": "בוסתן הגליל",
+      "sourceName": "הגליל בוסתן",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-060",
+      "name": "בוקעאתא",
+      "sourceName": "בוקעאתא",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-061",
+      "name": "בטחה",
+      "sourceName": "בטחה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-062",
+      "name": "'ביר הדאג",
+      "sourceName": "'הדאג ביר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-063",
+      "name": "בירייה",
+      "sourceName": "בירייה",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-064",
+      "name": "בית ג'ן",
+      "sourceName": "ן'ג בית",
+      "rate": 14,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-065",
+      "name": "בית הגדי",
+      "sourceName": "הגדי בית",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-066",
+      "name": "בית הלל",
+      "sourceName": "הלל בית",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-067",
+      "name": "בית העמק",
+      "sourceName": "העמק בית",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-068",
+      "name": "בית הערבה",
+      "sourceName": "הערבה בית",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-069",
+      "name": "בית זרע",
+      "sourceName": "זרע בית",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-070",
+      "name": "בית יוסף",
+      "sourceName": "יוסף בית",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-071",
+      "name": "בית קמה",
+      "sourceName": "קמה בית",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-072",
+      "name": "בית שאן",
+      "sourceName": "שאן בית",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 21,
+      "aliases": "Beit Shean"
+    },
+    {
+      "id": "payroll2024-073",
+      "name": "בן עמי",
+      "sourceName": "עמי בן",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-074",
+      "name": "בני דקלים",
+      "sourceName": "דקלים בני",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 21
+    },
+    {
+      "id": "payroll2024-075",
+      "name": "בני יהודה",
+      "sourceName": "יהודה בני",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-076",
+      "name": "בני נצרים",
+      "sourceName": "נצרים בני",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-077",
+      "name": "בענה",
+      "sourceName": "בענה",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-078",
+      "name": "בצת",
+      "sourceName": "בצת",
+      "rate": 12,
+      "ceiling": 186600,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-079",
+      "name": "בר יוחאי",
+      "sourceName": "יוחאי בר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-080",
+      "name": "ברור חיל",
+      "sourceName": "חיל ברור",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-081",
+      "name": "ברוש",
+      "sourceName": "ברוש",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-082",
+      "name": "ברעם",
+      "sourceName": "ברעם",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-083",
+      "name": "ג'דיידה-מכר",
+      "sourceName": "מכר-דיידה'ג",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-084",
+      "name": "ג'ולס",
+      "sourceName": "ולס'ג",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-085",
+      "name": "ג'ש (גוש חלב)",
+      "sourceName": ")חלב גוש )ש'ג",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-086",
+      "name": "גבולות",
+      "sourceName": "גבולות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-087",
+      "name": "גבים",
+      "sourceName": "גבים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-088",
+      "name": "גבעולים",
+      "sourceName": "גבעולים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-089",
+      "name": "גבעות בר",
+      "sourceName": "בר גבעות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-090",
+      "name": "גבעת יואב",
+      "sourceName": "יואב גבעת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-091",
+      "name": "גברעם",
+      "sourceName": "גברעם",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-092",
+      "name": "גדות",
+      "sourceName": "גדות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-093",
+      "name": "גונן",
+      "sourceName": "גונן",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-094",
+      "name": "גורן",
+      "sourceName": "גורן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-095",
+      "name": "גורנות הגליל",
+      "sourceName": "הגליל גורנות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-096",
+      "name": "גילון",
+      "sourceName": "גילון",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-097",
+      "name": "גילת",
+      "sourceName": "גילת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-098",
+      "name": "גינוסר",
+      "sourceName": "גינוסר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-099",
+      "name": "גיתה",
+      "sourceName": "גיתה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 22
+    },
+    {
+      "id": "payroll2024-100",
+      "name": "געתון",
+      "sourceName": "געתון",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-101",
+      "name": "גרופית",
+      "sourceName": "גרופית",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-102",
+      "name": "גשור",
+      "sourceName": "גשור",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-103",
+      "name": "גשר",
+      "sourceName": "גשר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-104",
+      "name": "גשר הזיו",
+      "sourceName": "הזיו גשר",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-105",
+      "name": "דבירה",
+      "sourceName": "דבירה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-106",
+      "name": "'דגניה א",
+      "sourceName": "'א דגניה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-107",
+      "name": "'דגניה ב",
+      "sourceName": "'ב דגניה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-108",
+      "name": "דוב\"ב",
+      "sourceName": "ב\"דוב",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-109",
+      "name": "דורות",
+      "sourceName": "דורות",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-110",
+      "name": "דייר אל-אסד",
+      "sourceName": "אסד-אל דייר",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-111",
+      "name": "דייר חנא",
+      "sourceName": "חנא דייר",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-112",
+      "name": "דימונה",
+      "sourceName": "דימונה",
+      "rate": 16,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23,
+      "aliases": "Dimona"
+    },
+    {
+      "id": "payroll2024-113",
+      "name": "דישון",
+      "sourceName": "דישון",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-114",
+      "name": "דלתון",
+      "sourceName": "דלתון",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-115",
+      "name": "דן",
+      "sourceName": "דן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-116",
+      "name": "דפנה",
+      "sourceName": "דפנה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-117",
+      "name": "דקל",
+      "sourceName": "דקל",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-118",
+      "name": "דריג'את",
+      "sourceName": "את'דריג",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-119",
+      "name": "האון",
+      "sourceName": "האון",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-120",
+      "name": "הגושרים",
+      "sourceName": "הגושרים",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-121",
+      "name": "הילה",
+      "sourceName": "הילה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-122",
+      "name": "הר עמשא",
+      "sourceName": "עמשא הר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-123",
+      "name": "הררית",
+      "sourceName": "הררית",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-124",
+      "name": "זיקים",
+      "sourceName": "זיקים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 23
+    },
+    {
+      "id": "payroll2024-125",
+      "name": "זמרת",
+      "sourceName": "זמרת",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-126",
+      "name": "זרועה",
+      "sourceName": "זרועה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-127",
+      "name": "חגי",
+      "sourceName": "חגי",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-128",
+      "name": "חד-נס",
+      "sourceName": "נס-חד",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-129",
+      "name": "חולית",
+      "sourceName": "חולית",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-130",
+      "name": "חולתה",
+      "sourceName": "חולתה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-131",
+      "name": "חוסן",
+      "sourceName": "חוסן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-132",
+      "name": "חוסנייה",
+      "sourceName": "חוסנייה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-133",
+      "name": "חוקוק",
+      "sourceName": "חוקוק",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-134",
+      "name": "חורה",
+      "sourceName": "חורה",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-135",
+      "name": "חורפיש",
+      "sourceName": "חורפיש",
+      "rate": 14,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-136",
+      "name": "חזון",
+      "sourceName": "חזון",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-137",
+      "name": "חלוץ",
+      "sourceName": "חלוץ",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-138",
+      "name": "חלץ",
+      "sourceName": "חלץ",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-139",
+      "name": "חמדיה",
+      "sourceName": "חמדיה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-140",
+      "name": "חמדת",
+      "sourceName": "חמדת",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-141",
+      "name": "חניתה",
+      "sourceName": "חניתה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-142",
+      "name": "חספין",
+      "sourceName": "חספין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-143",
+      "name": "חצבה",
+      "sourceName": "חצבה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-144",
+      "name": "חצור הגלילית",
+      "sourceName": "הגלילית חצור",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-145",
+      "name": "חצרים",
+      "sourceName": "חצרים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-146",
+      "name": "חרשים",
+      "sourceName": "חרשים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-147",
+      "name": "טבריה",
+      "sourceName": "טבריה",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-148",
+      "name": "טובא-זנגרייה",
+      "sourceName": "זנגרייה-טובא",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-149",
+      "name": "טירת צבי",
+      "sourceName": "צבי טירת",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 24
+    },
+    {
+      "id": "payroll2024-150",
+      "name": "טל-אל",
+      "sourceName": "אל-טל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-151",
+      "name": "טללים",
+      "sourceName": "טללים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-152",
+      "name": "טמרה",
+      "sourceName": "טמרה",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-153",
+      "name": "טנא",
+      "sourceName": "טנא",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-154",
+      "name": "טפחות",
+      "sourceName": "טפחות",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-155",
+      "name": "יאנוח-ג'ת",
+      "sourceName": "ת'ג-יאנוח",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-156",
+      "name": "יבול",
+      "sourceName": "יבול",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-157",
+      "name": "יד מרדכי",
+      "sourceName": "מרדכי יד",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-158",
+      "name": "יהל",
+      "sourceName": "יהל",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-159",
+      "name": "יובל",
+      "sourceName": "יובל",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-160",
+      "name": "יובלים",
+      "sourceName": "יובלים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-161",
+      "name": "יונתן",
+      "sourceName": "יונתן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-162",
+      "name": "יושיביה",
+      "sourceName": "יושיביה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-163",
+      "name": "יחיעם",
+      "sourceName": "יחיעם",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-164",
+      "name": "יטבתה",
+      "sourceName": "יטבתה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-165",
+      "name": "יכיני",
+      "sourceName": "יכיני",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-166",
+      "name": "יסוד המעלה",
+      "sourceName": "המעלה יסוד",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-167",
+      "name": "יסעור",
+      "sourceName": "יסעור",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-168",
+      "name": "יעד",
+      "sourceName": "יעד",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-169",
+      "name": "יערה",
+      "sourceName": "יערה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-170",
+      "name": "יפית",
+      "sourceName": "יפית",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-171",
+      "name": "יפתח",
+      "sourceName": "יפתח",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-172",
+      "name": "יראון",
+      "sourceName": "יראון",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-173",
+      "name": "ירדנה",
+      "sourceName": "ירדנה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 25
+    },
+    {
+      "id": "payroll2024-174",
+      "name": "ירוחם",
+      "sourceName": "ירוחם",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 25,
+      "aliases": "Yeruham"
+    },
+    {
+      "id": "payroll2024-175",
+      "name": "ירכא",
+      "sourceName": "ירכא",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-176",
+      "name": "ישע",
+      "sourceName": "ישע",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-177",
+      "name": "יתד",
+      "sourceName": "יתד",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-178",
+      "name": "כאבול",
+      "sourceName": "כאבול",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-179",
+      "name": "כברי",
+      "sourceName": "כברי",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-180",
+      "name": "כדיתה",
+      "sourceName": "כדיתה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-181",
+      "name": "כורזים",
+      "sourceName": "כורזים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-182",
+      "name": "כחל",
+      "sourceName": "כחל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-183",
+      "name": "כחלה",
+      "sourceName": "כחלה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-184",
+      "name": "כיסופים",
+      "sourceName": "כיסופים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-185",
+      "name": "כישור",
+      "sourceName": "כישור",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-186",
+      "name": "כליל",
+      "sourceName": "כליל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-187",
+      "name": "כלנית",
+      "sourceName": "כלנית",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-188",
+      "name": "כמאנה",
+      "sourceName": "כמאנה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-189",
+      "name": "כמהין",
+      "sourceName": "כמהין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-190",
+      "name": "כמון",
+      "sourceName": "כמון",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-191",
+      "name": "כנף",
+      "sourceName": "כנף",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-192",
+      "name": "כנרת (מושבה)",
+      "sourceName": ")מושבה )כנרת",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-193",
+      "name": "כנרת (קבוצה)",
+      "sourceName": ")קבוצה )כנרת",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-194",
+      "name": "כסיפה",
+      "sourceName": "כסיפה",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-195",
+      "name": "כסרא-סמיע",
+      "sourceName": "סמיע-כסרא",
+      "rate": 14,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-196",
+      "name": "כפר בלום",
+      "sourceName": "בלום כפר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-197",
+      "name": "כפר גלעדי",
+      "sourceName": "גלעדי כפר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-198",
+      "name": "כפר הנשיא",
+      "sourceName": "הנשיא כפר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-199",
+      "name": "כפר חושן",
+      "sourceName": "חושן כפר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 26
+    },
+    {
+      "id": "payroll2024-200",
+      "name": "כפר חנניה",
+      "sourceName": "חנניה כפר",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-201",
+      "name": "כפר חרוב",
+      "sourceName": "חרוב כפר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-202",
+      "name": "כפר יאסיף",
+      "sourceName": "יאסיף כפר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-203",
+      "name": "כפר מימון",
+      "sourceName": "מימון כפר",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-204",
+      "name": "כפר מסריק",
+      "sourceName": "מסריק כפר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-205",
+      "name": "כפר סאלד",
+      "sourceName": "סאלד כפר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-206",
+      "name": "כפר עזה",
+      "sourceName": "עזה כפר",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-207",
+      "name": "כפר ראש הנקרה",
+      "sourceName": "הנקרה ראש כפר",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-208",
+      "name": "כפר רוזנואלד (זרעית)",
+      "sourceName": ")זרעית )רוזנואלד כפר",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-209",
+      "name": "כפר רופין",
+      "sourceName": "רופין כפר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-210",
+      "name": "כפר שמאי",
+      "sourceName": "שמאי כפר",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-211",
+      "name": "כרכום",
+      "sourceName": "כרכום",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-212",
+      "name": "כרם בן זמרה",
+      "sourceName": "זמרה בן כרם",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-213",
+      "name": "כרם שלום",
+      "sourceName": "שלום כרם",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-214",
+      "name": "כרמי קטיף",
+      "sourceName": "קטיף כרמי",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-215",
+      "name": "כרמיאל",
+      "sourceName": "כרמיאל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-216",
+      "name": "כרמייה",
+      "sourceName": "כרמייה",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-217",
+      "name": "כרמים",
+      "sourceName": "כרמים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-218",
+      "name": "כרמל",
+      "sourceName": "כרמל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-219",
+      "name": "לבון",
+      "sourceName": "לבון",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-220",
+      "name": "לבנים",
+      "sourceName": "לבנים",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-221",
+      "name": "להב",
+      "sourceName": "להב",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-222",
+      "name": "להבות הבשן",
+      "sourceName": "הבשן להבות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-223",
+      "name": "לוחמי הגיטאות",
+      "sourceName": "הגיטאות לוחמי",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-224",
+      "name": "לוטם",
+      "sourceName": "לוטם",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 27
+    },
+    {
+      "id": "payroll2024-225",
+      "name": "לוטן",
+      "sourceName": "לוטן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-226",
+      "name": "לימן",
+      "sourceName": "לימן",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-227",
+      "name": "לפידות",
+      "sourceName": "לפידות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-228",
+      "name": "לקיה",
+      "sourceName": "לקיה",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-229",
+      "name": "מבוא חמה",
+      "sourceName": "חמה מבוא",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-230",
+      "name": "מבועים",
+      "sourceName": "מבועים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-231",
+      "name": "מבטחים",
+      "sourceName": "מבטחים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-232",
+      "name": "מבקיעים",
+      "sourceName": "מבקיעים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-233",
+      "name": "מג'ד אל-כרום",
+      "sourceName": "כרום-אל ד'מג",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-234",
+      "name": "מג'דל שמס",
+      "sourceName": "שמס דל'מג",
+      "rate": 20,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-235",
+      "name": "מגאר",
+      "sourceName": "מגאר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-236",
+      "name": "מגדל",
+      "sourceName": "מגדל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-237",
+      "name": "מגן",
+      "sourceName": "מגן",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-238",
+      "name": "מדרשת בן גוריון",
+      "sourceName": "גוריון בן מדרשת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-239",
+      "name": "מולדה",
+      "sourceName": "מולדה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-240",
+      "name": "מורן",
+      "sourceName": "מורן",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-241",
+      "name": "מזרעה",
+      "sourceName": "מזרעה",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-242",
+      "name": "מחולה",
+      "sourceName": "מחולה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-243",
+      "name": "מחנה טלי",
+      "sourceName": "טלי מחנה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-244",
+      "name": "מחנה יוכבד",
+      "sourceName": "יוכבד מחנה",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-245",
+      "name": "מחנה יפה",
+      "sourceName": "יפה מחנה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-246",
+      "name": "מחנה יתיר",
+      "sourceName": "יתיר מחנה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-247",
+      "name": "מחניים",
+      "sourceName": "מחניים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-248",
+      "name": "מטולה",
+      "sourceName": "מטולה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-249",
+      "name": "מיצר",
+      "sourceName": "מיצר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 28
+    },
+    {
+      "id": "payroll2024-250",
+      "name": "מירון",
+      "sourceName": "מירון",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-251",
+      "name": "מכחול",
+      "sourceName": "מכחול",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-252",
+      "name": "מכמנים",
+      "sourceName": "מכמנים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-253",
+      "name": "מלילות",
+      "sourceName": "מלילות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-254",
+      "name": "מלכייה",
+      "sourceName": "מלכייה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-255",
+      "name": "מנוף",
+      "sourceName": "מנוף",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-256",
+      "name": "מנות",
+      "sourceName": "מנות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-257",
+      "name": "מנחמיה",
+      "sourceName": "מנחמיה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-258",
+      "name": "מנרה",
+      "sourceName": "מנרה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-259",
+      "name": "מסדה",
+      "sourceName": "מסדה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-260",
+      "name": "מסלול",
+      "sourceName": "מסלול",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-261",
+      "name": "מסעדה",
+      "sourceName": "מסעדה",
+      "rate": 14,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-262",
+      "name": "מעגלים",
+      "sourceName": "מעגלים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-263",
+      "name": "מעגן",
+      "sourceName": "מעגן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-264",
+      "name": "מעוז חיים",
+      "sourceName": "חיים מעוז",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-265",
+      "name": "מעון",
+      "sourceName": "מעון",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-266",
+      "name": "מעונה",
+      "sourceName": "מעונה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-267",
+      "name": "מעיין ברוך",
+      "sourceName": "ברוך מעיין",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-268",
+      "name": "מעיליא",
+      "sourceName": "מעיליא",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-269",
+      "name": "מעלה גמלא",
+      "sourceName": "גמלא מעלה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-270",
+      "name": "מעלות-תרשיחא",
+      "sourceName": "תרשיחא-מעלות",
+      "rate": 14,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-271",
+      "name": "מפלסים",
+      "sourceName": "מפלסים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-272",
+      "name": "מצדות יהודה",
+      "sourceName": "יהודה מצדות",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-273",
+      "name": "מצובה",
+      "sourceName": "מצובה",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 29
+    },
+    {
+      "id": "payroll2024-274",
+      "name": "מצפה רמון",
+      "sourceName": "רמון מצפה",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 29,
+      "aliases": "Mitzpe Ramon"
+    },
+    {
+      "id": "payroll2024-275",
+      "name": "מצפה שלם",
+      "sourceName": "שלם מצפה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-276",
+      "name": "מרגליות",
+      "sourceName": "מרגליות",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-277",
+      "name": "מרום גולן",
+      "sourceName": "גולן מרום",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-278",
+      "name": "מרחב עם",
+      "sourceName": "עם מרחב",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-279",
+      "name": "משאבי שדה",
+      "sourceName": "שדה משאבי",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-280",
+      "name": "משגב עם",
+      "sourceName": "עם משגב",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-281",
+      "name": "משואה",
+      "sourceName": "משואה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-282",
+      "name": "משכיות",
+      "sourceName": "משכיות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-283",
+      "name": "משמר הירדן",
+      "sourceName": "הירדן משמר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-284",
+      "name": "משמר הנגב",
+      "sourceName": "הנגב משמר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-285",
+      "name": "מתת",
+      "sourceName": "מתת",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-286",
+      "name": "נאות גולן",
+      "sourceName": "גולן נאות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-287",
+      "name": "נאות הכיכר",
+      "sourceName": "הכיכר נאות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-288",
+      "name": "נאות מרדכי",
+      "sourceName": "מרדכי נאות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-289",
+      "name": "נאות סמדר",
+      "sourceName": "סמדר נאות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-290",
+      "name": "נבטים",
+      "sourceName": "נבטים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-291",
+      "name": "נגוהות",
+      "sourceName": "נגוהות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-292",
+      "name": "נהרייה",
+      "sourceName": "נהרייה",
+      "rate": 12,
+      "ceiling": 226560,
+      "source": "payroll2024",
+      "page": 30,
+      "aliases": "Nahariya"
+    },
+    {
+      "id": "payroll2024-293",
+      "name": "נוב",
+      "sourceName": "נוב",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-294",
+      "name": "נווה",
+      "sourceName": "נווה",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-295",
+      "name": "נווה אור",
+      "sourceName": "אור נווה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-296",
+      "name": "נווה אטי\"ב",
+      "sourceName": "ב\"אטי נווה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-297",
+      "name": "נווה איתן",
+      "sourceName": "איתן נווה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-298",
+      "name": "נווה זוהר",
+      "sourceName": "זוהר נווה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-299",
+      "name": "נווה זיו",
+      "sourceName": "זיו נווה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 30
+    },
+    {
+      "id": "payroll2024-300",
+      "name": "נווה חריף",
+      "sourceName": "חריף נווה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-301",
+      "name": "נועם",
+      "sourceName": "נועם",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-302",
+      "name": "נחל עוז",
+      "sourceName": "עוז נחל",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-303",
+      "name": "נחף",
+      "sourceName": "נחף",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-304",
+      "name": "נטועה",
+      "sourceName": "נטועה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-305",
+      "name": "נטור",
+      "sourceName": "נטור",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-306",
+      "name": "נטע",
+      "sourceName": "נטע",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-307",
+      "name": "ניצנה (קהילת חינוך)",
+      "sourceName": ")חינוך קהילת )ניצנה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-308",
+      "name": "ניצני סיני",
+      "sourceName": "סיני ניצני",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-309",
+      "name": "ניר יצחק",
+      "sourceName": "יצחק ניר",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-310",
+      "name": "ניר משה",
+      "sourceName": "משה ניר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-311",
+      "name": "ניר עוז",
+      "sourceName": "עוז ניר",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-312",
+      "name": "ניר עם",
+      "sourceName": "עם ניר",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-313",
+      "name": "ניר עקיבא",
+      "sourceName": "עקיבא ניר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-314",
+      "name": "נירים",
+      "sourceName": "נירים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-315",
+      "name": "נמרוד",
+      "sourceName": "נמרוד",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-316",
+      "name": "נס עמים",
+      "sourceName": "עמים נס",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-317",
+      "name": "נעמ\"ה",
+      "sourceName": "ה\"נעמ",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-318",
+      "name": "נתיב העשרה",
+      "sourceName": "העשרה נתיב",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-319",
+      "name": "נתיב השיירה",
+      "sourceName": "השיירה נתיב",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-320",
+      "name": "נתיבות",
+      "sourceName": "נתיבות",
+      "rate": 16,
+      "ceiling": 226560,
+      "source": "payroll2024",
+      "page": 31,
+      "aliases": "Netivot"
+    },
+    {
+      "id": "payroll2024-321",
+      "name": "סאג'ור",
+      "sourceName": "ור'סאג",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-322",
+      "name": "סאסא",
+      "sourceName": "סאסא",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-323",
+      "name": "סוסיה",
+      "sourceName": "סוסיה",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-324",
+      "name": "סופה",
+      "sourceName": "סופה",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 31
+    },
+    {
+      "id": "payroll2024-325",
+      "name": "סח'נין",
+      "sourceName": "נין'סח",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-326",
+      "name": "סלמה",
+      "sourceName": "סלמה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-327",
+      "name": "סמר",
+      "sourceName": "סמר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-328",
+      "name": "סנסנה",
+      "sourceName": "סנסנה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-329",
+      "name": "סעד",
+      "sourceName": "סעד",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-330",
+      "name": "סער",
+      "sourceName": "סער",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-331",
+      "name": "ספיר",
+      "sourceName": "ספיר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-332",
+      "name": "ע'ג'ר",
+      "sourceName": "ר'ג'ע",
+      "rate": 20,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-333",
+      "name": "עבדון",
+      "sourceName": "עבדון",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-334",
+      "name": "עברון",
+      "sourceName": "עברון",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-335",
+      "name": "עזוז",
+      "sourceName": "עזוז",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-336",
+      "name": "עידן",
+      "sourceName": "עידן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-337",
+      "name": "עין אל-אסד",
+      "sourceName": "אסד-אל עין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-338",
+      "name": "עין גב",
+      "sourceName": "גב עין",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-339",
+      "name": "עין גדי",
+      "sourceName": "גדי עין",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-340",
+      "name": "עין הבשור",
+      "sourceName": "הבשור עין",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-341",
+      "name": "עין המפרץ",
+      "sourceName": "המפרץ עין",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-342",
+      "name": "עין הנצי\"ב",
+      "sourceName": "ב\"הנצי עין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-343",
+      "name": "עין השלושה",
+      "sourceName": "השלושה עין",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-344",
+      "name": "עין זיוון",
+      "sourceName": "זיוון עין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-345",
+      "name": "עין חצבה",
+      "sourceName": "חצבה עין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-346",
+      "name": "עין יהב",
+      "sourceName": "יהב עין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-347",
+      "name": "עין יעקב",
+      "sourceName": "יעקב עין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-348",
+      "name": "עין קנייא",
+      "sourceName": "קנייא עין",
+      "rate": 14,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-349",
+      "name": "עין תמר",
+      "sourceName": "תמר עין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 32
+    },
+    {
+      "id": "payroll2024-350",
+      "name": "עיר אובות",
+      "sourceName": "אובות עיר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-351",
+      "name": "עכו",
+      "sourceName": "עכו",
+      "rate": 12,
+      "ceiling": 186000,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-352",
+      "name": "עלומים",
+      "sourceName": "עלומים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-353",
+      "name": "עלמה",
+      "sourceName": "עלמה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-354",
+      "name": "עמוקה",
+      "sourceName": "עמוקה",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-355",
+      "name": "עמיעד",
+      "sourceName": "עמיעד",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-356",
+      "name": "עמיעוז",
+      "sourceName": "עמיעוז",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-357",
+      "name": "עמיר",
+      "sourceName": "עמיר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-358",
+      "name": "עמקה",
+      "sourceName": "עמקה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-359",
+      "name": "עצמון שגב",
+      "sourceName": "שגב עצמון",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-360",
+      "name": "עראבה",
+      "sourceName": "עראבה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-361",
+      "name": "עראמשה",
+      "sourceName": "עראמשה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-362",
+      "name": "ערב אל נעים",
+      "sourceName": "נעים אל ערב",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-363",
+      "name": "ערד",
+      "sourceName": "ערד",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 33,
+      "aliases": "Arad"
+    },
+    {
+      "id": "payroll2024-364",
+      "name": "ערערה-בנגב",
+      "sourceName": "בנגב-ערערה",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-365",
+      "name": "עתניאל",
+      "sourceName": "עתניאל",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-366",
+      "name": "פארן",
+      "sourceName": "פארן",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-367",
+      "name": "פדויים",
+      "sourceName": "פדויים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-368",
+      "name": "פורייה- כפר עבודה",
+      "sourceName": "עבודה כפר - פורייה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-369",
+      "name": "פורייה- נווה עובד",
+      "sourceName": "עובד נווה - פורייה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-370",
+      "name": "פורייה עילית",
+      "sourceName": "עילית פורייה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-371",
+      "name": "פטיש",
+      "sourceName": "פטיש",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-372",
+      "name": "פלך",
+      "sourceName": "פלך",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-373",
+      "name": "פני חבר",
+      "sourceName": "חבר פני",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-374",
+      "name": "פסוטה",
+      "sourceName": "פסוטה",
+      "rate": 14,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 33
+    },
+    {
+      "id": "payroll2024-375",
+      "name": "פעמי תש\"ז",
+      "sourceName": "ז\"תש פעמי",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-376",
+      "name": "פצאל",
+      "sourceName": "פצאל",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-377",
+      "name": "פקיעין (בוקייעה)",
+      "sourceName": ")בוקייעה )פקיעין",
+      "rate": 14,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-378",
+      "name": "פקיעין חדשה",
+      "sourceName": "חדשה פקיעין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-379",
+      "name": "פרוד",
+      "sourceName": "פרוד",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-380",
+      "name": "פרי גן",
+      "sourceName": "גן פרי",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-381",
+      "name": "צאלים",
+      "sourceName": "צאלים",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-382",
+      "name": "צביה",
+      "sourceName": "צביה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-383",
+      "name": "צבעון",
+      "sourceName": "צבעון",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-384",
+      "name": "צוחר",
+      "sourceName": "צוחר",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-385",
+      "name": "צופר",
+      "sourceName": "צופר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-386",
+      "name": "צוקים",
+      "sourceName": "צוקים",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-387",
+      "name": "צוריאל",
+      "sourceName": "צוריאל",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-388",
+      "name": "צורית",
+      "sourceName": "צורית",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-389",
+      "name": "צפת",
+      "sourceName": "צפת",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34,
+      "aliases": "Safed Tzfat"
+    },
+    {
+      "id": "payroll2024-390",
+      "name": "קדמת צבי",
+      "sourceName": "צבי קדמת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-391",
+      "name": "קדרים",
+      "sourceName": "קדרים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-392",
+      "name": "קורנית",
+      "sourceName": "קורנית",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-393",
+      "name": "קטורה",
+      "sourceName": "קטורה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-394",
+      "name": "קלחים",
+      "sourceName": "קלחים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-395",
+      "name": "קליה",
+      "sourceName": "קליה",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-396",
+      "name": "קלע",
+      "sourceName": "קלע",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-397",
+      "name": "קצר א-סר",
+      "sourceName": "סר-א קצר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-398",
+      "name": "קצרין",
+      "sourceName": "קצרין",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-399",
+      "name": "קריית ארבע",
+      "sourceName": "ארבע קריית",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 34
+    },
+    {
+      "id": "payroll2024-400",
+      "name": "קריית שמונה",
+      "sourceName": "שמונה קריית",
+      "rate": 20,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 35,
+      "aliases": "Kiryat Shmona Qiryat Shemona"
+    },
+    {
+      "id": "payroll2024-401",
+      "name": "קשת",
+      "sourceName": "קשת",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-402",
+      "name": "ראמה",
+      "sourceName": "ראמה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-403",
+      "name": "ראס אל-עין",
+      "sourceName": "עין-אל ראס",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-404",
+      "name": "ראש פינה",
+      "sourceName": "פינה ראש",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-405",
+      "name": "רביבים",
+      "sourceName": "רביבים",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-406",
+      "name": "רביד",
+      "sourceName": "רביד",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-407",
+      "name": "רגבה",
+      "sourceName": "רגבה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-408",
+      "name": "רהט",
+      "sourceName": "רהט",
+      "rate": 16,
+      "ceiling": 226560,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-409",
+      "name": "רוח מדבר",
+      "sourceName": "מדבר רוח",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-410",
+      "name": "רוחמה",
+      "sourceName": "רוחמה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-411",
+      "name": "רועי",
+      "sourceName": "רועי",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-412",
+      "name": "רותם",
+      "sourceName": "רותם",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-413",
+      "name": "רחוב",
+      "sourceName": "רחוב",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-414",
+      "name": "ריחאנייה",
+      "sourceName": "ריחאנייה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-415",
+      "name": "רמות",
+      "sourceName": "רמות",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-416",
+      "name": "רמות נפתלי",
+      "sourceName": "נפתלי רמות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-417",
+      "name": "רמת טראמפ",
+      "sourceName": "טראמפ רמת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-418",
+      "name": "רמת מגשימים",
+      "sourceName": "מגשימים רמת",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-419",
+      "name": "רנן",
+      "sourceName": "רנן",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-420",
+      "name": "רעים",
+      "sourceName": "רעים",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-421",
+      "name": "רקפת",
+      "sourceName": "רקפת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-422",
+      "name": "רתמים",
+      "sourceName": "רתמים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-423",
+      "name": "שאר ישוב",
+      "sourceName": "ישוב שאר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-424",
+      "name": "שבי דרום",
+      "sourceName": "דרום שבי",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 35
+    },
+    {
+      "id": "payroll2024-425",
+      "name": "שבי ציון",
+      "sourceName": "ציון שבי",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-426",
+      "name": "שגב-שלום",
+      "sourceName": "שלום-שגב",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-427",
+      "name": "שדה אליהו",
+      "sourceName": "אליהו שדה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-428",
+      "name": "שדה אליעזר",
+      "sourceName": "אליעזר שדה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-429",
+      "name": "שדה בוקר",
+      "sourceName": "בוקר שדה",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-430",
+      "name": "שדה דוד",
+      "sourceName": "דוד שדה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-431",
+      "name": "שדה נחום",
+      "sourceName": "נחום שדה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-432",
+      "name": "שדה נחמיה",
+      "sourceName": "נחמיה שדה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-433",
+      "name": "שדה ניצן",
+      "sourceName": "ניצן שדה",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-434",
+      "name": "שדה צבי",
+      "sourceName": "צבי שדה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-435",
+      "name": "שדי אברהם",
+      "sourceName": "אברהם שדי",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-436",
+      "name": "שדי תרומות",
+      "sourceName": "תרומות שדי",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-437",
+      "name": "שדמות מחולה",
+      "sourceName": "מחולה שדמות",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-438",
+      "name": "שדרות",
+      "sourceName": "שדרות",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 36,
+      "aliases": "Sderot"
+    },
+    {
+      "id": "payroll2024-439",
+      "name": "שובה",
+      "sourceName": "שובה",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-440",
+      "name": "שובל",
+      "sourceName": "שובל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-441",
+      "name": "שומרה",
+      "sourceName": "שומרה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-442",
+      "name": "שומרייה",
+      "sourceName": "שומרייה",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-443",
+      "name": "שוקדה",
+      "sourceName": "שוקדה",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-444",
+      "name": "שורשים",
+      "sourceName": "שורשים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-445",
+      "name": "שזור",
+      "sourceName": "שזור",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-446",
+      "name": "שחרות",
+      "sourceName": "שחרות",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-447",
+      "name": "שיבולים",
+      "sourceName": "שיבולים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-448",
+      "name": "שיזף",
+      "sourceName": "שיזף",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-449",
+      "name": "שיטים",
+      "sourceName": "שיטים",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 36
+    },
+    {
+      "id": "payroll2024-450",
+      "name": "שייח' דנון",
+      "sourceName": "דנון' שייח",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-451",
+      "name": "שכניה",
+      "sourceName": "שכניה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-452",
+      "name": "שלווה",
+      "sourceName": "שלווה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-453",
+      "name": "שלווה במדבר",
+      "sourceName": "במדבר שלווה",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-454",
+      "name": "שלומי",
+      "sourceName": "שלומי",
+      "rate": 20,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-455",
+      "name": "שלומית",
+      "sourceName": "שלומית",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-456",
+      "name": "שמיר",
+      "sourceName": "שמיר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-457",
+      "name": "שמעה",
+      "sourceName": "שמעה",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-458",
+      "name": "שמרת",
+      "sourceName": "שמרת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-459",
+      "name": "שני",
+      "sourceName": "שני",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-460",
+      "name": "שניר",
+      "sourceName": "שניר",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-461",
+      "name": "שעב",
+      "sourceName": "שעב",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-462",
+      "name": "שעל",
+      "sourceName": "שעל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-463",
+      "name": "שער הגולן",
+      "sourceName": "הגולן שער",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-464",
+      "name": "שפר",
+      "sourceName": "שפר",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-465",
+      "name": "שקף",
+      "sourceName": "שקף",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-466",
+      "name": "שרשרת",
+      "sourceName": "שרשרת",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-467",
+      "name": "שתולה",
+      "sourceName": "שתולה",
+      "rate": 14,
+      "ceiling": 219960,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-468",
+      "name": "תאשור",
+      "sourceName": "תאשור",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-469",
+      "name": "תדהר",
+      "sourceName": "תדהר",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-470",
+      "name": "תובל",
+      "sourceName": "תובל",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-471",
+      "name": "תושייה",
+      "sourceName": "תושייה",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-472",
+      "name": "תל קציר",
+      "sourceName": "קציר תל",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-473",
+      "name": "תל שבע",
+      "sourceName": "שבע תל",
+      "rate": 18,
+      "ceiling": 259920,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-474",
+      "name": "תל תאומים",
+      "sourceName": "תאומים תל",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 37
+    },
+    {
+      "id": "payroll2024-475",
+      "name": "תלם",
+      "sourceName": "תלם",
+      "rate": 10,
+      "ceiling": 180000,
+      "source": "payroll2024",
+      "page": 38
+    },
+    {
+      "id": "payroll2024-476",
+      "name": "תלמי אליהו",
+      "sourceName": "אליהו תלמי",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 38
+    },
+    {
+      "id": "payroll2024-477",
+      "name": "תלמי ביל\"ו",
+      "sourceName": "ו\"ביל תלמי",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 38
+    },
+    {
+      "id": "payroll2024-478",
+      "name": "תלמי יוסף",
+      "sourceName": "יוסף תלמי",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 38
+    },
+    {
+      "id": "payroll2024-479",
+      "name": "תלמים",
+      "sourceName": "תלמים",
+      "rate": 7,
+      "ceiling": 146640,
+      "source": "payroll2024",
+      "page": 38
+    },
+    {
+      "id": "payroll2024-480",
+      "name": "תפרח",
+      "sourceName": "תפרח",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 38
+    },
+    {
+      "id": "payroll2024-481",
+      "name": "תקומה",
+      "sourceName": "תקומה",
+      "rate": 20,
+      "ceiling": 267840,
+      "source": "payroll2024",
+      "page": 38
+    },
+    {
+      "id": "payroll2024-482",
+      "name": "תרבין א-צאנע (יישוב)",
+      "sourceName": ")יישוב )צאנע-א תרבין",
+      "rate": 12,
+      "ceiling": 213240,
+      "source": "payroll2024",
+      "page": 38
+    }
+  ]
+}

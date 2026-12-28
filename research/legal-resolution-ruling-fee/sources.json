@@ -1,0 +1,159 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "circular",
+      "title": "Tax Authority Circular 16/2018",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-16-2018/he/Policy_IncomeTaxProfessionalInst_hoz-16-2018-acc.pdf",
+      "path": "research/legal-resolution-ruling-fee/circular.pdf",
+      "readScope": "PDF 9, §4.2 on request timing, and PDF 12–13, §5.2 on the fee position as of November 2018.",
+      "capture": "Official hosted copy. Fee discussion verified on rendered pages.",
+      "bytes": 454280,
+      "sha256": "26a34adaed8a9935331d3489c7f1ba88efafd183620e463fb35696a86d58344f"
+    },
+    {
+      "id": "merger",
+      "title": "Original merger fee regulations · Gazette 5633",
+      "url": "https://olaw.org.il/takanot/takanot-5633.pdf",
+      "path": "research/legal-resolution-ruling-fee/merger.pdf",
+      "readScope": "PDF 1–2, printed 256. The fee tiers, November CPI rule and former sunset.",
+      "capture": "Original Gazette pages retained from a legal archive.",
+      "bytes": 534131,
+      "sha256": "06e3dcd483babcd556bfc65fc46e16585a93db05a148544dd0c7e9c097843675"
+    },
+    {
+      "id": "merger-update",
+      "title": "Amendment to merger fee regulations · Gazette 5727",
+      "url": "https://olaw.org.il/takanot/takanot-5727.pdf",
+      "path": "research/legal-resolution-ruling-fee/merger-update.pdf",
+      "readScope": "PDF 1–2, printed 382. Repeal of regulation 3, the original sunset.",
+      "capture": "Original Gazette pages retained from a legal archive.",
+      "bytes": 279905,
+      "sha256": "63b4b8c6923dff268d9e502fecc7e14e6278c6c29314abb3c582a6fe87b5e1ba"
+    },
+    {
+      "id": "merger2003",
+      "title": "Indexed merger fee notice for 2003 · Gazette 6233",
+      "url": "https://olaw.org.il/takanot/takanot-6233.pdf",
+      "path": "research/legal-resolution-ruling-fee/merger2003.pdf",
+      "readScope": "PDF 1 and 7, printed 643. Indexed tiers and combined prior-year turnover threshold.",
+      "capture": "Original Gazette pages retained from a legal archive.",
+      "bytes": 251031,
+      "sha256": "0ce9751c0bb9526b0bc168bde695d04074bde8462b814be6af5914d699a92907"
+    },
+    {
+      "id": "transfer",
+      "title": "Original asset-transfer and share-exchange fee regulations · Gazette 6245",
+      "url": "https://olaw.org.il/takanot/takanot-6245.pdf",
+      "path": "research/legal-resolution-ruling-fee/transfer.pdf",
+      "readScope": "PDF 1 and 6, printed 788. Two amounts and the March CPI rule.",
+      "capture": "Original Gazette pages retained from a legal archive.",
+      "bytes": 515345,
+      "sha256": "48c10bef9d15092dc666c9606a6eccd91155a59a6da5d93c31c0a6f8a9686fa0"
+    },
+    {
+      "id": "transfer2010",
+      "title": "Indexed asset-transfer and share-exchange fee notice · Gazette 6826",
+      "url": "https://olaw.org.il/takanot/takanot-6826.pdf",
+      "path": "research/legal-resolution-ruling-fee/transfer2010.pdf",
+      "readScope": "PDF 1 and 4, printed 118. Historical amounts from January 2010.",
+      "capture": "Original Gazette pages retained from a legal archive.",
+      "bytes": 172761,
+      "sha256": "391b1447e6b334ff7d1b8c0c33293a6a325a379960310548a2e0bd52f537c732"
+    },
+    {
+      "id": "form982",
+      "title": "Tax Authority Green Lane Form 982",
+      "url": "https://www.gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_Income_tax_annual-report-2024_982-ACC.pdf",
+      "path": "research/restructuring/form982.pdf",
+      "readScope": "PDF 7, payment declaration.",
+      "capture": "Previously retained official form.",
+      "bytes": 483223,
+      "sha256": "d2fe2333363fe9e1edef1851114480c761c5da7ae5678396ce3d0549051e3a39"
+    },
+    {
+      "id": "form983",
+      "title": "Tax Authority Green Lane Form 983",
+      "url": "https://www.gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc983-acc.pdf",
+      "path": "research/restructuring/form983.pdf",
+      "readScope": "PDF 13, payment declaration.",
+      "capture": "Previously retained official form.",
+      "bytes": 269391,
+      "sha256": "98672020d0cac2115d9573851ab62017f04db4432ea37b45d17288eddd358794"
+    },
+    {
+      "id": "form984",
+      "title": "Tax Authority Green Lane Form 984",
+      "url": "https://www.gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc984-acc.pdf",
+      "path": "research/restructuring/form984.pdf",
+      "readScope": "PDF 9, payment declaration.",
+      "capture": "Previously retained official form.",
+      "bytes": 230153,
+      "sha256": "87e1d70b491441b2d13f541f9437d9aec475ceade02b61f7dda9d6b6d4768089"
+    },
+    {
+      "id": "form984a",
+      "title": "Tax Authority Green Lane Form 984a",
+      "url": "https://www.gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc984a-acc.pdf",
+      "path": "research/restructuring/form984a.pdf",
+      "readScope": "PDF 9, payment declaration.",
+      "capture": "Previously retained official form.",
+      "bytes": 226606,
+      "sha256": "d184f4c81f81f58424643c87bb75b6ec8f6330e1cbe6a0347d6acfdf9f2fab3f"
+    },
+    {
+      "id": "ordinance",
+      "title": "Income Tax Ordinance · official-hosted consolidation",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "readScope": "PDF 139–140, ruling application and fee power.",
+      "capture": "Retained official-hosted copy.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "service103",
+      "url": "https://www.gov.il/he/service/itc103",
+      "title": "Tax Authority Form 103 service",
+      "path": "research/legal-resolution-ruling-fee/application-fee-source-notes.json",
+      "readScope": "Voucher and application instructions.",
+      "capture": "Dated research note based on the linked source. The fingerprint is for the note.",
+      "format": "web",
+      "bytes": 1333,
+      "sha256": "498012a3ce17212556d7b5cc2058fc540cf5c34fb5a3e3bea55ed8989f749a41"
+    },
+    {
+      "id": "service1512",
+      "url": "https://www.gov.il/he/service/itc1512",
+      "title": "Tax Authority Form 1512 service",
+      "path": "research/legal-resolution-ruling-fee/application-fee-source-notes.json",
+      "readScope": "Notice, approval, supporting forms and fee instructions.",
+      "capture": "Dated research note based on the linked source. The fingerprint is for the note.",
+      "format": "web",
+      "bytes": 1333,
+      "sha256": "498012a3ce17212556d7b5cc2058fc540cf5c34fb5a3e3bea55ed8989f749a41"
+    },
+    {
+      "id": "service-green-lane",
+      "url": "https://www.gov.il/he/service/pre-ruling-green-lane-tax",
+      "title": "Tax Authority Green Lane forms list",
+      "path": "research/legal-resolution-ruling-fee/application-fee-source-notes.json",
+      "readScope": "Form 914 under section 104ח and the listed separate merger forms.",
+      "capture": "Dated research note based on the linked source. The fingerprint is for the note.",
+      "format": "web",
+      "bytes": 1333,
+      "sha256": "498012a3ce17212556d7b5cc2058fc540cf5c34fb5a3e3bea55ed8989f749a41"
+    },
+    {
+      "id": "transfer2007",
+      "url": "https://olaw.org.il/takanot/takanot-6544.pdf",
+      "title": "Indexed asset-transfer and share-exchange fee notice for 2007",
+      "path": "research/legal-resolution-ruling-fee/application-fee-source-notes.json",
+      "readScope": "Gazette 6544, PDF 14, printed p. 378. Both fees and commencement.",
+      "capture": "Dated research note based on the linked source. The fingerprint is for the note.",
+      "bytes": 1333,
+      "sha256": "498012a3ce17212556d7b5cc2058fc540cf5c34fb5a3e3bea55ed8989f749a41"
+    }
+  ],
+  "renderedProofs": []
+}

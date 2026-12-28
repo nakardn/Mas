@@ -1,0 +1,88 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "capture": "Existing unchanged original captured6November2026reused and rehashed; not a fresh download.",
+      "readScope": "Complete215–228Aoperative text onPDF156–159 compared; all four pages freshly rendered at110dpi and visually inspected. Other provisions sharing those pages were not comprehensively reviewed."
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "capture": "Existing unchanged original captured6November2026reused and rehashed; not a fresh download.",
+      "readScope": "All23part-15entries read in full; full-file hash identifies the snapshot, not review of unrelated entries."
+    },
+    {
+      "id": "compounding-2024",
+      "path": "research/offences/compounding-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/enforcment-koffer/he/Publications_koffer-committee_ransom-committees-2024.pdf",
+      "bytes": 406303,
+      "sha256": "d38d856847275af7b3fdea6cff40a71f95a5dae3d11ecda671a0e51495c552c6",
+      "capture": "Existing unchanged original captured6November2026reused and rehashed; not a fresh download.",
+      "readScope": "PDF1date/title and PDF2introduction read; retainedPDF2render visually inspected. Individual accepted-case decisions3–37not reviewed."
+    },
+    {
+      "id": "disclosure-procedure-2025",
+      "path": "research/offences/disclosure-procedure-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/procedures-250825/he/IncomeTax_procedures-250825.pdf",
+      "bytes": 246278,
+      "sha256": "0974430df323f2fabf72c432d7f737660dafeedbc5eebf9d73b26f58ff0140ef",
+      "capture": "Existing unchanged original captured6November2026reused and rehashed; not a fresh download.",
+      "readScope": "Printed2September2025title and PDF5expiry sentence read; retainedPDF5render visually inspected. No full procedure/application eligibility review claimed."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-offences/law-156.png",
+      "bytes": 284711,
+      "sha256": "8b33a31b301d662d2cadc74bb6c9c621339b42a261db432e1c0675d46d2252e1"
+    },
+    {
+      "path": "research/legal-review-offences/law-157.png",
+      "bytes": 316894,
+      "sha256": "d33729f9f24f7238de84273cb32bc4d27f8728f641ff7484ab906bf6a75ccece"
+    },
+    {
+      "path": "research/legal-review-offences/law-158.png",
+      "bytes": 268007,
+      "sha256": "45f4def5b6b9c15b174d40aa72e8f4968f0f6a4bf54ad541064dfcfffa45ffb4"
+    },
+    {
+      "path": "research/legal-review-offences/law-159.png",
+      "bytes": 272414,
+      "sha256": "56dfe546db4e175bced588073ddbf907aa893896d5234448207a7ab9326e401f"
+    },
+    {
+      "path": "research/offences/compounding-intro.png",
+      "bytes": 217143,
+      "sha256": "714dbbf3e094156fab397cd0ab26bf963a0818b73c8336ec47eba777db627a57"
+    },
+    {
+      "path": "research/offences/disclosure-05.png",
+      "bytes": 38190,
+      "sha256": "76f67fa6e5d3d82e9a3217c16343615be3bde5afaf4ca489c7edcdc479445765"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/BlobFolder/reports/enforcment-koffer/he/Publications_koffer-committee_ransom-committees-2024.pdf",
+      "result": "Fresh directwebopen403; unchanged retainedofficialPDFread instead."
+    },
+    {
+      "url": "https://www.gov.il/he/service/voluntary-disclosure",
+      "result": "Fresh official indexedresult read; it still prints application through31August2026. No extension/replacement verified by this bounded check."
+    }
+  ],
+  "limits": [
+    "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+    "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+    "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+  ]
+}

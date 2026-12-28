@@ -1,0 +1,15 @@
+{
+  "checked": "2026-11-22",
+  "sources": [
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/taxes_b_fall_2023/he/roei_heshbon_test_exmes_fall2023_taxes_b_fall_2023.pdf",
+      "location": "Council of Certified Public Accountants worked solution, fall 2023, answer 1(3)(b), printed page 14",
+      "finding": "An ordinary employee may ask the assessing officer for a refund under section 165(a) when the employer actually deducted the tax but did not remit it. The example addresses the right to ask the officer, not automatic approval."
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc-106",
+      "location": "Tax Authority Form 106 service",
+      "finding": "The employer certificate verifies wages and withheld tax for a tax year and serves as income evidence for a refund claim."
+    }
+  ]
+}

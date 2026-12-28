@@ -1,0 +1,35 @@
+{
+  "checked": "2026-11-08",
+  "scope": "Selected2026components only. No legal applicability, complete monetary163relief or16Arefund award is established.",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Actual PDF142 and33 rendered and visually read.162actual included interest/dividend deduction;163(a-e)proportion, lower rate, income addition,201interaction and corporation-tax exclusion;165(b)actual remittance/under50proof context;16Aall-or-part nonresident refund power with foreign-loss-denied-credit clause. No comprehensive review closure.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "dist/legal/evidence/long-projects-position2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/news/sa301225-3/en/ReportStation_2025_1.pdf",
+      "readScope": "Actual2025list PDF11 rendered and visually read.17/2016is struck through and explicitly cancelled from2022returns onward. Search snippets can repeat the former restrictive wording; cancellation is preserved. A cancelled reporting position is not a case-specific entitlement finding.",
+      "bytes": 699212,
+      "sha256": "6070295e85f406fb90ad7ea8465451d73afa51a3aa470c5cad5ddd3e1e1800d7"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "Retained official2025guide PDF75–76 / printed73–74text read for withholding separation,867certificate evidence, deposit-interest versus other-income deductions, foreign taxes separately and reconciliation of refunds.2025form-field instructions are contextual, not automatically2026field mapping.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "unresolved": [
+    "Complete163monetary rate-to-amount conversion and proof/judgment interpretation; no guessed gross-up formula is implemented.",
+    "Actual company and recipient status/source/treaty/income/tax pool classifications and all historical cohorts.",
+    "Full162/164/165credit-year, ownership, remittance, accepted-proof, certificate/prior refund histories.",
+    "Full foreign-credit, annual tax/surcharge and monetary-relief interaction.",
+    "Actual16Aforeign law/allowance/loss/refund/FX histories, competent authority/delegation and actual directions.",
+    "All regulations/orders, later amendments and comprehensive legal/regulatory/effective-date review."
+  ]
+}

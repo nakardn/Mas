@@ -1,0 +1,59 @@
+{
+  "checkedOn": "2026-11-06",
+  "kind": "constructed-statutory-comparison-only-not-published-assessment",
+  "source": "64B(a),(b),(d)(2)",
+  "fixtures": [
+    {
+      "id": "joint-choice-equality",
+      "candidateIncome": 25000,
+      "partnerIncome": 100000,
+      "expected": {
+        "atLeastQuarterOfPartner": true,
+        "shareOfCombined": 0.2
+      }
+    },
+    {
+      "id": "joint-choice-one-below",
+      "candidateIncome": 24999,
+      "partnerIncome": 100000,
+      "expected": {
+        "atLeastQuarterOfPartner": false
+      }
+    },
+    {
+      "id": "officer-equal-tie",
+      "a": 50000,
+      "b": 50000,
+      "expected": {
+        "aAboveHalf": false,
+        "bAboveHalf": false
+      }
+    },
+    {
+      "id": "officer-strict-majority",
+      "a": 50001,
+      "b": 49999,
+      "expected": {
+        "aAboveHalf": true,
+        "bAboveHalf": false
+      }
+    },
+    {
+      "id": "same-year-equality-no-below-trigger",
+      "chosenIncome": 25000,
+      "partnerIncome": 100000,
+      "expected": {
+        "belowQuarter": false
+      }
+    },
+    {
+      "id": "same-year-below-trigger-discretionary",
+      "chosenIncome": 24999,
+      "partnerIncome": 100000,
+      "expected": {
+        "belowQuarter": true,
+        "automaticRedesignation": false
+      }
+    }
+  ]
+}

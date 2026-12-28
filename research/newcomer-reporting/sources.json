@@ -1,0 +1,40 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      32,
+      129,
+      130
+    ],
+    "scope": "Actual retained consolidation14(b),134Brepeal/cross-reference and135A1; full history pending.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/newcomer-amendment272.pdf",
+    "url": "https://fs.knesset.gov.il/25/law/25_lsr_4303082.pdf",
+    "readPages": [
+      3,
+      4
+    ],
+    "scope": "Enacted272sections5–7 and12(a),actual cohort from1January2026; not merely draft/committee text.",
+    "bytes": 137427,
+    "sha256": "f0c98eaf2c9331d6fc080faa5b7f5ae951bd3996099973c65bc80192398ed641",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/newcomer-circular9-2011.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-9-2011/he/Policy_IncomeTaxInst_hoz9-2011.pdf",
+    "readPages": [
+      12,
+      13
+    ],
+    "published": "2011-06-26",
+    "scope": "Actual7.2/7.3/7.4foreign income,Form150,wealth/exclusions; dated7.1pending-law administrative position not silently current. Later2026cohort amendment controls.",
+    "bytes": 151210,
+    "sha256": "010753b46e81d86569b037177e8d4f62c1dc65c01679805a9cf30d14cb5c549c",
+    "checked": "2026-11-09"
+  }
+]

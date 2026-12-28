@@ -1,0 +1,94 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Full part13operative text on actual PDF136–141 freshly rendered and visually inspected, including every continuation. Next part161on141is context only.",
+      "capture": "Retained original reused unchanged; live official source found in current search7November2026."
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "All29part13entries read in full; actual text/HTML hashes bound individually. Whole-file fingerprint does not imply full-law review.",
+      "capture": "Retained original reused unchanged."
+    },
+    {
+      "id": "amendment147",
+      "title": "Final Amendment147 · selected partial assessment, reopening and rulings clauses",
+      "path": "research/schedules/amendment147-2005.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/multi-annual-tax-plan-committee-report-2005/he/Publications_CommitteesReports_multi-annual-tax-plan-committee-report-2005_taxesplanlow147.pdf",
+      "bytes": 361878,
+      "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db",
+      "readScope": "Actual PDF40–42 freshly rendered/visually inspected for sections50/51/52(original145A2,147references,158B–F); PDF55for80(a)general commencement. Other provisions on these pages not newly certified.",
+      "capture": "Retained original from6November reused unchanged; exact official government URL opened7November2026."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-assessment/law-136.png",
+      "bytes": 317454,
+      "sha256": "6d855055c0ea34724bf3c7a1630f1342dafd72e87f9e5fd3b0514e8bddb4996e"
+    },
+    {
+      "path": "research/legal-review-assessment/law-137.png",
+      "bytes": 336342,
+      "sha256": "dcf28ec12fbbda144d38b73d7eadac7c06bbd82b4e5630562386408683a21d56"
+    },
+    {
+      "path": "research/legal-review-assessment/law-138.png",
+      "bytes": 301301,
+      "sha256": "5d958ba32fe5382b68b8b2705766b190bd388cdebb888746d94541d970d392ab"
+    },
+    {
+      "path": "research/legal-review-assessment/law-139.png",
+      "bytes": 251315,
+      "sha256": "ca90a50b8dfcad6fee17281a52429a5d79d09efa4f40963d7a412d07e941d9ec"
+    },
+    {
+      "path": "research/legal-review-assessment/law-140.png",
+      "bytes": 318153,
+      "sha256": "ff99e4d992925d99986b144a300bdda0b3f90547bbefb0cd0563792332e615df"
+    },
+    {
+      "path": "research/legal-review-assessment/law-141.png",
+      "bytes": 322039,
+      "sha256": "6e12354e18f0bb50ef907d8cbd4467f4299e022c54ec2bab658c20888c6aa0ad"
+    },
+    {
+      "path": "research/legal-review-assessment/amendment147-40.png",
+      "bytes": 160726,
+      "sha256": "460246f5613890c0b4f42010f3c7137972f2fb970b513295277b9f558ffabda9"
+    },
+    {
+      "path": "research/legal-review-assessment/amendment147-41.png",
+      "bytes": 159287,
+      "sha256": "6b0f69e71ca6c94dc0d20611812d1ac5542921143557fdbc0b12303e7fa62641"
+    },
+    {
+      "path": "research/legal-review-assessment/amendment147-42.png",
+      "bytes": 189239,
+      "sha256": "9ee5922b4c43ff9208eec534ed7c9c6ca7b961ea9aa252bb489974dbcc9ff517"
+    },
+    {
+      "path": "research/legal-review-assessment/amendment147-55.png",
+      "bytes": 207830,
+      "sha256": "f4b61b8b5c7c731b649dd1a2df15f3996197f7d060f8c8e61604b09688fdb1ed"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/he/service/preliminary-taxation-decisions",
+      "date": "2026-11-07",
+      "result": "Opened actual official service body. Corroborates Amendment147/general2006start,ruling discretion,information exceptions and consent-required withdrawal. Online system not entered; no application made."
+    }
+  ]
+}

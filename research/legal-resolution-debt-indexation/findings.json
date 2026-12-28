@@ -1,0 +1,149 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Selected §16ב debt order, filing instructions and controlling-shareholder ceiling.",
+  "findings": [
+    {
+      "id": "סעיף_16ב",
+      "number": "16ב",
+      "capturedTextSha256": "f197e41a13bf9bbff730539f91db3a9e6f435301a8730fc32d33439e3393f729",
+      "snapshotHtmlSha256": "b452653351424c6ae0ea4b72294e4d020380793d7869fc81a3b54a1a2dbd0ff1",
+      "question": "What payment routes are stated in the 1984 order and later amendments?",
+      "result": "supported",
+      "conclusion": "The original order specifies eight routes for indexation, and the 1987 amendment adds a ninth for qualifying retirement-home deposits. The cooperative rule changed in 1985, 1986 and 2008.",
+      "basis": [
+        {
+          "sourceId": "gazette4620",
+          "pdfPages": [
+            4,
+            5,
+            6
+          ],
+          "reference": "Order §§1–4",
+          "finding": "Defines individual, asset and sale and identifies the original eight payment categories with separate commencement rules."
+        },
+        {
+          "sourceId": "gazette4853",
+          "pdfPages": [
+            5
+          ],
+          "reference": "Amendment §§1–2",
+          "finding": "Changes the cooperative eligibility reference for 1985 and the corresponding special assessment period."
+        },
+        {
+          "sourceId": "gazette4968",
+          "pdfPages": [
+            9
+          ],
+          "reference": "Amendment §§1–2",
+          "finding": "Extends the 1985 wording from tax year 1986 and includes a special assessment period."
+        },
+        {
+          "sourceId": "gazette5055",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Amendment §1",
+          "finding": "Adds returned retirement-home deposits and conditions for departure, waiver, inheritance and specified joint deposits."
+        },
+        {
+          "sourceId": "gazette6676",
+          "pdfPages": [
+            6
+          ],
+          "reference": "Amendment §§1–2",
+          "finding": "Replaces the opening condition for the cooperative route from tax year 2008."
+        }
+      ],
+      "temporalLimits": [
+        "The original order has different accrual, payment and transaction triggers. The cooperative amendment applies from tax year 2008."
+      ],
+      "remaining": [
+        "Verify the legal classification of the actual receipt, later instruments and the applicable facts and evidence."
+      ],
+      "sources": [
+        "gazette4620",
+        "gazette4853",
+        "gazette4968",
+        "gazette5055",
+        "gazette6676"
+      ]
+    },
+    {
+      "id": "סעיף_16ב",
+      "number": "16ב",
+      "capturedTextSha256": "f197e41a13bf9bbff730539f91db3a9e6f435301a8730fc32d33439e3393f729",
+      "snapshotHtmlSha256": "b452653351424c6ae0ea4b72294e4d020380793d7869fc81a3b54a1a2dbd0ff1",
+      "question": "How do the order and 2025 filing guide describe a private loan?",
+      "result": "supported",
+      "conclusion": "The order expressly asks for written assessing-officer confirmation about the borrower’s deduction and asset-cost treatment. The guide discusses a borrower affidavit when the borrower has no income tax file. The workflow retains both and requires verification of the case-specific filing route.",
+      "basis": [
+        {
+          "sourceId": "gazette4620",
+          "pdfPages": [
+            4,
+            5
+          ],
+          "reference": "Order §2(6)",
+          "finding": "Requires the lender’s nonbusiness and books conditions and a written confirmation from the assessing officer."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            55
+          ],
+          "reference": "Printed 53, section 4(f)",
+          "finding": "Adds guidance on providing the borrower affidavit if there is no income tax file."
+        }
+      ],
+      "temporalLimits": [
+        "The filing guide is for tax year 2025."
+      ],
+      "remaining": [
+        "Confirm acceptance and the applicable procedure for the payment, tax year and borrower."
+      ],
+      "sources": [
+        "gazette4620",
+        "guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_16ב",
+      "number": "16ב",
+      "capturedTextSha256": "f197e41a13bf9bbff730539f91db3a9e6f435301a8730fc32d33439e3393f729",
+      "snapshotHtmlSha256": "b452653351424c6ae0ea4b72294e4d020380793d7869fc81a3b54a1a2dbd0ff1",
+      "question": "How do the 1998 controlling-shareholder regulations calculate the ceiling?",
+      "result": "supported",
+      "conclusion": "Use each month’s lowest qualifying daily credit balance. Multiply the first month balance and each later signed change by the applicable CPI increase from that month to year end and sum the terms. The exemption is subject to additional restrictions and timely accountant certification.",
+      "basis": [
+        {
+          "sourceId": "gazette5917",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "reference": "Regulations 1–6",
+          "finding": "Defines the net daily balance and monthly low, ceiling, disqualifying conditions and certification. Regulations 5–6 preserve the older rules through 1997 and provide the 1998 transition."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            55
+          ],
+          "reference": "Printed 53, section 5",
+          "finding": "Describes the separate controlling-shareholder treatment and accountant-confirmed calculation."
+        }
+      ],
+      "temporalLimits": [
+        "The 1998 rules start on 1 January 1998 subject to the opening balance transition."
+      ],
+      "remaining": [
+        "Verify status, accountant certificate, actual daily balances and CPI dates, debit-month tax, early payment or posting and current applicability. Falling CPI, special assessment periods and any actual exemption award are outside the numerical illustration."
+      ],
+      "sources": [
+        "gazette5917",
+        "guide2025"
+      ]
+    }
+  ]
+}

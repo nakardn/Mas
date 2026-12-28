@@ -1,0 +1,144 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {load} from 'cheerio';
+import {deemedProfitSnapshot,deemedDistributionEnvelope,deemedAssessmentDates,deemedOwnershipChain,deemedTaxDebt,laterDeemedProfitDistribution,deemedProfitShareSale,deemedCSV} from '../dist/deemed-distributions.mjs';
+import {SECTION_GUIDES} from '../dist/ordinance-content.mjs';
+import {TOOLS} from '../dist/tool-directory.mjs';
+test('Consultation and hearing are discoverable as preparation from both statutory provisions',async()=>{
+ const route='year-end/deemed/committee';
+ for(const section of ['77','81'])assert.ok(SECTION_GUIDES[section].links.some(([,path])=>path===route));
+ assert.equal(TOOLS.find(tool=>tool.route===route).type,'preparation');
+ const ui=await readFile(new URL('../dist/deemed-workspace.mjs',import.meta.url),'utf8');
+ const $=load(ui.slice(ui.indexOf('<section id="dd-committee"'),ui.indexOf('<div id="dd-calculator"')));
+ assert.match($('#dd-committee').text(),/reasonable opportunity to be heard/);
+ assert.equal($('a[href="#year-end/procedure/assessment"]').length,1);
+ const gazette=await readFile(new URL('../dist/legal/evidence/deemed-gazette7558.pdf',import.meta.url));
+ assert.equal(createHash('sha256').update(gazette).digest('hex'),'e1549838b3fe09466cb9a089ab3fa4c0b25f4bd8112d3c701d1e05ee3e0ca0cc');
+});
+const b={year:2026,mode:'scenario',label:'Constructed deemed case',scopeVerified:true,recordsVerified:true};
+const snapshot=p=>deemedProfitSnapshot({...b,componentsVerified:true,bookCapVerified:true,transparentVerified:true,cumulativeTaxable:15000000,cumulativeExempt:3000000,additionalLandGain:500000,taxOnIncome:3500000,dividendsToDate:1000000,unoffsetLoss:1000000,profits302:12000000,capitalizedProfits:500000,unbookedTransparentNet:1000000,...p});
+const envelope=p=>deemedDistributionEnvelope({...b,statusVerified:true,balancesVerified:true,cohortVerified:true,frameworkVerified:true,targetYear:2020,targetEnd:50000000,priorEnd:44000000,dividendsDuringTarget:4000000,distributedFromTarget:4000000,decisionPriorEnd:20000000,suppliedDirective:500000,...p});
+const leaf=(id,label=id)=>({id,label,kind:'recipient'}),company=(id,owners)=>({id,label:id,kind:'closely-held',owners}),edge=(percentage,node)=>({percentage,node});
+const root=()=>company('Original',[edge(60,company('Holding',[edge(50,leaf('B')),edge(50,leaf('C'))])),edge(40,leaf('A'))]);
+const chain=p=>deemedOwnershipChain({...b,directiveVerified:true,ownershipVerified:true,companyStatusVerified:true,treeVerified:true,directedDividend:1000000,root:root(),...p});
+const debt=p=>deemedTaxDebt({...b,assessmentVerified:true,dueAndPaymentsVerified:true,originalCompanyVerified:true,rows:[{alias:'A',assessed:75000,paidByDue:25000,paidLater:10000},{alias:'B',assessed:45000,paidByDue:45000,paidLater:0}],...p});
+const later=p=>laterDeemedProfitDistribution({...b,chargedProfitVerified:true,cohortTracingVerified:true,recipientTreatmentVerified:true,alreadyTaxChargedProfit:1000000,priorExcludedDistributions:300000,events:[{alias:'Later',actual:500000,mapped:400000}],...p});
+const near=(a,c)=>assert.ok(Math.abs(a-c)<1e-6,`${a} != ${c}`);
+
+const assessmentDates = overrides => deemedAssessmentDates({...b,directionVerified:true,noticeVerified:true,
+ directionDate:'2026-03-10',assignedDate:'2025-12-31',noticeKind:'section183',deliveredOn:'2026-03-18',...overrides});
+test('Section 77(b) keeps the assessed tax year, decision, service and payment dates distinct',()=>{
+ const r=assessmentDates({verifiedDueOn:'2026-04-12'});
+ assert.equal(r.assignedTaxYear,2025);
+ assert.equal(r.circularYearEndReference,'2025-12-31');
+ assert.equal(r.circularInterestReference,'2026-03-10');
+ assert.equal(r.paymentSection,'183');
+ assert.equal(r.nominalDueOn,'2026-04-02');
+ assert.equal(r.verifiedDueOn,'2026-04-12');
+ assert.equal(r.dueDateDiscrepancy,true);
+ assert.equal(r.deadline,null);
+ const revised=assessmentDates({noticeKind:'section184',deliveredOn:'2026-12-23',verifiedDueOn:'2027-01-07'});
+ assert.equal(revised.paymentSection,'184');
+ assert.equal(revised.nominalDueOn,'2027-01-07');
+ assert.equal(revised.dueDateDiscrepancy,false);
+ assert.ok(SECTION_GUIDES['77'].links.some(([,path])=>path==='year-end/deemed/assessment'));
+});
+test('The assessment worksheet supports other or pending notices without assuming due dates',()=>{
+ const pending=assessmentDates({noticeKind:'none',deliveredOn:''});
+ assert.equal(pending.nominalDueOn,null);
+ assert.equal(pending.verifiedDueOn,null);
+ assert.equal(assessmentDates({noticeKind:'other',verifiedDueOn:'2026-04-15'}).nominalDueOn,null);
+ assert.throws(()=>assessmentDates({noticeKind:'none'}),/Select the applicable notice/);
+ assert.throws(()=>assessmentDates({deliveredOn:'2026-03-09'}),/notice that followed/);
+ assert.throws(()=>assessmentDates({verifiedDueOn:'2026-03-17'}),/before delivery/);
+ assert.throws(()=>assessmentDates({deliveredOn:''}),/verified delivery date/);
+});
+
+test('The deemed-profit sale applies one verified reduction to both sides and leaves gains to §88',()=>{
+ const input={...b,sellerProceeds:2000000,buyerOriginalCost:2010000,undistributedChargedProfit:400000,chargedProfitVerified:true,saleScopeVerified:true};
+ const r=deemedProfitShareSale(input);
+ assert.equal(r.adjustment,400000);
+ assert.equal(r.adjustedSellerProceeds,1600000);
+ assert.equal(r.adjustedBuyerOriginalCost,1610000);
+ assert.equal(r.capitalGain,null);
+ assert.equal(r.capitalGainsTax,null);
+ assert.match(deemedCSV(r),/"result.adjustedBuyerOriginalCost","1610000"/);
+ const zero=deemedProfitShareSale({...input,undistributedChargedProfit:0});
+ assert.equal(zero.adjustedBuyerOriginalCost,input.buyerOriginalCost);
+ assert.throws(()=>deemedProfitShareSale({...input,buyerOriginalCost:399999}),/exceeds the seller’s consideration or the buyer’s original cost/);
+ assert.throws(()=>deemedProfitShareSale({...input,sellerProceeds:399999}),/exceeds the seller’s consideration or the buyer’s original cost/);
+ assert.throws(()=>deemedProfitShareSale({...input,saleScopeVerified:false}),/saleScopeVerified/);
+ const route='year-end/deemed/sale';
+ for(const section of ['80','88'])assert.ok(SECTION_GUIDES[section].links.some(([,path])=>path===route));
+ assert.equal(TOOLS.find(tool=>tool.route===route).type,'calculation');
+});
+test('77snapshot compares the statutory tax alternative with the adjusted book cap',()=>{const r=snapshot();assert.equal(r.taxAlternative,13000000);assert.equal(r.bookCap,13500000);assert.equal(r.accumulated,13000000);assert.equal(r.limitingSide,'tax-alternative');});
+test('A lower book cap controls; transparent profits are an adjustment to that cap',()=>{const r=snapshot({profits302:5000000});assert.equal(r.accumulated,6500000);assert.equal(r.limitingSide,'book-cap');assert.equal(snapshot({unbookedTransparentNet:0}).bookCap,12500000);});
+test('Unoffset losses reduce the tax alternative once; negative balances remain visible without a loss approval',()=>{near(snapshot({unoffsetLoss:2000000}).taxAlternative,12000000);const r=snapshot({profits302:-2000000,capitalizedProfits:0,unbookedTransparentNet:0});assert.equal(r.accumulated,-2000000);assert.equal(r.negativeBalance,2000000);assert.equal(r.approvedProfitBalance,null);});
+test('Official circular formula is50percent of annual profit less actual same-cohort distributions',()=>{const r=envelope();assert.equal(r.annualProfit,10000000);assert.equal(r.halfAnnual,5000000);assert.equal(r.annualRoom,1000000);assert.equal(r.capacity,1000000);assert.equal(r.withinNumericalEnvelope,true);assert.equal(r.directiveValidity,null);});
+test('Current10million threshold is strict: the old circular’s exact10million case no longer passes',()=>{assert.equal(envelope({targetEnd:10000000,priorEnd:4000000}).aboveThreshold,false);assert.equal(envelope({targetEnd:10000000,priorEnd:4000000}).capacity,0);assert.equal(envelope({targetEnd:10000001,priorEnd:4000000}).aboveThreshold,true);});
+test('Five full following calendar years means2020can meet a2026review;2021cannot',()=>{assert.equal(envelope({targetYear:2020}).fiveYearsComplete,true);assert.equal(envelope({targetYear:2021}).fiveYearsComplete,false);assert.equal(envelope({targetYear:2021}).capacity,0);});
+test('Exactly50percent distributed blocks the remaining numerical branch',()=>{const r=envelope({distributedFromTarget:5000000});assert.equal(r.underHalfDistributed,false);assert.equal(r.capacity,0);});
+test('Section 77 distinguishes the five-year gate from later payments that consume available room',()=>{
+ const late=envelope({reviewDate:'2026-01-02',distributedByCutoff:4000000,distributedFromTarget:5000000});
+ assert.equal(late.distributionCutoff,'2025-12-31');
+ assert.equal(late.firstDateAfterWindow,'2026-01-01');
+ assert.equal(late.underHalfDistributed,true);
+ assert.equal(late.capacity,0);
+ const stillSomeRoom=envelope({distributedByCutoff:4000000,distributedFromTarget:4500000});
+ assert.equal(stillSomeRoom.capacity,500000);
+ assert.equal(envelope({distributedByCutoff:5000000,distributedFromTarget:5000000}).underHalfDistributed,false);
+ assert.throws(()=>envelope({distributedByCutoff:4500000,distributedFromTarget:4000000}),/cutoff amount must be included/);
+});
+test('Calendar cutoff includes the last day of the fifth year and validates review dates',()=>{
+ const closed=envelope({reviewDate:'2026-01-01'});
+ assert.equal(closed.fiveYearsComplete,true);
+ const stillOpen=envelope({targetYear:2021,reviewDate:'2026-12-31'});
+ assert.equal(stillOpen.distributionCutoff,'2026-12-31');
+ assert.equal(stillOpen.fiveYearsComplete,false);
+ assert.throws(()=>envelope({targetYear:2021,distributedByCutoff:1000000}),/still open/);
+ assert.throws(()=>envelope({reviewDate:'2026-02-30'}),/valid 2026 review date/);
+});
+test('Both6million retention floors independently cap the envelope',()=>{assert.equal(envelope({decisionPriorEnd:6500000}).capacity,500000);assert.equal(envelope({decisionPriorEnd:6000000}).capacity,0);const r=envelope({targetEnd:11000000,priorEnd:-9000000,dividendsDuringTarget:0,distributedFromTarget:0});assert.equal(r.annualRoom,10000000);assert.equal(r.targetRetentionRoom,5000000);assert.equal(r.capacity,5000000);});
+test('An excess supplied direction is a reconciliation mismatch, not a declaration of invalidity',()=>{const r=envelope({suppliedDirective:1500000});assert.equal(r.directiveLessEnvelope,500000);assert.equal(r.withinNumericalEnvelope,false);assert.equal(r.legalDecision,null);assert.equal(r.directorConditionsEstablished,false);});
+test('Negative annual profits do not generate a negative distribution or authority finding',()=>{const r=envelope({priorEnd:60000000,dividendsDuringTarget:0});assert.equal(r.annualProfit,-10000000);assert.equal(r.capacity,0);assert.equal(r.legalDecision,null);});
+test('78allocates the same directed amount through the actual ownership tree',()=>{const r=chain();assert.deepEqual(r.recipients.map(x=>[x.alias,x.amount]),[['B',300000],['C',300000],['A',400000]]);assert.equal(r.terminalTotal,1000000);assert.equal(r.terminalShare,100);assert.equal(r.flows[1].incoming,600000);assert.equal(r.taxAtRecipients,null);assert.equal(r.actualDistribution,null);});
+test('A repeated terminal person is aggregated across paths without adding intermediary amounts again',()=>{const r=chain({root:company('Original',[edge(60,company('Holding',[edge(50,leaf('B','Same owner')),edge(50,leaf('C','Other'))])),edge(40,leaf('A','same owner'))])});assert.equal(r.recipients.find(x=>x.alias==='Same owner').amount,700000);assert.equal(r.recipients.find(x=>x.alias==='Same owner').paths.length,2);assert.equal(r.terminalTotal,1000000);});
+test('Every parent must have complete shares; a globally plausible terminal sum cannot replace that check',()=>{const t=root();t.owners[0].node.owners[0].percentage=49;assert.throws(()=>chain({root:t}),/sum to100/);for(const percentage of [-1,101,NaN,'60']){const x=root();x.owners[0].percentage=percentage;assert.throws(()=>chain({root:x}));}});
+test('Repeated company nodes, cycles and company aliases are rejected rather than traversed twice',()=>{const t=root();t.owners[0].node=t;assert.throws(()=>chain({root:t}),/Repeated/);assert.throws(()=>chain({root:company('Original',[edge(50,company('H',[edge(100,leaf('A'))])),edge(50,company('h',[edge(100,leaf('B'))]))])}),/same intermediate/);});
+test('Zero directed amount preserves ownership proportions without creating tax or cash',()=>{const r=chain({directedDividend:0});assert.equal(r.terminalTotal,0);assert.equal(r.terminalShare,100);assert.equal(r.actualLiability,null);});
+test('78fractional allocations conserve the directed amount without rounding each link',()=>{for(let i=1;i<40;i++){const r=chain({directedDividend:i*1234.56789,root:company('O',[edge(100/3,leaf('A')),edge(100/3,leaf('B')),edge(100/3,leaf('C'))])});near(r.terminalTotal,r.directedDividend);near(r.terminalShare,100);}});
+test('79separates unpaid at the due point from the later remaining same-tax principal',()=>{const r=debt();assert.equal(r.unpaidAtDue,50000);assert.equal(r.remainingUnpaid,40000);assert.equal(r.originalCompanyExposureReference,40000);assert.equal(r.additionalCompanyIncomeTax,0);assert.equal(r.enforceability,null);});
+test('Section 79 company exposure includes overdue principal only at the selected date',()=>{
+ const rows=[{alias:'Overdue',dueOn:'2026-05-30',assessed:75000,paidByDue:25000,paidLater:10000},
+  {alias:'Due today',dueOn:'2026-05-31',assessed:45000,paidByDue:10000,paidLater:0},
+  {alias:'Due later',dueOn:'2026-06-30',assessed:20000,paidByDue:0,paidLater:0}];
+ const result=debt({asOf:'2026-05-31',rows});
+ assert.equal(result.unpaidAtDue,50000);
+ assert.equal(result.remainingUnpaid,95000);
+ assert.equal(result.originalCompanyExposureReference,40000);
+ assert.deepEqual(result.rows.map(r=>[r.duePassed,r.companyExposure]),[[true,40000],[false,0],[false,0]]);
+ assert.equal(debt({asOf:'2026-06-01',rows}).originalCompanyExposureReference,75000);
+ assert.match(deemedCSV(result),/"result.rows.1.dueOn","2026-05-31"/);
+});
+test('Section 79 validates balance and due dates and rejects later credits for a debt still within time',()=>{
+ const row={alias:'A',dueOn:'2026-06-30',assessed:200,paidByDue:100,paidLater:20};
+ assert.throws(()=>debt({asOf:'2026-06-01',rows:[row]}),/due date for A has not passed/);
+ assert.throws(()=>debt({asOf:'2026-06-01',rows:[{...row,dueOn:'2026-04-31'}]}),/payment due date for A/);
+ assert.throws(()=>debt({asOf:'2027-06-01',rows:[row]}),/valid 2026 balance date/);
+ const r=debt({asOf:'2026-07-01',rows:[{...row,paidLater:100}]});
+ assert.equal(r.unpaidAtDue,100);
+ assert.equal(r.originalCompanyExposureReference,0);
+});
+test('An excess tax payment remains unassigned and does not become a refund',()=>{const r=debt({rows:[{alias:'A',assessed:100,paidByDue:120,paidLater:10}]});assert.equal(r.remainingUnpaid,0);assert.equal(r.unassignedPayment,30);assert.equal(r.refund,null);});
+test('79rejects duplicate assessed-person records and negative payment amounts',()=>{assert.throws(()=>debt({rows:[{alias:'A',assessed:1,paidByDue:0,paidLater:0},{alias:'a',assessed:1,paidByDue:0,paidLater:0}]}),/Aggregate/);assert.throws(()=>debt({rows:[{alias:'A',assessed:100,paidByDue:-1,paidLater:0}]}));});
+test('80uses the tax-charged profit cohort once, independently of whether old tax has been paid',()=>{const r=later();assert.equal(r.openingUnusedPool,700000);assert.equal(r.totalExcluded,400000);assert.equal(r.closingPool,300000);assert.equal(r.otherDistributionUnclassified,100000);assert.equal(r.oldTaxDebtCancelled,false);assert.equal(r.shareSaleBasisAdjustment,null);});
+test('Multiple actual distributions consume the same pool in recorded order',()=>{const r=later({events:[{alias:'First',actual:400000,mapped:300000},{alias:'Second',actual:500000,mapped:400000}]});assert.equal(r.rows[1].openingPool,400000);assert.equal(r.closingPool,0);assert.equal(r.totalExcluded,700000);assert.equal(r.otherDistributionUnclassified,200000);});
+test('80does not permit mapping more than the actual payment or unused same-cohort pool',()=>{assert.throws(()=>later({priorExcludedDistributions:1000001}),/Prior/);assert.throws(()=>later({events:[{alias:'Too large',actual:900000,mapped:800000}]}),/exceeds/);assert.throws(()=>later({events:[{alias:'Too large',actual:1,mapped:2}]}),/exceeds/);});
+test('All components require exact supported review year, aliases and independent records',()=>{for(const fn of [snapshot,envelope,chain,debt,later]){for(const year of [2025,2027,'2026'])assert.throws(()=>fn({year}),/2026/);assert.throws(()=>fn({scopeVerified:false}),/Confirm/);assert.throws(()=>fn({recordsVerified:false}),/Confirm/);assert.throws(()=>fn({label:''}));assert.throws(()=>fn({mode:'approved'}));}assert.throws(()=>envelope({frameworkVerified:false}));assert.throws(()=>chain({treeVerified:false}));assert.throws(()=>later({chargedProfitVerified:false}));});
+test('Input evidence is cloned and the ownership tree is not mutated',()=>{const t=root(),before=JSON.stringify(t),r=chain({root:t});assert.equal(JSON.stringify(t),before);t.label='Changed';assert.equal(r.inputs.root.label,'Original');});
+test('CSV preserves signed figures and paths, sources and neutralized formula aliases',()=>{const a=deemedCSV(envelope({label:'=HYPERLINK("x")'}));assert.match(a,/'=HYPERLINK/);assert.match(a,/-500000/);assert.match(a,/12992539/);assert.match(a,/Not determined/);const b=deemedCSV(chain());assert.match(b,/result.recipients.0.paths/);});
+test('Five distinct limited routes preserve77–80provenance',()=>{for(const n of ['77','78','79','80'])assert.equal(SECTION_GUIDES[n].status,'partial');for(const route of ['snapshot','envelope','chain','debt','later'])assert.ok(TOOLS.some(x=>x.route==='year-end/deemed/'+route&&x.type==='calculation'));});
+test('Retained official Act, Ordinance and circular match the reviewed evidence hashes',async()=>{const s=JSON.parse(await readFile(new URL('../research/deemed-distributions/sources.json',import.meta.url),'utf8'));for(const x of s.files){const a=await readFile(new URL('../'+x.path,import.meta.url));assert.equal(a.subarray(0,5).toString(),'%PDF-');assert.equal(a.length,x.bytes);assert.equal(createHash('sha256').update(a).digest('hex'),x.sha256);}});

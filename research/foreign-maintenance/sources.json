@@ -1,0 +1,34 @@
+{
+  "checked": "2026-11-08",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "review": "PDF37 rendered/read, exact20Bresidence/judgment timing.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "dist/legal/evidence/maintenance-regulations.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100074.pdf",
+      "review": "Actual one-page official regulation retrieved, rendered/read: monthly band, own July-index/nearest10rule and commencement. Printed old nominal6000/12000are not current presets.",
+      "bytes": 55339,
+      "sha256": "a7253a096d67d766d6de68b853b3107b953df7754a9a8f78ccd9e7c59664b64d"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-payroll2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "review": "OfficialApril2026payroll bookletPDF15rendered/read:20Blower6660/upper13320bothmonthly. CurrentofficialwebPDFindependentlyopened.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "review": "PDF92/printed90textread:foreign-judgment/residence deduction summary; notthe2026amounttable.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "scope": "Selected2026contemporaneousmonthlypayments; nofactadjudication,arrears/lumpsum/partial-year/FXsolutionorfutureindexforecast. Allcomprehensivereviewspending."
+}

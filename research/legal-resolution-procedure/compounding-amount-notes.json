@@ -1,0 +1,11 @@
+{
+  "checked": "2026-11-23",
+  "scope": "Single verified offence maximum under §221, actual covered entity payment under §220ב, and the separate tax obligation under §226.",
+  "findings": [
+    "Gazette 910, Amendment 32 §54, PDF 13 (printed page 228), changes §221 to twice the highest fine. The current Ordinance includes consent, Director discretion, termination of proceedings for that offence if כופר is taken and release from detention for it.",
+    "Gazette 1394, Amendment 88 §2(7), PDF 3 (printed page 176), enacts §220ב at three times the amount actually paid. It applies to a covered entity's direct or indirect payment of another person's fine or כופר for a §§215–220 offence. It excludes the defined entity whose members must commit all their labour and transfer their assets. The official-hosted Ordinance scan, PDF 158, agrees. Its automated extraction presents a conflicting multiplier.",
+    "Gazette 1394 §6(a)–(b), PDF 4 (printed page 177), applies the rule to offences from 1 July 1992. The later correction in Gazette 1401, page 252, affects §2(4)(d) only.",
+    "Tax Authority 2024 publication, PDF 2, describes discretionary factors, publishes accepted cases only and explains that כופר is additional to civil tax. Ordinance §226 separately preserves tax already payable or that may become payable."
+  ],
+  "limits": "The arithmetic uses an independently identified maximum for one offence or a verified covered payment. Any applicable Penal Law fine rule, indexation, multiple offence aggregate, attribution, exception status, decision, payment and civil balance must be obtained separately."
+}

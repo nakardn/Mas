@@ -1,0 +1,136 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Selected enactment history and 2025 individual form evidence. Operative conditions and comprehensive review remain open.",
+  "findings": [
+    {
+      "id": "סעיף_47ג",
+      "number": "47ג",
+      "capturedTextSha256": "f3b57ef0dd3aa2ff2c218ad0c6a808d8074de5f8421f65198b973c1c44ada6f6",
+      "snapshotHtmlSha256": "e3bdf747e8b580ed04f3f1879373c50ad573653ea59a712f9c382d45026d8822",
+      "question": "What did Amendments 149 and 183 enact for pension-adviser fees?",
+      "result": "supported",
+      "conclusion": "The 2005 Act inserted section 47ג. It allows the Finance Minister to prescribe conditions for treating fees and reimbursements paid to a pension adviser as provident-fund payments for sections 3(ה3), 17(5א), 45א and 47. If prescribed, the applicable conditions, ceilings and limitations of those sections carry over with the necessary adaptations. The 2011 Act updated the name of the pension supervision law in subsection (b).",
+      "basis": [
+        {
+          "sourceId": "gazette2024",
+          "pdfPages": [
+            18
+          ],
+          "reference": "Section 45, printed 935 · Ordinance Amendment 149",
+          "finding": "Inserts both subsections and specifies the four cross-references."
+        },
+        {
+          "sourceId": "gazette2024",
+          "pdfPages": [
+            18
+          ],
+          "reference": "Section 47, printed 935 · Original commencement clause",
+          "finding": "States a general six-month period from publication, except for sections 49(a) and 50(a), and one year for the specified insurer, management company and personnel category."
+        },
+        {
+          "sourceId": "amendment183",
+          "pdfPages": [
+            15,
+            16
+          ],
+          "reference": "Sections 12 and 20, printed 380–381 · Ordinance Amendment 183",
+          "finding": "Section 12 changes the statutory title reference. Section 20 addresses commencement of the specified clearing-system rules."
+        }
+      ],
+      "temporalLimits": [
+        "The original Act’s commencement provision and the date of publication of the title change are separate from the effective period of any conditions made under section 47ג."
+      ],
+      "remaining": [
+        "Confirm the relevant payer and period, any later applicable amendments and any actual implementing conditions."
+      ],
+      "sources": [
+        "gazette2024",
+        "amendment183"
+      ]
+    },
+    {
+      "id": "סעיף_47ג",
+      "number": "47ג",
+      "capturedTextSha256": "f3b57ef0dd3aa2ff2c218ad0c6a808d8074de5f8421f65198b973c1c44ada6f6",
+      "snapshotHtmlSha256": "e3bdf747e8b580ed04f3f1879373c50ad573653ea59a712f9c382d45026d8822",
+      "question": "Can the adviser agreement or the 2025 individual filing instructions establish pension contribution treatment for the fee?",
+      "result": "not-established",
+      "conclusion": "The supervision statute defines a pension adviser by the applicable licence and distinguishes the fee and expense reimbursement from distribution commissions. Form 135 describes contributions paid to the fund for the selected personal deduction and credit fields. These sources leave treatment of an adviser fee under section 47ג open.",
+      "basis": [
+        {
+          "sourceId": "gazette2024",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Section 1, printed 919 · Adviser definition",
+          "finding": "Defines the adviser as the holder of a pension-adviser licence issued under section 5."
+        },
+        {
+          "sourceId": "gazette2024",
+          "pdfPages": [
+            10,
+            12
+          ],
+          "reference": "Sections 19(a) and 27(a), (b)(3), printed 927 and 929",
+          "finding": "Separates direct client fees and expense reimbursements from distribution commissions, and provides for a written agreement describing the client’s charges."
+        },
+        {
+          "sourceId": "form135",
+          "pdfPages": [
+            4
+          ],
+          "reference": "2025 personal deductions and personal credits · Fields 180/135 and 269/268",
+          "finding": "The first field pair describes amounts paid to a pension provident fund as an independent member. The latter describes the separate credit route for applicable contributions omitted from the first pair."
+        }
+      ],
+      "temporalLimits": [
+        "Form 135 instructions apply to tax year 2025 and to the form’s intended filers."
+      ],
+      "remaining": [
+        "Find any published conditions under section 47ג that cover the payment date, adviser, payer and tax route. Check the contribution record and adviser invoice separately, and verify the filing treatment for the relevant year."
+      ],
+      "sources": [
+        "gazette2024",
+        "form135"
+      ]
+    },
+    {
+      "id": "סעיף_47ג",
+      "number": "47ג",
+      "capturedTextSha256": "f3b57ef0dd3aa2ff2c218ad0c6a808d8074de5f8421f65198b973c1c44ada6f6",
+      "snapshotHtmlSha256": "e3bdf747e8b580ed04f3f1879373c50ad573653ea59a712f9c382d45026d8822",
+      "question": "What do the adviser licensing-fee regulations and the 2025 full return actually cover?",
+      "result": "supported",
+      "conclusion": "Gazette 6468 applies the insurance fee regulations to categories of advisers under the supervision statute. It does not prescribe tax treatment for a customer’s adviser fee. Form 1301 items 53 and 76 identify ordinary independent-member pension contributions in the deduction and credit fields.",
+      "basis": [
+        {
+          "sourceId": "license6468",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Regulations 1–3, printed 568",
+          "finding": "Made under section 42 of the supervision statute and the cited Budget Foundations Law power. Applies professional licensing fee rules for the stated adviser categories."
+        },
+        {
+          "sourceId": "form1301",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "reference": "2025 Form 1301, items 53 and 76",
+          "finding": "Deduction fields 135/180 and credit fields 268/269 are labelled for an independent-member pension contribution."
+        }
+      ],
+      "temporalLimits": [
+        "Gazette 6468 is the original 2006 licensing instrument. The contribution fields checked apply to tax year 2025."
+      ],
+      "remaining": [
+        "Searches of the indexed adviser and advice titles surfaced licensing regulations. Establish any separately prescribed conditions under §47ג for the actual payment and tax year."
+      ],
+      "sources": [
+        "license6468",
+        "form1301"
+      ]
+    }
+  ]
+}

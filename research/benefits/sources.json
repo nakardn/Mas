@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.btl.gov.il/Insurance/Maasik/Pages/hacnasaHacayevet.aspx",
+    "file": "insurance-income.html",
+    "retrieved": "2026-11-06",
+    "bytes": 133571,
+    "sha256": "893b53b00184eff5702201fc953a8dc3083abe7707ae5a390cd7392e6aa75f60"
+  },
+  {
+    "url": "https://www.gov.il/en/service/itc-mm_usecar10",
+    "retrieved": "2026-11-06",
+    "access": "Official indexed/readable service guidance; linked for user valuation, no model-specific value imported."
+  }
+]

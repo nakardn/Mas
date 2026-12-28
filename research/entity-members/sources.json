@@ -1,0 +1,98 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "form1504.pdf",
+      "url": "https://www.gov.il/blobFolder/service/annual-tax-report/he/Service_Pages_Income_tax_itc1504.pdf",
+      "pages": 1,
+      "hosting": "official",
+      "notes": "Rendered and visually read; extraction has broken embedded Hebrew font mapping. Form footer says January 2009. Separate investment-share and profit-entitlement columns, total 100% each, join date and greater-than-ten attachment instruction.",
+      "bytes": 26740,
+      "sha256": "492da683e91d0d5013d1ecc6d0878d74c2313195c77417ce781f2b52da0522bf"
+    },
+    {
+      "file": "form1504-current.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1504/he/Service_Pages_Income_tax_itc1504.pdf",
+      "pages": 1,
+      "hosting": "official",
+      "notes": "Directly linked by the current service; byte-identical to the retained annual-report-path copy.",
+      "bytes": 26740,
+      "sha256": "492da683e91d0d5013d1ecc6d0878d74c2313195c77417ce781f2b52da0522bf"
+    },
+    {
+      "file": "form1229-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1228/he/Service_Pages_Income_tax_annual-report-2026_itc1229-2025-acc.pdf",
+      "pages": 4,
+      "hosting": "official",
+      "notes": "Accessible version listed as 2025; footer updated June 2026; heading explicitly says 60A. Page 1 rendered and visually read; all four extracted pages read. Form-year line itself is blank; do not call this a new 2026-year return.",
+      "bytes": 49916,
+      "sha256": "e638faa0c69fc01d264939a89756aff70cd9a68e3d24c27fe992119742879071"
+    }
+  ],
+  "existingSources": [
+    {
+      "file": "../procedure/annual-guide-2025.pdf",
+      "pages": [
+        14,
+        24,
+        25,
+        26
+      ],
+      "hosting": "official",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "file": "../../dist/legal/income-tax-ordinance-btl.pdf",
+      "pages": [
+        49,
+        50,
+        51,
+        52,
+        54
+      ],
+      "hosting": "official",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    }
+  ],
+  "webEvidence": [
+    {
+      "file": "partnership-service-evidence.json",
+      "url": "https://www.gov.il/he/service/itc1504",
+      "updated": "2021-01-06",
+      "access": "Direct browser read; HTTP/web tool returned 403."
+    },
+    {
+      "file": "kibbutz-service-evidence.json",
+      "url": "https://www.gov.il/he/service/itc1228",
+      "access": "Direct browser and web-tool read; internal 1229/60B introduction discrepancy retained."
+    }
+  ],
+  "limits": [
+    "Full insurance-sector and cooperative/mutual-guarantee regulations/effective-date review pending.",
+    "No indexed 58A amount is computed from historical nominal text or unverified annotations.",
+    "2025 guide describes an Annex A Part B alternative to Form 1504; current service describes annual Form 1504 attachment. Follow actual applicable-year instructions.",
+    "No actual 1229A/B workbook has been populated or exhaustively audited; the product links the official collection."
+  ],
+  "calculationReview": {
+    "checked": "2026-11-18",
+    "section": "58א",
+    "scope": "Contribution-deduction arithmetic and payment-breakdown presentation only. Section 58A annual ceilings, eligibility and withdrawals are not resolved.",
+    "source": "../../dist/legal/income-tax-ordinance-btl.pdf",
+    "pdfPage": 50,
+    "readScope": "Rendered current retained official-hosted consolidation PDF page 50; section 58A(a)–(b) inspected. Formula compared to retained structured text and official circular 6/2003 section 2.5 search extract.",
+    "proof": "section58a-current-proof.png",
+    "proofSha256": "7276888cd8d24919ceca5f75e4f3fe97628e5bf1438301038dd61144720311a8",
+    "formula": "base=min(income before deduction, verified annual ceiling × eligible funded members); deduction=min(base×0.045,max(0,qualifying contributions−base×0.025))",
+    "supportedRecordYears": [
+      2025,
+      2026
+    ],
+    "limits": [
+      "No annual section 58A ceiling supplied or verified by MAS.",
+      "2026 is preparation until year-end annual reconciliation.",
+      "Payment-bar categories explain this deduction component, not withdrawal exemptions, carry-forward or final tax savings."
+    ]
+  }
+}

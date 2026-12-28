@@ -1,0 +1,305 @@
+{
+  "checked": "2026-11-12",
+  "scope": "General ruling request timing and fee power, selected restructuring instruments and verified historical amounts.",
+  "findings": [
+    {
+      "id": "סעיף_158ה",
+      "number": "158ה",
+      "capturedTextSha256": "c2b6206f8ae439d6320f10abb467bfe1f30f2158da712545809ea24ca7448d53",
+      "snapshotHtmlSha256": "cd724e0430791c714450d208079c723ea274cfdaf826d92637658d63ca54bbcb",
+      "question": "Did the fee power itself fix a general tax ruling fee?",
+      "result": "supported",
+      "conclusion": "The Ordinance grants a fee-setting power under §158ה with Finance Committee approval and requires the relevant proof under §158ד(c). Tax Authority Circular 16/2018 reported that a general fee had not been set at that time and distinguished specific restructuring fees.",
+      "basis": [
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            139,
+            140
+          ],
+          "reference": "§§158ד(c) and 158ה",
+          "finding": "The request includes evidence of a fee set under §158ה. Section 158ה grants power to prescribe a fee by specified criteria."
+        },
+        {
+          "sourceId": "circular",
+          "pdfPages": [
+            12,
+            13
+          ],
+          "reference": "Circular 16/2018 §5.2",
+          "finding": "The Tax Authority described the general power as unexercised at publication and identified separate restructuring fees."
+        }
+      ],
+      "temporalLimits": [
+        "The general-fee statement is dated November 2018."
+      ],
+      "remaining": [
+        "Whether a later general instrument applies to a current request remains unestablished."
+      ],
+      "sources": [
+        "ordinance",
+        "circular"
+      ]
+    },
+    {
+      "id": "סעיף_158ה",
+      "number": "158ה",
+      "capturedTextSha256": "c2b6206f8ae439d6320f10abb467bfe1f30f2158da712545809ea24ca7448d53",
+      "snapshotHtmlSha256": "cd724e0430791c714450d208079c723ea274cfdaf826d92637658d63ca54bbcb",
+      "question": "Which separate restructuring fee regulations and payment records can be verified?",
+      "result": "supported",
+      "conclusion": "The merger regulations use combined prior-year turnover to determine the fee tier and a November CPI comparison. The asset-transfer regulations distinguish ordinary §104ז(d) approval from a §104ח share-exchange application and use a March CPI comparison. Specific Green Lane forms request proof of payment under these frameworks.",
+      "basis": [
+        {
+          "sourceId": "merger",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Regulations 1–2",
+          "finding": "The fee and reduced tier use the combined turnover threshold. Indexing uses the November CPI comparison."
+        },
+        {
+          "sourceId": "merger-update",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Amendment regulation 1",
+          "finding": "The 1995 amendment cancels the original regulation 3 sunset."
+        },
+        {
+          "sourceId": "transfer",
+          "pdfPages": [
+            6
+          ],
+          "reference": "Regulations 1–2",
+          "finding": "Regulation 1(a) applies to the ordinary approval and 1(b) to the stated share exchange. Indexing uses the March CPI comparison."
+        },
+        {
+          "sourceId": "form982",
+          "pdfPages": [
+            7
+          ],
+          "reference": "Form 982, §13",
+          "finding": "The form asks for proof of payment under §104ז(d) and the 2003 regulations."
+        },
+        {
+          "sourceId": "form983",
+          "pdfPages": [
+            13
+          ],
+          "reference": "Form 983, §17",
+          "finding": "The specified merger-by-share-exchange form cites the merger fee regulation."
+        },
+        {
+          "sourceId": "form984",
+          "pdfPages": [
+            9
+          ],
+          "reference": "Form 984, §16",
+          "finding": "The selected subsidiary demerger approval form cites the demerger rules and merger fee regulations."
+        },
+        {
+          "sourceId": "form984a",
+          "pdfPages": [
+            9
+          ],
+          "reference": "Form 984א, §16",
+          "finding": "The selected horizontal demerger approval form likewise requests fee proof."
+        }
+      ],
+      "temporalLimits": [
+        "The original regulations and amendments establish the structure. The selected forms establish their own route requirements."
+      ],
+      "remaining": [
+        "Verify the actual approval path, payment classification and current fee for each filing."
+      ],
+      "sources": [
+        "merger",
+        "merger-update",
+        "transfer",
+        "form982",
+        "form983",
+        "form984",
+        "form984a"
+      ]
+    },
+    {
+      "id": "סעיף_158ה",
+      "number": "158ה",
+      "capturedTextSha256": "c2b6206f8ae439d6320f10abb467bfe1f30f2158da712545809ea24ca7448d53",
+      "snapshotHtmlSha256": "cd724e0430791c714450d208079c723ea274cfdaf826d92637658d63ca54bbcb",
+      "question": "Can the historical notices establish the current fees for a new application?",
+      "result": "not-established",
+      "conclusion": "The reviewed Gazettes verify the 2003 merger fee tiers and the 2007 and 2010 asset-transfer and share-exchange amounts. The later indexation chain and the amount payable on a current application remain unestablished.",
+      "basis": [
+        {
+          "sourceId": "merger2003",
+          "pdfPages": [
+            7
+          ],
+          "reference": "Gazette notice effective 1 January 2003",
+          "finding": "The ordinary fee is ₪17,600 and the reduced fee is ₪8,790 where combined prior-year turnover is at most ₪3,516,700."
+        },
+        {
+          "sourceId": "transfer2007",
+          "pdfPages": [
+            14
+          ],
+          "reference": "Gazette 6544 p. 378, effective 1 January 2007",
+          "finding": "The ordinary approval fee is ₪9,110. The section 104ח share-exchange fee is ₪18,240."
+        },
+        {
+          "sourceId": "transfer2010",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Gazette notice effective 1 January 2010",
+          "finding": "The ordinary approval fee is ₪9,690. The §104ח share-exchange fee is ₪19,420."
+        }
+      ],
+      "temporalLimits": [
+        "The notices establish the amounts at their stated effective dates."
+      ],
+      "remaining": [
+        "Establish any subsequent Gazettes, applicable year and confirmed Tax Authority voucher amount. Verify the existence and coverage of any later general fee instrument separately."
+      ],
+      "sources": [
+        "merger2003",
+        "transfer2007",
+        "transfer2010"
+      ],
+      "checked": "2026-11-22"
+    },
+    {
+      "id": "סעיף_158ה",
+      "number": "158ה",
+      "capturedTextSha256": "c2b6206f8ae439d6320f10abb467bfe1f30f2158da712545809ea24ca7448d53",
+      "snapshotHtmlSha256": "cd724e0430791c714450d208079c723ea274cfdaf826d92637658d63ca54bbcb",
+      "checked": "2026-11-22",
+      "question": "Where do the applicant and voucher go for selected merger, asset-transfer and share-exchange routes?",
+      "result": "supported",
+      "scope": "The currently displayed Tax Authority instructions for selected approval and reporting routes.",
+      "conclusion": "Form 103 advance merger approval uses a voucher issued in the rulings system, with online or postal payment and upload of the paid voucher. The Form 1512 service sends the transfer notice to the assessing officer and an advance approval request with fee to the rulings system. Form 914 is listed for the specified section 104ח share exchange.",
+      "basis": [
+        {
+          "sourceId": "service103",
+          "webPages": [
+            1
+          ],
+          "reference": "Form 103 service · payment and filing",
+          "finding": "Explains generating the voucher, paying online or at the post office and uploading proof with the form and required documents."
+        },
+        {
+          "sourceId": "service1512",
+          "webPages": [
+            1
+          ],
+          "reference": "Form 1512 service · attachments, cost and filing",
+          "finding": "Distinguishes the reporting notice from a fee-bearing advance approval request. Lists Form 1512ד and Form 1513 for their applicable purposes."
+        },
+        {
+          "sourceId": "service-green-lane",
+          "webPages": [
+            1
+          ],
+          "reference": "Green Lane forms · merger and demerger list",
+          "finding": "Lists Form 914 for the specified statutory share exchange and separately lists Form 983 for a merger by share exchange under section 103כ."
+        }
+      ],
+      "temporalLimits": [
+        "Public service instructions checked 22 November 2026. The service pages give the payment steps without a current schedule of amounts."
+      ],
+      "remaining": [
+        "Establish the exact transaction and whether approval is required, the current indexed amount and any applicable tier. Obtain the actual voucher and required exhibits."
+      ],
+      "sources": [
+        "service103",
+        "service1512",
+        "service-green-lane"
+      ]
+    },
+    {
+      "id": "סעיף_158ד",
+      "number": "158ד",
+      "capturedTextSha256": "ea401b6f110519b196babca74fb1f176aee84a353189dddb075dd521ef0615e1",
+      "snapshotHtmlSha256": "87d0188c47990576c688697368bdc62ec7f242490eff4bc49b137a9bb24d76d7",
+      "checked": "2026-11-19",
+      "question": "Which event sets the deadline for filing a tax-ruling request?",
+      "result": "supported",
+      "conclusion": "Section 158ד(a) permits a request before or after the action, subject to filing before the applicable §132 or §133 deadline for the §131 return that includes the relevant item. VAT and real-estate-tax requests under subsection (b) must precede the action itself.",
+      "basis": [
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            139
+          ],
+          "reference": "§158ד(a), (b) and (g)",
+          "finding": "The reference event depends on the tax. Other provisions in tax laws can set distinct requirements."
+        },
+        {
+          "sourceId": "circular",
+          "pdfPages": [
+            9
+          ],
+          "reference": "Circular 16/2018 §4.2",
+          "finding": "The Authority discusses the relevant return, an extension under §133 and the requirement for submitting VAT and real-estate requests before the action."
+        }
+      ],
+      "temporalLimits": [
+        "Use the applicable return deadline including any confirmed extension. For same-day dates, establish the legally relevant cutoff and actual time of submission."
+      ],
+      "remaining": [
+        "Establish any separate prior approval, filing channel and whether the specific request meets its requirements."
+      ],
+      "sources": [
+        "ordinance",
+        "circular"
+      ]
+    },
+    {
+      "id": "סעיף_103ט",
+      "number": "103ט",
+      "checked": "2026-11-26",
+      "capturedTextSha256": "f1f7c09d483e0cc059277093242056025664adeda789e4f6b5c543a5ed7b02d8",
+      "snapshotHtmlSha256": "d97715088687ac83bd16093b1919530a4f2f49b51cbcc18073135bbe424721f2",
+      "question": "When does combined turnover qualify for the reduced merger approval fee?",
+      "result": "supported",
+      "conclusion": "Regulation 1(b) applies the reduced fee if the companies’ combined turnover in the tax year before submission did not exceed the applicable threshold. The January 2003 Gazette notice gives a historical example: turnover at or below ₪3,516,700 selects ₪8,790 and turnover above it selects ₪17,600.",
+      "scope": "Merger fee tier only. A current fee comparison uses verified figures for the applicable request.",
+      "basis": [
+        {
+          "sourceId": "merger",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Gazette 5633 p. 256 · merger fee regulations 1–2",
+          "finding": "Sets ordinary and reduced tiers, expresses the inclusive cutoff and provides annual indexation of regulation 1 amounts."
+        },
+        {
+          "sourceId": "merger2003",
+          "pdfPages": [
+            7
+          ],
+          "reference": "Gazette 6233 p. 643 · notice effective 1 January 2003",
+          "finding": "Sets both example fee amounts and the example turnover cutoff."
+        },
+        {
+          "sourceId": "service103",
+          "webPages": [
+            1
+          ],
+          "reference": "Tax Authority Form 103 · payment and application",
+          "finding": "Requires a paid voucher and describes how to pay. The page supplies no current tariff."
+        }
+      ],
+      "remaining": [
+        "Verify the current schedule and turnover for the particular companies and request. Use the official voucher for the payable amount."
+      ],
+      "sources": [
+        "merger",
+        "merger2003",
+        "service103"
+      ]
+    }
+  ]
+}

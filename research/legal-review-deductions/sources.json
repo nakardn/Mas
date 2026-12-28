@@ -1,0 +1,108 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance · official-hosted consolidation",
+      "readScope": "All 25 target entries, sections 17–33, read against PDF pages 34–42; all nine pages freshly rendered and visually inspected. Whole-file hash identifies the capture, not review of unrelated pages.",
+      "capture": "Existing unchanged original reused and rehashed; not a fresh download.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "readScope": "All 25 target entries read in full, including marked source annotations and deleted slots; exact text/HTML fingerprints retained.",
+      "capture": "Existing unchanged original reused and rehashed; not a fresh download.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "circular03-2026",
+      "path": "research/ordinary-expenses/circular03-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-090226-1/he/IncomeTax_professional-directives-090226-1.pdf",
+      "title": "Tax Authority Circular03/2026 · selected expense restrictions",
+      "readScope": "ActualPDF3–4read and retained renders visually re-inspected, covering cash-law, invoice expense and withholding changes plus the stated application dates. Other seven-page circular material not comprehensively reviewed.",
+      "capture": "Existing unchanged original reused and rehashed; not a fresh download.",
+      "bytes": 216832,
+      "sha256": "97c69ffb146053b1f7a4fa720a057e623ab32837494598fd20988cbe7f4c66fc"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-deductions/law-034.png",
+      "bytes": 387733,
+      "sha256": "d1b9fc87bac38fd4aa739d69ca8bb8031ebe698306605bcabb28c8c2f385cfda"
+    },
+    {
+      "path": "research/legal-review-deductions/law-035.png",
+      "bytes": 442190,
+      "sha256": "fa195149244a4273ec0d2a6af49c89ba63bc05bace25fe1461f2090f0a1bc19d"
+    },
+    {
+      "path": "research/legal-review-deductions/law-036.png",
+      "bytes": 485063,
+      "sha256": "3ca21595ecec12887b01da0d1d5e6857bdcb657acc965818deffe1fda562b92d"
+    },
+    {
+      "path": "research/legal-review-deductions/law-037.png",
+      "bytes": 479649,
+      "sha256": "f7fb788e355d766a5e83e76f7fc5980760edfc4bfa8afa205f9830631684b691"
+    },
+    {
+      "path": "research/legal-review-deductions/law-038.png",
+      "bytes": 430626,
+      "sha256": "a393ac58ef54048d894ef84960b47c599b6f1478d706a17e72c58f25b1036f73"
+    },
+    {
+      "path": "research/legal-review-deductions/law-039.png",
+      "bytes": 442894,
+      "sha256": "a02e07cf8a83d5b358bc86a5fbf519cb4a0f8a835d72f3fcac0dc862ee72b8a3"
+    },
+    {
+      "path": "research/legal-review-deductions/law-040.png",
+      "bytes": 445057,
+      "sha256": "65c0bddcfff018a4eb945b6a6ce35dd834f1bcf4db5aeb6d616375c52e0c2f30"
+    },
+    {
+      "path": "research/legal-review-deductions/law-041.png",
+      "bytes": 451323,
+      "sha256": "785aa40ffab8c78b14a811f9cc8c059bef76eed948262ed897c4ac8e096d0be8"
+    },
+    {
+      "path": "research/legal-review-deductions/law-042.png",
+      "bytes": 438178,
+      "sha256": "a2f05fa23961a7671f57cdd09eb098cb77585b158c7130fef384ea7dd04ee5af"
+    },
+    {
+      "path": "research/ordinary-expenses/circular03-page3.png",
+      "bytes": 240533,
+      "sha256": "6278f5805a2230282cefcc1d4afca552997a2581910f7be838f5e0543bb24274",
+      "capture": "Existing rendered proof re-inspected, not newly rendered."
+    },
+    {
+      "path": "research/ordinary-expenses/circular03-page4.png",
+      "bytes": 258891,
+      "sha256": "8c4de45db94c4adffad88845d9ff417383a83e06079d317ebc09d099fb61f3cc",
+      "capture": "Existing rendered proof re-inspected, not newly rendered."
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-090226-1/he/IncomeTax_professional-directives-090226-1.pdf",
+      "result": "Fresh directwebopen returned403. The retained unchanged official original and specified actual pages were read instead; blocked response is not a new capture."
+    },
+    {
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/pages/lawprimary.aspx?lawitemid=2000944",
+      "result": "Current official indexed discovery result observed. Exhaustive live final-amendment index access/currentness is not certified."
+    }
+  ],
+  "limits": [
+    "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+    "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+  ]
+}

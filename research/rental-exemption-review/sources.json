@@ -1,0 +1,65 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "exemption-law.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100002.pdf",
+      "hosting": "official",
+      "retrieved": "2026-11-06",
+      "bytes": 48055,
+      "sha256": "8c12f75d1be7cf25365c93be1e99cedda2d239defc19b5c11529987225c8e8fa",
+      "readScope": "Full two-page law read; page1 rendered and inspected."
+    },
+    {
+      "file": "annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "hosting": "official",
+      "retrieved": "2026-11-06",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "PDF52-53 printed50-51 rendered and visually inspected; section42 and examples1-4 only."
+    },
+    {
+      "file": "payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "hosting": "official",
+      "retrieved": "2026-11-06",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "PDF13 visually inspected, monthly rental exemption row only."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "file": "guide-052.png",
+      "bytes": 367008,
+      "sha256": "02322a4deff2fe307fc921220b18c24d5fb7584668b6da7b08009106f0d4c711"
+    },
+    {
+      "file": "guide-053.png",
+      "bytes": 403098,
+      "sha256": "ed6981a04516d63a72b2e91f7e3b8155bbfe1ce2247ed96a50604cb8d2e9705b"
+    },
+    {
+      "file": "exemption-law-1.png",
+      "bytes": 286922,
+      "sha256": "aafd1cb5dd474044e15faf4b091a9ecea5bcd4c4d07e60dc7df96d3ce8fde221"
+    },
+    {
+      "file": "payroll-13.png",
+      "bytes": 189723,
+      "sha256": "ac6569cd648f411fcb312c98ec0b6a5facf321a60e6dd0c732e1dfd595c7ff20"
+    }
+  ],
+  "webCorroboration": [
+    {
+      "url": "https://www.gov.il/he/pages/detail-tracks-payment-tax-relief-rental-apartments?chapterIndex=2",
+      "access": "Official indexed content read; direct HTML403; update date1June2026 observed."
+    },
+    {
+      "url": "https://www.gov.il/he/pages/tax-return-application-guide?chapterIndex=6",
+      "access": "Official indexed content read;2026monthly5654 observed; direct HTML403."
+    }
+  ],
+  "reviewStatus": "Bounded source comparison only; comprehensive amendment, commencement, regulation and judgment review pending."
+}

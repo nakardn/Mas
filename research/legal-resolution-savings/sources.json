@@ -1,0 +1,67 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "december2002",
+      "title": "Final December 2002 amendment to Amendment 132 · Gazette 1881",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300606.pdf",
+      "readScope": "PDF13–14 / printed 138–139, section 26(2) and inserted 129ה. PDF22 / printed 147, section 44.",
+      "capture": "Actual Gazette PDF from the Knesset publication listing for bill 174367. Selected pages read visually.",
+      "path": "research/savings-plan-authority/amendment-132-december.pdf",
+      "bytes": 720104,
+      "sha256": "84905884fa88e9ca72f4fda0e3053c3be83f7aec1750d8219268fa77f13faf77"
+    },
+    {
+      "id": "august2002",
+      "title": "Final August 2002 Amendment 132 · Gazette 1863",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf",
+      "readScope": "PDF52 / printed 581, section 89(a) general commencement and application.",
+      "capture": "Previously retained official Knesset PDF. The cited page was rendered and read again.",
+      "path": "dist/legal/evidence/amendment-132.pdf",
+      "bytes": 760785,
+      "sha256": "30319a9527aed0a624d811ed6ea9433957970d8f0dfd8497d1ca9356ca830b72"
+    },
+    {
+      "id": "withholding2005",
+      "title": "National Insurance Institute consolidated copy of the 2005 interest withholding regulations",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100269.pdf",
+      "readScope": "PDF1–2, enabling authority and regulations 1, 4 and 5. Dated consolidation for legal route comparison.",
+      "capture": "Government-hosted consolidated PDF, visually checked. The rates in this copy are not used as current presets.",
+      "path": "research/savings-plan-authority/interest-withholding.pdf",
+      "bytes": 347847,
+      "sha256": "2d313d18dfed9653d5ab6c09c6e2fbb7b6d1352aeac426d12e58aaf40cf48b18"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/savings-plan-authority/amendment-page-13.png",
+      "bytes": 79187,
+      "sha256": "ef3fa445ccd2b37d673b8e80229803e337fafe251b43b6ddda990f336571fd31"
+    },
+    {
+      "path": "research/savings-plan-authority/amendment-page-14.png",
+      "bytes": 81259,
+      "sha256": "022b49c1e400b858dfdfe400fce593e4e6930129366b71f3f5111588100d875c"
+    },
+    {
+      "path": "research/savings-plan-authority/amendment-page-22.png",
+      "bytes": 75813,
+      "sha256": "8fe88e5cb43a8180d2148fef945680bc3c78b8a693a784b8111331057418e568"
+    },
+    {
+      "path": "research/savings-plan-authority/august-page-52.png",
+      "bytes": 102153,
+      "sha256": "5853cbdf2bf78f43a36af4b513ad02198757b14d9e0d8a2e769d07e15a72dcba"
+    },
+    {
+      "path": "research/savings-plan-authority/withholding-1.png",
+      "bytes": 238881,
+      "sha256": "cc0d06f499d81ecac6d35d39cd1ba32e9c8162a0c7c83acc96bfe28c7842573e"
+    },
+    {
+      "path": "research/savings-plan-authority/withholding-2.png",
+      "bytes": 250489,
+      "sha256": "4f8cd917bc6d7c8bd091bf5ac274c1ee606567f52aad2f4d76cfb171bd7d5fa5"
+    }
+  ]
+}

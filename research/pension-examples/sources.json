@@ -1,0 +1,63 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "file": "research/foreign-credit/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "pageCount": 152,
+      "readPages": [
+        62,
+        63,
+        64,
+        71,
+        72
+      ],
+      "partialReadPages": [
+        65
+      ],
+      "visualReadPages": [
+        63,
+        64,
+        71,
+        72
+      ],
+      "printedVersion": "2025 annual rights/return guide",
+      "readScope": "Pension definitions/route explanation and all published examples on listed pages read; page65 pension-continuation paragraph only. Relevant rendered example pages visually inspected. Other guide topics not newly audited.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "file": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "pageCount": 32,
+      "readPages": [
+        12
+      ],
+      "visualReadPages": [
+        12
+      ],
+      "printedVersion": "April2026 payroll booklet",
+      "readScope": "All page12 pension/credit/threshold rows read in text and rendered page visually checked. Other pages not newly audited.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "file": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "pageCount": 165,
+      "readPages": [
+        47,
+        48
+      ],
+      "visualReadPages": [
+        47,
+        48
+      ],
+      "printedVersion": "Official-hosted consolidation recording amendment292",
+      "readScope": "Section47 definitions/deduction/threshold-reserved second pool and no-double-credit clause read from structured source and compared to rendered PDF47–48. Neighbouring provisions not claimed comprehensively reviewed.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    }
+  ]
+}

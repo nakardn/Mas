@@ -1,0 +1,52 @@
+{
+  "checked": "2026-11-12",
+  "scope": "The identified historical §13א order, statutory composition rule and express repeal.",
+  "findings": [
+    {
+      "id": "סעיף_13א",
+      "number": "13א",
+      "capturedTextSha256": "25b8e0dcc5228d1dc384cdbb85ff482ef0c4baf8c7f13d6531949a0dd64f869f",
+      "snapshotHtmlSha256": "87d0b0527f8f88fd1613f9bebaa77da4da425e1ea8c721d031aa1c51d0f54969",
+      "question": "Which dividends did the 1963 preferred-income order cover and how is the preferred share determined?",
+      "result": "supported",
+      "conclusion": "The order covers an investment company with exchange-traded shares, excluding licensed insurers and banking companies under the named laws. The preferred-income component follows the underlying treatment. Section 13א(b) uses preferred income divided by total company income in the year that generated the profits funding the dividend. The order applies from tax year 1962 and was repealed from 1 January 2003.",
+      "basis": [
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            31
+          ],
+          "reference": "Section 13א(a)–(b)",
+          "finding": "Identifies relieved or exempt interest and dividends, and bases the allocation on the profit-year company income ratio."
+        },
+        {
+          "sourceId": "order1963",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Order preamble, clauses 1–3 and publication footnote",
+          "finding": "The §13א order identifies the eligible company class and the two exclusions, passes through the treatment of preferred income, and applies to dividends paid from tax year 1962."
+        },
+        {
+          "sourceId": "gazette6214",
+          "pdfPages": [
+            12
+          ],
+          "reference": "Regulations 1(1) and 2, printed 296",
+          "finding": "Expressly names the 1963 dividend order in the repeal list and sets commencement at 1 January 2003."
+        }
+      ],
+      "temporalLimits": [
+        "Application from tax year 1962 precedes publication on 12 December 1963. The repeal published on 19 December 2002 commenced on 1 January 2003."
+      ],
+      "remaining": [
+        "Establish actual company status, the underlying relief enactment, the company income figures for the profit year and any allocation across multiple profit years. Verify any distinct orders, savings or transition cases and resulting shareholder treatment separately."
+      ],
+      "sources": [
+        "ordinance",
+        "order1963",
+        "gazette6214"
+      ]
+    }
+  ]
+}

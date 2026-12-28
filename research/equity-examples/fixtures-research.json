@@ -1,0 +1,181 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Independent research arithmetic; published input/output checks separated from constructed scenarios. Not personal eligibility, assessments or current-year relabelling of historical examples.",
+  "published": [
+    {
+      "id": "circular3-2003-A",
+      "source": "Circular3/2003PDF6",
+      "proceeds": 4000,
+      "payments": [
+        {
+          "amount": 200,
+          "indexPaid": 100
+        },
+        {
+          "amount": 300,
+          "indexPaid": 120
+        }
+      ],
+      "realizationIndex": 150,
+      "saleExpenses": 200,
+      "referenceAverage": 1500,
+      "referenceIndex": 103,
+      "expected": {
+        "adjustedCost": 675,
+        "benefit": 3125,
+        "referenceNet": 1036.5,
+        "indexedEmploymentReference": 1509.4660194174758,
+        "employment": 1509.4660194174758,
+        "capital": 1615.5339805825242,
+        "capitalTax25": 403.88349514563106
+      },
+      "printed": {
+        "referenceNet": 1036,
+        "indexedEmploymentReference": 1509,
+        "employment": 1509,
+        "capital": 1616
+      },
+      "conflict": "Printed intermediate drops .5 and whole money is rounded/truncated; do not copy as exact unrounded results."
+    },
+    {
+      "id": "circular3-2003-B-cap",
+      "source": "Circular3/2003PDF6",
+      "proceeds": 4000,
+      "payments": [
+        {
+          "amount": 200,
+          "indexPaid": 100
+        },
+        {
+          "amount": 300,
+          "indexPaid": 120
+        }
+      ],
+      "realizationIndex": 150,
+      "saleExpenses": 200,
+      "referenceAverage": 3900,
+      "referenceIndex": 103,
+      "expected": {
+        "adjustedCost": 675,
+        "benefit": 3125,
+        "referenceNet": 3436.5,
+        "indexedEmploymentReference": 5004.611650485437,
+        "employment": 3125,
+        "capital": 0
+      },
+      "printed": {
+        "referenceNet": 3436,
+        "indexedEmploymentReference": 5004,
+        "employment": 3125,
+        "capital": 0
+      },
+      "conflict": "Same intermediate truncation; capped final employment/capital figures unaffected."
+    },
+    {
+      "id": "cpa-fall2022-listed",
+      "source": "MinistryJusticeCPACouncilfall2022PDF8/22",
+      "scenarioYear": 2020,
+      "grant": "2017-01-01",
+      "exercise": "2019-02-01",
+      "transferFromTrustee": "2020-02-01",
+      "units": 350,
+      "proceeds": 38500,
+      "payments": [
+        {
+          "amount": 700,
+          "indexPaid": 100
+        },
+        {
+          "amount": 2100,
+          "indexPaid": 120
+        }
+      ],
+      "realizationIndex": 150,
+      "saleExpenses": 0,
+      "referenceAverage": 12250,
+      "referenceIndex": 100,
+      "expected": {
+        "adjustedCost": 3675,
+        "benefit": 34825,
+        "employment": 14700,
+        "capital": 20125,
+        "employmentTaxAtSupplied47": 6909,
+        "capitalTax25": 5031.25,
+        "totalAtSuppliedRatesNoSurcharge": 11940.25
+      },
+      "printed": {
+        "employment": 14700,
+        "capital": 20125,
+        "employmentTax": 6909,
+        "capitalTax": 5031,
+        "total": 11940
+      },
+      "conflict": "Displayed whole-shekel tax rounds5031.25 and total11940.25. Given47percent is an exam assumption, not an incremental2026bracket fixture."
+    }
+  ],
+  "constructed": [
+    {
+      "id": "2026-earned-slice-crossing",
+      "year": 2026,
+      "otherOrdinaryEarnedTaxableIncome": 220000,
+      "employmentComponent": 14700,
+      "incrementalTaxBeforeCreditsNoSurcharge": 3677,
+      "derivation": "8000*20%+6700*31%"
+    },
+    {
+      "id": "2025-earned-slice",
+      "year": 2025,
+      "otherOrdinaryEarnedTaxableIncome": 220000,
+      "employmentComponent": 14700,
+      "incrementalTaxBeforeCreditsNoSurcharge": 4557,
+      "derivation": "14700*31%"
+    },
+    {
+      "id": "2026-full-marginal",
+      "year": 2026,
+      "otherOrdinaryEarnedTaxableIncome": 600000,
+      "employmentComponent": 10000,
+      "incrementalTaxBeforeCreditsNoSurcharge": 4700,
+      "derivation": "10000*47%"
+    },
+    {
+      "id": "surcharge-purecapital-cross-total-only",
+      "year": 2026,
+      "otherTotalTaxableIncome": 700000,
+      "otherCapitalSourceIncome": 0,
+      "employmentComponent": 0,
+      "capitalComponent": 100000,
+      "additional3Increment": 2353.2,
+      "additional2Increment": 0,
+      "derivation": "(800000-721560)*3%;capital100000belowthreshold"
+    },
+    {
+      "id": "surcharge-capital-both-cross",
+      "year": 2026,
+      "otherTotalTaxableIncome": 700000,
+      "otherCapitalSourceIncome": 700000,
+      "employmentComponent": 0,
+      "capitalComponent": 100000,
+      "additional3Increment": 2353.2,
+      "additional2Increment": 1568.8,
+      "derivation": "(800000-721560)*3%and2%"
+    },
+    {
+      "id": "surcharge-employment-not-capital",
+      "year": 2026,
+      "otherTotalTaxableIncome": 700000,
+      "otherCapitalSourceIncome": 0,
+      "employmentComponent": 100000,
+      "capitalComponent": 0,
+      "additional3Increment": 2353.2,
+      "additional2Increment": 0
+    }
+  ],
+  "limits": [
+    "Contemporary102conditions/timing and route classification must be established separately.",
+    "No exchange rates/foreign currency election, negativebenefit losscharacter, NI/health, exemptions, creditoptimization or actualwithholding reflected.",
+    "Capitaloffset is legallypossibleonlyforverifiedeligiblelossesagainstcapitalcomponent; nolossmayeraseemploymentcomponent.",
+    "Additionaltax requiresindependentlycorrectnetannualtotalandcapitalbases; capital25percentisnotall-infinaltax.",
+    "Employmentincrement is arithmetic progressive-base scenario, not a102specificlegalpriority for allmixedincome."
+  ]
+}

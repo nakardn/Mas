@@ -1,0 +1,34 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "law",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Retained structured20A/20A1/20A2/46/46A/46B; routes, grant/depreciation, timing,40/50limits and advance-base wording; officialPDF36–37/47rendered and visually inspected",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "guide2025",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF65/printed63:three payment examples,40%before deduction and no cap-denied carry;PDF72–73donation and combined limit;PDF92research add-back",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "observed": [
+    {
+      "url": "https://innovationisrael.org.il/אישורי-הטבות-מס/",
+      "readScope": "Competent20Aapproval, grants excluded from approved expenses, separate depreciation treatment. Official page read through web tool2026-11-07; no retained file/hash claim."
+    }
+  ],
+  "open": [
+    "Actual approval, sector, state funding, reasonable results rights and grant/depreciation allocation",
+    "Original-cohort/future entitlement and prior carries; amounts blocked only by combined limit are not certified as carry",
+    "Industrial-holding/company/1983law and mixed-income/spouse/relief-ordering cases",
+    "Actual55%reference monthly offsets,190Aand operator-overfunding implementing rules; no demands or refunds",
+    "Full subsequent-amendment, history, regulation and effective-date review"
+  ]
+}

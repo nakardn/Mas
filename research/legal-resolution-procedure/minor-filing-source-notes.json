@@ -1,0 +1,46 @@
+{
+  "checked": "2026-11-25",
+  "references": [
+    {
+      "id": "minor-filing-order",
+      "title": "Order setting the minor annual filing threshold",
+      "url": "https://www.btl.gov.il/Laws1/03_0103_000108.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "readScope": "Section 1 and schedule, PDF 1–2. The published consolidation lists 1981–2023 amounts, including the new-shekel amounts for 1987–2023. The 2002 and 2003 rows are on page 1. The remaining 1987–2023 rows are on page 2."
+    },
+    {
+      "id": "minor-filing-2024",
+      "title": "Tax Authority 2024 annual deductions booklet",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/ar/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2024.pdf",
+      "pages": [
+        14
+      ],
+      "readScope": "The section 131(a)(3) row displays NIS 91,450 for 2024, with a footnote making it subject to signature and Gazette publication."
+    },
+    {
+      "id": "minor-filing-instruction",
+      "title": "Tax Authority Instruction 4/2026 on opening a file for a minor",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-4-2026/he/IncomeTax_inst-4-2026.pdf",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "readScope": "Paragraph 1.2 uses wording that means above the threshold. Paragraphs 2.2 and 2.9 describe the filing of paper Form 5329 with the assessing office."
+    },
+    {
+      "id": "cessation-instruction-2019",
+      "title": "Tax Authority Instruction 8/2019 on cessation",
+      "url": "https://www.gov.il/BlobFolder/policy/8-2019-income-tax-inst-/he/Policy_IncomeTaxInst_hor-8-2019-acc.pdf",
+      "pages": [
+        1,
+        2,
+        4
+      ],
+      "readScope": "Paragraph 1.5 assigns Forms 2550 and 2552, paragraph 1.9.1 covers individual cessation and continuing withholding reporting, and paragraph 1.9.5 covers withholding-only cessation."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "checked": "2026-11-22",
+  "sources": [
+    {
+      "url": "https://www.gov.il/he/service/itc103",
+      "observation": "The Form 103 service identifies a statutory merger advance request. It requires payment using a voucher generated in the rulings system, online or at the post office, and upload of the paid voucher with the form and required documents."
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc1512",
+      "observation": "The service routes a notice of the facts supporting the exemption to the assessing officer. It routes an advance approval application and its fee to the rulings system. It lists Form 1512ד for the shares' original cost and Form 1513 for a transfer approval between sister companies."
+    },
+    {
+      "url": "https://www.gov.il/he/service/pre-ruling-green-lane-tax",
+      "observation": "The forms list identifies Form 914 as advance approval under §104ח(b)(1)(e) for the specified share exchange. The service listing does not supply the current fee."
+    },
+    {
+      "url": "https://olaw.org.il/takanot/takanot-6544.pdf#page=14",
+      "observation": "Printed page 378. The notice issued under regulation 2(b) of the 2003 regulations sets the fees from 1 January 2007. The ordinary §104ז(d) approval is ₪9,110 and the §104ח share exchange is ₪18,240."
+    }
+  ]
+}

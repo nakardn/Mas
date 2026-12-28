@@ -1,0 +1,9 @@
+# Four schedules — 7 November 2026
+
+Compared all four complete captured schedule entries with actual printed official-hosted PDF163–164, freshly rendered and visually inspected. There are four records and 30 named checks: two aligned and two source-difference records. All text/HTML/source/proof hashes are reproduced by `build-records.mjs`.
+
+The historical First Schedule is an expressly inapplicable marker-only slot in the reading copy, while the PDF retains its old section11 locality lists in Parts A/B. This difference does not establish current eligibility. First Schedule A matches all three form/jurisdiction items. First Schedule A1 matches the territory but the printed English parenthesis spells Seperate while the reading copy uses Separate. The Second Schedule matches all five definitions and twelve paragraphs, including each separate release consequence and its Minister-set cutoff provision. The separate locality-transition annex after paragraph12 is outside the schedule comparison.
+
+The retained final Amendment147 original was rediscovered/opened at its exact government URL. Actual PDF43,55,56 were freshly rendered and inspected: sections59/62 rename the territorial schedule and insert the three-item trust schedule; section80(a) supplies general commencement subject to express exceptions and80(d) separate trust transitions. These are selected checks only. Existing circular/guide research was used as context rather than promoted to a fresh complete review.
+
+New comparison dates are7November; retained capture notes remain separate. No statutory text or arithmetic changed. Actual legal-form orders, historical locality transitions/current tables, treaty/order entitlement, custody facts and any operative Ministerial cutoff remain pending. All comprehensive legal/effective-date/regulations flags remain pending.

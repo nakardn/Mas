@@ -1,0 +1,20 @@
+{
+  "checked": "2026-11-20",
+  "title": "Payment after a tax assessment, objection order or judgment",
+  "ordinance": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf#page=146",
+  "assessmentNoticeCodes": "https://www.gov.il/BlobFolder/policy/130219/he/NewInsrtuctions.pdf#page=8",
+  "amendment64": "https://fs.knesset.gov.il/10/law/10_lsr_210226.PDF#page=1",
+  "amendment99": "https://fs.knesset.gov.il/13/law/13_lsr_211061.PDF#page=1",
+  "holidayAdjustmentAct": "https://fs.knesset.gov.il/14/law/14_lsr_211474.PDF",
+  "holidayAdjustmentGuidance": "https://www.gov.il/files/taxes/KnowYourRights2018/files/basic-html/page182.html",
+  "workedExample": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/taxes_b_spring_2023/he/roei_heshbon_test_exmes_taxes_b_spring_2023.pdf",
+  "notes": [
+    "Sections 183 and 184 each prescribe fifteen days from service of their own notice or order. The filed §150 objection or §153 appeal changes the respective statutory payment base to the undisputed balance.",
+    "The Tax Authority notice codes distinguish a corrected assessment after agreement, an objection order, a court judgment and demands for undisputed tax.",
+    "The Council of Certified Public Accountants spring 2023 tax exam official solution, question 7, distinguishes §184 payment of undisputed principal from the payment consequences under §185 after a judgment, even when a further appeal has been filed.",
+    "Section 185 distinguishes overpayment from shortfall. The ordinary fifteen-day language in §185(2) applies to shortfall. Interest, indexation, any stay and any court directions are verified separately.",
+    "Section 5 of Amendment 64 expressly replaces §187(b). Ordinary §187(a) additions do not apply to periods already subject to additions under §185(2) or §186.",
+    "Amendment 99 §3 set the seven-day threshold for late advances and capped the initial penalty period at the earlier of payment or tax year-end. Separately, the penalty itself may accrue additions after that period.",
+    "The 1998 Reporting Date Postponement Act enacted §175(f) and §190(a)(1)(c) together. The holiday branch requires both more than seven days since the ordinary due date and nonpayment by the adjusted date. When both apply, paragraph (a) supplies the penalty period. The Tax Authority's guide explains that the charge then runs from the original statutory due date."
+  ]
+}

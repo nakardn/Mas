@@ -1,0 +1,36 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette3534",
+      "title": "1976 aircraft and vessel exemption order · Gazette 3534",
+      "url": "https://olaw.org.il/takanot/takanot-3534.pdf",
+      "path": "research/legal-resolution-charter-exemption/gazette3534.pdf",
+      "readScope": "PDF 1, 7 and 8, printed 1727–1728. Definitions, payment categories and commencement.",
+      "capture": "Retained original Gazette publication. The cited operative pages were inspected visually.",
+      "bytes": 307834,
+      "sha256": "b7d8e42ee082a7509b281511eed17856318aea914442f8ca6549c898d9f330ab"
+    },
+    {
+      "id": "gazette3880",
+      "title": "1978 amendment to the charter exemption order · Gazette 3880",
+      "url": "https://olaw.org.il/takanot/takanot-3880.pdf",
+      "path": "research/legal-resolution-charter-exemption/gazette3880.pdf",
+      "readScope": "PDF 1–2, printed 1918. Lender definition, seller interest, additional financing and commencement.",
+      "capture": "Retained original Gazette publication. The cited operative pages were inspected visually.",
+      "bytes": 1025513,
+      "sha256": "3a8edf01d471230089e269ee09e4c55e98f22fc31f9c2036c9567303c23fd977"
+    },
+    {
+      "id": "amendment198",
+      "title": "Final Ordinance Amendment 198 · Gazette 2422",
+      "url": "https://fs.knesset.gov.il/19/law/19_lsr_301599.pdf",
+      "path": "research/legal-resolution-charter-exemption/amendment198.pdf",
+      "readScope": "PDF 7 and 6, printed 158 and 163 respectively. Section 1 changes §5 and section 5(a) sets commencement. The file starts with printed page 164.",
+      "capture": "Retained original Gazette publication. The cited operative pages were inspected visually.",
+      "bytes": 82968,
+      "sha256": "5642b4d0426cf3047052c34b9e5e617311759824a8a418eae7b3374bc8279e85"
+    }
+  ],
+  "renderedProofs": []
+}

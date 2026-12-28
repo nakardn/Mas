@@ -1,0 +1,10 @@
+{
+  "checked": "2026-11-23",
+  "sources": [
+    ["Income Tax Ordinance §171", "Payment to the assessing officer within seven days of actual deduction under §170(a), with a report naming the recipient and their address.", "https://www.btl.gov.il/Laws1/00_0103_000000.pdf#page=143"],
+    ["Income Tax Regulations (Deduction from Payments to Nonresidents), 1992", "Gazette issue 5490, printed page 254. Regulation 3 distinguishes the per-payment records from the nonfinancial payer’s annual summary by 31 March. Regulation 4 compares 60 days from payment with 31 March of the following year for the written recipient certificate.", "https://olaw.org.il/takanot/takanot-5490.pdf"],
+    ["Regulations 3–4, reproduced text", "Readable reproduction used alongside the Gazette locator and the Authority’s interpretation. The image-only Gazette was not verified as a searchable text source.", "https://currenge.com/wp-content/uploads/2025/12/regulation.pdf"],
+    ["Tax Authority Instruction 34/93, reproduced", "Section 1.5 discusses the reporting distinction and later-of certificate rule. The instruction is historical and was used for these distinctions only.", "https://y-tax.co.il/wp-content/uploads/2025/06/34-93-%D7%A0%D7%99%D7%9B%D7%95%D7%99-%D7%9E%D7%A1-%D7%91%D7%9E%D7%A7%D7%95%D7%A8-%D7%9E%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D-%D7%9C%D7%AA%D7%95%D7%A9%D7%91%D7%99-%D7%97%D7%95%D7%A5-%D7%94%D7%95%D7%A8%D7%90%D7%AA-%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%9E%D7%94-2.pdf"],
+    ["Tax Authority Form 856 file specification", "The file specification distinguishes codes 07 and 08 depending on who deducts and remits. The §166 filing timetable is tracked separately.", "https://www.gov.il/BlobFolder/service/report126/he/Service_Pages_Income_tax_annual-report-2026_856-2017-2025-ACC.pdf"]
+  ]
+}

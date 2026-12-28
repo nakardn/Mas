@@ -1,0 +1,2488 @@
+{
+  "checked": "2026-11-07",
+  "scope": "All 43 retained internal part-07 entries, statutory Part ה2, read in full and compared against printed official-hosted PDF102–115, all pages freshly rendered and visually inspected. Selected final Amendment279section7/8checked. Bounded comparison, not comprehensive governing-law verification.",
+  "reviews": [
+    {
+      "number": "103",
+      "id": "סעיף_103",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All definitions were compared; one duplicated-letter transcription and a historical label differ.",
+      "pdfPages": [
+        102,
+        103
+      ],
+      "checks": [
+        {
+          "clause": "103 opening",
+          "finding": "Undefined terms import Part V or the Real Estate Taxation Law unless this Part expressly says otherwise.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 merger (1)",
+          "finding": "All assets and liabilities pass to a receiver and the transferor is extinguished without liquidation under the order or Companies Law route.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 merger (2)",
+          "finding": "Share-swap branch requires at least 70% of rights, shares as consideration, and transferors plus related parties transfer all their rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 merger (3)",
+          "finding": "A chain of mergers is included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 asset / merger order",
+          "finding": "Asset covers all property and rights in Israel or abroad; merger order refers to Companies Law 351.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 merger date (1)–(3)",
+          "finding": "Order route year-end/current or prior year cannot precede application; statutory merger year-end cannot precede assembly decisions under 320(a); share-swap date is exchange date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 approved merger",
+          "finding": "Court approval under 321 or nonrestraint decision under 319 supplies the definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 required period (1)",
+          "finding": "Longer of two years from merger or merger to one year after the end of the order/approval tax year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 required period (2)",
+          "finding": "Both mean two years from share-swap merger; snapshot has ממהמועד while PDF 102 prints מהמועד.",
+          "result": "difference"
+        },
+        {
+          "clause": "103 required period (3)",
+          "finding": "104A–104C transfers and divisions have two years from transfer/division.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 chain (1)–(2)",
+          "finding": "Further mergers occur during earlier required period; 103G conditions apply to every merger and hypothetical combined size tests use indexed market values at the specified merger dates.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 related party (1)–(4)",
+          "finding": "76 relative, controller, entity controlled by person/entity and common control branches agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 right (1)–(3)",
+          "finding": "Membership, liquidation/property/profit/management/vote and other rights; options/claims; indirect or direct direction of exercise all agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 inactive definitions",
+          "finding": "Mutual fund, provident fund, stock exchange and regulated market are inactive in both. Capital-reduction order is called deleted in snapshot and repealed in PDF 102.",
+          "result": "difference"
+        },
+        {
+          "clause": "103 division / market value",
+          "finding": "Division transfers assets/liabilities to new companies; market value is willing independent buyer/seller amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 involuntary sale (1)–(4)",
+          "finding": "Inheritance, compulsory liquidation, bankruptcy and prescribed additional sale types agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103 control / restructuring",
+          "finding": "Control imports 3(i)(1)(c); restructuring includes merger, division and assets-for-shares under this Part.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The duplicated מ in ממהמועד is a literal transcription difference; no changed two-year period is inferred. The capital-reduction-order inactive marker differs without reviving its definition."
+      ],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final section 7(1) replaces 80% by 70% in the share-swap merger definition.",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "6be6ba613fabd7c36883fd6f45db299fca76fedcd3282c0fab63dfe3ae1c12d7",
+      "snapshotHtmlSha256": "ca7e5de05cce984781f3f4df6f98d5cee6efbecab7140eb5036b1b7e4038af00",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103א",
+      "id": "סעיף_103א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All entity extensions, minimum government holding and delegated adjustments agree.",
+      "pdfPages": [
+        103
+      ],
+      "checks": [
+        {
+          "clause": "103א(א)",
+          "finding": "Registered partnerships, cooperatives, associations and same-type mutual funds are included with necessary/Director adjustments; registered partnership needs Director approval under the 1975 ordinance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103א(א1)",
+          "finding": "Director consults Government Companies Authority director, may modify/disapply provisions; state/development authority must hold at least 90% of profit and liquidation-asset rights directly/indirectly at restructuring; Government Companies Law definitions apply.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103א(ב)",
+          "finding": "Finance-Committee-approved regulations can extend modified treatment to defined R&D-intensive companies.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Snapshot appends the 1994 R&D regulations title; it is a locator, not an additional operative clause or newly reviewed full regulation."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c1e70ff11b493a4a8c6c0cdab47a6e50d341a685d8beb0a7f4e1b10d44ff7900",
+      "snapshotHtmlSha256": "7ccfa77e18a48e08b0211e301816151bd0f460aed488154cc52ab045eabc3721",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103א1",
+      "id": "סעיף_103א1",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both powers to vary conditions and event dates agree.",
+      "pdfPages": [
+        103
+      ],
+      "checks": [
+        {
+          "clause": "103א1(א)",
+          "finding": "Treasury with Finance Committee approval may increase 103G ratios, alter holding percentages or shorten required period for specified restructuring/company types with regard to their economic characteristics.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103א1(ב)",
+          "finding": "Director can set another merger/division date despite 103 definition and 105G(9), subject to conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The appended 2003 size-relief regulations reference is not a complete current regulation review."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "126b47b52cbfdeef29195b349318d1dee2126edd9e09a235f9481d52b86c077e",
+      "snapshotHtmlSha256": "18b1b91c886e08c8516e11822f44b1418ee696e973d617b892eccfdff416e40d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103ב",
+      "id": "סעיף_103ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Merger relief, 0.5% acquisition tax and all related-sale recapture conditions agree.",
+      "pdfPages": [
+        103
+      ],
+      "checks": [
+        {
+          "clause": "103ב(א)",
+          "finding": "Transferor rights sold and assets/liabilities transferred in merger receive Ordinance/real-estate tax relief.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ב(ב)",
+          "finding": "Where capital-appreciation tax is not due under (a), acquisition tax is 0.5% of value.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ב(ב1)(1)",
+          "finding": "During required period, a receiver shareholder formerly holding a participating real-estate entity sells rights held immediately after merger to receiver, another rights holder or related party: receiver owes acquisition-tax difference by pre-merger real-estate value and event-time rates plus statutory linkage/interest from merger.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ב(ב1)(2)",
+          "finding": "Recapture paragraph does not apply where receiver itself is a real-estate entity at sale.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "89378cfe795100f2125ada5becd7577be4226ab8883c57a105b1474db65e1ffb",
+      "snapshotHtmlSha256": "042d6d039d6cabfd3bfc66006b1b3be4122b9bcd3abc6688f2f646db7db37db6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103ג",
+      "id": "סעיף_103ג",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All merger conditions agree substantively; inactive-slot labels differ.",
+      "pdfPages": [
+        103,
+        104
+      ],
+      "checks": [
+        {
+          "clause": "103ג(1)(א)–(ב)",
+          "finding": "Business/economic purpose and unified operation are required; improper tax avoidance/reduction cannot be a principal purpose.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(2) opening",
+          "finding": "Most assets from each transferor and receiver assets remain unsold and customarily used in business during required period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(2)(א)–(ב)",
+          "finding": "104 asset definition excludes listed securities not held by controllers; most assets means merger-date market value strictly over 50% of all company assets.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(2)(ג)–(ה)",
+          "finding": "Director-approved sales/classes may be excluded, possibly higher percentage; 96/27 replacements inherit asset status; involuntary sale is excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(3)",
+          "finding": "Main pre-merger economic activity continues throughout required period; 2(1) taxable/expected income or other 2 income with advance Director confirmation is specified.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(4)",
+          "finding": "Receiver issues equal-right shares proportionately to all transferor rights holders; no additional direct/indirect consideration from receiver or anyone else, subject to 103D.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(5)",
+          "finding": "Post-merger holders ratios follow merger-date relative company market values; Director adjusts for receiver holding transferor shares.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(6)(א)",
+          "finding": "Each company holders share is at least 5%; the at-least-5% through not-over-10% range requires advance Director plan approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(6)(ב)",
+          "finding": "Size ratio cannot exceed 19; at-least-nine through not-over-19 requires advance Director approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(6)(ג)",
+          "finding": "Treasury with Finance Committee may prescribe other restrictions for merger types.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(7)(א)–(ב)",
+          "finding": "Israeli-incorporated resident/company/cooperative or Director-approved foreign/resident foreign-company receiver, with possible guarantees/other conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(7א)",
+          "finding": "103S(a) reports/documents must have been filed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(8)(א)",
+          "finding": "All merging-company rights holders together hold all receiver rights immediately after merger.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ג(8)(א1),(ב), (9),(9א),(10),(11)",
+          "finding": "All slots are inactive in both; (8)(a 1)/(b) and (10) have deleted/repealed label differences.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "The snapshot calls (8)(a 1)/(b) deleted whereas PDF 104 calls them repealed; snapshot (10) repealed versus PDF 104 deleted. No inactive condition is revived.",
+        "Appended size/special-relationship regulation titles are locators rather than additional operative paragraphs.",
+        "The inclusive 10% and nine-times approval wording in both statute copies and final 279 must not be silently replaced by the historical circular summary saying below 10% / above 1:9. Full application remains pending."
+      ],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final section 7(2) changes the size thresholds, preserves the inclusive approval boundaries, removes required-period tail from (8)(a), deletes (8)(a 1)/(b) and deletes (9a).",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "eaeaf3b202d4d732c5254dc4cfcddb6fb706388683d251f335306aeadf3fdb55",
+      "snapshotHtmlSha256": "283c3ec6a0f32abccb8096d56a547a5997417bf364c9e66c5e9d51cf6c1fdad4",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103ד",
+      "id": "סעיף_103ד",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All complete-cash, mixed-consideration and tax allocation conditions agree.",
+      "pdfPages": [
+        104
+      ],
+      "checks": [
+        {
+          "clause": "103ד(א)(1)–(2)",
+          "finding": "Cash-only sellers and their relatives sell all transferor shares and receive no receiver rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ד(א1)(1)",
+          "finding": "Mixed consideration needs Director approval on an application before merger.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ד(א1)(2)",
+          "finding": "Cash paid proportionately at equal percentage to each holder cannot exceed 49% of that holder total consideration.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ד(א1)(3)–(4)",
+          "finding": "Receiver/holders/related parties must not hold 10% or more of transferor, and reciprocal transferor-side test applies to receiver, immediately before merger.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ד(א2)(1)",
+          "finding": "Cash consideration itself does not obtain the Chapter benefits and is ordinarily taxable.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ד(א2)(2)–(3)",
+          "finding": "Cash-paid real-estate-entity rights trigger acquisition tax; rights and original basis allocate by cash-to-total-consideration ratio.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ד(ב)",
+          "finding": "Director prescribes adjustments under 103G(4)/(5).",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ד(ג)(1)–(3)",
+          "finding": "Relative includes 88 relative, controller of corporate shareholder in receiver and entity controlled by receiver shareholder.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Appended 1995 cash-merger rules title is a locator only."
+      ],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final section 7(3) replaces 40% with 49% in (a 1)(2).",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "19b938ae188a54de33fff16ee7d1aba09c672dd3bad58224e40957d4ade41e01",
+      "snapshotHtmlSha256": "f55cb94670c2794e7c41160f75829795e555c153b67d6d82d731b92704fd7cf8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103ה",
+      "id": "סעיף_103ה",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All carryover basis, date, stock and inactive-slot provisions agree.",
+      "pdfPages": [
+        104
+      ],
+      "checks": [
+        {
+          "clause": "103ה(א)",
+          "finding": "Original/remaining basis, real-estate acquisition value and acquisition date carry over as if retained by transferor, whether or not 103D(a)/(a 1) cash paid; inventory cost is final inventory amount for transferor year ending at merger.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ה(ב)",
+          "finding": "Explicitly repealed in both.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8d67d4c228a1f34458749d32528f3a0a65787b18ab9c8c1a2d89a54860d40459",
+      "snapshotHtmlSha256": "741be2d3a1b5550cb3b45e358e708002921b1443ebf341c4856259f37b348670",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103ו",
+      "id": "סעיף_103ו",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All new-share basis, inflation, date, exemption and substantial-holder provisions agree.",
+      "pdfPages": [
+        105
+      ],
+      "checks": [
+        {
+          "clause": "103ו(1)",
+          "finding": "New-share basis equals old-share basis indexed to merger less hypothetical real loss, floored at nominal old-share basis; adjustment difference and real-loss definitions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ו(2)",
+          "finding": "Adjustment difference adds to sale consideration as additional inflationary amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ו(3)",
+          "finding": "Acquisition date is merger, with old-share date retained for pre-change 91(b 1)/real-estate 48A(b 1) real-gain calculation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ו(4)",
+          "finding": "Merger-time nonresident may request original foreign-currency index at sale; adjustment difference is then exempt.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ו(4א)",
+          "finding": "First sale by old holder uses 97/former 105N(a) exemption only if old share exempt immediately before merger; 97(a)(5) exception retained.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ו(4ב)",
+          "finding": "Later 97(b 2) exemption leaves pre-entitlement hypothetical gain taxable under 91, capped at actual sale gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ו(4ג) opening / (א)",
+          "finding": "Substantial holder at merger or within prior twelve months retains substantial-holder rate on gain apportioned by old-acquisition-to-merger time over old-acquisition-to-sale time.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ו(4ג)(ב)",
+          "finding": "Substantial holding in transferor within twelve months before new-share sale counts as substantial holding in receiver for that sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ו(5)",
+          "finding": "Director prescribes 94B distributable-profit allocation for pre-merger profits of receiver/transferor.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Appended 1995 distributable-profit rules title is a locator; complete current rules and old 105N chain remain pending."
+      ],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final section 7(4) inserts(4c) with separate merger lookback and sale lookback limbs.",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "20de457196be78253e99030a3e43eff4a13f8ae3a02409ccf90531c0ab997c2f",
+      "snapshotHtmlSha256": "4b7086471fb2eee53a7c7faa633c709c66b317cf9fbdc62f2cd0d121e48e13f8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103ז",
+      "id": "סעיף_103ז",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All three related-company adjustment slots agree.",
+      "pdfPages": [
+        105
+      ],
+      "checks": [
+        {
+          "clause": "103ז(א)",
+          "finding": "Explicitly repealed in both.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ז(ב)",
+          "finding": "Treasury with Finance Committee approval prescribes adjustments where one merging company holds rights in another.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ז(ג)",
+          "finding": "101 applies to receiver shares allotted by prospectus under 103G(4), despite 101(b)(1).",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7878ea80f5ca90240fa59745843707cf7c3c6d31d610eb9f7b360c30f7fae627",
+      "snapshotHtmlSha256": "f960513eaf4c604ebf021dcf71bb02cc3ab1ee3638d399b8c5b3d01d87576f14",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103ח",
+      "id": "סעיף_103ח",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All operating/capital loss limits, carry rules and exceptions agree.",
+      "pdfPages": [
+        105,
+        106
+      ],
+      "checks": [
+        {
+          "clause": "103ח(א)",
+          "finding": "Pre-merger transferable 28/29 losses offset receiver income from following year, annual minimum of 20% combined original pool and 50% receiver taxable income before prior losses.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ח(ב)",
+          "finding": "Pre-merger transferable 92 capital losses offset receiver capital gains from merger, capped at 20% combined pool or 50% capital gain, lower amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ח(ג)(1)–(2)",
+          "finding": "Quota blocked by respective 50% cap carries sequentially; carried plus ordinary quota still capped at 50% taxable income/capital gain before prior losses.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ח(ד)",
+          "finding": "Unutilized balance after fifth post-merger year offsets from sixth subject to 28/29/92.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ח(ה)",
+          "finding": "Same-company pre-merger asset capital gain/appreciation permits full matching old capital loss; remaining loss follows(c)/(d).",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ח(ו)",
+          "finding": "Pre-merger building-rent loss follows 28(h).",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ח(ז)",
+          "finding": "Director within 103J(b) four-year period can deny/partly deny improper reduction; appeal treats denial as 103J(g) benefit denial; advance 103I request requires contemporaneous decision with 103I(e) notice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ח(ז1)",
+          "finding": "Receiver old losses escape restrictions if it held all transferor rights and merger-time market value strictly exceeded nine times transferor; Director may prescribe other cases.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ח(ח)",
+          "finding": "Capital gain includes real-estate appreciation; taxable income precedes relevant pre-merger losses but excludes income offset by 92 losses.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending.",
+        "Ordinary five-year worksheet does not establish loss-source eligibility, parent/subsidiary exceptions, Director restrictions, historic inflation deductions, post-merger income classification or complete integrated annual ordering."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d0fbd46ca1a37ef620a3f056edaefe959ab0c49b6ca20ba3db771be254de2ce1",
+      "snapshotHtmlSha256": "b85588cf7a097f9b4c95fa7200a185af75637b3ff57699ae3abdd2de24dafddf",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103ט",
+      "id": "סעיף_103ט",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All application, fee, evidence, decision, appeal and withdrawal conditions agree.",
+      "pdfPages": [
+        106
+      ],
+      "checks": [
+        {
+          "clause": "103ט(א)",
+          "finding": "After registrar merger proposal or court application, pre-merger request can seek 103G compliance approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ט(ב)",
+          "finding": "Treasury-prescribed application fee may depend on assets, inflation-adjusted capital or other calculation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ט(ג)",
+          "finding": "All material facts, documents, confirmations, opinions, declarations, valuations, agreement/final draft and court application required; Director may request more.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ט(ד)",
+          "finding": "Director may approve existing or conditional future compliance and impose conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ט(ה)",
+          "finding": "Reasoned decision within 90 days after complete application/documents; recorded grounds permit 180 days and Treasury-approved further period, with timely extension notice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ט(ו)–(ז)",
+          "finding": "Decision appeal as 152(b) order; untimely response gives prima-facie 103G-compliance approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ט(ח)(1)–(2)",
+          "finding": "Approval withdrawal only for materially incorrect/incomplete/unfulfilled facts or essential conditions; withdrawal appeal as 152(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "103ט(ט)",
+          "finding": "Benefits run from merger while submitted plan details and 103G conditions fulfilled.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Appended 1994 fee and 1995/1996 approval rules titles do not prove full current regulations. A prima-facie statutory consequence is not an automatically certified approval clock."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f1f7c09d483e0cc059277093242056025664adeda789e4f6b5c543a5ed7b02d8",
+      "snapshotHtmlSha256": "d97715088687ac83bd16093b1919530a4f2f49b51cbcc18073135bbe424721f2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103י",
+      "id": "סעיף_103י",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All retroactive denial, reassessment, collection and appeal rules agree.",
+      "pdfPages": [
+        106,
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103י(א)",
+          "finding": "Officer notice of failed 103G condition cancels benefits retroactively, charges participants/holders with relieved taxes/levies plus linkage/interest from merger; Director prevents double tax.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103י(ב)(1)",
+          "finding": "Notice/merger-return demand within four years after end of filing year of 131 return for alleged-breach year; corrected assessments within two years after merger-return filing year end or Director-approved additional year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103י(ב)(2)",
+          "finding": "Objection/appeal follows 145 assessment treatment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103י(ג)(1)–(2)",
+          "finding": "Transferor tax/fee/levy debt under 1980T ax Offset Law for earlier years, and following years on denial, collected in order from receiver then former controller receiving shares, limited to proportional pre-merger 103G(4) share.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103י(ד)",
+          "finding": "Pre-merger person liability/collection remains possible after merger.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103י(ה)",
+          "finding": "Director may spare companies/particular holders from later-condition denial for specified unilateral minority conduct or conduct outside holder knowledge/control.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103י(ו)",
+          "finding": "Treasury with Finance Committee may vary holder consequences by responsibility.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103י(ז)",
+          "finding": "Appeal in annual assessment; if none within one year from notice, separate 152(b)-type appeal within 30 days from notice under literal retained wording.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The one-year assessment/30-day notice appeal wording appears in both copies; this comparison does not solve practical deadline interaction or advise an actual appeal date.",
+        "Appended 1995 double-tax rules title is not a complete regulation review."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f134ff02ea3964a14fe682da8838828525a5d3056836cbce980f97984b226075",
+      "snapshotHtmlSha256": "989098aa5efcde4e694390e2553d03c4a4881fa065702db1cb2d4a7a3b02da75",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103יא",
+      "id": "סעיף_103יא",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All inflation-adjustment continuity and exceptional deduction rules agree.",
+      "pdfPages": [
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103יא(א)",
+          "finding": "Undefined terms import Inflation Adjustments Law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יא(ב)",
+          "finding": "Protected/fixed-asset status continues from original date as if transferor retained.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יא(ג)",
+          "finding": "Explicitly repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יא(ד)",
+          "finding": "Pre-merger transferor book/report entries count as receiver entries for section 3 First Schedulecapital adjustments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יא(ה)",
+          "finding": "Pre-merger inflation deduction balance follows 103H except balance blocked by 7(b) ceiling or 7(e); taxable-income definition imports 7.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יא(ו)",
+          "finding": "Treasury with Finance Committee may prescribe additional adjustments for Investment Encouragement Chapter 7-3 and foreign-currency books.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "be7c006f04d35f3421bd471f92b30bc37ba15eac8bf13b342c57aa9240faacea",
+      "snapshotHtmlSha256": "8ed334f0204c95c9c55768f535bbde459ceaef27846d8bfaf873f30cc93a6a16",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103יב",
+      "id": "סעיף_103יב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both immediate and two-year change-of-use rules agree.",
+      "pdfPages": [
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103יב(א)",
+          "finding": "Change of use on merger transfer loses 103B relief for that asset;85/100 or Real Estate 5(b) apply as if receiver acquired originally.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יב(ב)",
+          "finding": "Change within two years with actual sale tax lower than combined merger/sale tax under immediate change is deemed changed at merger, with linkage/interest to actual payment.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "898cc13383e1068fef9a8e48032d9d631475314227da1062dd81c948774f15dc",
+      "snapshotHtmlSha256": "9e26830f338b56080e1b6e7c86feecc7c20d28e6054326996b4fe36e2c9682ea",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103יג",
+      "id": "סעיף_103יג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "This whole-section repeal is expressly printed.",
+      "pdfPages": [
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103יג",
+          "finding": "PDF 107 labels the section with the former union-body heading and expressly prints repeal; snapshot has the repealed slot. No historical condition reconstructed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103יד",
+      "id": "סעיף_103יד",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both receiver advance-payment calculation periods agree.",
+      "pdfPages": [
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103יד(א)",
+          "finding": "Year beginning at merger uses combined hypothetical transferor/receiver advances with Director adjustments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יד(ב)",
+          "finding": "If merger year-end precedes order/approval year, combined treatment begins at order/approval and runs through following tax-year end.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "94364c13d2c1d50573367882a730c7f3e0d7c8d8da5d577d8372bece87a50a41",
+      "snapshotHtmlSha256": "c4fdc3145675f56b743ea0fa2febd9e0cfbb5e6aeb14aece065f1a17db35bf32",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103טו",
+      "id": "סעיף_103טו",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete asset-continuity rule-making sentence agrees.",
+      "pdfPages": [
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103טו",
+          "finding": "Director prescribes rules for transferred assets and may continue pre-merger depreciation/amortization/deduction/Inflation Adjustments treatment or apply specified modifications.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fc6082b751531a8c5d8c5d5cac6b180195a5bb2c06e84da3b9c9263b49ae1667",
+      "snapshotHtmlSha256": "bfd845d7995ddcdc2fb09f1a68b1e9126406e84b3f6a39ec2878c7c5df12ba0e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103טז",
+      "id": "סעיף_103טז",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both employee continuity and equity-adjustment powers agree.",
+      "pdfPages": [
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103טז(א)",
+          "finding": "Employee moving to receiver on merger is not retiring for 9(7a), no immediate exemption; transferor service counts on later receiver retirement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103טז(ב)",
+          "finding": "Director sets 102 adjustments for receiver/transferor/employees and may adjust any other 102 matter.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Appended 2003 equitymerger/divisionrules title is a locator, not a full re-review of those rules or actual plan award eligibility."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "248516ffea621a930316e6a4c9c33a5b47d603098cb3ab6368374100a1deb62d",
+      "snapshotHtmlSha256": "3ca0c72dce09016ff1a8a40fcd0aa40d51cdecbe3ee9798f02dec772e80f58c4",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103יז",
+      "id": "סעיף_103יז",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Benefit-denial regulation power and grandfather protection agree.",
+      "pdfPages": [
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103יז",
+          "finding": "Treasury with Finance Committee may prescribe denial circumstances, but cannot thereby deny a merger whose order or 103I approval preceded publication.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1a94ee5c266cde1527653c03744f1dfa72282af9b468cb24d523c67e9027d95f",
+      "snapshotHtmlSha256": "1f7b83ad5340276796d6e1435233366e3ae2c919ac3cbada0f8e987aede09ec8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103יח",
+      "id": "סעיף_103יח",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete contract/company-document regulation power agrees.",
+      "pdfPages": [
+        107
+      ],
+      "checks": [
+        {
+          "clause": "103יח",
+          "finding": "Treasury with Justice Minister agreement may prescribe required merger-contract and receiver memorandum/articles particulars as benefit conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "583e8f953ba9af0c189882bcec46735aca42bc55ec7fd22ea081cc6eef90dc12",
+      "snapshotHtmlSha256": "8110d08c4f675cf1ba633938a64c5d894b3f77157c7d53945530e40cd2985ef0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103יט",
+      "id": "סעיף_103יט",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All merger reporting scope, time limits, consequences and listed-holder exclusion agree.",
+      "pdfPages": [
+        107,
+        108
+      ],
+      "checks": [
+        {
+          "clause": "103יט(א)",
+          "finding": "Companies and rights holders report within 30 days of latest relevant order/courtapproval/merger date, or 60 days with prior officer approval; material direct/indirect facts, order/courtdecision, agreement, opinions, financials, asset-use report, valuations and prescribed extras required.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יט(ב)",
+          "finding": "Nonfiling treated as failure to file 131 return.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103יט(ג)",
+          "finding": "Listed rights holders who are not controllers excluded from defined holders.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3e7c4c31c9a3fec08199ac35bdfe2ffbb936b028dd110d3ad710023acc8477dc",
+      "snapshotHtmlSha256": "17b72bc9d9daf43bc55f7cd2169fa2ad6226feeeae7c1982445af2df5fd501e3",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "103כ",
+      "id": "סעיף_103כ",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All share-swap relief, ownership, loss separation and imported provisions agree.",
+      "pdfPages": [
+        108
+      ],
+      "checks": [
+        {
+          "clause": "103כ(א)",
+          "finding": "Share-swap merger imports 103 mergerdefinition(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "103כ(ב)",
+          "finding": "103G conditions apply mutatis mutandis; receiver initially retains all transferred rights and during required period holds at least 51% of each right in transferred company.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103כ(ב1)",
+          "finding": "Transferred-share disposal profit/loss cannot offset receiver opposite result in merger year and two following years; next three years blocked against old-asset disposal results;28/29/92 apply.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103כ(ב2)",
+          "finding": "103H(g) applies to receiver pre-merger losses.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103כ(ג)–(ד)",
+          "finding": "Both explicitly repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "103כ(ה)",
+          "finding": "103B(b)/(b 1),103D/E/F/G/I/J/Q/R/S apply with needed changes unless otherwise;103E treats transferred-company rights as transferred assets.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "440b54d75d2a2d3c2640561e74dffe11102e1f0a494ce6759a195fa112ec8197",
+      "snapshotHtmlSha256": "1c52426e89a7b3a086f6f5ccc71d79894a2ff9386b480de7b80426daef6d2950",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104",
+      "id": "סעיף_104",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Every asset exclusion, company branch and gain definition agrees.",
+      "pdfPages": [
+        108
+      ],
+      "checks": [
+        {
+          "clause": "104 asset (1)–(3)",
+          "finding": "Excludes individual/family/dependent personal movables, business inventory and residential non-profit-use possessory real-estate rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104 company (1)",
+          "finding": "Israeli-resident incorporated company/cooperative under named statutes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104 company (2)",
+          "finding": "Director-approved foreign resident or resident foreign-company with guarantees/conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104 capital gain",
+          "finding": "Includes real-estate appreciation.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "347d232ad8bc7137d0dde92b369c56aba7c69ec38541b2951470c94738f6fc39",
+      "snapshotHtmlSha256": "6a91ca99589b22298c1a2373dc7b757f886deaffb31546e9115b7acb6e0298fa",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104א",
+      "id": "סעיף_104א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All complete-right transfer, immediate holding, asset retention and inactive slots agree.",
+      "pdfPages": [
+        108
+      ],
+      "checks": [
+        {
+          "clause": "104א(א) opening",
+          "finding": "All transferor rights in asset pass to company for company rights; conditional Ordinance/real-estate relief.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104א(א)(1)(א)",
+          "finding": "Immediately after transfer at least 90% of every company right.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104א(א)(1)(ב),(4)",
+          "finding": "Both deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104א(א)(2)–(3)",
+          "finding": "Company keeps asset required period; issued-right market value to total rights equals transferred-asset market value to post-transfer company market value.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104א(ב),(ג)",
+          "finding": "Both repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104א(ב1)",
+          "finding": "Company becoming/already real-estate entity still uses(a) if all transferor asset rights pass.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final 7(5) deletes(a)(1)(b) and building-completion suffix of(b 1).",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "bf02a142c638a014fa7ccbae14d971d4a081c88247fb91a38105bf34a6441d9b",
+      "snapshotHtmlSha256": "24f4f12d909ff202c9c3c63be22721e6155e4cd7bbbf29ffd4db855149a09309",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104ב",
+      "id": "סעיף_104ב",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All joint, partnership, pooled-asset and sister-company conditions agree; the expired historical slot label differs.",
+      "pdfPages": [
+        108,
+        109
+      ],
+      "checks": [
+        {
+          "clause": "104ב(א) opening",
+          "finding": "Partners/joint owners transfer all relevant rights to company for shares only.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(א)(1)(א)",
+          "finding": "New dedicated no-prior-assets/activity company: immediately-after share of each company right equals former share in each asset/partnership.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(א)(1)(ב)",
+          "finding": "Existing company owners already owned asset/partnership; each retains matching company and asset/partnership proportions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(א)(1)(ג),(4)",
+          "finding": "Both deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(א)(2)–(3)",
+          "finding": "Company keeps assets required period; each allotted-right value ratio follows own asset share versus post-transfer company value.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ב)",
+          "finding": "Multiple jointly owned assets/partnership combination require identical ownership fractions across all transferred assets and partnership.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ג)(1)–(2)",
+          "finding": "Rights in one company treated one asset and holders as partners; paragraph 2 deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ד) opening",
+          "finding": "Individuals transfer separate depreciable assets together to special new company with no prior assets/activity for shares only.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ד)(1)–(2)",
+          "finding": "Unified management/operation purpose and shares proportional to transferred market values.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ד)(3)–(4)",
+          "finding": "No shareholder rights change for at least two years and assets remain ordinarily used in business for at least two years.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ד)(5)–(7)",
+          "finding": "At most ten individuals unless Director permits more in cooperative; each asset value at most four times another with reasoned Director variation; no real-estate right transferred.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ה)",
+          "finding": "Separate-individual route(d) unavailable to partnership/joint assets.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ו)",
+          "finding": "Sister companies with identical holders/proportions receive conditional relief under Treasury conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ו1)",
+          "finding": "Explicitly repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ב(ז)",
+          "finding": "Snapshot calls expired; PDF 109 calls repealed and footnote 61 states applied only 2005–2007.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Historical inactive label difference at(z) is not an omitted operative condition or a present-day opportunity.",
+        "Appended 1994 sister-companyregulations title is a locator only; full conditions require separate review."
+      ],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final 7(6) deletes(a)(1)(c) and(a)(4), replaces(f) formerconditions with Treasury-prescribed conditions and repeals(f 1).",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "77ee2d45867a52d993da68e40a18a5b8eb836fbea70eb68cd1390cbe9df1612f",
+      "snapshotHtmlSha256": "0370d78160d90b09b9e90a9b8eb3d6a179b35d259b75f8db4c11c3cfc582472b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104ג",
+      "id": "סעיף_104ג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All upstream-share transfer, incentive dividend, historical banking and appeal provisions agree.",
+      "pdfPages": [
+        109,
+        110
+      ],
+      "checks": [
+        {
+          "clause": "104ג(א) opening",
+          "finding": "Company transfers all shares held in another company proportionately to all its shareholders; advance Director approval required.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(א)(1)–(3)",
+          "finding": "Parent(s) together hold all transferor rights; no direct/indirect cash/kind consideration; transferred shares remain with parents at least two years.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(א)(4)",
+          "finding": "Deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(א)(5)–(6)",
+          "finding": "Court 303 approval if needed; business/economic purpose and no principal improper tax avoidance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(ב)",
+          "finding": "Approved/benefited enterprise with ability to distribute under specified 47/51B limbs treats transfer as such dividend.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(ג)",
+          "finding": "Director sets basis/consideration/other adjustments for transferor and parent.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(ד)",
+          "finding": "Explicitly repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(ה)(1)",
+          "finding": "Modified historical 1996/1997 real-entitysharetransfers by banks/controlledcompanies; bank transfer recipient cannot earn 2(1) for two years.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(ה)(2)–(3)",
+          "finding": "(a)(3)/(4) imported with specified banking-compliance sale exception; assembly approval and special-resolution treatment apply.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(ה1)",
+          "finding": "Denial appeal as 152(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ג(ו)",
+          "finding": "Treasury with Finance Committee may apply all/part to foreign companies under conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Both copies retain the historical banking paragraph reference to the now-inactive(a)(4); the comparison does not silently rewrite that cross-reference or extend 1996/1997 cohort."
+      ],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final 7(7) deletes(a)(4).",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "1bcce83c34629a7051d3bd966888a67fb27a9feac615d011a8fb1a2c6554f3a2",
+      "snapshotHtmlSha256": "07bbd2c477fd123a28e2771124f8bacedc7d28d685aaa45f2519a77627ffadb8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104ד",
+      "id": "סעיף_104ד",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All inactive slots, replacement/involuntary exclusions and acquisition tax agree.",
+      "pdfPages": [
+        110
+      ],
+      "checks": [
+        {
+          "clause": "104ד(1),(1א),(2),(5)",
+          "finding": "All explicitly deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ד(3)",
+          "finding": "96/27 replacement and involuntary sale not counted as asset sale for 104A–C.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ד(4)",
+          "finding": "Chapter gain-tax relief leaves 0.5%acquisition tax on value.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final 7(8) deletes(1a).",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "ad7202afd6715c5eedceef9b72dfd9ff6becdb850a9dede2d57fbd9f8f95c7bf",
+      "snapshotHtmlSha256": "a462c0cb1da95060f5be3fb2578d4b57e620ebfb2536d56bf9cc02d482a64619",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104ה",
+      "id": "סעיף_104ה",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All asset basis continuity and loss-separation exception provisions agree.",
+      "pdfPages": [
+        110
+      ],
+      "checks": [
+        {
+          "clause": "104ה(א)",
+          "finding": "104A/Bassets retain original/remaining basis, date, real-estate acquisition value and transferor hypothetical sale deductions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ה(ב)",
+          "finding": "Explicitly repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ה(ג)",
+          "finding": "104A–Cdisposal profit/loss follows 103K(b 1)/(b 2); latter does not apply where control over 50%was acquired after at least three tax years before start of transfer tax year under literal retained chronology.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending.",
+        "The complex control-acquisition chronology and anti-loss-separation exception require taxpayer-specific historical and legal interpretation; no automatic disapplication is inferred."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "682182cc5de6f3991c5b1f8923b404e3cdcf2307cf3f7212230e2028c77bba32",
+      "snapshotHtmlSha256": "a9d73d61289ba79e2f0ad08678bbb390e05bd4502fcc19769d2312bcc5d3bb81",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104ו",
+      "id": "סעיף_104ו",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All share basis, inflation, date, exemption and sister-company dividend rules agree.",
+      "pdfPages": [
+        110
+      ],
+      "checks": [
+        {
+          "clause": "104ו(א)(1)",
+          "finding": "Share basis uses remaining asset basis indexed to transfer less hypothetical real loss, floored at nominal remaining basis; adjustment-difference and real-loss definitions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ו(א)(2)",
+          "finding": "Adjustment difference adds to share consideration as additional inflationary amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ו(א)(3)",
+          "finding": "Share date is transfer with original-asset date preserved for pre-change 91(b 1)/48A(b 1) real gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ו(א)(4)",
+          "finding": "97/former 105N(a) exemption requires transferor old-asset entitlement before transfer except 97(a)(5).",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ו(ב)",
+          "finding": "Exempt share sale of sister receiver or sister transferor during required period treats proportional asset cost as transfer-date dividend by original transferor holding fraction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ו(ג)",
+          "finding": "Transferor approved/benefited enterprise able to distribute under named 47/51B limbs pays tax as dividend up to transferred sister-asset cost.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending.",
+        "Share-basis arithmetic requires independently established own original basis, market value, index and actual allotments. This does not determine qualification, complete later-sale tax or old exemption-chain applicability."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "974ea1a9cdc1d4f55f720def03250416e55bf648921891855a0f04a1b1530cab",
+      "snapshotHtmlSha256": "7d281605a6d306efb6b154988b286b502eefdce301f60afd7f08a7681db862b3",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104ז",
+      "id": "סעיף_104ז",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All notice, incorporated enforcement, two-year treatment and fee powers agree.",
+      "pdfPages": [
+        110
+      ],
+      "checks": [
+        {
+          "clause": "104ז(א)",
+          "finding": "104A–Crelief requires notice within 30 days of asset transfer with prescribed reports/declarations/details.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ז(ב)(1)",
+          "finding": "103J/L/O apply with transferor treated company/holder and recipient receiver; does not displace 104E(c).",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ז(ב)(2)",
+          "finding": "Deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ז(ג)",
+          "finding": "For two years, transferring/recipient company follows transferor Inflation Adjustments/130A treatment with Director adjustments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ז(ד)",
+          "finding": "Treasury-prescribed approval fee may differ by transfer type, value/method.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Appended 1997 notice and 2003 fee regulation titles are locators; full version/filing chain remains pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "631e086af9934f9730f07874b3aef8545b2e09fb85afdc17417d64497810f182",
+      "snapshotHtmlSha256": "4dbec111937df6fa6aca6d76a60014283a281ffe325b0c477f2ab9935a9912ca",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "104ח",
+      "id": "סעיף_104ח",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All listed-share exchange deferral, cash, trustee, gain and receiver provisions agree.",
+      "pdfPages": [
+        110,
+        111,
+        112
+      ],
+      "checks": [
+        {
+          "clause": "104ח(א) exchange / transferor / blocked share",
+          "finding": "Company shares/purchase rights exchanged for listed receiver shares with/without cash; transferor and legally fully blocked-share definitions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(א) sale day",
+          "finding": "Earlier actual allotted-share sale or end of deferral.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(א) deferral (1)(א)–(ב)",
+          "finding": "Unblocked half deferred 24 months, counting already sold including blocked shares; remainder 48 months.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(א) deferral (2)(א)–(ב)",
+          "finding": "Blocked half later of 24 months or six months after block ends, shorter blocked periods counted first and earlier sales included; remainder later of 48 months or six months after block ends.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(א) trustee / value / cash",
+          "finding": "Director-approved trustee; deferral-end value averages closing price over previous 30 tradingdays; additional consideration is cash beyond allotted shares.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ב)(1)(א)–(ב)",
+          "finding": "Relative-market-value equality including cash; equal-right shares for all transferors from same company.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ב)(1)(ג)",
+          "finding": "Deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ב)(1)(ד)",
+          "finding": "All shares/purchase rights of transferor and related party pass unless Director approves otherwise.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ב)(1)(ה)–(ו)",
+          "finding": "Application at least 30 days before exchange and actual Director approval, possible guarantees/conditions; allotted shares deposited with trustee.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ב)(1א)(א)–(ב)",
+          "finding": "Cash part excluded from relief and taxable; shares/basis allocate by cash-to-total ratio.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ב)(2)–(3)",
+          "finding": "Denial appeal as 152(b); real-estate-entity exchange still sale for acquisition tax at exchange.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ג)(1)–(2)",
+          "finding": "Deemed sale on sale day; actual early proceeds or 30 dayaverage at deferral end plus intervening per-share dividends.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ג)(3)–(4)",
+          "finding": "104F applies treating transferred shares as asset; paragraph 4 deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ג)(5)(א)–(ב)",
+          "finding": "Pre-exchange time fraction taxed at rate absent 104H; post-exchange fraction follows 91(a)/(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ג)(5)(ג)–(ד)",
+          "finding": "97/former 105N(a) exemption conditioned on old-share entitlement except 97(a)(5); time fraction oldacquisition-to-exchange over oldacquisition-to-sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ג)(6)–(7)",
+          "finding": "After deferral deemed repurchase at end-date market-average basis; later receiver merger/division not allotted-share sale, Director may prescribe rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ג)(8)(א)–(ב)",
+          "finding": "94B profits track transferred company from year before acquisition to year before exchange, not before 1 Jan 1996; Director prescribes Israeli-receiver rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ג)(9)–(11)",
+          "finding": "Actual dividend tax indexed to sale and allocated per share credits capital tax; bonus shares count allotted; exchange-time residents remain resident for sale, nonresident 89(b) case treats allotted shares Israeli asset.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ד)(1)",
+          "finding": "Receiver transferred-share gains/losses separated from opposite results exchange year plus two, then from old-asset results for next three.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ד)(2)(א)",
+          "finding": "Receiver basis is allotted-share market value at exchange divided by transferred shares; date exchange.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ד)(2)(ב)(1)–(2)",
+          "finding": "Related-parties officer may substitute deferred-sale consideration/date, including last sale date and aggregate actual allotted-share consideration for multiple sales, even if underlying shares sold earlier.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ה)–(ו)",
+          "finding": "Exchange not sale for 102(b), Director may adapt; subsection(f) repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ז)(1)–(2)",
+          "finding": "Trustee written deferral-end notice; withhold 91(a)/(b)/(b 1) rate or lower officer rate and remit within seven days.",
+          "result": "aligned"
+        },
+        {
+          "clause": "104ח(ח)",
+          "finding": "Materially wrong/incomplete information or failed(b)(1) conditions permits higher of this-section consideration and exchange-date transferred-share market value, with receiver basis/date adjustments.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Appended 2002 distributable-profit rules title is a locator. All thirty trading days, half-lot timing and related-party basis powers are separate from ordinary 103K share-swap relief."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending.",
+        "Actual blocked periods, share lots, trustee approval, dividends, currency/index, residence,102 award treatment, valuations, former 105N exemptions and detailed elections/regulations require independent review."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d8212b9906347e251ee78d891dece1365fa8c66087e6694b70fb63ce90d101bd",
+      "snapshotHtmlSha256": "4a3ec120439ddb045a28d2ac99f15f071e285c12eba40eef5db8eca776d500cb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105",
+      "id": "סעיף_105",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All four division definitions agree.",
+      "pdfPages": [
+        112
+      ],
+      "checks": [
+        {
+          "clause": "105 company",
+          "finding": "Includes Israeli-incorporated association and mutual fund.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105 adjusted reports",
+          "finding": "ICPA pronouncement-adjusted financials audited by accountant or 131 supervisory-alliance officer.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105 holding company",
+          "finding": "Only company rights/nontransferable assets; only dividend or nontransferable-asset income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105 continuing divider",
+          "finding": "Not holding company and does not transfer all assets/liabilities.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "65e1815be8601b812e4af73efa24f59c375adb65bc8ff9655a8d73bfdc8d1ac3",
+      "snapshotHtmlSha256": "0f07673a83d639daa3fc2b2e28476e32937c75b5c26d2d9568801903ec24fc7b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105א",
+      "id": "סעיף_105א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both horizontal and vertical new-company division modes agree.",
+      "pdfPages": [
+        112,
+        113
+      ],
+      "checks": [
+        {
+          "clause": "105א(1)",
+          "finding": "New division company held by same holders in same proportions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105א(2)",
+          "finding": "New division company wholly owned by divider.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "138fbb894f08458ce22c7d8e4db0a674e367cbae45a5fb5c2ea508aa3c0038a7",
+      "snapshotHtmlSha256": "7c54a943cecd3bbf4c899c70e2243576bd25ffdc471916185e4cf9ba17fecbea",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105ב",
+      "id": "סעיף_105ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Conditional division relief and acquisition tax agree.",
+      "pdfPages": [
+        113
+      ],
+      "checks": [
+        {
+          "clause": "105ב(א)",
+          "finding": "105A(1) share cancellation/capital reduction and asset transfer to new company relieved under Ordinance/real-estate law if Chapter conditions fulfilled.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ב(ב)",
+          "finding": "0.5%value acquisition tax where(a) prevents gain tax.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "238ea57d5a298167212ca2c4efe17e7989d29283eafbec489453329ba4d4a78c",
+      "snapshotHtmlSha256": "2a094637a7580595131f53753cb406a6a16f5fa13e344e71478a561ed2a06cd2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105ג",
+      "id": "סעיף_105ג",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All division conditions compared; one stale ownership tail and one extra fund condition differ.",
+      "pdfPages": [
+        113
+      ],
+      "checks": [
+        {
+          "clause": "105ג(א)(1)",
+          "finding": "Economic/business purpose and no principal improper avoidance/reduction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(2)",
+          "finding": "Most retained/transferred assets kept and ordinarily used during required period;103G(2) definitions excluding vertical new-company rights from divider assets.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(3)",
+          "finding": "Main activity of preceding two years continues through required period in new/continuing divider.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(4)",
+          "finding": "New and continuing companies retain former activity; association/cooperative continuity; taxable/expected 2(1) or advance-Director-approved other 2 income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(5)(א)–(ב)",
+          "finding": "Israeli-incorporated resident company/cooperative/association or Director-approved foreign/resident foreign-company with guarantees/conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(6)(א)",
+          "finding": "Each new/continuing company adjusted-report assets at least 10%divider assets; exclude vertical new-company rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(6)(ב)",
+          "finding": "Horizontal new-company market values at mostnine times each other; continuing divider case new-company values within 1/9 to 9 times divider.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(6)(ג)",
+          "finding": "Reasoned Director waiver of asset/ratio limits on shown threat to division purpose with conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(7)(א)",
+          "finding": "Immediately-after identical shareholder rights/proportions for horizontal/continuing division.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(7)(ב)",
+          "finding": "Snapshot requires divider full new-company rights immediately after vertical division; PDF 113 additionally keeps no-below-full holding throughout required period. Final 279 expressly deletes this tail.",
+          "result": "difference"
+        },
+        {
+          "clause": "105ג(א)(7)(ג),(8),(8א)",
+          "finding": "All deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(9)–(10)",
+          "finding": "Year-end division date; no cash/additional consideration between divider holders.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(11)–(12)",
+          "finding": "During required period no intercompany cash/assets/guarantees/other activity outside ordinary business; assets exceed liabilities in each relevant company per event adjusted reports.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(13)",
+          "finding": "Horizontal advance 105H(b) approval; vertical 103S(a) reports/documents as imported by 105H(a).",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(14)",
+          "finding": "Both deleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ג(א)(15)",
+          "finding": "Snapshot adds mutual fund divider may divide only into same-type funds; no(15) printed before(b) on PDF 113.",
+          "result": "difference"
+        },
+        {
+          "clause": "105ג(ב)",
+          "finding": "Treasury with Finance Committee may prescribe additional conditions/rules or no-Director-approval division classes.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The retained official-hosted consolidation is stale for(a)(7)(b) despite integrating other 279 changes. A textual match to the stale two-year shareholder limb would misstate the enacted selected amendment.",
+        "The same-type mutual-fund condition(a)(15) is present in the captured reading copy but absent on the inspected PDF 113. Its complete final insertion/amendment/commencement chain remains unresolved; no automatic fund eligibility decision follows.",
+        "Appended 1993 year-enddivisionregulations reference is an annotation, not a newly audited operative extension."
+      ],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final 7(9)(a) changes horizontal size four/quarter to nine/ninth. Final 7(9)(b)(1) deletes horizontal(a)(7)(a) duration tail;7(9)(b)(2) expressly deletes vertical(a)(7)(b) tail beginning ובמהלך התקופה הנדרשת;7(9)(b)(3),(c),(d) delete(a)(7)(c),(8a),(14).",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending.",
+        "Trace final enactment and commencement of(a)(15) mutual-fund condition and any later overrides; do not infer absence equals repeal or current exemption."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "885c614868672d256abb5778827ed2f76a840553112c606c4497c579adedc8e9",
+      "snapshotHtmlSha256": "3c3a55dc3048f57fb3f886bc7d8608a11a26e0683b9c0a8c59be3a16e8b01a2b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105ד",
+      "id": "סעיף_105ד",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All liability, loss, profit, inflation, deemed-dividend and unrecorded-item allocation rules agree.",
+      "pdfPages": [
+        113,
+        114
+      ],
+      "checks": [
+        {
+          "clause": "105ד(א)(1)",
+          "finding": "Non-equity liabilities attributable to asset/activity follow holder company but cannot exceed adjusted-report asset value.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ד(א)(2)",
+          "finding": "Unattributed liabilities allocate by net-asset values after assigned liabilities/new-company rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ד(ב)",
+          "finding": "Continuing-divider 28/92 losses split by equity ratios;28(h) rental loss follows asset; equity definition excludes new-company rights and assigned liabilities.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ד(ג)(1)–(3)",
+          "finding": "94B profits split by equity ratio in horizontal division, remain divider in vertical; Director prescribes calculation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ד(ד)",
+          "finding": "Explicitly repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ד(ה)",
+          "finding": "Inflation deduction split by equity except 7(e) work-unit deduction follows 18(d) unit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ד(ו)(1)",
+          "finding": "Horizontal approved/benefitedenterprise with distributable 47/51B dividend treats transferred net assets up to that dividend as distributed at division.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ד(ו)(2)",
+          "finding": "97 exemptnew/dividershare sale during required period treats holder proportionate net assets as division-date dividend.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ד(ז)",
+          "finding": "Previously unrecorded contingent/other liabilities, income, expenses/deductions from pre-division activity split under Director instructions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Appended 1995 unrecordeditemallocationinstructions reference is a locator, not a complete re-review."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "2588ac57e9f5d13e72d460f4257d93e464ad7018ff15f3b2aab1a90455a06040",
+      "snapshotHtmlSha256": "e197658fdce713ce8728a793768301166b8514a10edbeb01551e2fa948383bda",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105ה",
+      "id": "סעיף_105ה",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Whole-section repeal is explicitly printed.",
+      "pdfPages": [
+        114
+      ],
+      "checks": [
+        {
+          "clause": "105ה",
+          "finding": "PDF 114 prints former divider-loss-offset heading and expressly repeals the section; snapshot keeps repealed slot. No gap-based inference needed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105ו",
+      "id": "סעיף_105ו",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All asset tax-history, deductions, stock and inactive-slot rules agree.",
+      "pdfPages": [
+        114
+      ],
+      "checks": [
+        {
+          "clause": "105ו(א)",
+          "finding": "New company inherits original/remaining basis, acquisition value/date under Ordinance, Inflation Adjustments and real-estate laws, plus transferor hypothetical deductions; stock cost uses divider event assessment amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ו(ב)",
+          "finding": "Explicitly repealed.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "56e5906b0fb192b99fe567b7a6b6bca8274d774224fcd6a4920de3c67fc39446",
+      "snapshotHtmlSha256": "9d51e35801c6c81451d6ad88be3f10d258068d761948dd0449c60e05826effa1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105ז",
+      "id": "סעיף_105ז",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All horizontal/vertical share basis, inflation, date, currency and exemption conditions agree.",
+      "pdfPages": [
+        114
+      ],
+      "checks": [
+        {
+          "clause": "105ז(1)",
+          "finding": "Horizontal new-share basis is equity-ratio share of divider old basis indexed less real loss, floored at nominal proportion; divider basis reduced by ratio; adjustment and real-loss definitions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ז(2)",
+          "finding": "Vertical basis follows net transferred assets less hypothetical real loss; adjustment difference, net-assets and real-loss definitions agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ז(3)",
+          "finding": "Adjustment adds to sale consideration as extra inflationary amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ז(4)",
+          "finding": "Date division; old-divider-share date retained for pre-change 91(b 1)/48A(b 1) real-gain split.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ז(5)",
+          "finding": "Horizontal division-time nonresident may elect original foreign-currency index at sale, exempting adjustment difference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ז(6)",
+          "finding": "97/former 105N(a) exemption only if old divider share already eligible before division except 97(a)(5).",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c5b86cfe1e9c27fe6b12f5d94e4f3dfe8b3b29427c08c93ac10b93090e084037",
+      "snapshotHtmlSha256": "969683b52cfa7186293d5cf3e2ccf4dcde2fb4e750c92e708790ee5991e3c243",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105ח",
+      "id": "סעיף_105ח",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All imported merger rules, horizontal prior approval and book continuity agree.",
+      "pdfPages": [
+        115
+      ],
+      "checks": [
+        {
+          "clause": "105ח(א)(1)–(4)",
+          "finding": "103G,103I–L,103N–Sapply mutatis mutandis, replacing merger/date/transferor/receiver with division/date/divider/new company.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ח(ב)",
+          "finding": "Horizontal 105A(1) needs actual advance Director approval despite 103I; denial appeal as 152 order.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ח(ג)",
+          "finding": "130A continues for nonholding divider/new companies if formerly applicable.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Appended 1993 divisionapprovalregulations reference is a locator only."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b630aaf47d0ed87d49bceab0e8b3ba33fd9b9d7bf24e15454e459a7363db8368",
+      "snapshotHtmlSha256": "a0c6010163cfa3b71bb64f51c14ff107d8106436de2d60e25712d94043542f98",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105ט",
+      "id": "סעיף_105ט",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both existing-company division approval and appeal provisions agree.",
+      "pdfPages": [
+        115
+      ],
+      "checks": [
+        {
+          "clause": "105ט(א)",
+          "finding": "Assets/liabilities/equity to existing rather than new company can be relieved with Director approval requested before division on proven Chapters 2/4 conditions with needed changes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105ט(ב)",
+          "finding": "Denial appeal as 152(b).",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "4d91c976eb114f23913d21ebaba43784a196c8c82396a7a5439fd6f807563254",
+      "snapshotHtmlSha256": "658961bb5f4eacf146f42831244c0667d72b96a648580f18a0751f1f6486fc2b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105י",
+      "id": "סעיף_105י",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The entire real-estate restructuring regulation power agrees.",
+      "pdfPages": [
+        115
+      ],
+      "checks": [
+        {
+          "clause": "105י",
+          "finding": "Treasury with Finance Committee may regulate 104A(b 1)/104H relief, vary their periods/conditions and prescribe disapplication circumstances.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Final Amendment 279 in Gazette 3384, 27 March 2025, selected section 7 changes and section 8 commencement/transitions, actual PDF pages 7–9 visually inspected.",
+        "Final 7(10) removes 104A(a)(4),104D and 105G(a)(14) from the power list, leaving 104A(b 1)/104H.",
+        "Final section 8(a) applies the amendments to restructuring from 1 May 2025. Section 8(b)(1) separately permits specified earlier holding-condition relaxations on notice, unexpired required period and prior compliance. Section 8(b)(2) separately addresses earlier building-completion conditions while their five-year period remained open. No automatic historic breach cure follows."
+      ],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment279"
+      ],
+      "capturedTextSha256": "7ab77daa51457b6eed4d06ef46d21ed754fd54c0ac35cb57c4f7f3c928b4120d",
+      "snapshotHtmlSha256": "79395c608558fbc30223d5d7812fed9eac4fa286631035ce93400e9e6a02cc62",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "105י1",
+      "id": "סעיף_105י1",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All further-restructuring approval, exclusions, purpose and appeal provisions agree.",
+      "pdfPages": [
+        115
+      ],
+      "checks": [
+        {
+          "clause": "105י1(א) opening",
+          "finding": "Further event during previous required period that would break a condition is protected only by Director approval requested beforehand;104H excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105י1(א)(1)",
+          "finding": "Further event would qualify if performed at end of required period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105י1(א)(2)–(3)",
+          "finding": "Further event business/economic purpose; no principal improper avoidance for each/all requested further events.",
+          "result": "aligned"
+        },
+        {
+          "clause": "105י1(ב)",
+          "finding": "Denial appeal as 152(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "105י1(ג)",
+          "finding": "Does not apply to proposed merger after previous merger.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Printed PDF 115 footnote 62 identifies conditional application of the 2017 further-restructuring provision to earlier events with Director approval and unmet required period; complete original 2017 finalact not newly reviewed in this batch."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+        "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "5f21be201590d257f5bfda382894d77dae1b55ed504723200faed5fd80e0c4d9",
+      "snapshotHtmlSha256": "5016d21d2288eb612c7ef70d86c27f3afa6da445c5b8e6746b45a8a26831b7d6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

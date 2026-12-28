@@ -1,0 +1,17 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Independent source transcription and arithmetic; not imported from MAS runtime outputs.",
+  "published": [
+    {"id":"guide-2025-exemption-1","source":"annual-guide-2025.pdf","pdfPage":52,"printedPage":50,"year":2025,"householdMonthly":6000,"selectedMonthly":6000,"annualRent":72000,"annualCeiling":67848,"excess":4152,"adjustedAnnualCeiling":63696,"exempt":63696,"remainder":8304},
+    {"id":"guide-2025-expenses-2","source":"annual-guide-2025.pdf","pdfPage":52,"year":2025,"gross":72000,"exempt":63696,"taxableBeforeExpenses":8304,"repairs":5000,"depreciation1941":20000,"excludedDepreciation1989":35000,"eligibleApportionableExpenses":25000,"publishedWholeExpenses":2883,"publishedWholeTaxableBase":5421,"exactExpenseNumerator":207600000,"exactExpenseDenominator":72000,"exactTaxableNumerator":390288000,"exactTaxableDenominator":72000},
+    {"id":"guide-2025-mixed-3","source":"annual-guide-2025.pdf","pdfPage":52,"year":2025,"householdMonthly":7000,"selectedMonthly":3000,"tenPercentPropertyMonthly":4000,"annualHousehold":84000,"annualAdjustedCeiling":51696,"selectedAnnual":36000,"selectedExempt":36000,"selectedOrdinaryRemainder":0,"tenPercentBase":48000,"derivedTenPercentTax":4800,"notes":"Published selected-property result. The later parenthetical about choosing the 48000 property is inconsistent with the stated51696 ceiling; do not use that parenthetical as a numerical rule."},
+    {"id":"guide-2025-mixed-4","source":"annual-guide-2025.pdf","pdfPage":53,"printedPage":51,"year":2025,"property1Annual":71000,"property2Annual":47000,"householdAnnual":118000,"annualCeiling":67848,"annualExcess":50152,"annualAdjustedCeiling":17696,"selectedExempt":17696,"selectedOrdinaryRemainder":29304,"derivedTenPercentBase":71000,"derivedTenPercentTax":7100,"derivedAllTenPercentTax":11800,"notes":"The source directs comparison of all10% against mixed ordinary treatment, but gives no complete tax outcome or age/other-income/credits. Unlike example3 it does not expressly state equal monthly receipts; reconstructing twelve equal months is an added scenario assumption."}
+  ],
+  "boundaryScenarios": [
+    {"kind":"constructed statutory formula check","householdMonthly":5654,"selectedMonthly":5654,"exemptMonthly":5654,"remainderMonthly":0},
+    {"kind":"constructed statutory formula check","householdMonthly":5655,"selectedMonthly":5655,"exemptMonthly":5653,"remainderMonthly":2},
+    {"kind":"constructed statutory formula check","householdMonthly":11308,"selectedMonthly":11308,"exemptMonthly":0,"remainderMonthly":11308}
+  ],
+  "currentReference": {"year":2026,"source":"payroll-2026.pdf","pdfPage":13,"monthlyExemption":5654},
+  "notEstablished": ["No automatic monthly allocation of prepaid/backpaid receipts.","No complete monthly-versus-annual allocation rule for expenses of shifting use/ownership or directly allocated expenses.","No loss entitlement, cross-property offset or carry from expense-over-income inputs.","No automatic1989depreciation permission for a second property when the same person takes an exemption benefit.","No complete route election or preferred route from component figures alone."]
+}

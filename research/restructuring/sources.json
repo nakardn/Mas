@@ -1,0 +1,173 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "circular06-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-300725/he/IncomeTax_professional-directives-300725.pdf",
+      "bytes": 364174,
+      "sha256": "5621f280d4a2eff420d9984573757e73c5e77bc324ddb7851d53ccc6c7a7f3f8",
+      "pageCount": 14,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "printedDateOrRevision": "30 July 2025",
+      "readScope": "All text pages read; p13 rendered and visually inspected to confirm printed arithmetic discrepancy"
+    },
+    {
+      "file": "circular05-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/1-professional-directives-250326/he/IncomeTax_professional-directives-250326-1.pdf",
+      "bytes": 844865,
+      "sha256": "68de407b239e2a49bdb1f9bc00dff9303a43ac50620a8ac298ffea92dd09bab8",
+      "pageCount": 36,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        28,
+        29,
+        30
+      ],
+      "printedDateOrRevision": "25 March 2026",
+      "readScope": "Selected pages only; complete circular not claimed reviewed. Example1pp28–29 supports ordinary five-year schedule; p30 table anomaly recorded."
+    },
+    {
+      "file": "notice-regulations1997.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100113.pdf",
+      "bytes": 31243,
+      "sha256": "f5dc0cb4eb65a5ebcd08fdad72678aeb3a2fb512ad2a6bef84db346dda26a9d1",
+      "pageCount": 1,
+      "readPages": [
+        1
+      ],
+      "printedDateOrRevision": "19 February 1997 / Gazette10April1997",
+      "readScope": "Complete one-page consolidation read; appended forms omitted by source footnote; original commencement/amendment chain not comprehensively reviewed."
+    },
+    {
+      "file": "form1512.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1512/he/Service_Pages_Income_tax_itc1512.pdf",
+      "bytes": 24950,
+      "sha256": "893159310e4f9a1eaec44fc40d63757f889c77e6a1a481183713f7e41a1b383a",
+      "pageCount": 1,
+      "readPages": [
+        1
+      ],
+      "printedDateOrRevision": "11.2013",
+      "readScope": "Legacy-font extraction defective; rendered complete page visually inspected."
+    },
+    {
+      "file": "form1512d.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1512/he/Service_Pages_Income_tax_itc1512D.pdf",
+      "bytes": 17784,
+      "sha256": "16c6f721db04c06d0e864038bc87c9b99fb9b4cd329ea83e5dea2e1c83447204",
+      "pageCount": 1,
+      "readPages": [
+        1
+      ],
+      "printedDateOrRevision": "11.2013",
+      "readScope": "Legacy-font extraction defective; rendered complete page visually inspected, including formula footnotes."
+    },
+    {
+      "file": "form982.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/Service_Pages_Income_tax_annual-report-2024_982-ACC.pdf",
+      "bytes": 483223,
+      "sha256": "d2fe2333363fe9e1edef1851114480c761c5da7ae5678396ce3d0549051e3a39",
+      "pageCount": 15,
+      "readPages": [
+        1
+      ],
+      "printedDateOrRevision": "3.2024",
+      "readScope": "First-page branch/declarations read; revision footer p15 and selected25% wording inspected. Remaining full-form conditions not claimed reviewed."
+    },
+    {
+      "file": "form983.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc983-acc.pdf",
+      "bytes": 269391,
+      "sha256": "98672020d0cac2115d9573851ab62017f04db4432ea37b45d17288eddd358794",
+      "pageCount": 24,
+      "readPages": [
+        1
+      ],
+      "printedDateOrRevision": "11.2025",
+      "readScope": "First-page title/scope read; revision footer p2 checked. Remaining full-form conditions not claimed reviewed."
+    },
+    {
+      "file": "form984.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc984-acc.pdf",
+      "bytes": 230153,
+      "sha256": "87e1d70b491441b2d13f541f9437d9aec475ceade02b61f7dda9d6b6d4768089",
+      "pageCount": 20,
+      "readPages": [
+        1
+      ],
+      "printedDateOrRevision": "11.2025",
+      "readScope": "First-page title/vertical-division scope read; revision footer p2 checked. Remaining full-form conditions not claimed reviewed."
+    },
+    {
+      "file": "form984a.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/pre-ruling-green-lane-tax/he/GreenLane_itc984a-acc.pdf",
+      "bytes": 226606,
+      "sha256": "d184f4c81f81f58424643c87bb75b6ec8f6330e1cbe6a0347d6acfdf9f2fab3f",
+      "pageCount": 19,
+      "readPages": [
+        1
+      ],
+      "printedDateOrRevision": "11.2025",
+      "readScope": "First-page title/horizontal-division scope read; revision footer p2 checked. Remaining full-form conditions not claimed reviewed."
+    },
+    {
+      "file": "service1512-observed.txt",
+      "url": "https://www.gov.il/he/service/itc1512",
+      "bytes": 11115,
+      "sha256": "8bfa0e871dd10585b700f387a7be28e96a43143afd856fe39619f1b835d11e6c",
+      "pageCount": null,
+      "readPages": null,
+      "printedDateOrRevision": "service updated6November2024",
+      "readScope": "Full browser accessibility state read and preserved; linked forms inspected separately."
+    },
+    {
+      "file": "green-lane-observed.txt",
+      "url": "https://www.gov.il/he/service/pre-ruling-green-lane-tax",
+      "bytes": 37449,
+      "sha256": "6abec07ce298d1ecc920f1f58e78d2cbf12e4129d9e52404f25319e8802fbef3",
+      "pageCount": null,
+      "readPages": null,
+      "printedDateOrRevision": null,
+      "readScope": "Restructuring link titles and URLs inspected via visible DOM; complete other-category service contents not claimed reviewed."
+    },
+    {
+      "file": "gazette3384-amend279.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_6133485.pdf",
+      "bytes": 1251894,
+      "sha256": "eba7e1fa570a3ece265d87f379543024da038ee51af3f959d4c74162f5edecfa",
+      "pageCount": 40,
+      "readPages": [
+        7,
+        8,
+        9
+      ],
+      "printedDateOrRevision": "Gazette Book3384,27March2025,printed391–393; coveridentifiesamendment279",
+      "readScope": "Only amendment279 section7 and its commencement/transition section8 read in extractedtext and renderedpp7–9. Coverp1amendmentindexchecked. Other Gazette laws not reviewed."
+    }
+  ]
+}

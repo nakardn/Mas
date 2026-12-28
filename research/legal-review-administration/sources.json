@@ -1,0 +1,98 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "capture": "Existing unchanged official-hosted original reused; five pages freshly rendered and inspected in this review.",
+      "readScope": "All captured229–247operative clauses and explicit236repeal groups onPDF159–163. PDF160footnotes93–97,161footnote98,162footnotes99–100and163footnote101read. Unrelated offence/schedule paragraphs on those pages are not claimed reviewed.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "capture": "Existing unofficial structured reading copy, revision3080806dated6September2026, reused.",
+      "readScope": "All37canonical entries in internalpart-16, corresponding to statutory HebrewPartXII(GeneralProvisions); complete operative text and relevant marked notes read. Whole-file hash identifies snapshot, not whole-file review.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "6111-guidance",
+      "path": "research/administration/6111-explanation-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_6111-2025-clarification.pdf",
+      "capture": "Existing original rehashed/read after fresh directweb403; not a new download.",
+      "readScope": "PDF1title2025andlater;PDF4–5read in extracted text and previously rendered images visually inspected. Other pages/accounting field mappings not reviewed.",
+      "bytes": 254328,
+      "sha256": "68daaf0480d4c44d4c1e16190aab83a48f863017e3d48a3650a77a050dd97af7"
+    },
+    {
+      "id": "recreation-guidance",
+      "path": "research/administration/recreation-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-140525-1/he/IncomeTax_employers-info-140525-1.pdf",
+      "capture": "Existing official original rehashed/read; fresh official indexed result corroborates source; directweb403distinguished.",
+      "readScope": "PDF7–8read in text;PDF8rendered image visually inspected for retained2024annual126wording. Other pages not newly reviewed.",
+      "bytes": 184246,
+      "sha256": "14ce1bfd9e605441a3cebe18147d48eb8adb86746e1f21d918be24b28641b4b1"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-administration/law-159.png",
+      "bytes": 387389,
+      "sha256": "13a436a8fc398d1ef25dce4cca7b690df6d0e21505e1737a939a685b4579b23c"
+    },
+    {
+      "path": "research/legal-review-administration/law-160.png",
+      "bytes": 423577,
+      "sha256": "38c8b0d4d756fbc18dad411e952cec0d9637c57c5edc723d31503e3059899886"
+    },
+    {
+      "path": "research/legal-review-administration/law-161.png",
+      "bytes": 370129,
+      "sha256": "94a1bf035075a7a47649e6b30f348fc63474efcce48038d303dd14d4bf32e76f"
+    },
+    {
+      "path": "research/legal-review-administration/law-162.png",
+      "bytes": 409782,
+      "sha256": "c9c5836ef606882d8410c70ced87fb32ea9cbb173199066ffe6e98fe3d3d084f"
+    },
+    {
+      "path": "research/legal-review-administration/law-163.png",
+      "bytes": 314482,
+      "sha256": "36c679765d8100f271a0b6b54c47c7243acf48ba168db19ce7557d435078560f"
+    },
+    {
+      "path": "research/administration/6111-04.png",
+      "bytes": 215178,
+      "sha256": "77495e360f3ab61a431f87bee8305a89e92baad3b1d85114203998a8b21eb3f0"
+    },
+    {
+      "path": "research/administration/6111-05.png",
+      "bytes": 180909,
+      "sha256": "29e436698d93cb6b78c195858a725d8418ec3cdc816ac373b35052986d470f3f"
+    },
+    {
+      "path": "research/administration/recreation-8.png",
+      "bytes": 210362,
+      "sha256": "b38bde169d55d3d48c0746291b65f69572c3a05fc515079399e044be594f24fb"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_6111-2025-clarification.pdf",
+      "result": "Directweb403; retained original read and rehashed."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-140525-1/he/IncomeTax_employers-info-140525-1.pdf",
+      "result": "Official search-indexed result read, directweb403; retained original read and rehashed."
+    }
+  ],
+  "limits": [
+    "No new final enactment or full subordinate/temporal chain was captured in this batch.",
+    "PDF235Aownfootnotecorrection and inactive235(g3)label disagreement are preserved.",
+    "No current fine, deadline, actual disclosure, privilege or filing decision is determined."
+  ]
+}

@@ -1,0 +1,81 @@
+:is(#replantingWorkspace, #section20EquipmentWorkspace, #initialDeviceWorkspace, #areaWorkerCreditWorkspace, #savingsPlanAuthorityWorkspace) .rpt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+:is(#replantingWorkspace, #section20EquipmentWorkspace, #initialDeviceWorkspace, #areaWorkerCreditWorkspace, #savingsPlanAuthorityWorkspace) label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+:is(#replantingWorkspace, #section20EquipmentWorkspace, #initialDeviceWorkspace, #areaWorkerCreditWorkspace, #savingsPlanAuthorityWorkspace) :is(input[type="number"], input[type="date"], select) {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line, #d5dad6);
+  border-radius: 9px;
+  background: var(--paper, #fff);
+  color: var(--ink, #172b24);
+  font: inherit;
+}
+
+:is(#replantingWorkspace, #section20EquipmentWorkspace, #initialDeviceWorkspace, #areaWorkerCreditWorkspace, #savingsPlanAuthorityWorkspace) .rpt-confirm {
+  flex-direction: row;
+  align-items: flex-start;
+  margin: 18px 0;
+}
+
+.rpt-confirm input { flex-shrink: 0; margin-top: 4px; }
+.rpt-sources { margin: 20px 0; }
+.rpt-sources a { overflow-wrap: anywhere; }
+#rpt-declarations { padding: 4px 12px; border-radius: 8px; background: #edf2ea; }
+#rpt-result { margin: 20px 0; padding: 18px; border-radius: 12px; background: #edf2ea; }
+.rpt-sequence div { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; }
+.rpt-sequence dd { margin: 0; white-space: nowrap; font-weight: 700; }
+
+.eq-form + .eq-form {
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line, #d5dad6);
+}
+
+.eq-result {
+  margin: 20px 0;
+  padding: 18px;
+  border-radius: 12px;
+  background: #edf2ea;
+}
+
+.eq-result .rpt-sequence dd { white-space: normal; }
+.eq-result .rpt-sequence div + div { border-top: 1px solid var(--line, #d5dad6); }
+
+:is(#initialDeviceWorkspace, #savingsPlanAuthorityWorkspace) label[hidden] { display: none; }
+
+.device-timeline {
+  display: grid;
+  gap: 14px;
+  max-width: 560px;
+  margin: 20px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.device-year { display: flex; justify-content: space-between; gap: 8px; }
+.device-track {
+  height: 8px;
+  margin: 6px 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #d9e4d7;
+}
+
+.device-track span { display: block; height: 100%; background: #376a54; }
+
+@media (max-width: 650px) {
+  :is(#replantingWorkspace, #section20EquipmentWorkspace, #initialDeviceWorkspace, #areaWorkerCreditWorkspace, #savingsPlanAuthorityWorkspace) .rpt-grid { grid-template-columns: minmax(0, 1fr); }
+  .rpt-sequence div { flex-wrap: wrap; }
+}

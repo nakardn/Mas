@@ -1,0 +1,47 @@
+✔ Every captured numbered provision and all four schedules now have their own explanation and retained pending reviews (8.7147ms)
+✔ Schedule lookup, depth/status filters, reading paths and English search use stable IDs rather than empty numbers (61.0351ms)
+✔ All twelve second-schedule provisions survive while enactment signature, glossary and site navigation are excluded (8.5135ms)
+✔ Actual-event ordering is chronological, stable for equal dates and keeps undated records without inventing deadlines (7.1458ms)
+✔ Event validation rejects malformed/impossible calendars, out-of-range dates and unknown categories (0.362ms)
+✔ All nineteen routes identify real provisions and keep preparation separate from actual legal outcomes (0.3536ms)
+✔ Eleven original or observed source records retain exact hashes and declared path bases (16.1526ms)
+✔ Version and interpretation differences remain visible rather than changing salary, fine or eligibility rules (0.2481ms)
+✔ New finder cards label the closed procedure and preserve existing route membership (0.3595ms)
+✔ all581 entries have an explicit implementation class without being declared complete (1.2419ms)
+✔ reading-only definitions do not conceal missing substantive calculations (0.2361ms)
+✔ historical classification preserves annotated and time-bound context without rewriting source status (0.628ms)
+✔ implementation filters intersect correctly with sections, parts and existing tool/evidence search inputs (0.8461ms)
+✔ future tool additions and missing/unknown entries fail visibly instead of silently keeping a stale classification (0.4565ms)
+✔ implementation export covers the entire filtered set and retains scope and review limits (0.9093ms)
+✔ generated public inventory and coverage plan exactly match the model while every comprehensive review stays pending (12.8414ms)
+✔ 11C includes equality at15% and every smaller supported applicable rate (0.6391ms)
+✔ A rate above15% passes only the restriction and does not grant a benefit (0.1099ms)
+✔ Passive15% and25% income stays outside ordinary locality base and tax capacity (0.941ms)
+✔ Passive tax cannot absorb unused credit even when much larger than the nominal credit (0.1259ms)
+✔ No eligible earned income produces no locality credit at any passive tax rate (0.1185ms)
+✔ One ceiling applies across several earned-income rows without duplication (0.1269ms)
+✔ Proposed relief is diagnostic and cannot inflate the computed earned-income credit (0.1542ms)
+✔ Other passive income is separately excluded without inventing an11C prohibition (0.1988ms)
+✔ Zero and fractional components retain precision without mutating supplied records (0.6151ms)
+✔ Unknown categories and historical/other-year provisions are not revived as current inputs (0.2974ms)
+✔ Every substantive scope acknowledgement is required in records and scenarios (0.1998ms)
+✔ Invalid amounts, mismatched tax, duplicate aliases, rates and row counts fail explicitly (0.3824ms)
+✔ Result and export retain non-award boundaries and guard CSV formula aliases (0.3309ms)
+✔ Actual official evidence bytes are retained and comprehensive review remains pending (13.4756ms)
+✔ Accessible route and UI explain both tests and the actual search-index negation problem (1.6973ms)
+✔ every provision-linked destination is discoverable once, with its original section provenance (1.5825ms)
+✔ directory labels preserve partial calculation and preparation distinctions (0.3355ms)
+✔ exact section searches do not accidentally match similarly numbered provisions (0.8643ms)
+✔ layman searches support English, Hebrew, niqqud, subparagraph shorthand and combined terms (0.6387ms)
+✔ topic and capability filters intersect, and impossible combinations have a real empty state (0.1615ms)
+✔ pagination includes every result without duplication and clamps stale pages (0.1752ms)
+✔ unknown or unsafe guide routes fail visibly instead of publishing a silent fallback card (0.5529ms)
+✔ directory form routes have actual selectable goals, and accessibility targets exist (28.7972ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 770.8256

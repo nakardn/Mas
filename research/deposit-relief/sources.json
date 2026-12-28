@@ -1,0 +1,97 @@
+{
+  "checked": "2026-11-07",
+  "comprehensiveLegalReview": false,
+  "sources": [
+    {
+      "id": "ordinance",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "checked": "2026-11-07",
+      "readScope": "Retained official-hosted consolidation reused; actualPDF120–121 text and rendered pages read. Selected125C/D/E/F only; no full enactment/regulation certificate.",
+      "proofs": [
+        {
+          "page": 120,
+          "path": "research/deposit-relief/law-120.png",
+          "sha256": "a095cafb83b323d476b27834c026972ad2514b8ffe9e9b5714d687b4b1740c37"
+        },
+        {
+          "page": 121,
+          "path": "research/deposit-relief/law-121.png",
+          "sha256": "7f36ebad9da2753335daf22eafb196b465df033e3a7c957a4dc204de864565a6"
+        }
+      ]
+    },
+    {
+      "id": "annual2025",
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "checked": "2026-11-07",
+      "readScope": "Retained original reused; actualPDF43/printed41 andPDF92/printed90 text/render inspected. Two independently printed component moneyexamples; no full combinedassessmentfixture.",
+      "proofs": [
+        {
+          "page": 43,
+          "path": "research/deposit-relief/annual-043.png",
+          "sha256": "03eaa60214f8c0d411065fe8c6b2e93ccfb69747e5dfdceec0797cf76a1c0a18"
+        },
+        {
+          "page": 92,
+          "path": "research/deposit-relief/annual-092.png",
+          "sha256": "68bdf1e460c905fa4b22ff4653a61dc7ae11dadafb3dc8bc9ffc548b494054a9"
+        }
+      ]
+    },
+    {
+      "id": "payroll2026",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "checked": "2026-11-07",
+      "readScope": "RetainedApril2026source reused; actualPDF14 table text/renderread.125D/E amounts corroborated; stale age65 row headings explicitly notcurrenteligibilityrules.",
+      "proofs": [
+        {
+          "page": 14,
+          "path": "research/deposit-relief/payroll-014.png",
+          "sha256": "43a4c10bf6b8543e024f9497d7703606baa1c7f954de04af35e36fc0878d5c99"
+        }
+      ]
+    },
+    {
+      "id": "instruction12-2004",
+      "path": "research/deposit-relief/instruction12-2004.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-inst-12-2004/he/Policy_IncomeTaxInst_hor12-2004.pdf",
+      "bytes": 418402,
+      "sha256": "ca518c6cf25543b71bd7bf724980e29740b059699ab1e9c53606f12676f22f63",
+      "checked": "2026-11-07",
+      "readScope": "New originalofficialdownload; selectedPDF9 text andrenderread. HistoricalcombinedD/E subtraction andold15/10mixedratepriority only; no modernallocationorderclaim.",
+      "proofs": [
+        {
+          "page": 9,
+          "path": "research/deposit-relief/instruction-009.png",
+          "sha256": "2d0caba7c99fb662ee6b4ab8b27834898cf54360aebfe90e6bf1b60ef939ceb4"
+        }
+      ]
+    }
+  ],
+  "unavailable": [
+    {
+      "url": "https://www.gov.il/he/pages/guide-to-taxes-on-income-from-deposits-and-savings-and-tax-relief-programs?chapterIndex=3",
+      "status": "Directwebreader403; directofficialPowerShellrequest403. Indexedofficialsnippetread only; fullbodycaptureandversionauditnotclaimed.",
+      "observations": [
+        "Indexed2026guideincludesexempt/nonexemptNationalInsurancebenefitsinthefamilyincomeexplanation,unlikeannual2025PDF43exclusions.",
+        "Indexedmoneytablehasupdated48160gapbutstale44440comparisonand20%taxrate;nottaxfixture."
+      ]
+    },
+    {
+      "url": "https://www.gov.il/he/service/116b",
+      "status": "Indexedofficialservicereadonly; fulloperationalcapturehandledbyroot.",
+      "observations": [
+        "Serviceindexedthreshold62640isdatedagainstcurrent69840sources."
+      ]
+    }
+  ]
+}

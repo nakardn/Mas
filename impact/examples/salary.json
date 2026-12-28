@@ -1,0 +1,22 @@
+{
+  "profile": {
+    "points": 2.25,
+    "pensionRate": 6
+  },
+  "proposed": {
+    "point": 260,
+    "changes": [
+      {
+        "band": 3,
+        "ceiling": 22000
+      }
+    ],
+    "nationalHigh": 800
+  },
+  "salary": 24000,
+  "grid": {
+    "from": 0,
+    "to": 60000,
+    "step": 1
+  }
+}

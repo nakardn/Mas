@@ -1,0 +1,183 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Research transcriptions and independent arithmetic only. Not tax assessments or eligibility determinations. Valid and conflicting printed examples remain separated.",
+  "validPublished": [
+    {
+      "id": "nonpriv-nonwork-100k-paid10k",
+      "year": 2025,
+      "pdfPage": 63,
+      "inputs": {
+        "otherIncome": 100000,
+        "independentPaid": 10000
+      },
+      "expected": {
+        "deduction": 7000,
+        "residualForCredit": 3000
+      },
+      "scope": "Nonprivileged ordinary deduction; no age50 enhancement or final credit calculated."
+    },
+    {
+      "id": "nonpriv-nonwork-100k-paid14500",
+      "year": 2025,
+      "pdfPage": 63,
+      "inputs": {
+        "otherIncome": 100000,
+        "independentPaid": 14500
+      },
+      "expected": {
+        "deduction": 9500,
+        "residualForCredit": 5000
+      },
+      "scope": "7percent plus2.5percent excess above12percent."
+    },
+    {
+      "id": "nonpriv-salary-uninsured",
+      "year": 2025,
+      "pdfPage": 63,
+      "inputs": {
+        "salary": 200000,
+        "insuredSalary": 160000,
+        "independentPaid": 3000
+      },
+      "expected": {
+        "deduction": 2000,
+        "residualForCredit": 1000
+      },
+      "scope": "Ordinary employee deduction only; salaried employee contributions are not supplied in the example."
+    },
+    {
+      "id": "privileged-mixed",
+      "year": 2025,
+      "pdfPage": 64,
+      "inputs": {
+        "salary": 100000,
+        "insuredSalary": 80000,
+        "otherIncome": 90000,
+        "salariedContributionsIncludingEmployer": 15000,
+        "independentPaid": 10000,
+        "totalMemberDeposits": 25000
+      },
+      "expected": {
+        "firstBase": 36400,
+        "firstDeduction": 4004,
+        "additionalBase": 73600,
+        "secondPool": 931,
+        "secondDeduction": 931,
+        "totalDeduction": 4935,
+        "residualIndependentForCredit": 5065
+      },
+      "scope": "2025 membership threshold24069; same25000total does not establish2026 privileged membership."
+    },
+    {
+      "id": "nonpriv-all-credit-salary-plus-business",
+      "year": 2025,
+      "pdfPage": 71,
+      "inputs": {
+        "salary": 80000,
+        "insuredSalary": 0,
+        "businessIncome": 75000,
+        "independentPaid": 10000,
+        "allocatedDeduction": 0
+      },
+      "expected": {
+        "salaryCreditBase": 5600,
+        "businessCreditBase": 3750,
+        "totalCreditBase": 9350,
+        "credit": 3272.5,
+        "printedWholeShekelCredit": 3273
+      },
+      "scope": "All payment entered for credit, not deduction; no enhanced status, final tax or refund."
+    },
+    {
+      "id": "nonpriv-integrated-business-extra-credit",
+      "year": 2025,
+      "pdfPage": 72,
+      "inputs": {
+        "businessIncome": 100000,
+        "independentPaid": 17000,
+        "ageUnder50": true,
+        "noPreferredDisabilityDeduction": true
+      },
+      "expected": {
+        "deduction": 11000,
+        "residualAfterDeduction": 6000,
+        "ordinaryCreditBase": 5000,
+        "ordinaryCredit": 1750,
+        "remainingBeforeExtra": 1000,
+        "extraCreditBase": 500,
+        "extraCredit": 175,
+        "unrelievedDeposit": 500
+      },
+      "scope": "No insured income; all stated additional-credit conditions must actually apply."
+    }
+  ],
+  "conflictingPublished": [
+    {
+      "id": "privileged-salary-pool",
+      "year": 2025,
+      "pdfPage": 64,
+      "inputs": {
+        "salary": 300000,
+        "insuredSalary": 120000,
+        "salariedContributionsIncludingEmployer": 18000,
+        "independentPaid": 20000,
+        "totalMemberDeposits": 38000
+      },
+      "printed": {
+        "secondPool": 20000,
+        "deduction": 12804
+      },
+      "independentUnderPrintedStatutoryRule": {
+        "secondPool": 13931,
+        "additionalBase": 116400,
+        "threshold12percent": 13968,
+        "deduction": 8148
+      },
+      "conflict": "Printed worked example ignores its immediately preceding threshold-reserved second-pool condition. Not an unqualified fixture."
+    },
+    {
+      "id": "privileged-nonwork-rounding",
+      "year": 2025,
+      "pdfPage": 64,
+      "inputs": {
+        "otherIncome": 240000,
+        "independentPaid": 40000
+      },
+      "printed": {
+        "firstTierTypo": 12408,
+        "firstTierUsedInTotal": 12804,
+        "secondTier": 10127,
+        "total": 22931,
+        "residual": 17069
+      },
+      "independentUnrounded": {
+        "firstTier": 12804,
+        "secondPool": 15931,
+        "additionalBase": 116400,
+        "base7percent": 8148,
+        "extraAbove12percent": 1963,
+        "secondTier": 10111,
+        "total": 22915,
+        "residual": 17085
+      },
+      "conflict": "First-line arithmetic typo plus rate rounding13.686426percent to13.7percent before multiplying."
+    },
+    {
+      "id": "life-premium-input-mismatch",
+      "year": 2025,
+      "pdfPage": 71,
+      "inputs": {
+        "ownBusinessIncome": 210000,
+        "ownLifePremium": 8000,
+        "spouseRentalIncome": 24000,
+        "spouseLifePremium": 1800
+      },
+      "printed": {
+        "ownCreditBase": 8220,
+        "ownCredit": 2055,
+        "spouseCredit": 450
+      },
+      "conflict": "Own credit base exceeds stated own premium by220, while spouse premium is separately fully credited. Published total credit2505 exceeds25percent of stated total premiums9800 (=2450); not self-contained absent unprinted facts."
+    }
+  ]
+}

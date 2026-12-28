@@ -1,0 +1,23 @@
+{
+  "url": "https://www.gov.il/he/service/report126",
+  "checked": "2026-11-26",
+  "pageTitle": "דיווח - שידור דוחות 126 ו-856",
+  "excerpts": [
+    {
+      "heading": "מידע על שידור דו״ח נוסף",
+      "summary": "Additional files contain new records only. The request follows a successful original file transmission and includes its confirmation printout and the reason for the request. A different transmitting user must be identified along with the file, year, payer identification and form. The initial direct-entry route is limited to one file."
+    },
+    {
+      "heading": "מידע על שידור דו״ח מחליף",
+      "summary": "A replacement requires the first valid transmission and final online filing approval. The replacement is sent only by the original transmitting user. The centre receives the reasoned request, valid-transmission printout and the file, year, payer identification and form particulars."
+    },
+    {
+      "heading": "מידע על תיקון קובץ",
+      "summary": "The service describes a reasoned file-cancellation request. Wait for permission and the resulting retransmission instructions before returning to transmission."
+    },
+    {
+      "heading": "מידע על אופן הגשת בקשה לביטול דרישה להגשת דו״ח בניכויים",
+      "summary": "The local assessing office withholding unit receives objections to annual filing demands. Include reasons and details of periodic Form 102 reports for the same year."
+    }
+  ]
+}

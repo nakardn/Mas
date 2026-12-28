@@ -1,0 +1,20 @@
+{
+  "checked": "2026-11-06",
+  "observations": [
+    {
+      "url": "https://www.gov.il/he/service/itc116",
+      "status": "Search index body read; directweb403 and directdownloadCloudflareblocked",
+      "notes": "Title saysForm116butbody explicitlyinstructs116א;2026ceilings188000/301000,35%excessover12.5%claimantincome. Body saysrelativetaxableincome without explicitexempt inclusion; regulation1/currentformnote4andguide72control the comprehensive income definition."
+    },
+    {
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100088.pdf",
+      "status": "DirectofficialPDFdownloadsuccessful",
+      "notes": "Retainedconsolidationstale1996proceduralrequirements; reconciled2017originalGazettefromidentifiedmirror."
+    },
+    {
+      "url": "https://olaw.org.il/takanot/takanot-7871.pdf",
+      "status": "OriginalpublicationPDFsuccessfulfromidentifiedthird-partyarchive",
+      "notes": "Hostingdistinction retained; read only relevant amendmentonPDF6."
+    }
+  ]
+}

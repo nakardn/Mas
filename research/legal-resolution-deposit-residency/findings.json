@@ -1,0 +1,115 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Three foreign-currency deposit orders. Remaining §16 bond and loan instruments, actual residency, legal day counting, withholding and tax treatment are outside this selected review.",
+  "findings": [
+    {
+      "id": "סעיף_16",
+      "number": "16",
+      "capturedTextSha256": "20ed86c0690b1f92a35c44c84e09d1b2cd595fc1f967b7c517a1c493f285a9f6",
+      "snapshotHtmlSha256": "9b20e795fa848b0081ffabf3990025a2ce0e13523b4e99ce7e6cb3d77af6715f",
+      "question": "What conditions and declaration dates apply to a nonresident’s foreign-currency deposit?",
+      "result": "supported",
+      "conclusion": "The 2002 order covers interest paid to a nonresident on a qualifying foreign-currency deposit with the Accountant General or a banking corporation. It checks the Israeli permanent establishment, business character, co-holders, bank financing and Form 2402. The original order uses the later of tax-year start or 14 days after first opening. The 2025 guide summarizes only the opening limb.",
+      "basis": [
+        {
+          "sourceId": "gazette6214",
+          "pdfPages": [
+            1,
+            6,
+            7
+          ],
+          "reference": "2002 nonresident order §§1–4, printed 290–291",
+          "finding": "Lists the conditions and repeals the 1981 order. Interest application starts 1 January 2003. The new declaration paragraph starts 1 January 2004 for deposits opened before commencement."
+        }
+      ],
+      "temporalLimits": [
+        "The date for interest under the order is separate from the declaration transition for old deposits."
+      ],
+      "remaining": [
+        "Verify the actual declaration and legal date counting with the payer. Other §16 instruments and independent withholding rules remain separate."
+      ],
+      "sources": [
+        "gazette6214"
+      ]
+    },
+    {
+      "id": "סעיף_16",
+      "number": "16",
+      "capturedTextSha256": "20ed86c0690b1f92a35c44c84e09d1b2cd595fc1f967b7c517a1c493f285a9f6",
+      "snapshotHtmlSha256": "9b20e795fa848b0081ffabf3990025a2ce0e13523b4e99ce7e6cb3d77af6715f",
+      "question": "What does the first-time resident order require?",
+      "result": "supported",
+      "conclusion": "The order requires a fixed-term bank deposit of at least three months, eligible pre-residency funds abroad, deposit within 90 days from transfer, a 20-year residence-based window and Form 2402 within 14 days from first opening, subject to the historical transition. Business, bookkeeping and financing exclusions also apply.",
+      "basis": [
+        {
+          "sourceId": "gazette6214",
+          "pdfPages": [
+            1,
+            9,
+            10
+          ],
+          "reference": "2002 first-time resident order §§1–5, printed 293–294",
+          "finding": "Gives the terms, first-opening anchor and transition to the start of tax year 2004 for earlier openings."
+        },
+        {
+          "sourceId": "circular9",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Circular 9/2011 §4.2.1",
+          "finding": "Summarizes the relief and excludes veteran returning residents from this route. The circular uses a deposit-event formulation for Form 2402 where the order says first opening."
+        }
+      ],
+      "temporalLimits": [
+        "Interest paid from 1 January 2003. The original 1970 order was repealed by this order."
+      ],
+      "remaining": [
+        "Verify the 20-year end, any special election, prior deposit and source of each funding tranche. Retain both first-opening and funding dates."
+      ],
+      "sources": [
+        "gazette6214",
+        "circular9"
+      ]
+    },
+    {
+      "id": "סעיף_16",
+      "number": "16",
+      "capturedTextSha256": "20ed86c0690b1f92a35c44c84e09d1b2cd595fc1f967b7c517a1c493f285a9f6",
+      "snapshotHtmlSha256": "9b20e795fa848b0081ffabf3990025a2ce0e13523b4e99ce7e6cb3d77af6715f",
+      "question": "Which event starts the ordinary returning-resident declaration period?",
+      "result": "supported",
+      "conclusion": "The 2003 order requires Form 2409 to be delivered to the banking corporation within 14 days of depositing the sums. It separately requires a five-year return window and interest paid for the eligible period. Circular 9/2011 uses the same deposit event and explains veteran returning-resident inclusion. The annual guide instead uses first opening.",
+      "basis": [
+        {
+          "sourceId": "gazette6270",
+          "pdfPages": [
+            1,
+            7,
+            8
+          ],
+          "reference": "2003 returning-resident order §§1–3, printed 19–20",
+          "finding": "Shows the deposit event, 90-day transfer interval, funds source, residence and interest-period conditions, plus the separate old-order transition."
+        },
+        {
+          "sourceId": "circular9",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Circular 9/2011 §4.2.2",
+          "finding": "Uses the deposit event and describes veteran returning residents as included subject to the order. The visually checked PDF also gives the §14(c) cross-reference."
+        }
+      ],
+      "temporalLimits": [
+        "Published 27 October 2003 for interest paid from 1 January 2003. The historical transition required a separate declaration to the assessing officer within three months of publication."
+      ],
+      "remaining": [
+        "Confirm returning status and the operative related-party definition for the year. The Gazette refers to former §105יא. Resolve interest that spans the window, legal deadlines and legacy or mixed funding with actual bank records."
+      ],
+      "sources": [
+        "gazette6270",
+        "circular9"
+      ]
+    }
+  ]
+}

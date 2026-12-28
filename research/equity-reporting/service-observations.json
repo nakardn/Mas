@@ -1,0 +1,24 @@
+{
+  "checked": "2026-11-06",
+  "observations": [
+    {
+      "url": "https://www.gov.il/he/service/mm-options",
+      "access": "Searchindexcontainsservicecontent;directweb403andshellCloudflareblock. NocurrentoriginalHTMLcaptured. Usecaptured2024circularand2025instructionforsubstantiveprocessfacts."
+    },
+    {
+      "url": "https://www.gov.il/he/service/mm-employee-stock-option-plan",
+      "access": "Directweb403andshellCloudflareblock;2025officialPDFexplicitlylinksthisservice."
+    },
+    {
+      "url": "https://www.gov.il/en/service/mm-employee-stock-option-plan",
+      "access": "Fullactualwebreaderpage56linesread2026-11-06;nooriginalHTMLbytefilecaptured.",
+      "observed": {
+        "audience": "Authorizedcompany,representativeortrustee;notanordinaryemployeespersonalreturn",
+        "reports": "146quarterly,156annual;120daysafterrelevantperiod",
+        "process": "Authenticate,selecttrustee/nontrustee,selectreport,downloadappropriateExceltemplate,attachcompletedfile",
+        "authorization": "Reportingcompanyauthorization;currentserviceidentifiesoperation575",
+        "warning": "Servicecopyincludesaplanapproval-styleheadingalthoughactualbodydescribesperiodicreporting"
+      }
+    }
+  ]
+}

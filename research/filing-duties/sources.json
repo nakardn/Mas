@@ -1,0 +1,111 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      128,
+      135
+    ],
+    "scope": "Actual rendered section134 and143/144 wording; no comprehensive amendment/effective-date closure.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/filing-form5329.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/itc5329/he/Service_Pages_Income_tax_itc5329.pdf",
+    "readPages": [
+      1
+    ],
+    "printedRevision": "8.2017",
+    "scope": "Actual page1 printed135 demand/120days and business-opening particulars; not a134grace period. Page2 not substantively reviewed.",
+    "bytes": 322900,
+    "sha256": "c9cb7ac7149b7240ca028080f4f15e7385b34d1dde60274267d8df7a024f2df7",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/filing-form1301-2025.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1301-2025-ACC.pdf",
+    "readPages": [
+      5
+    ],
+    "printedTaxYear": 2025,
+    "printedRevision": "1.2026",
+    "scope": "Actual accessible20-page PDF5: taxpayer/helper declarations,143,144note and224reference. Logical printed page1of4 declaration area; not a2026return form.",
+    "bytes": 259012,
+    "sha256": "2b2d7907ec5d1fe7ca2cb81e1103d271975f5963850f913154a9e8a62a2ef30e",
+    "checked": "2026-11-09"
+  },
+  {
+    "url": "https://www.gov.il/he/service/itc5329",
+    "scope": "Official indexed service: individual opening/income-information contexts; online public inquiries with completed5329, linkedSHAAMrepresentative and appointment-based in-person route. Broad attachment list is not universal startup requirements.",
+    "checked": "2026-11-09",
+    "capture": "official-indexed-text",
+    "directFetch": "403",
+    "bytesCaptured": false,
+    "fullServiceAvailabilityVerified": false
+  },
+  {
+    "url": "https://www.gov.il/he/service/update-addresses",
+    "scope": "Official indexed service: individuals/companies with active/inactive files; business-address online update; lease or ownership contract. Does not prove any particular134notice submitted.",
+    "checked": "2026-11-09",
+    "capture": "official-indexed-text",
+    "directFetch": "403",
+    "bytesCaptured": false,
+    "fullServiceAvailabilityVerified": false
+  },
+  {
+    "file": "dist/legal/evidence/filing-combined-opening2024.pdf",
+    "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-150724-1/he/IncomeTax_IncomeTaxRepresentInfo_represent-info-150724-1.pdf",
+    "bytes": 286467,
+    "sha256": "0986e37587715db82ef7ab74359f017adb8248d748b2a436a23175d62fe095ed",
+    "readPages": [
+      1
+    ],
+    "checked": "2026-11-09",
+    "published": "2024-07-15",
+    "scope": "Official notice: joint VAT/income-tax/withholding/National Insurance opening via representatives or eligible exempt-dealer self-service. Actual current eligibility, operational requirements and resulting-file status remain separate."
+  },
+  {
+    "url": "https://www.gov.il/he/pages/income-tax-guide-open-business",
+    "scope": "The guide identifies commencement by the start of ordinary income-producing activity and lists particulars for the written notice. It points to Form 5329 for individual file opening.",
+    "checked": "2026-11-21",
+    "capture": "official-indexed-text",
+    "bytesCaptured": false,
+    "fullServiceAvailabilityVerified": false
+  },
+  {
+    "url": "https://www.gov.il/he/service/itc4436",
+    "scope": "Entity file opening, entity-specific documents, the connected representative channel for eligible private or business entities, and the file-opening letter. The service does not establish whether a specific section 134 notice was delivered.",
+    "checked": "2026-11-21",
+    "capture": "official-indexed-text",
+    "bytesCaptured": false,
+    "fullServiceAvailabilityVerified": false
+  },
+  {
+    "file": "research/filing-duties/amendment32-notice-p10.png",
+    "url": "https://fs.knesset.gov.il/9/law/9_lsr_208778.pdf#page=10",
+    "bytes": 99110,
+    "sha256": "2d69c07f8fb4ad4705dbac64ffbdabfdaf990169a8ab7cb5b30383ec0c4ea6c5",
+    "readPages": [10],
+    "scope": "Rendered Gazette 910, printed page 225. Amendment 32 §36 enacts the original 90-day notice period."
+  },
+  {
+    "file": "research/filing-duties/amendment37-location-p1.png",
+    "url": "https://fs.knesset.gov.il/%5C9%5Claw%5C9_lsr_208783.PDF#page=1",
+    "bytes": 106420,
+    "sha256": "a596f9500e0c4953fb8e902cfee5f0e37e4764e522bb22480cccecff2cd63e3e",
+    "readPages": [1],
+    "scope": "Rendered Gazette 958, printed page 52. Amendment 37 §3 adds an additional or different place of business."
+  },
+  {
+    "url": "https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law1892.pdf",
+    "published": "2003-06-01",
+    "gazetteIssue": 1892,
+    "gazettePagesRead": [422, 429, 430],
+    "scope": "Enacted §32(13) replaces the prior 90-day wording in Ordinance §134. Section 40(a) sets 1 July 2003 as the chapter’s general commencement. The listed exceptions do not expressly identify §32(13). Earlier versions and the treatment of events spanning the transition remain open.",
+    "checked": "2026-11-21",
+    "capture": "official-gazette-pdf-text",
+    "bytesCaptured": false
+  }
+]

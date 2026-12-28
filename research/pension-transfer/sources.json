@@ -1,0 +1,114 @@
+{
+  "checked": "2026-11-20",
+  "sources": [
+    {
+      "id": "law",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Retained structured3(ה7)/9(17א)/9א/124ג/121; official PDF23exemption/definitions/proportional components rendered and inspected; PDF119fixed-rate reference reviewed",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "instructions2024",
+      "path": "dist/legal/pension-transfer-instructions2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/regulation-of-tax-aspects/en/Service_Pages_Income_tax_annual-report-2024_transferring-savings-159b.pdf",
+      "readScope": "3July2024PDF1–3/5:income attribution, rate, exemption formula, equal deductions, reports and officer preparation",
+      "bytes": 210513,
+      "sha256": "5eb9e378b5a8e30ea75a8ab9c0f34e694b4de276a34fff473f6e83d71b968eda"
+    },
+    {
+      "id": "form159b",
+      "path": "dist/legal/pension-transfer-form159b.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-130624/he/IncomeTax_employers-info-130624-2.pdf",
+      "readScope": "June2024PDF1–2:fund/component columns, evidence and30/24year share example",
+      "bytes": 676794,
+      "sha256": "5ea3f201f57c6ff51ea09521b9bc47ba8c0037c60ffd8ea87fc82b0051e74d16"
+    },
+    {
+      "id": "guide2025",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF45/printed43:fixed20%tax after exemption and338/288",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "guide2026",
+      "path": "research/retirement/rights-guide-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/guide/2026-filling-out-form-161d/he/Guides_IncomeTax_filling-out-form-161d-2026.pdf",
+      "readScope": "PDF2:9430monthly qualifying pension ceiling; statutory180multiplier retained",
+      "bytes": 323674,
+      "sha256": "40eba7d3b5abded138edc9c0292ae5810fa740808afc30ea021c44f21d84d679"
+    }
+  ],
+  "priorYearSources": [
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2023.pdf",
+      "readScope": "2023 Tax Authority booklet section 9א(a) monthly qualifying pension ceiling of ₪9,120. Section 9(17א)(d) applies the 180 multiplier, yielding ₪1,641,600."
+    },
+    {
+      "url": "https://www.gov.il/he/service/regulation-of-tax-aspects",
+      "readScope": "Explicit 2024 ceiling of ₪1,697,400, 20% rate, and equal withholding split. The linked fund procedure is documented in the Authority letter dated 3 July 2024."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2023-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2023_1301-2023.pdf#page=2",
+      "readScope": "2023 Form 1301 item 28; taxable income under the Pension Savings Division Law, 20%, fields 338/288."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2024-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2024_1301-2024.pdf#page=2",
+      "readScope": "2024 Form 1301 item 28 and fields 338/288."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf#page=2",
+      "readScope": "2025 Form 1301 item 28 and fields 338/288, consistent with the 2025 individual guide."
+    }
+  ],
+  "severanceElectionSources": [
+    {
+      "url": "https://fs.knesset.gov.il/19/law/19_lsr_303844.PDF",
+      "readScope": "Original Pension Savings Division Law §6(e)(1) and (2). Latest of the three timing events, election destinations and irrevocability after transfer."
+    },
+    {
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf#page=10",
+      "readScope": "Current Ordinance §3(ה7)(2), attributing the qualifying alternate-account and cash-withdrawal amounts to the member. PDF 21, §9(7א)(ח), addresses retirement-grant treatment and notice by the member with the former spouse’s consent."
+    },
+    {
+      "url": "https://olaw.org.il/takanot/takanot-7851.pdf#page=11",
+      "readScope": "Original Gazette 7851 of 15 August 2017. Rule 11 on PDF 4 requires Form 5 for the election. Form 5 on PDF 11 allows one destination or a split across the three eligible destinations."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/regulation-of-tax-aspects/he/Service_Pages_Income_tax_annual-report-2024_transferring-savings-159b-acc.pdf",
+      "readScope": "Tax Authority instructions distinguish the existing-account transfer from the severance alternatives and tax attribution. The Ordinance and pension division law control the internal references where the PDF text layer introduces errors."
+    }
+  ],
+  "additionalTaxSources": [
+    {
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf#page=118",
+      "readScope": "Section 121ב applies the 3% general additional tax, defines taxable income and the capital-source subset, and states precedence. Applying the general definition to a taxable §3(ה7)(1) transfer is a reading of the combined provisions."
+    },
+    {
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_5396578.pdf",
+      "readScope": "Gazette 3342, Amendment 276 adds the separate 2% charge on the excess capital-source income. Applies from 1 January 2025."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "readScope": "Tax Authority instruction 5/2025, paragraphs 1–2: general taxable income, independent capital-source classification and two thresholds applied to separate bases. No specific classification inferred for these transfers."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2023.pdf",
+      "readScope": "Chapter B, item 3: 2023 annual general additional-tax threshold of ₪698,280."
+    }
+  ],
+  "differences": [
+    "2024instructions abbreviated accumulated-balance definition does not enumerate all retained statutory investment/new-account exclusions; raw texts unchanged.",
+    "The retained 2024 Form 159B is the form shown for preparation. Form 1301 item 28 is verified for 2023–2025."
+  ],
+  "open": [
+    "Actual statutory valuation, per-fund periods, returns and judgment/product qualification",
+    "Withholding entitlement, future taxation of amounts in the alternate account, investment provident funds, rights accrual and repeated or nonuniform transfer events",
+    "Officer or fund acceptance of evidence, specific capital-source classification and payment treatment for annual additional tax, actual refunds and future pension basis or taxation",
+    "The worksheet uses 3 July 2024 as the evidence boundary for the documented fund procedure. For earlier events it asks for historical instructions and records without determining when an equivalent prior procedure first applied.",
+    "Comprehensive historical, regulatory and effective-date reconciliation"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "estate-instruction-11-2019.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/hor11-2019/he/bezua-11-2019.pdf",
+    "bytes": 878773,
+    "sha256": "d4fba16b9cbf549fd7993c4b3136f185ac8ec719c640b1ec606c6758582ac118",
+    "retrieved": "2026-11-06",
+    "pages": 10
+  },
+  {
+    "file": "form-2805.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/itc2805/he/Service_Pages_Income_tax_itc2805.pdf",
+    "bytes": 362169,
+    "sha256": "f335ee0749cb670c0a7f168bf851b4e16017ef05e05635b0d9463f0a8ca31190",
+    "retrieved": "2026-11-06",
+    "pages": 1
+  },
+  {
+    "file": "form-2279a5.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/itc2279a/en/Service_Pages_Income_tax_itc2279a5.pdf",
+    "bytes": 197350,
+    "sha256": "dd497b60b2249c20cb9a2a194cc3c2666454c78c61d4c3c2f963d6436e00f9ec",
+    "retrieved": "2026-11-06",
+    "pages": 1
+  }
+]

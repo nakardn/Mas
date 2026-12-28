@@ -1,0 +1,58 @@
+{
+  "checked": "2026-11-07",
+  "comprehensiveLegalReview": false,
+  "sources": [
+    {
+      "id": "annual2025",
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "Retainedoriginalbytes reused; actualPDF51/printed49 text and renderedpage inspected. Formula/ceiling guidance, not an independent monetary workedassessment.",
+      "proofs": [
+        {
+          "page": 51,
+          "path": "research/disability-examples/annual-051.png",
+          "sha256": "bf627bb69dc9ca7e240958c4e2696826be15f5a62ed1747e26908bc66e727846"
+        }
+      ],
+      "checked": "2026-11-07",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "form1516",
+      "path": "research/disability-examples/form1516.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1516/he/Service_Pages_Income_tax_itc1516.pdf",
+      "readScope": "Newdirectofficialdownload; allonephysicalpage extracted/rendered/read. Printedrevision6.2022; update/coordination/refund/correctionprocess, abbreviatedeligibilitylistnotfulllegalqualification.",
+      "proofs": [
+        {
+          "page": 1,
+          "path": "research/disability-examples/form1516-01.png",
+          "sha256": "96bd2389d69c90e3ca6f7ea0ca30310ee90da9f2f6e4108ed229c4f2610d362e"
+        }
+      ],
+      "checked": "2026-11-07",
+      "bytes": 209691,
+      "sha256": "ad8a670e968bb45ff25046c8b06a220ec7d8407a15e4e38f6201b6dc63ce1631"
+    }
+  ],
+  "unavailable": [
+    {
+      "url": "https://www.gov.il/en/pages/guide-to-tax-rights-for-people-with-disabilities",
+      "status": "Indexedofficialsearchexcerptread; directwebopenzeroreadablelines; directofficialPowerShellHTTP403. Nofullbodycapture.",
+      "observations": [
+        "Indexed2025/2026ceilingsmatch445200/684000/81960/337200;statespersonalexertionincomerelieffirst. No independentmonetaryworkedexamplefound."
+      ]
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc1516",
+      "status": "Indexedofficialservicebodyread; directwebandPowerShell403. OriginallinkedPDFdownloadsuccessrecordedseparately.",
+      "observations": [
+        "Introductionusesabove90%, body90%andabove; neitherreplacesactualstatutorymedicalapprovalconditions."
+      ]
+    },
+    {
+      "url": "https://www.gov.il/he/pages/tax-return-application-guide?chapterIndex=6",
+      "status": "Indexedofficialexcerptread; directweb403. No fullcurrentguidebodycapture."
+    }
+  ]
+}

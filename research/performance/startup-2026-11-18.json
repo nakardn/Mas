@@ -1,0 +1,1106 @@
+{
+  "checked": "2026-11-18",
+  "scope": "Static module-source graph rooted at dist/app.mjs. Dynamic imports are excluded until requested. This does not measure browser timings, compressed transfer bytes, cache behavior, generated DOM size or a performance score.",
+  "baseline": {
+    "modules": 256,
+    "sourceBytes": 4356935,
+    "note": "Observed before deferring the ordinance reader and tool directory, using this static-import traversal. Not a browser measurement."
+  },
+  "current": {
+    "modules": 217,
+    "sourceBytes": 3249454
+  },
+  "deferredSourceBytes": 1107481,
+  "reductionPercent": 25.418809323526748,
+  "deferredEntrypoints": [
+    "dist/ordinance.mjs",
+    "dist/tool-directory-workspace.mjs"
+  ],
+  "modules": [
+    {
+      "path": "dist/advance-basis-workspace.mjs",
+      "bytes": 34373,
+      "sha256": "542c6c9d7ea9096152d15d6db2c4be7bcad6197505a9cc10a1107a13f04890cd"
+    },
+    {
+      "path": "dist/advance-basis.mjs",
+      "bytes": 11548,
+      "sha256": "275537e8fb408e5d3f3a6f188c93a0a2c451fb06b02a50dd2a4d2fbc1c1c0e5e"
+    },
+    {
+      "path": "dist/advance-discount-history-workspace.mjs",
+      "bytes": 4903,
+      "sha256": "eb2998ad319c2b6dd250994f8cbdc0f0511190f8fd946d241d0ec9c715c79423"
+    },
+    {
+      "path": "dist/advance-discount-history.mjs",
+      "bytes": 443,
+      "sha256": "cd842f77095186bf731ab6159fe52754232f15fa21ea90e75a4fb8df4359e4ba"
+    },
+    {
+      "path": "dist/advance-order-workspace.mjs",
+      "bytes": 12621,
+      "sha256": "db7744b33e810428a44dff56250d99bbcd62384a9c7065ba8b9597d06931ca2a"
+    },
+    {
+      "path": "dist/advance-order.mjs",
+      "bytes": 7799,
+      "sha256": "033f84a359e3d62fc439c75d618dee42bc021dc00d94426c88cd9b800391e512"
+    },
+    {
+      "path": "dist/advance-workspace.mjs",
+      "bytes": 17969,
+      "sha256": "1e6491bac049d44c980dd532dfd79365b8befa165e93bb73b222dccc9a01ec68"
+    },
+    {
+      "path": "dist/advances.mjs",
+      "bytes": 6040,
+      "sha256": "9c46ffa1774b82338a77539c573f69f4d65ed6ae52ffeaeda53e2e3f186e2362"
+    },
+    {
+      "path": "dist/annual-ledger.mjs",
+      "bytes": 17786,
+      "sha256": "a2bf757fd7de493b0c472a408cb8152ae4e9a448db1eb58b8adb97577db02581"
+    },
+    {
+      "path": "dist/annual-workspace.mjs",
+      "bytes": 61970,
+      "sha256": "5f8a9e9700d23d7e9d4f32c2b05685a09a4d0443c841000addecb7a26282d3e1"
+    },
+    {
+      "path": "dist/app.mjs",
+      "bytes": 79080,
+      "sha256": "a0283f6260de4260d53b8436892afd9309629257e321304a86f25724c4129f1a"
+    },
+    {
+      "path": "dist/appeal-procedure-workspace.mjs",
+      "bytes": 5793,
+      "sha256": "63a62cca7590826f9e53831f87140ccaed5fb65b01dc69792bfb7148d4264e20"
+    },
+    {
+      "path": "dist/appeal-procedure.mjs",
+      "bytes": 953,
+      "sha256": "f94a6ba31c918946445d3a255772988c56e772521487c9c5434556482d0465cf"
+    },
+    {
+      "path": "dist/area-source-workspace.mjs",
+      "bytes": 26424,
+      "sha256": "91426fdd41c3dce2c44f62450e60b47ed0b50e5ddd1f18162d1864e522d2438b"
+    },
+    {
+      "path": "dist/area-source.mjs",
+      "bytes": 9157,
+      "sha256": "eac49a0b7ee0d75d3deecb7ddcf47774728dc7330ed644ff4b5b2d560fa7cb12"
+    },
+    {
+      "path": "dist/area-worker-credit-workspace.mjs",
+      "bytes": 11144,
+      "sha256": "a1819722cdef215bf80e80b45c0ff6a4ee515f4c95825935259a8a5b2a6ee4ea"
+    },
+    {
+      "path": "dist/area-worker-credit.mjs",
+      "bytes": 3735,
+      "sha256": "866358bdb3cb13e1e09a772021198cc6a8c486f545647ba760ca53b597e3a517"
+    },
+    {
+      "path": "dist/attribution-routes.mjs",
+      "bytes": 8459,
+      "sha256": "40ec9af99e045482a7fd80c229fcc7b7a6fafd6184488d432c69e48e7cad14ca"
+    },
+    {
+      "path": "dist/attribution-workspace.mjs",
+      "bytes": 19028,
+      "sha256": "d5df4efb49cca48a970547b18c4a1e7d2b5096bfea9880fa7dc9764672e9eaa8"
+    },
+    {
+      "path": "dist/bonus-pay-workspace.mjs",
+      "bytes": 8907,
+      "sha256": "fc3dd3d48eded5bc340ccb383282a44f20b1f62d5b832fdcfdd617ea467850e9"
+    },
+    {
+      "path": "dist/bonus-pay.mjs",
+      "bytes": 3877,
+      "sha256": "9992d23f8b966aedc6c028a60353b75230ab7c8f6d1d043ea0dc7ac1b82870d8"
+    },
+    {
+      "path": "dist/business-deductions.mjs",
+      "bytes": 12460,
+      "sha256": "d460178cb7a6a7bb9b4b89a02638edf4ee3703471bc56f5f1a1c904f4bfe73c1"
+    },
+    {
+      "path": "dist/capital-classification-workspace.mjs",
+      "bytes": 19026,
+      "sha256": "f33f3a42e68d6a8383bdf792931a7e90a4b9a5401dfb2ed266c3ecaa6408af6e"
+    },
+    {
+      "path": "dist/capital-classification.mjs",
+      "bytes": 12510,
+      "sha256": "c71eac9b39abd123c8737aa34c5ae318cb75363fa807f075b491e7617fddddd8"
+    },
+    {
+      "path": "dist/capital-components.mjs",
+      "bytes": 3590,
+      "sha256": "82273c7d50cd963d4bdf62bd465f216d8a40aaea9926644c44eeda209b7037f3"
+    },
+    {
+      "path": "dist/capital-loss-workspace.mjs",
+      "bytes": 22278,
+      "sha256": "e8bac1e1d8b7d039ceb3cfdd9dd0cd62459ac1748a1d9c554f8d6bf98c0e8dcb"
+    },
+    {
+      "path": "dist/capital-loss.mjs",
+      "bytes": 9401,
+      "sha256": "7f05d5779bbabfbffa5e9106fb87689956b1a69f935e758567e851c55cb17953"
+    },
+    {
+      "path": "dist/capital-routes.mjs",
+      "bytes": 14616,
+      "sha256": "f49b2c3f7cda6f82dd5db9072b20840bb9aa75bd869de0869c6cd4442df685a4"
+    },
+    {
+      "path": "dist/capital-workspace.mjs",
+      "bytes": 38690,
+      "sha256": "0a53178ad391507feb01e5f52b4c3bf9b0e77ba88cd9876d7ee26ce967521f6c"
+    },
+    {
+      "path": "dist/care-relief.mjs",
+      "bytes": 8494,
+      "sha256": "14f3d9482ea9eb7fc1d1c80e337e9f286864e14d2154ef101068b784f90b8ade"
+    },
+    {
+      "path": "dist/care-workspace.mjs",
+      "bytes": 28126,
+      "sha256": "737677010bbba5ab705e5c09248e5a7a26ebea226485ce68cd759ac39a2a6916"
+    },
+    {
+      "path": "dist/charter-exemption-workspace.mjs",
+      "bytes": 6091,
+      "sha256": "e08712053e345099d17a20a0f978d6eea2b008bf26dfd009537bdb057fe9fbb4"
+    },
+    {
+      "path": "dist/closely-held-workspace.mjs",
+      "bytes": 20423,
+      "sha256": "644e330c584fabdc652c8135748e03163119fb415baf6f6cf49433f75eff2bc5"
+    },
+    {
+      "path": "dist/closely-held.mjs",
+      "bytes": 12609,
+      "sha256": "c054586d5b81c4f15fbe1da40e99725924f62a4a6b9572358e4358ff68b8c8ad"
+    },
+    {
+      "path": "dist/collection-routes.mjs",
+      "bytes": 21929,
+      "sha256": "17cca82afd18bc3098815a149a3ab541b355e6701f34344b5ff6ec61842dd077"
+    },
+    {
+      "path": "dist/collection-workspace.mjs",
+      "bytes": 54075,
+      "sha256": "a4d583160a0bb9a236b8fc8dd2e67f71c99abe361e2dc0e9e9063a3e5c63386a"
+    },
+    {
+      "path": "dist/company-alternative-dividend-workspace.mjs",
+      "bytes": 10893,
+      "sha256": "8a385ce007c4aa2cc1c30b9410205348d270216bc9339636f77851cd2880d3b5"
+    },
+    {
+      "path": "dist/company-dividend-attribution-workspace.mjs",
+      "bytes": 9204,
+      "sha256": "11543611a5ed6d64fef8dda7c96df3544949004a53cc744d66a9ca256631ae5d"
+    },
+    {
+      "path": "dist/company-dividend-attribution.mjs",
+      "bytes": 3252,
+      "sha256": "15cc42633364dc1e5fe1649d4c8451e19faebd22585b47b45f6653c1f9cc93ca"
+    },
+    {
+      "path": "dist/company-dividend-balance-workspace.mjs",
+      "bytes": 9540,
+      "sha256": "7c0e79b4ca33ece4512e74f693db7051b0205f587968490be05b8a65ee5cde91"
+    },
+    {
+      "path": "dist/company-election-workspace.mjs",
+      "bytes": 44112,
+      "sha256": "a46205c2102b78181721fa1aa1937101fd75504c9a6481d3fc6535fa15f93137"
+    },
+    {
+      "path": "dist/company-income-direction-workspace.mjs",
+      "bytes": 6196,
+      "sha256": "0e7e424a35fc4c4ffca0cd6cfd24a708ec82abfc8de7d9f810d170e9674b11c9"
+    },
+    {
+      "path": "dist/company-income-direction.mjs",
+      "bytes": 561,
+      "sha256": "a6b574aa4370af3ba65d05749cc47a49927420e3bc2ebfd939026061ace790e0"
+    },
+    {
+      "path": "dist/company-intercompany-workspace.mjs",
+      "bytes": 7353,
+      "sha256": "2017ff6062e3b737a325e66e0a676e42ab90d89c57f27c1d6dea12d65bb176ae"
+    },
+    {
+      "path": "dist/company-payment-workspace.mjs",
+      "bytes": 12738,
+      "sha256": "1bee82d356d3500dce6a85c24c1d3892549fe06e4b2450d275866ab2d9ba3ff5"
+    },
+    {
+      "path": "dist/company-protections-workspace.mjs",
+      "bytes": 26447,
+      "sha256": "1d634659312ec81ed34469eb2325ea357146ff0ac305ae02f2ff0c8b37995461"
+    },
+    {
+      "path": "dist/company-return-reconciliation-workspace.mjs",
+      "bytes": 6640,
+      "sha256": "5777d5986d05d7689aa536ee914b8505436065ca6ec129c2045177b02017dd92"
+    },
+    {
+      "path": "dist/company-tax.mjs",
+      "bytes": 44089,
+      "sha256": "de78576ae0af43f1b46d87a738bc312fbdf8aef69234c529d3388dfbf48785b8"
+    },
+    {
+      "path": "dist/company-transition-workspace.mjs",
+      "bytes": 17637,
+      "sha256": "088792a136bee88c9b5c91d64a975a9ddaa872e8805a9ff8d7f6da4c4bc4459a"
+    },
+    {
+      "path": "dist/company-workspace.mjs",
+      "bytes": 29210,
+      "sha256": "772427dbe1717e61a12b0b85d6c4960b890ffff2b62eb4d1ec25ce5e26a42b99"
+    },
+    {
+      "path": "dist/corporate-components-workspace.mjs",
+      "bytes": 25281,
+      "sha256": "d671ae916f47a94fb636a0ad6ffec8f767bbaae53c0e23561203c6229df2b4eb"
+    },
+    {
+      "path": "dist/corporate-components.mjs",
+      "bytes": 9779,
+      "sha256": "fa146871021df548b00c8755d5e4a97b83c879860117cff7a8b9133fed223271"
+    },
+    {
+      "path": "dist/court-ruling-workspace.mjs",
+      "bytes": 21527,
+      "sha256": "4bdd83ac0921cacdfff60b67a75fac76e9efb37491c151310daedf4347cc7c20"
+    },
+    {
+      "path": "dist/court-ruling.mjs",
+      "bytes": 13657,
+      "sha256": "34aaa13e996ee60c44d8e5bfa2cecc5b90561795cbb387e369b31c4133468364"
+    },
+    {
+      "path": "dist/credit-points.mjs",
+      "bytes": 6127,
+      "sha256": "2db373d4bd48ca5bc75d5ff01ca84367272a7c6aa4ca3153027d8fda7f9491fa"
+    },
+    {
+      "path": "dist/credit-restriction-workspace.mjs",
+      "bytes": 16314,
+      "sha256": "9235b5214c441c6794f8018bff27657e2bce00be59704bdf5d531876948e7f2e"
+    },
+    {
+      "path": "dist/cross-border-workspace.mjs",
+      "bytes": 50791,
+      "sha256": "aa112404c20c6feefd7b87e4ca0641e70aa2b2ab802e603ceb03a9f3d12329df"
+    },
+    {
+      "path": "dist/cross-border.mjs",
+      "bytes": 28867,
+      "sha256": "3947504a631a6a3470a885353c273c72b6b05490ef0a0e4c2e3ceb6667684b90"
+    },
+    {
+      "path": "dist/data.mjs",
+      "bytes": 144984,
+      "sha256": "0f884c3723a0679dfdaf13f0850a40f10801567b7d70a184fcb887cc92724f90"
+    },
+    {
+      "path": "dist/debt-allocation.mjs",
+      "bytes": 1593,
+      "sha256": "527072c69f8242beb1deeb2b719504e0485adcfa44f0a47403316fcbabddb560"
+    },
+    {
+      "path": "dist/debt-indexation-workspace.mjs",
+      "bytes": 8451,
+      "sha256": "f5405b64d70ef7d75459a919054b7c9f29c16908b36dd479476a42166b3f2107"
+    },
+    {
+      "path": "dist/debt-indexation.mjs",
+      "bytes": 989,
+      "sha256": "527004f4d7bb52a3ffbdc780d255537280019c339f3043310ac4f0017959f8e9"
+    },
+    {
+      "path": "dist/deductions-workspace.mjs",
+      "bytes": 37952,
+      "sha256": "7291bac2ee45c48b69d79ddd537015a71d646fb387d8b81ef53a26b94b2f00a1"
+    },
+    {
+      "path": "dist/deemed-distributions.mjs",
+      "bytes": 16016,
+      "sha256": "c6a566492eddb008c7c135d1a6b10053dd946b7147d55e3d5e64c4747f5f52e1"
+    },
+    {
+      "path": "dist/deemed-workspace.mjs",
+      "bytes": 37704,
+      "sha256": "a2970a6d023e6c02b496d5caa5c0f7c25fe7360d6f07137415904ba41ed2349c"
+    },
+    {
+      "path": "dist/deposit-history-workspace.mjs",
+      "bytes": 11875,
+      "sha256": "ef14380a85f33cace869c8ec8ae0dc1955bb8b5ebfba58510347022baf852e0d"
+    },
+    {
+      "path": "dist/deposit-indexation-workspace.mjs",
+      "bytes": 8249,
+      "sha256": "405db6900627bb39c681fa003b8ee973ec3a761eb59b7510f0103c3efba65d5c"
+    },
+    {
+      "path": "dist/deposit-interest.mjs",
+      "bytes": 9979,
+      "sha256": "90b1962f20a728a4e74069721d6c732fb7ae6e55c05002fe69f56be26aa16e37"
+    },
+    {
+      "path": "dist/deposit-residency-workspace.mjs",
+      "bytes": 10861,
+      "sha256": "acb78450b41507527633990cbb2e4f95e86609a35eb97a9695aafe565669635f"
+    },
+    {
+      "path": "dist/deposit-workspace.mjs",
+      "bytes": 21042,
+      "sha256": "dd0db0e52f0bba7aca2618a911ba60925e4f4344af0d1b9f55ccaa77af8b23cf"
+    },
+    {
+      "path": "dist/depreciation-workspace.mjs",
+      "bytes": 24575,
+      "sha256": "df6e36a14f348e61dc9bbba72a596c9a52bba8e96e1ed5765634f0409af2fb74"
+    },
+    {
+      "path": "dist/depreciation.mjs",
+      "bytes": 9348,
+      "sha256": "5b9801af1a60d16a32bf00fe11be02ec8901b6728806072ee02f61a7c7fb0512"
+    },
+    {
+      "path": "dist/disability-exemption.mjs",
+      "bytes": 4292,
+      "sha256": "485c40ec8b3dcd823740e3d9fc6b3dd07001d9a86d1a708dd3f87b37dfb6d32f"
+    },
+    {
+      "path": "dist/disability-workspace.mjs",
+      "bytes": 19508,
+      "sha256": "55ee847eba1b1f7e8d4d1066c38c85b094fa6c51fba17bd75c1bf2f364a3f592"
+    },
+    {
+      "path": "dist/dividend-workspace.mjs",
+      "bytes": 19890,
+      "sha256": "2bbff8100cb1194af9b731e8f8b4f692128a1a6986a4ea0fdfdfe2438f1845b1"
+    },
+    {
+      "path": "dist/dividends.mjs",
+      "bytes": 7085,
+      "sha256": "ba26abd69c48e02c53595613ce66d8c7a51432e6e08faff948f2ffa93f138a63"
+    },
+    {
+      "path": "dist/donations.mjs",
+      "bytes": 5278,
+      "sha256": "e1ca062b0e8e773eb0c2ff4f65c3078e52f054c737e44d5c1b6084cb0e75cdf2"
+    },
+    {
+      "path": "dist/early-payment-relief-workspace.mjs",
+      "bytes": 17132,
+      "sha256": "2e006375968ca9363740ad75f0db608fc10e179deff98b3a6ab961ea07641d48"
+    },
+    {
+      "path": "dist/early-payment-relief.mjs",
+      "bytes": 10278,
+      "sha256": "6a86f919994a8822a2d15ff3d2765c2c9362981da2b252d291ef104d4755af6c"
+    },
+    {
+      "path": "dist/employee-equity.mjs",
+      "bytes": 13911,
+      "sha256": "38c5f755aea1d7b3966e5632f3c8576a0fe06624a98d9db551caddcbbf9b16ae"
+    },
+    {
+      "path": "dist/employee-loan-workspace.mjs",
+      "bytes": 13835,
+      "sha256": "4312f711a2b9607fd25c7a98707290d41cbcf0b5852d02c1597f15aa86cb5e7d"
+    },
+    {
+      "path": "dist/employee-loans.mjs",
+      "bytes": 5847,
+      "sha256": "74e7b1103a9f8af5d09baa85b272640e45288782a66688ac7e7b0127c7ff1c19"
+    },
+    {
+      "path": "dist/employer-contribution-workspace.mjs",
+      "bytes": 20033,
+      "sha256": "938c7127889e707a0863c801276e26199e6f11a02e6778aaa521c5d84ead7e22"
+    },
+    {
+      "path": "dist/employer-contributions.mjs",
+      "bytes": 10506,
+      "sha256": "4e2151cb34139d5468d517177f455376a53696f4b731b05fddb2c9f5ad49fc45"
+    },
+    {
+      "path": "dist/entity-members.mjs",
+      "bytes": 11615,
+      "sha256": "c258db8ef1d0019609e4b7a716bbb3d899dc1dcb9e1b8746e0d9a5f1980da356"
+    },
+    {
+      "path": "dist/entity-workspace.mjs",
+      "bytes": 26127,
+      "sha256": "eb4b5e7f3ad3efabc9381a24fc5c0494ea18b847572ef1046f6676353df792a2"
+    },
+    {
+      "path": "dist/equity-workspace.mjs",
+      "bytes": 25006,
+      "sha256": "99acf9098f1cf7ea65120b390af408e0a5ba430e5a8655688afe192803602d6b"
+    },
+    {
+      "path": "dist/estate-workspace.mjs",
+      "bytes": 12095,
+      "sha256": "58da9b066cba504f5c74f4f894d9183fdf728a5bab48b573fd86e098c5417112"
+    },
+    {
+      "path": "dist/estate.mjs",
+      "bytes": 5240,
+      "sha256": "ad0e1b7f250b62d9fd3891c55c348e9cecd177b8d48aa7af77b76dc6ab93b786"
+    },
+    {
+      "path": "dist/excess-expenses.mjs",
+      "bytes": 11684,
+      "sha256": "9da423aae5fd33b2345fed49bf474c057bc7e46ac895cd4576ec4a0dcb5b6a6e"
+    },
+    {
+      "path": "dist/excess-workspace.mjs",
+      "bytes": 30050,
+      "sha256": "731c21244c48d0214113e7a87383b5990c02da92f0f2a9e86d452b08314fdbad"
+    },
+    {
+      "path": "dist/exports.mjs",
+      "bytes": 3212,
+      "sha256": "105838d517032de8e4873a06a45659a18ffb708a529884bb34aac0505cf9cb5e"
+    },
+    {
+      "path": "dist/family-relief.mjs",
+      "bytes": 19829,
+      "sha256": "6c49b7a3fe7fe31a7a0e0c8a3b04d9090713f24c1ec0676408c40d84f77b465c"
+    },
+    {
+      "path": "dist/family-workspace.mjs",
+      "bytes": 53869,
+      "sha256": "8a978b0dc770e8733b4b221d7078d1d7f1c9a3c22e28f22c164ae82dd5d785d1"
+    },
+    {
+      "path": "dist/filing-duties-workspace.mjs",
+      "bytes": 16431,
+      "sha256": "d237f312165cff2c02b3ba2b5895b9340bf596984ca19f2463e95fa41c04942b"
+    },
+    {
+      "path": "dist/filing-duties.mjs",
+      "bytes": 15338,
+      "sha256": "2199cc94b4cfde529e833664a2d5dd31a1a2e068131ff94b3a6a82a86f5aeeb8"
+    },
+    {
+      "path": "dist/foreign-credit-components.mjs",
+      "bytes": 2223,
+      "sha256": "cf488effd348722f35b53d994474b26455a43a0f762b7b7658ee5ecd006f3066"
+    },
+    {
+      "path": "dist/foreign-credit-workspace.mjs",
+      "bytes": 16220,
+      "sha256": "01b619b82b84d630f76006ceca317380deefd2c6b5921a84f3124c6e6d26a3aa"
+    },
+    {
+      "path": "dist/foreign-loss-workspace.mjs",
+      "bytes": 20287,
+      "sha256": "9c99035b24263bb07451d001b1fdc9ddacaeea3125f1977399f74eedd17cee5f"
+    },
+    {
+      "path": "dist/foreign-loss.mjs",
+      "bytes": 9109,
+      "sha256": "9a9a8f23df9b97572984c89a09d20359953a75125145d179932a081c3d78020a"
+    },
+    {
+      "path": "dist/foreign-maintenance.mjs",
+      "bytes": 5196,
+      "sha256": "c204cfe347e2463e418eb6358174f327351995f3126d71cb374822c20b214676"
+    },
+    {
+      "path": "dist/foreign-social-workspace.mjs",
+      "bytes": 7851,
+      "sha256": "3cb50e0448d85a18b7e7a459b8f8f199106769426529cea774a22c7d9680a4d3"
+    },
+    {
+      "path": "dist/foreign-worker-credit-workspace.mjs",
+      "bytes": 14334,
+      "sha256": "12714cc68f75d1081c3e510c31b856aeb18eb0e453e3671f46c8f3362a7e485d"
+    },
+    {
+      "path": "dist/foreign-worker-credit.mjs",
+      "bytes": 7678,
+      "sha256": "f306ec4ea6d592a4d3a62ea9f6198674a1db63f183176117d73a1fbe8f6179f1"
+    },
+    {
+      "path": "dist/fund-entity-workspace.mjs",
+      "bytes": 22169,
+      "sha256": "ea0836e4884e364bd99f970d58ecc93623313f2446bd8285ce68111fb5d09ae2"
+    },
+    {
+      "path": "dist/holiday-reporting-workspace.mjs",
+      "bytes": 11695,
+      "sha256": "a535717dabbc8b9a96af318769bb3cb0cb8f20217cebf0d9343c201c079884d2"
+    },
+    {
+      "path": "dist/holiday-reporting.mjs",
+      "bytes": 6693,
+      "sha256": "179d5042d4db2aaf86fb72c4c5ae4fb445f97533ce1563178fb8ffb9c5bb12b7"
+    },
+    {
+      "path": "dist/income-timing-workspace.mjs",
+      "bytes": 25045,
+      "sha256": "ab54ae4ed9333527a252fd22ba4d91e0f667c177c87101342f3442b86a783fac"
+    },
+    {
+      "path": "dist/indexation-workspace.mjs",
+      "bytes": 27618,
+      "sha256": "eb16a3597e3a6c1a0f4e56f1f6e2fe881582360f6bd94b6e49e4889241314fc5"
+    },
+    {
+      "path": "dist/indexation.mjs",
+      "bytes": 15010,
+      "sha256": "a013e81758b1b4ca5965559a005bba04aa45b8599a38b16ea15a486b1e7da585"
+    },
+    {
+      "path": "dist/initial-device-workspace.mjs",
+      "bytes": 7863,
+      "sha256": "8356ccdb250d89be93c218a482f6f03e989ce1e37b9eea625390fd0d8d1d43f7"
+    },
+    {
+      "path": "dist/initial-device.mjs",
+      "bytes": 4817,
+      "sha256": "e48244aae08b63fdab91a4c8b5a22311d445c5b70fe8e7fb16b7d713623d7a32"
+    },
+    {
+      "path": "dist/insurer-components.mjs",
+      "bytes": 13820,
+      "sha256": "0d29e320b74cd34168886341f18f0ba040c64c1031456c38c6c19b6edfeeecd3"
+    },
+    {
+      "path": "dist/insurer-workspace.mjs",
+      "bytes": 35054,
+      "sha256": "a9614b801f52bb924da542a84c4a136f80604fc9ec9a1c3246e3b747e6596ae7"
+    },
+    {
+      "path": "dist/investment-relief-workspace.mjs",
+      "bytes": 27205,
+      "sha256": "f0eb9c8fc24ce9370d596faea802ea8f724d0f5d6e892afd821598aeb03999ba"
+    },
+    {
+      "path": "dist/investment-relief.mjs",
+      "bytes": 11183,
+      "sha256": "ba7cf08d3edd920cabd062a09c30216662ee749383c3b0bb2a907a8cad312690"
+    },
+    {
+      "path": "dist/investment-workspace.mjs",
+      "bytes": 13054,
+      "sha256": "5c193e0274e70096c5d4643c16920d33c6dff13efaba7ecb8d19fbc315b2f30d"
+    },
+    {
+      "path": "dist/investments.mjs",
+      "bytes": 4503,
+      "sha256": "852e2ef6d9364faddcc7b23a304b82b4cc49323dd3ddba846ae73d8470f56210"
+    },
+    {
+      "path": "dist/lazy-panels.mjs",
+      "bytes": 833,
+      "sha256": "cde79eab2c26d869df31c9aa397c7237c393abe2c419d3c0b56f55789043a316"
+    },
+    {
+      "path": "dist/lease-payments-workspace.mjs",
+      "bytes": 13061,
+      "sha256": "fa2690fd8e2a9bed48d33153c44154fe89b8910546ecb3da379425f7405bebf3"
+    },
+    {
+      "path": "dist/lease-payments.mjs",
+      "bytes": 6966,
+      "sha256": "b93924741c44e392254860a42fad08ad715271c05ff243696ca91bbeb0cca748"
+    },
+    {
+      "path": "dist/leasehold-adaptation-workspace.mjs",
+      "bytes": 12508,
+      "sha256": "4c1a79cef014ea8268a2aa947e1002d46d112553bcd77655c4483ac07fc1cece"
+    },
+    {
+      "path": "dist/leasehold-adaptation.mjs",
+      "bytes": 6257,
+      "sha256": "91384c1ea9f6c53fd5a4103c66a5a2fc28ecf2c08ec3e142e3cd7ce460e89465"
+    },
+    {
+      "path": "dist/legacy-deposit-exemption-workspace.mjs",
+      "bytes": 5570,
+      "sha256": "5ef49e09c7cd42f157be3241ef16a1524e00d6aca4551e076de2daf3aeb7af8f"
+    },
+    {
+      "path": "dist/legacy-deposit-exemption.mjs",
+      "bytes": 944,
+      "sha256": "94defba94f9d2a3b2aa4ae7a0180061890790cbcc12f69c6e12034d0c0b18c61"
+    },
+    {
+      "path": "dist/locality-evacuation.mjs",
+      "bytes": 5916,
+      "sha256": "ec6e37e0077c7780722fabd972a326ff57bcf7e91fadfa507ba296aace8d464b"
+    },
+    {
+      "path": "dist/locality-restriction-workspace.mjs",
+      "bytes": 13395,
+      "sha256": "9ab3b961be7d8051346fd9f5aed1e1b3c83e17698b474fb594ee603cbaeff4d0"
+    },
+    {
+      "path": "dist/locality-restriction.mjs",
+      "bytes": 6137,
+      "sha256": "78bf0a415b2e38bc67dfbbd17d7fccf22fbeaabd794d3b2bcaccb713c535f7da"
+    },
+    {
+      "path": "dist/long-projects-workspace.mjs",
+      "bytes": 25934,
+      "sha256": "3aa6571d25ef51a960290b2d3bb355290ec49094e859e762781f012557996e96"
+    },
+    {
+      "path": "dist/long-projects.mjs",
+      "bytes": 10906,
+      "sha256": "dc77e06cb80972efe09be14847613695f7896f6b0775d842debb68c5aa31d8fa"
+    },
+    {
+      "path": "dist/loss-workspace.mjs",
+      "bytes": 3893,
+      "sha256": "4213212237e9c5294e980a22c364bfdbef0e39acd3106b90e7d05a7965778181"
+    },
+    {
+      "path": "dist/losses.mjs",
+      "bytes": 3419,
+      "sha256": "ac9577ca2fd1c1947eb0d96e3f7cc6265a11fe67936cbfee39bb094be7008688"
+    },
+    {
+      "path": "dist/maintenance-workspace.mjs",
+      "bytes": 14461,
+      "sha256": "9e561b1e8cb322d2bfeed41a5d06d5d852347ebf312bf247ed87d611164d5d63"
+    },
+    {
+      "path": "dist/micro-eligibility-workspace.mjs",
+      "bytes": 20185,
+      "sha256": "d97690d2f986c10e10e2c4710e60a5214577a30ff3c8b55ff46a181c37038dd6"
+    },
+    {
+      "path": "dist/micro-eligibility.mjs",
+      "bytes": 14331,
+      "sha256": "5149692f957119b3181da3a0d2887182566f1a1fd389de86d58f49f6247a6556"
+    },
+    {
+      "path": "dist/mutual-fund-workspace.mjs",
+      "bytes": 26934,
+      "sha256": "0efa89f24899a90f9c20d35cc4a041ae928a8e8a637464ec4e27055f3c651c5d"
+    },
+    {
+      "path": "dist/newcomer-earned-income.mjs",
+      "bytes": 4821,
+      "sha256": "f0938f63286e46744765af25372b28b3ae534a2af95c54ed1679244460ba0aa1"
+    },
+    {
+      "path": "dist/newcomer-earned-workspace.mjs",
+      "bytes": 10908,
+      "sha256": "ec0f6cd267a6ad78250e610d90e57f0089b52a6c5bd87bf934527933195a5dbb"
+    },
+    {
+      "path": "dist/newcomer-reporting-workspace.mjs",
+      "bytes": 16766,
+      "sha256": "c4dfe260d7c73458a79fd5127a5a0aa3b325883ffda5d789b39b22ea3a138f05"
+    },
+    {
+      "path": "dist/newcomer-reporting.mjs",
+      "bytes": 13610,
+      "sha256": "960acd98b51bc38f52fe83b46075a403ed9356ed5dac4fdb905e776b08c6dc27"
+    },
+    {
+      "path": "dist/nonresident-withholding.mjs",
+      "bytes": 11746,
+      "sha256": "24bbad35c0f7ad6f17c92d876b65216861950f7d10d7154bd42d6d9d4478120a"
+    },
+    {
+      "path": "dist/nonresident-workspace.mjs",
+      "bytes": 20845,
+      "sha256": "45e5192b6516064ebab19fc0959056fc6ecab480bfd85c60db42888aa8ae51c5"
+    },
+    {
+      "path": "dist/notice-service-workspace.mjs",
+      "bytes": 18851,
+      "sha256": "653af375f153fa732c518e5feacdc0b4745c1ddd1f69d7c0e5edadd6d2837b1d"
+    },
+    {
+      "path": "dist/notice-service.mjs",
+      "bytes": 12912,
+      "sha256": "f14eda69f0d08b1da304011aa5593abc2e9c048c6969a5abf3975266bf8103ce"
+    },
+    {
+      "path": "dist/payroll-rounding.mjs",
+      "bytes": 4492,
+      "sha256": "b3185171863f2ef07449e5de5999c48c6f96b0cd5b9896a773c29b437ce44b63"
+    },
+    {
+      "path": "dist/pension-advice-workspace.mjs",
+      "bytes": 5379,
+      "sha256": "379166d893b6533193524d124492b6a576ab4e28091f25071dcc8df4c4f10bd8"
+    },
+    {
+      "path": "dist/pension-relief.mjs",
+      "bytes": 11886,
+      "sha256": "4ed11dfb170536397588afea70eca0b92cb59f253a0cfbf0295e00d7fcbb75a4"
+    },
+    {
+      "path": "dist/pension-transfer-workspace.mjs",
+      "bytes": 18524,
+      "sha256": "2b80a6aab9a1355c60e46b782a0f53e1f251018711f557284f8322553e552e43"
+    },
+    {
+      "path": "dist/pension-transfer.mjs",
+      "bytes": 6754,
+      "sha256": "e8c694fada9387260f0a9211ee9cf81563bc9a85babe2c30aaf682a6547439b6"
+    },
+    {
+      "path": "dist/pension-workspace.mjs",
+      "bytes": 31731,
+      "sha256": "2516e773cb4a0da2377ab35b38424c7e487c42e5e5aeb769b03b6a4ef5177671"
+    },
+    {
+      "path": "dist/period-credits.mjs",
+      "bytes": 8344,
+      "sha256": "afb472d2b4f797122f429c830d74e549f5cec3660b831c9695a30b5c2dea269a"
+    },
+    {
+      "path": "dist/period-workspace.mjs",
+      "bytes": 31761,
+      "sha256": "cbd467624d8b26869b4d2a5a7db254beb41693b3174a51d5f6056d6e5af970f6"
+    },
+    {
+      "path": "dist/planning.mjs",
+      "bytes": 5600,
+      "sha256": "37bed69210ab5123d3cf8d24cad723552e984d02d507549f6f4dcf1ef824aef3"
+    },
+    {
+      "path": "dist/points-workspace.mjs",
+      "bytes": 13548,
+      "sha256": "7e1e01d24f08913c6e0f4def722e80b61cc215cf6f1719d9155c44e3fa2b8022"
+    },
+    {
+      "path": "dist/preferred-dividend-workspace.mjs",
+      "bytes": 5180,
+      "sha256": "8ebe04d33f697bc3e3f271109daab5d58029757aacc40d439f1afde3002925ec"
+    },
+    {
+      "path": "dist/preferred-dividend.mjs",
+      "bytes": 545,
+      "sha256": "8021aedd627b77ea79596a2eae3ea6a9d88193ae056920186198f758ab96e5ab"
+    },
+    {
+      "path": "dist/prize-workspace.mjs",
+      "bytes": 22011,
+      "sha256": "42466658beb34dfa53191cc5983f09e1c79fa7f577ddd50f37edb62688b7a01e"
+    },
+    {
+      "path": "dist/prizes.mjs",
+      "bytes": 9093,
+      "sha256": "c01e30133bfa0bf7def7d3829ef06708d398d9888be5f8dfdfba9505f0be6412"
+    },
+    {
+      "path": "dist/procedure-workspace.mjs",
+      "bytes": 27870,
+      "sha256": "64b659519fe84ee79eb6253c7291f232b1d596fe9a73c590ef1617b26fdcea98"
+    },
+    {
+      "path": "dist/procedure.mjs",
+      "bytes": 34448,
+      "sha256": "e289fd5ecb7cb29de448efefa4b85ac1718c9337b79c0ba836b54e9d1f1d3c77"
+    },
+    {
+      "path": "dist/protected-tenancy-workspace.mjs",
+      "bytes": 15841,
+      "sha256": "bf635055c049769734e37e492a0534cee0d87f431b222526d989061853eeb5fd"
+    },
+    {
+      "path": "dist/protected-tenancy.mjs",
+      "bytes": 7237,
+      "sha256": "a4fad160879df4da015c71ea936c9f06876da7dcd6833be9236f2a12c415c696"
+    },
+    {
+      "path": "dist/provider-indexation.mjs",
+      "bytes": 2673,
+      "sha256": "8f82b7278af7e8ec073a39921176bd193c8bf1f2a93d6c237a816dd4e614ae0a"
+    },
+    {
+      "path": "dist/real-estate-replacement-workspace.mjs",
+      "bytes": 16773,
+      "sha256": "0b97b7e982958ac7f1fe4be50c1a182f8e1b1ca23e9326e8545feb60d776f89b"
+    },
+    {
+      "path": "dist/real-estate-replacement.mjs",
+      "bytes": 8418,
+      "sha256": "156fb3c4431f13a18a35a15c38f18f5150e6a7ad1f7cf116b46ebb727d7bd609"
+    },
+    {
+      "path": "dist/refund-cpi-publications.mjs",
+      "bytes": 2545,
+      "sha256": "1b45c5be66afe811e39232c898f0dd8853f10e1ec2f5d78ca6f247935d30a452"
+    },
+    {
+      "path": "dist/refund-hold.mjs",
+      "bytes": 5328,
+      "sha256": "40476f01e9bd86844dfd394c9abae2e5bcc3c7ac1b28716770640026729edd8a"
+    },
+    {
+      "path": "dist/refund-interest.mjs",
+      "bytes": 1839,
+      "sha256": "375099340a3c05d8fe99eadc23e8f31b201c1f629ea888cd3d5208ed80125aea"
+    },
+    {
+      "path": "dist/reit-workspace.mjs",
+      "bytes": 13057,
+      "sha256": "475dd32a5e5be60f09217ff5ea84b11cae873584a45a0e26b22161cdcd148960"
+    },
+    {
+      "path": "dist/reit.mjs",
+      "bytes": 1090,
+      "sha256": "d0987268f609e449d68a3d4d23c5006a22836ad2c990faab89be9e683562c30b"
+    },
+    {
+      "path": "dist/rental-comparison-workspace.mjs",
+      "bytes": 21740,
+      "sha256": "d931fd62153ba3eba1160cc2f382049b8c62d5138629a34ca38570a3a7e909ae"
+    },
+    {
+      "path": "dist/rental-comparison.mjs",
+      "bytes": 6440,
+      "sha256": "17dd99990eb9be54df1723d2864f2a02a042e92f6df371fdb2182554acbf298a"
+    },
+    {
+      "path": "dist/rental-workspace.mjs",
+      "bytes": 13192,
+      "sha256": "648a2381982983cc9142aaace9a53896447ad6ef7386c95720a864f19b1da4a4"
+    },
+    {
+      "path": "dist/rentals.mjs",
+      "bytes": 4647,
+      "sha256": "c8e0af8f0fdb292807046c5cf3b4c9c3344075c1b76b7411c40fed3c0829f43d"
+    },
+    {
+      "path": "dist/replanting-workspace.mjs",
+      "bytes": 7544,
+      "sha256": "23d193ef977759171e5c50a61311b463b3c71fd5de151456027dc08cecaa29a2"
+    },
+    {
+      "path": "dist/replanting.mjs",
+      "bytes": 3757,
+      "sha256": "79127e2fb8aa16eedf74eedf7869eb8f678498b63a9215f0ffc869abc31e46c6"
+    },
+    {
+      "path": "dist/reporting-components.mjs",
+      "bytes": 2271,
+      "sha256": "955d8842d29b39c1c2d764fa701ddaa3aef3c500a5c9345a882d4a27ccf7f907"
+    },
+    {
+      "path": "dist/reporting-routes.mjs",
+      "bytes": 5944,
+      "sha256": "fec7598d49146519734fe0323222181c72836642608da2bf0f715c7867efb812"
+    },
+    {
+      "path": "dist/reporting-workspace.mjs",
+      "bytes": 15400,
+      "sha256": "ee3aa0dfe43690f43d40efa3567f149673476f16e719c57c9d38d5108800d90e"
+    },
+    {
+      "path": "dist/representative-duties.mjs",
+      "bytes": 21839,
+      "sha256": "80bd54bc5068033f095070ba636aae71c175b592a8516ef8e92eba3adbfc1f57"
+    },
+    {
+      "path": "dist/representative-workspace.mjs",
+      "bytes": 20153,
+      "sha256": "47b729ebe7fb4b5699798d18ebe75f834546eb9812f67992aadb44709a65acbb"
+    },
+    {
+      "path": "dist/research-donations.mjs",
+      "bytes": 8066,
+      "sha256": "a006a035c04e074cb1d3832555983d2a81c8ec93c6d7c3105f486a8cbf7457bc"
+    },
+    {
+      "path": "dist/research-workspace.mjs",
+      "bytes": 21132,
+      "sha256": "e6fc4e37affa41a08572cc5908831fd8c0b46668c2ad37b9e4e55022f58676c4"
+    },
+    {
+      "path": "dist/restructuring-components.mjs",
+      "bytes": 2515,
+      "sha256": "22796d4ef20e8caf834df251b716fde525d081db38e141dcefea3fc997f3f709"
+    },
+    {
+      "path": "dist/restructuring-routes.mjs",
+      "bytes": 7831,
+      "sha256": "ea7fdb2884cc59a156a3cdd45c946355fe98a6cb22b9b3fd559c0df37b074bd3"
+    },
+    {
+      "path": "dist/restructuring-workspace.mjs",
+      "bytes": 23975,
+      "sha256": "5b57ec557b4883702562d7256559ff206d378144f824bc51dd24d67bcb85691d"
+    },
+    {
+      "path": "dist/retired-income-workspace.mjs",
+      "bytes": 17515,
+      "sha256": "d1a4fe6403c02a22858b7aef30b3ef21fcf9454bd38b51dd9d87d3d92473cebc"
+    },
+    {
+      "path": "dist/retired-income.mjs",
+      "bytes": 5448,
+      "sha256": "b2b9dd31de59a9ff9fd6fc5e71bbdc606aef28581bedef927bed7d5ac688f491"
+    },
+    {
+      "path": "dist/retirement-workspace.mjs",
+      "bytes": 8835,
+      "sha256": "486f641d9a6479285b199b1fe76a333dd21f3e0c0acb41c58b4cb014b640a7e5"
+    },
+    {
+      "path": "dist/retirement.mjs",
+      "bytes": 4041,
+      "sha256": "f1cd3a8b09c563dc076a5d834c19b72feb858982d7e072aa36661a2107fb5cd9"
+    },
+    {
+      "path": "dist/rights-routes.mjs",
+      "bytes": 13146,
+      "sha256": "0af620e9f38d49f12dcf6429bcf7fde17d227f83ef4a075d7a5c19d5b192c937"
+    },
+    {
+      "path": "dist/rights-workspace.mjs",
+      "bytes": 12596,
+      "sha256": "0ab9555692531efa93f04266356f6a07b7fdfae583d82b933d35fb4b24b27399"
+    },
+    {
+      "path": "dist/ruling-fee-workspace.mjs",
+      "bytes": 8459,
+      "sha256": "f3edb1f0287c84cc7eacc5210cece051db9636e4d908d7b12d22bb89db98f378"
+    },
+    {
+      "path": "dist/savings-plan-authority-workspace.mjs",
+      "bytes": 5789,
+      "sha256": "5f581a03c42616c251f31764ca5a9882ce0b92042f0ba3097407596c57bf59a7"
+    },
+    {
+      "path": "dist/savings-plan-authority.mjs",
+      "bytes": 1703,
+      "sha256": "494a2eebba414652cd3d360a5cf750f5801e20c9c878cc047f625613af4baad2"
+    },
+    {
+      "path": "dist/section20-equipment-workspace.mjs",
+      "bytes": 12659,
+      "sha256": "3f7eea4727f76b4fedfedbce25ba38f091e0cbfabdab16a276f50be0fb2a6336"
+    },
+    {
+      "path": "dist/section20-equipment.mjs",
+      "bytes": 6478,
+      "sha256": "0155440ac56e4a797539de7144a4de0f0560b6523bde03ddbec0166bc23b1782"
+    },
+    {
+      "path": "dist/severance-workspace.mjs",
+      "bytes": 24849,
+      "sha256": "97217a8809c04fdee9b21f5f12498ae6065099cf4cc8f0595131fa33ac4ac451"
+    },
+    {
+      "path": "dist/severance.mjs",
+      "bytes": 5580,
+      "sha256": "9f0a7c56755ab9bfafea18da1b3d795f46231a23c663e690865c3a41db4f29b9"
+    },
+    {
+      "path": "dist/small-business-workspace.mjs",
+      "bytes": 19902,
+      "sha256": "ce77a861b34e8cbe32910330daa9e93d7a90ddd86463016a4fb553c40d00d0f8"
+    },
+    {
+      "path": "dist/small-business.mjs",
+      "bytes": 3197,
+      "sha256": "c83cd1bc53aebdfe386afb3ee661b7d1ec10533fbb37189f5d2839a888402a96"
+    },
+    {
+      "path": "dist/special-period-workspace.mjs",
+      "bytes": 19716,
+      "sha256": "aaf59cdc427b334cc1fcca36d6eddc15304fc3a61f596c3d18d53438c076625f"
+    },
+    {
+      "path": "dist/special-period.mjs",
+      "bytes": 13016,
+      "sha256": "8999aaec049c49d1087442dcefdd85b3067ce1d02874c563bad53b58f4b0900d"
+    },
+    {
+      "path": "dist/special-rate-income.mjs",
+      "bytes": 8789,
+      "sha256": "43bc915ec51f4152ca017ac9f575397025def93329ae5336db88217ea1a1ece0"
+    },
+    {
+      "path": "dist/special-rate-workspace.mjs",
+      "bytes": 21443,
+      "sha256": "e46d4f41e8e85b81a935de276d8f425ebe23be404a59c1468095d19ab0583d2e"
+    },
+    {
+      "path": "dist/special-routes.mjs",
+      "bytes": 6252,
+      "sha256": "8ee9b59186ecece11dcf13a84f0817b55c361fa986a499a5cbcd5836701dadb1"
+    },
+    {
+      "path": "dist/special-workspace.mjs",
+      "bytes": 12123,
+      "sha256": "8069c068afebd2986081e9dcc1fdeda155427e8c7b12b8c8bcc289fdb53efe88"
+    },
+    {
+      "path": "dist/state-loan-workspace.mjs",
+      "bytes": 9962,
+      "sha256": "9b702dc13c3f16fa87671cac9e37d2581a97bc1b25a5bd8d1b47ffcb6f1bda9a"
+    },
+    {
+      "path": "dist/study-credit.mjs",
+      "bytes": 4137,
+      "sha256": "d32c38235744358110abe54680597d5a8dfccd9c989801e06ec708ed0b1f863e"
+    },
+    {
+      "path": "dist/study-fields.mjs",
+      "bytes": 10725,
+      "sha256": "f67392496646b3b3f3ee117e8192811fa008a7352e4f5d149b4aa39e40689b5d"
+    },
+    {
+      "path": "dist/tax.mjs",
+      "bytes": 7794,
+      "sha256": "73ab0dfe61ffce14e85c8cb34cf07cc3cd644a96d718e2dd26370d42b6008eba"
+    },
+    {
+      "path": "dist/transparent-company-workspace.mjs",
+      "bytes": 4530,
+      "sha256": "678db784684e2952832779346c4970d6d4c45767b784a686e0fc58ca5b2ca21f"
+    },
+    {
+      "path": "dist/trust-components.mjs",
+      "bytes": 2152,
+      "sha256": "e1054c74adb955f8d1312526c91d8bef70f7f7fbb96754f232691d81b6527b64"
+    },
+    {
+      "path": "dist/water-sales-workspace.mjs",
+      "bytes": 5999,
+      "sha256": "0ffacab53b475006f9c88bfd1678e7e38dbe8f3ca8d51ed4b093a023e4f7c293"
+    },
+    {
+      "path": "dist/withdrawal-component.mjs",
+      "bytes": 1133,
+      "sha256": "02399689543849ff376c503901a6c918a99557e5e02fec623ea5c7002145a804"
+    },
+    {
+      "path": "dist/work-relief-workspace.mjs",
+      "bytes": 89406,
+      "sha256": "26f179f9b469009c427320720ce07d2176018bacf1542405180381f5d2fb82e9"
+    },
+    {
+      "path": "dist/work-relief.mjs",
+      "bytes": 14680,
+      "sha256": "f4b02b9e95ba6ad7d509c02efda5583f9a325cceaef75f368245861c89db1d46"
+    }
+  ]
+}

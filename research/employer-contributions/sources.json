@@ -1,0 +1,54 @@
+{
+  "checked": "2026-11-07",
+  "documents": [
+    {
+      "path": "dist/legal/form134-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc134-2025.pdf",
+      "hosting": "Official Tax Authority form",
+      "scope": "Both actual PDF pages and every calculation line/footnote read and rendered/visually checked. Prints taxyear2025, revision12.2025. Web-accessible extraction has misleading headings, teacher wording and reversed signs; actual image/text controls this implementation.",
+      "bytes": 392893,
+      "sha256": "ca4f5486ead70226d3ee04ed3a095b044e2fbe791d5ee3fc3373ac43777c1f5e"
+    },
+    {
+      "path": "dist/legal/employer-contribution-circular04-2019.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/hor0419/he/IncomeTax_hor4-2019.pdf",
+      "hosting": "Official Tax Authority circular",
+      "scope": "PDF1–5 read for context; PDF2 visually inspected. Historical 2019 amounts and old-fund/top-up exceptions; not a current numerical preset. Web retrieval403; direct authorized download succeeded.",
+      "bytes": 687153,
+      "sha256": "ff217ebe158263f8a2486f2f201d2582f1095448d0643ef860a9e1a28fb4629c"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "hosting": "Official Tax Authority guide",
+      "scope": "PDF31/printed29 deposit guidance and PDF61/printed59 income-protection discussion and 200000/10000/9000=>5000 example, read/rendered/visually inspected.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-payroll2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "hosting": "Official Tax Authority payroll booklet",
+      "scope": "PDF12 reference limits only; no 2026 Form134 is inferred.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "hosting": "Official-hosted statutory consolidation",
+      "scope": "Sections3(e)/3(e3),32(14) read with captured structured Hebrew. Selected annual-form arithmetic does not close general statutory rate, period, policy or regulation review.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    }
+  ],
+  "discoveryOnly": [
+    "Wikisource provident-fund regulations for cross-references only; not substituted for verified original implementing instruments."
+  ],
+  "openQuestions": [
+    "Relation between section3(e3) statutory contribution-rate definition, actual arrangement and printed7.5% annual Form134method",
+    "Printed8.33% regular-severance annual arithmetic versus literal1/12 and separately published annual ceiling",
+    "Nontrivial equality when both insurance lines13and14arezero; printed positive-only final branches leave a gap",
+    "General monthly valuation, all collective-agreement constraints, old-fund exceptions, severance top-ups, other years and complete implementing-instrument/effective-date reconciliation"
+  ]
+}

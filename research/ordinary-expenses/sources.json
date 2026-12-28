@@ -1,0 +1,155 @@
+{
+  "checkedOn": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "research/ordinary-expenses/form1320-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1320-2025.pdf",
+      "bytes": 340758,
+      "sha256": "d4c4b94ac363b9de0c27d8df646461fac05e5578b6bd6f9bf81a726c13366ddc",
+      "readScope": "Read both extracted pages and personally visually inspected both pages. Printed revision12.2025."
+    },
+    {
+      "path": "research/ordinary-expenses/circular03-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-090226-1/he/IncomeTax_professional-directives-090226-1.pdf",
+      "bytes": 216832,
+      "sha256": "97c69ffb146053b1f7a4fa720a057e623ab32837494598fd20988cbe7f4c66fc",
+      "readScope": "Read PDF1-4 in full and relevant invoice commencement discussion PDF7. Personally visually inspected PDF3-4. Reporting/digitisation discussion PDF5-7 only bounded excerpts; no comprehensive VAT-law audit."
+    },
+    {
+      "path": "research/ordinary-expenses/vat-invoices01-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-071225-1/he/vat_inst-071225-1.pdf",
+      "bytes": 255045,
+      "sha256": "b3f92e3a46e7d39917c57ed2170c4d00e469768ea9866ccc0ef47fd1fe16902d",
+      "readScope": "Read extracted PDF1-3; personally visually inspected PDF1. Other operational application/API/permission pages not relied on."
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Retained shared original, not downloaded anew here. Read PDF76-78 and81-82 in full; read ordinary expense category sections on PDF79-80, excluding full overseas-worker detail. Personally visually inspected PDF76,78,82. No whole-guide audit."
+    },
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Retained shared official-hosted original. Personally visually inspected PDF34 (17),41 (32end),42 (32A/33). Full structured17/18/30/31/32A/33 and selected32opening/14-18 read. No comprehensive amendment/regulation audit."
+    },
+    {
+      "path": "dist/legal/ordinance.json",
+      "url": null,
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "Read complete structured17,18,30,31,32A,33,87D and87E plus32opening and14-18. Unofficial transcription, not an independent official source."
+    },
+    {
+      "path": "research/ni-deduction/form1301-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "bytes": 1745508,
+      "sha256": "4a08b47df48805e1577e72c34d0d0b9bc9630499093666e0bfa1585983c87c2a",
+      "readScope": "Shared original captured by NI research agent, not downloaded anew by this agent. Read extracted personal deduction section on actual PDF3, confirming training/disability/NI separate from1320. No whole1301audit."
+    },
+    {
+      "path": "research/ordinary-expenses/circular03-page3.png",
+      "url": null,
+      "bytes": 240533,
+      "sha256": "6278f5805a2230282cefcc1d4afca552997a2581910f7be838f5e0543bb24274",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/circular03-page4.png",
+      "url": null,
+      "bytes": 258891,
+      "sha256": "8c4de45db94c4adffad88845d9ff417383a83e06079d317ebc09d099fb61f3cc",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/form1320-back.png",
+      "url": null,
+      "bytes": 134401,
+      "sha256": "b3fe860b7f0c68fde8313318879d2d7231dac989e853c98194c1013c6b3b4a6f",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/form1320-front.png",
+      "url": null,
+      "bytes": 253635,
+      "sha256": "9cbcd005ceb68db00e7bcb6e51fb784c516866e935d041dfdbec8c45b82f5bef",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/guide-76.png",
+      "url": null,
+      "bytes": 397743,
+      "sha256": "373823e2b53a4604c657019b539bd574d5aa7cd411971bc03162075aee9cf7c4",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/guide-78.png",
+      "url": null,
+      "bytes": 413516,
+      "sha256": "31eba153c4144c9e237d2b2738f73e4c5510e5cfcbede885868e81b6c45542fd",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/guide-82.png",
+      "url": null,
+      "bytes": 409697,
+      "sha256": "12f091155d131a2697feb5a79e6dc18d61a2a5716943d60b798f6382a72f2e78",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/law-17.png",
+      "url": null,
+      "bytes": 293095,
+      "sha256": "4b6b475c40a285b77b84a395a9cc545c0c0b753e9eaee267b82618a29426f025",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/law-32a-33.png",
+      "url": null,
+      "bytes": 333002,
+      "sha256": "46f6cc900bb9cb7ed07bcaa941c7f1cf58843a8165ef3afafe64d2bb08ab2a3f",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/law-32a.png",
+      "url": null,
+      "bytes": 347788,
+      "sha256": "b7752549b385ce32a40256c8dc348b555b960f40b0e96bc58563fe3cb25c09bc",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    },
+    {
+      "path": "research/ordinary-expenses/vat-invoices-page1.png",
+      "url": null,
+      "bytes": 167664,
+      "sha256": "195a8bc9175d638e6c8ed3513fa8519e913d7df74c51a8643b0b6da7232fcd9e",
+      "readScope": "Derived proof image personally visually inspected; page indicated by filename."
+    }
+  ],
+  "uncaptured": [
+    {
+      "url": "https://www.gov.il/he/service/reporting-and-payment-2025-annual-tax-report-for-individuals",
+      "status": "Official indexed annex/service text read; directwebopen403. Actual1320original successfully captured separately."
+    },
+    {
+      "url": "https://www.gov.il/he/pages/pa240525-1",
+      "status": "Current official indexed notice read:24May2026confirms1June2026threshold change. OriginalHTMLnotcaptured."
+    },
+    {
+      "url": "https://www.gov.il/he/service/request-assignment-number-for-tax-invoice",
+      "status": "Official indexed service text read, corroborating2025/2026thresholds andJune1date; originalHTMLnotcaptured."
+    },
+    {
+      "url": "https://www.gov.il/he/pages/faq-small-business-owner",
+      "status": "Official indexedFAQread for30%instead of actualexpense rule; direct87Dtext independently read. OriginalHTMLnotcaptured."
+    }
+  ],
+  "sourceDifferences": [
+    "Circular03/2026PDF7says31May2026for second allocation threshold step; dedicatedVAT01/2025PDF1andcurrentofficialnotice/service say1June2026.",
+    "2025annualguidePDF82containsprinted2025initial-deductiondiscussion with2021amount footnote and2024stale software line; do not adopt as universal2025/2026rates."
+  ],
+  "scope": "Bounded ordinary individual expense/profit preparation and compliance evidence. No every-category allowance, automatic VAT/rate/eligibility decision or complete expense regulations audit."
+}

@@ -1,0 +1,120 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "research/cross-border/payments-declaration-expansion2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/pa161225-2/he/public_announcment_pa161225-2.pdf",
+      "date": "2025-12-15",
+      "hosting": "official",
+      "bytes": 117049,
+      "sha256": "8c7cbc581257c719552762dbb4d999c5400927dddd69777c1457cef1b0f20c7b",
+      "pages": 1,
+      "readPages": [
+        1
+      ]
+    },
+    {
+      "file": "research/cross-border/form2513-2.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/pa161225-2/he/public_announcment_pa161225-2-2.pdf",
+      "date": "2025-12",
+      "hosting": "official",
+      "bytes": 458979,
+      "sha256": "9df02c890c27f4ba0fb4619a98e98ca737eeec8e382c527257ba2bf2dd3679e5",
+      "pages": 2,
+      "readPages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "research/cross-border/form2513.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc-declaration-payment-foreign-resident/he/Service_Pages_Income_tax_itc2513.pdf",
+      "date": "2004-09",
+      "hosting": "official",
+      "bytes": 29582,
+      "sha256": "6c9fab9bac2b045cc8da4b2cb88d549a683aced10217ce01a2e4c63644a9e7f1",
+      "pages": 1,
+      "readPages": [
+        1
+      ]
+    },
+    {
+      "file": "research/cross-border/overseas-work2018-gazette-mirror.pdf",
+      "url": "https://www.hmercaz.global/Media/Uploads/PDF/Income%20tax%20authorities%20with%20income%20abroad.pdf",
+      "date": "2018-05-06",
+      "hosting": "third-party-mirror-of-original-gazette",
+      "bytes": 43552,
+      "sha256": "c05b56a692ada60b066abd7d8f6564238ad855db5c818122c6915da9fa807720",
+      "pages": 6,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "file": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "date": "2025-guide",
+      "hosting": "official",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "pages": 152,
+      "readPages": [
+        42,
+        80
+      ]
+    },
+    {
+      "file": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "date": "2026-04",
+      "hosting": "official",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "pages": 32,
+      "readPages": [
+        13
+      ]
+    },
+    {
+      "file": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "date": "2026-06-21-consolidation",
+      "hosting": "official",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "pages": 165,
+      "readPages": [
+        66,
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    }
+  ],
+  "scope": "23 scoped section explanations, five preparation paths, all ten captured bank-declaration payment/evidence categories, two official form cards and one independently verified single-cohort credit component. Not a comprehensive legal review.",
+  "serviceEvidence": {
+    "url": "https://www.gov.il/he/service/itc-declaration-payment-foreign-resident",
+    "verified": "Current read-only service text requires payment-nature evidence and waiting for actual approval; attachment is a visually checked 2513/1 template dated September 2004."
+  },
+  "conflicts": [
+    "2025 overseas guide PDF p80: four-month heading, eight-month change in body; 2018 original amendment supports changed definition and distinct commencement/2018 option.",
+    "Guide overseas housing/education narrative and amounts are not reconciled with current complete schedules; no automatic deduction.",
+    "Annual guide athlete-regulation year label differs from the structured annotation; complete regulations/duration/treaty reconciliation pending.",
+    "2513/2 first-page and second-page footer include CRS, but general second-page introduction says treaty country. Letter dated 15 December 2025 governs the described expansion with cumulative conditions.",
+    "Ordinary service named 2513 links older form labelled 2513/1, September 2004.",
+    "67I declining-index interpretation, multiple cohorts and final-tax interaction remain outside the limited component."
+  ],
+  "pending": [
+    "Complete regulations and index/country schedules",
+    "Current treaty interpretation, precedence and eligibility for any actual transaction",
+    "Full residence, control/beneficial entitlement, company or person qualification",
+    "All comprehensive legal/effective-date reviews and final tax calculations"
+  ]
+}

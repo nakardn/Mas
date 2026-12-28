@@ -1,0 +1,151 @@
+{
+  "checked": "2026-11-06",
+  "pointValue": {
+    "monthly": 242,
+    "annual": 2904
+  },
+  "published": [
+    {
+      "id": "guide-discharge-2025",
+      "source": "2025annualguidePDF69",
+      "discharge": "2022-08-31",
+      "serviceMonths": 30,
+      "year": 2025,
+      "firstEligible": "2022-09",
+      "lastEligible": "2025-08",
+      "eligibleMonths": 8,
+      "sourceProves": "Actualdates/service/8months. Monetaryarithmeticbelowderivedindependently.",
+      "derived": {
+        "monthlyEquivalent": 2,
+        "pointMonths": 16,
+        "annualPointsNumerator": 4,
+        "annualPointsDenominator": 3,
+        "nominal": 3872
+      }
+    },
+    {
+      "id": "knesset-modern-total",
+      "source": "Knesset15July2025PDF2",
+      "stages": [
+        {
+          "months": 12,
+          "monthlyEquivalent": 1,
+          "nominal2025": 2904
+        },
+        {
+          "months": 18,
+          "monthlyEquivalent": 3,
+          "nominal2025": 13068
+        },
+        {
+          "months": 12,
+          "monthlyEquivalent": 2,
+          "nominal2025": 5808
+        },
+        {
+          "months": 12,
+          "monthlyEquivalent": 1,
+          "nominal2025": 2904
+        }
+      ],
+      "months": 54,
+      "pointMonths": 102,
+      "annualPoints": 8.5,
+      "nominal2025": 24684
+    }
+  ],
+  "constructed": [
+    {
+      "id": "immigrant-sep2022-2025",
+      "arrival": "2022-09",
+      "year": 2025,
+      "conditions": "Verifiedordinaryfirstarrival;noexclusions;allrelevantmonthsinIsrael",
+      "segments": [
+        {
+          "from": "2025-01",
+          "to": "2025-02",
+          "monthlyEquivalent": 3
+        },
+        {
+          "from": "2025-03",
+          "to": "2025-12",
+          "monthlyEquivalent": 2
+        }
+      ],
+      "pointMonths": 26,
+      "annualPointsNumerator": 13,
+      "annualPointsDenominator": 6,
+      "nominal": 6292
+    },
+    {
+      "id": "immigrant-sep2022-2026",
+      "arrival": "2022-09",
+      "year": 2026,
+      "conditions": "Sameordinaryrecord",
+      "segments": [
+        {
+          "from": "2026-01",
+          "to": "2026-02",
+          "monthlyEquivalent": 2
+        },
+        {
+          "from": "2026-03",
+          "to": "2026-12",
+          "monthlyEquivalent": 1
+        }
+      ],
+      "pointMonths": 14,
+      "nominal": 3388
+    },
+    {
+      "id": "immigrant-sep2021-expiry",
+      "arrival": "2021-09",
+      "year": 2025,
+      "conditions": "Pre2022cohort,noexclusions,allrelevantmonthsinIsrael",
+      "firstEligible": "2021-09",
+      "lastEligible": "2025-02",
+      "pointMonths": 2,
+      "nominal": 484
+    },
+    {
+      "id": "discharge-feb2026",
+      "discharge": "2026-02-28",
+      "year": 2026,
+      "verifiedMonthlyEquivalent": 2,
+      "firstEligible": "2026-03",
+      "lastEligible": "2029-02",
+      "eligibleMonths": 10,
+      "pointMonths": 20,
+      "nominal": 4840
+    },
+    {
+      "id": "discharge-dec2025",
+      "discharge": "2025-12-31",
+      "year": 2026,
+      "verifiedMonthlyEquivalent": 2,
+      "firstEligible": "2026-01",
+      "lastEligible": "2028-12",
+      "eligibleMonths": 12,
+      "pointMonths": 24,
+      "nominal": 5808
+    },
+    {
+      "id": "discharge-nov2022-expiry",
+      "discharge": "2022-11-30",
+      "year": 2025,
+      "verifiedMonthlyEquivalent": 1,
+      "firstEligible": "2022-12",
+      "lastEligible": "2025-11",
+      "eligibleMonths": 11,
+      "pointMonths": 11,
+      "nominal": 2662
+    }
+  ],
+  "cautions": [
+    "Constructedfixturesarenotprintedofficialpersonalassessments.",
+    "Monetaryvaluesuse2025/26point242;futuretimelinevaluesarenotpredicted.",
+    "Pausedstudy/servicecreditzerorequiresverifiedexcludedcalendar/priorclaimscope;noexplicitprintedworkedfixturefound.",
+    "Partialmonthday-roundingnotestablished;useexternallyverifiedwholecalendar-monthclassification.",
+    "Civilservicetiernotinferredfromsex/durationwithoutcurrentauthorityreconciliation."
+  ]
+}

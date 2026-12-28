@@ -1,0 +1,104 @@
+{
+  "checked": "2026-11-06",
+  "published": [
+    {
+      "id": "annual-guide-2025-care",
+      "source": "TaxAuthorityannualguidePDF72/printed70",
+      "taxableIncome": 80000,
+      "eligiblePayments": 14000,
+      "thresholdRate": 0.125,
+      "threshold": 10000,
+      "creditableExpenseBase": 4000,
+      "creditRate": 0.35,
+      "nominalCredit": 1400,
+      "scope": "Actualprintedworkedexample;eligibilityandtaxcapacityremainseparate."
+    },
+    {
+      "id": "budget2026-care",
+      "source": "FinanceMinistry2026taxbenefitsforecastPDF202",
+      "taxableIncome": 300000,
+      "eligiblePayments": 100000,
+      "thresholdRate": 0.125,
+      "threshold": 37500,
+      "creditableExpenseBase": 62500,
+      "creditRate": 0.35,
+      "nominalCredit": 21875,
+      "scope": "Officialgovernmentworkedexample;notTaxAuthoritypersonalassessmentorcompleteeligibilitydecision."
+    }
+  ],
+  "constructed": [
+    {
+      "id": "care200k40k",
+      "year": [
+        2025,
+        2026
+      ],
+      "taxableIncome": 200000,
+      "eligiblePayments": 40000,
+      "threshold": 25000,
+      "creditableExpenseBase": 15000,
+      "nominalCareCredit": 5250,
+      "fullTwoPointNominal": 5808,
+      "nominalDifferencePointsMinusCare": 558
+    },
+    {
+      "id": "low-tax-tie",
+      "taxableIncome": 200000,
+      "eligiblePayments": 40000,
+      "taxCapacity": 2000,
+      "careNominal": 5250,
+      "careUsed": 2000,
+      "careUnused": 3250,
+      "pointsNominal": 5808,
+      "pointsUsed": 2000,
+      "pointsUnused": 3808,
+      "scope": "Sameeligiblechildalternativesandactualcomparisonconditionsassumed;notanautomaticoptimalchoice."
+    },
+    {
+      "id": "care-below-floor",
+      "taxableIncome": 200000,
+      "eligiblePayments": 25000,
+      "nominalCredit": 0
+    },
+    {
+      "id": "nominal-break-even",
+      "taxableIncome": 200000,
+      "fullTwoPointNominal": 5808,
+      "eligiblePayments": 41594.28571428571,
+      "nominalCareCredit": 5808,
+      "scope": "Independentalgebra;donotroundpaymentsorannualpointsbeforecomparison."
+    },
+    {
+      "id": "single-income-boundary",
+      "relativeTaxableIncome": 100000,
+      "relativeExemptIncome": 88000,
+      "relevantTotal": 188000,
+      "inclusivePublishedLimit": 188000,
+      "incomeComparison": "at-limit"
+    },
+    {
+      "id": "single-income-over",
+      "relativeTaxableIncome": 100000,
+      "relativeExemptIncome": 88000.01,
+      "relevantTotal": 188000.01,
+      "inclusivePublishedLimit": 188000,
+      "incomeComparison": "over-limit"
+    },
+    {
+      "id": "married-relative-combined-test",
+      "relativeTaxableIncome": 200000,
+      "relativeExemptIncome": 0,
+      "relativeSpouseRelevantIncome": 50000,
+      "combined": 250000,
+      "coupleLimit": 301000,
+      "scope": "Couple branch replaces the single branch; not a simultaneous own-income188000 test. Current annual guide corroborates the combined married-relative test; original regulation independently reviewed by sibling care-credit researcher."
+    }
+  ],
+  "cautions": [
+    "Claimant12.5percenttaxablebaseanddependent188000/301000incomeceilingaredifferenttests.",
+    "Dependentregulatoryincomeincludesexemptincome;donotuseonlythelive-servicebriefwordingabouttaxableincome.",
+    "Section45two-pointnominalis2*2904=5808for2025/26whenactualfullannualentitlementisverified;nominalisnotautomaticcashrefund.",
+    "Noindependentprimarysourcefoundhereestablishesageneralmonthlyprorationof45ifconditionschange;needactualannualentitlementevidence.",
+    "Nosamechild44+45stacking;parentspousalchoiceandseparatedhouseholdrulemustbeverifiedfromactualrecords."
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "id": "gazette4905",
+      "title": "1986 early advance-payment discount regulations · Gazette 4905",
+      "url": "https://olaw.org.il/takanot/takanot-4905.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4905.pdf",
+      "readScope": "PDF 1 and 3, printed 535. Eligibility, 10% rate and tax-year application.",
+      "capture": "Original Gazette scan from a legal archive. Cover and operative page verified visually.",
+      "bytes": 271175,
+      "sha256": "188fe97eb8b44a30be31458482de4f10d4cf6778ff31a040342baefb5b3274c5"
+    },
+    {
+      "id": "gazette4997",
+      "title": "1987 amendment to advance-payment discount regulations · Gazette 4997",
+      "url": "https://olaw.org.il/takanot/takanot-4997.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4997.pdf",
+      "readScope": "PDF 1 and 3, printed 319. Reduced rate and tax-year application.",
+      "capture": "Original Gazette scan from a legal archive. Cover and operative page verified visually.",
+      "bytes": 488702,
+      "sha256": "cffd9e9e26336d2aea073c38f1a02ab69e056d57c64181a52327173e2dddea13"
+    },
+    {
+      "id": "gazette5236",
+      "title": "1989 repeal of advance-payment discount regulations · Gazette 5236",
+      "url": "https://olaw.org.il/takanot/takanot-5236.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette5236.pdf",
+      "readScope": "PDF 1 and 4, printed 172. Express repeal from tax year 1990.",
+      "capture": "Original Gazette scan from a legal archive. Cover and operative page verified visually.",
+      "bytes": 557365,
+      "sha256": "caca36058783db09eaaa5552458dbc851f6b4e0f8742a6b4e401d6adf7b29c7a"
+    },
+    {
+      "id": "gazette3959",
+      "title": "March 1979 early-payment discount · Gazette 3959",
+      "url": "https://olaw.org.il/takanot/takanot-3959.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette3959.pdf",
+      "readScope": "PDF p. 3, printed p. 885. 12% for an individual paying the full §175 advance for tax year 1979 by 9 June.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 499669,
+      "sha256": "9a9e5b7de2d96b1013e32ca181eed6921cc07b9885040fdab5ab098bbb9fd02a"
+    },
+    {
+      "id": "gazette3996",
+      "title": "June 1979 amendment · Gazette 3996",
+      "url": "https://olaw.org.il/takanot/takanot-3996.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette3996.pdf",
+      "readScope": "PDF p. 2, printed p. 1446. Changes the cutoff to 30 June and adds the stated special assessment-period condition for companies.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 566289,
+      "sha256": "5cb7e961fcfdd60097f21207705ea27b070f2a5746540df5b96650d40f0a8ae7"
+    },
+    {
+      "id": "gazette4021",
+      "title": "August 1979 general regulations · Gazette 4021",
+      "url": "https://olaw.org.il/takanot/takanot-4021.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4021.pdf",
+      "readScope": "PDF p. 2, printed p. 1790. 12% on the full required advance paid within 70 days of the start of the tax year or special assessment period.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 507297,
+      "sha256": "1f58794a3f27526bb4378fe6ced8305c4e0233d984b02e9f5de177f5d338ed09"
+    },
+    {
+      "id": "gazette4118",
+      "title": "1980 rate amendment · Gazette 4118",
+      "url": "https://olaw.org.il/takanot/takanot-4118.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4118.pdf",
+      "readScope": "PDF p. 2, printed p. 1476. Amends the August 1979 regulations by substituting 15% for 12%.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 648871,
+      "sha256": "df013949224469bd3226662cb3f37d6cbcaf01f1030396d8da0e5f125b7b1d9d"
+    },
+    {
+      "id": "gazette4235",
+      "title": "1981 rate amendment · Gazette 4235",
+      "url": "https://olaw.org.il/takanot/takanot-4235.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4235.pdf",
+      "readScope": "PDF p. 2, printed p. 1000. Amends the general rule to 25% from tax year 1981.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 582350,
+      "sha256": "dbcbee6861077e45583a4fc88b3e20e6c59a36ed35649a39c312b8384ce865ba"
+    },
+    {
+      "id": "gazette4263",
+      "title": "1981 special payment window · Gazette 4263",
+      "url": "https://olaw.org.il/takanot/takanot-4263.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4263.pdf",
+      "readScope": "PDF p. 4, printed p. 1350. Permits 80 days for full payment for tax year 1981, from the start of the tax year or special assessment year.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 535632,
+      "sha256": "377f35c35f0af78913a5476b72061ec83b63b6c7ac7bc5fd3629ce424fc99233"
+    },
+    {
+      "id": "gazette4319",
+      "title": "1982 rate amendment · Gazette 4319",
+      "url": "https://olaw.org.il/takanot/takanot-4319.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4319.pdf",
+      "readScope": "PDF p. 3, printed p. 615. Substitutes 20% for 25% from tax year 1982.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 645339,
+      "sha256": "29b7a9d03c78e435fd64c7f23e41785a26c0ad52f0f665698764e301ee840800"
+    },
+    {
+      "id": "gazette4408",
+      "title": "1982 temporary payment window · Gazette 4408",
+      "url": "https://olaw.org.il/takanot/takanot-4408.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4408.pdf",
+      "readScope": "PDF p. 1, printed p. 1681. For tax year 1982, full advance within 91 days from the start of the tax year.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 492643,
+      "sha256": "53c7885f6cf4d980c65cb1971238872ffbd41250af8c1efbbb57c1b24a724b95"
+    },
+    {
+      "id": "gazette4581",
+      "title": "January 1984 rate and withholding amendment · Gazette 4581",
+      "url": "https://olaw.org.il/takanot/takanot-4581.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4581.pdf",
+      "readScope": "PDF p. 2, printed p. 776. Substitutes 25% and counts §177 deductible withholding as an advance. Applies to tax year 1984 onward for payments from 1 January 1984.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 678426,
+      "sha256": "2360dd3cf5124802b4c694ccff8bdc3b5278618b2dcef317c336e2bfdb47d797"
+    },
+    {
+      "id": "gazette4667",
+      "title": "July 1984 diamond-business amendment · Gazette 4667",
+      "url": "https://olaw.org.il/takanot/takanot-4667.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4667.pdf",
+      "readScope": "PDF p. 3, printed p. 1975. The rule excludes advances for a diamond business with foreign-currency books.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 490696,
+      "sha256": "1d7d49ba1189ab6ed0bc7e5e9b022152851060d52a8a9cfdc3eb0b9c9254bc15"
+    },
+    {
+      "id": "gazette4722",
+      "title": "October 1984 Gazette · cited page review · Gazette 4722",
+      "url": "https://olaw.org.il/takanot/takanot-4722.pdf",
+      "path": "research/legal-resolution-advance-discount/gazette4722.pdf",
+      "readScope": "PDF p. 3, printed p. 159. The contemporary Gazette’s p. 159 is an emergency stock levy. This scan does not identify the prior discount instrument cited with page 159 in the 1986 footnote.",
+      "capture": "Gazette scan on an identified archive. Contents and operative page checked visually.",
+      "bytes": 302075,
+      "sha256": "f36af87e7da7f0bc9d189354d6034e582cd9ea857cb1f8b2728e6aa5d0663dba"
+    },
+    {
+      "id": "advance-discount-ordinance",
+      "title": "Income Tax Ordinance · §181א and §187א",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "readScope": "PDF pp. 145–147. Discounting power and separate relief from interest and indexation.",
+      "capture": "Government-hosted consolidation checked on the cited pages.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "advance-discount-guide2025",
+      "title": "Tax Authority annual guide · 2026 advances and early balance payment",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "readScope": "PDF pp. 118, 120–121. Advance notices, Form 2216א and first-quarter relief on interest and indexation.",
+      "capture": "Official PDF retained and checked on the cited pages.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "renderedProofs": []
+}

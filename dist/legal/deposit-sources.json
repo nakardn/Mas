@@ -1,0 +1,68 @@
+{
+  "checked": "2026-11-07",
+  "scope": "Selecteddefinedinterestcomponents; all comprehensiveflags pending.",
+  "sources": [
+    {
+      "id": "ordinance",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Retained official-hosted consolidation reused; actualPDF120–121 text and rendered pages read. Selected125C/D/E/F only; no full enactment/regulation certificate. Also: Retainedreference reused; actualPDF120 rendered/read for125C.25%ceiling/highestslice,15%fixedwording and ordinary/special exceptions; lower15%/age60interaction notcertified.",
+      "checked": "2026-11-07",
+      "retained": "legal/income-tax-ordinance-btl.pdf"
+    },
+    {
+      "id": "annual2025",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Retained original reused; actualPDF43/printed41 andPDF92/printed90 text/render inspected. Two independently printed component moneyexamples; no full combinedassessmentfixture. Also: Retainedofficial2025annualguide reused; actualPDF42 rendered/read forbank/savings15/25 treatment, post2012 versus historical accrual,867gross/withheld records and separate exemptindexation. Age60/fixed15 interaction remains unresolved.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/deposit-annual2025.pdf"
+    },
+    {
+      "id": "payroll2026",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "RetainedApril2026source reused; actualPDF14 table text/renderread.125D/E amounts corroborated; stale age65 row headings explicitly notcurrenteligibilityrules.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/deposit-payroll2026.pdf"
+    },
+    {
+      "id": "instruction12-2004",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-inst-12-2004/he/Policy_IncomeTaxInst_hor12-2004.pdf",
+      "bytes": 418402,
+      "sha256": "ca518c6cf25543b71bd7bf724980e29740b059699ab1e9c53606f12676f22f63",
+      "readScope": "New originalofficialdownload; selectedPDF9 text andrenderread. HistoricalcombinedD/E subtraction andold15/10mixedratepriority only; no modernallocationorderclaim.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/deposit-instruction12-2004.pdf"
+    },
+    {
+      "id": "form116b",
+      "url": "https://www.gov.il/BlobFolder/service/116b/he/Service_Pages_Income_tax_itc116b.pdf",
+      "bytes": 325108,
+      "sha256": "ff223bb1adb736a0b53bd8458743e8b54762ca933bd36450b970f1ed7a516788",
+      "readScope": "Both actualpages extracted and rendered/read; printed12.2016 with2017amounts, cohortomission and oldinstitutionlist. No currentdynamicservice or currentnumericalauthority claimed.",
+      "checked": "2026-11-07",
+      "retained": "legal/evidence/deposit-form116b.pdf"
+    }
+  ],
+  "unavailable": [
+    {
+      "url": "https://www.gov.il/he/pages/guide-to-taxes-on-income-from-deposits-and-savings-and-tax-relief-programs?chapterIndex=3",
+      "status": "Directwebreader403; directofficialPowerShellrequest403. Indexedofficialsnippetread only; fullbodycaptureandversionauditnotclaimed.",
+      "observations": [
+        "Indexed2026guideincludesexempt/nonexemptNationalInsurancebenefitsinthefamilyincomeexplanation,unlikeannual2025PDF43exclusions.",
+        "Indexedmoneytablehasupdated48160gapbutstale44440comparisonand20%taxrate;nottaxfixture."
+      ]
+    },
+    {
+      "url": "https://www.gov.il/he/service/116b",
+      "status": "Indexedserviceonly; originallinkedPDFactuallycaptured/read separately byroot. Nofullcurrentdynamicserviceaudit.",
+      "observations": [
+        "Serviceindexedthreshold62640isdatedagainstcurrent69840sources."
+      ]
+    }
+  ]
+}

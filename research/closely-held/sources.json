@@ -1,0 +1,56 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      82
+    ],
+    "scope": "Actual76(a)–(e),including general control,particular votes/issued-capital/full-distribution wording,subsidiary80andgrouping.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/closely-circular01-2026.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/professional-directives-200126-1/he/IncomeTax_professional-directives-200126-1.pdf",
+    "printedDate": "2026-01-20",
+    "printedNumber": "1/2026",
+    "textReadPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "visualReadPages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "scope": "Actual framework and worked examples. Complete interpretation/historical/current-law applicability is not certified.",
+    "sourceDifferences": [
+      "Actual statute says full-asset-distribution rights; circular3.2uses profit rights. Separate selected-right dimensions,not silent substitution.",
+      "Example2printed holdings total96%,not100%; preserve4unmapped units before/after. Printed51%preexercise nucleus has6people.",
+      "Example5text40%public/45%government and diagram45%public/40%government differ. Combined85%unchanged; do not silently choose a repaired ownership register.",
+      "Captured hub labeled this link1/2025; actual PDFcover says1/2026."
+    ],
+    "bytes": 588352,
+    "sha256": "45f8734e7277842d0da189787bf58ac78aaf2fd862d39e8a0f887248a50dfb16",
+    "checked": "2026-11-09"
+  }
+]

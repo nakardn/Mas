@@ -1,0 +1,31 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "TaxAuthority2025annualguide PDF68section45passage andPDF72complete44passage read/rendered/visuallychecked. PDF95summary44row read in extractedtext. No whole-guide audit.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "readScope": "April2026payrollbooklet PDF13table44/45incomeceilings read/rendered/visuallychecked; unrelatedrowsnotnewlyaudited.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "path": "research/care-examples/state-budget-tax-benefits-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/state-budget-main-2026/he/state-budget_2026_Files_state-budget-main-2026-file.pdf",
+      "readScope": "FinanceMinistry2026taxbenefitsforecast PDF202carecreditworkedexample/45two-pointline read/rendered/visuallychecked. Full236pagePDFextractedforsearchbutnotread. This is an official explanatory budget document, not a substitute for currenttaxlaw or an official personal assessment.",
+      "bytes": 3131818,
+      "sha256": "e7fc192f0553ea8c243685eaa12789b50ff7fe35c51c4a38186c17ceaa8ca8ba"
+    }
+  ],
+  "accessObservations": [
+    "WebreaderofficialbudgetPDFtimedout;directofficialdownloadwithInvoke-WebRequestsucceeded.",
+    "No real personal data, taxclaim, medicaldecision, filing or financialactionperformed."
+  ]
+}

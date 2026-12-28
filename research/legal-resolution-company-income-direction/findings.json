@@ -1,0 +1,93 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Enactment, first tax year and statutory terms for a company-specific section 14א decision, with related control-and-management evidence.",
+  "findings": [
+    {
+      "id": "סעיף_14א",
+      "number": "14א",
+      "capturedTextSha256": "05eb85de56401f10993d307bd0dedaad3332633284ca0044874b650d55a25c7f",
+      "snapshotHtmlSha256": "eb5b3163e990c2a1ddef2901b4c42a68538bcbd0eff2e05aa4b5cec765bfb5ab",
+      "question": "When did section 14א first apply, and what may the company-specific decision do?",
+      "result": "supported",
+      "conclusion": "The 1978 Act inserted section 14א and applied it from tax year 1978. On a qualifying company’s request, the Minister of Finance may direct a tax rate of no more than 15% on its foreign-source income received in Israel, or exempt it in special cases. The company’s business control and management must be outside Israel. The section supplies a ceiling and a power to grant relief, so the applied rate or exemption comes from the actual decision.",
+      "basis": [
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            33
+          ],
+          "reference": "Section 14א",
+          "finding": "States the company facts, separate foreign-income and Israeli-receipt conditions, application, rate ceiling and special-case exemption."
+        },
+        {
+          "sourceId": "gazette905",
+          "pdfPages": [
+            7,
+            8
+          ],
+          "reference": "Act §§37(3), 41(b), printed 174–175",
+          "finding": "Inserts section 14א and applies §37(3) beginning in tax year 1978."
+        },
+        {
+          "sourceId": "gazette933",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Corrections to the Gazette 905 Act, printed 92",
+          "finding": "The corrections affect §§38(1) and 41(a). The §37(3) wording and the §41(b) application date stand."
+        }
+      ],
+      "temporalLimits": [
+        "The Act was published on 30 July 1978 and applies this clause from tax year 1978. The corrected provisions do not change that application."
+      ],
+      "remaining": [
+        "Verify the applicant company, source, receipt in Israel, amount, issuing authority and actual decision including later amendments or conditions. Current delegation, administration, any applicable interactions and comprehensive review remain open."
+      ],
+      "sources": [
+        "ordinance",
+        "gazette905",
+        "gazette933"
+      ]
+    },
+    {
+      "id": "סעיף_14א",
+      "number": "14א",
+      "capturedTextSha256": "05eb85de56401f10993d307bd0dedaad3332633284ca0044874b650d55a25c7f",
+      "snapshotHtmlSha256": "eb5b3163e990c2a1ddef2901b4c42a68538bcbd0eff2e05aa4b5cec765bfb5ab",
+      "question": "What evidence helps establish where a company’s control and management were exercised?",
+      "result": "supported",
+      "conclusion": "The Tax Authority’s 2016 supplement discusses the residence test and distinguishes formal records from who actually makes material decisions and where. The supplement helps prepare evidence for the control-and-management question. A company-specific §14א decision and its own statutory conditions require separate verification.",
+      "basis": [
+        {
+          "sourceId": "control2016",
+          "pdfPages": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "reference": "Introduction, residence-test context and selected case discussion",
+          "finding": "Distinguishes incorporation and formal management from actual control, decision-making power and the place of substantive decisions."
+        },
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            33
+          ],
+          "reference": "Section 14א",
+          "finding": "Adds the foreign income, receipt in Israel and company-request conditions to the separate decision route."
+        }
+      ],
+      "temporalLimits": [
+        "The supplement is dated 23 August 2016. Its discussion includes cases involving the residence rules applicable to their respective periods."
+      ],
+      "remaining": [
+        "Establish the relevant year’s legal tests, the company’s actual conduct and receipt records and the applicable decision. The circular is general control-and-management guidance."
+      ],
+      "sources": [
+        "control2016",
+        "ordinance"
+      ]
+    }
+  ]
+}

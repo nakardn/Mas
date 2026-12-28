@@ -1,0 +1,50 @@
+{
+  "checked": "2026-11-07",
+  "scope": "Ordinary resident-individual dividends125B(1)/(2) and nonbusiness statutory fund distributions125B1, selected externally verified loss inputs and optional annual additional-tax increment. Not a final assessment or comprehensive legal review.",
+  "documents": [
+    {
+      "file": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readPages": [
+        120
+      ],
+      "renderedPages": [
+        120
+      ],
+      "scope": "Complete125B/125B1compared between retained official-hosted rendering and structured text; other pages not newly reviewed.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "file": "research/capital-gains/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readPages": [
+        40
+      ],
+      "renderedPages": [
+        40
+      ],
+      "scope": "PDF40/printed38fixed-versus-capped introduction and ordinary/special dividend section read/rendered; PDF37fixed-rate qualification and41securities-interest context read but not used as dividend-rate fixtures. Whole152pagesnotreviewed.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "file": "research/investments/capital-loss-circular-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-271125-1/he/IncomeTax_professional-directives-271125-1.pdf",
+      "readPages": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "renderedPages": [
+        5
+      ],
+      "scope": "Previously retained/reviewed source; selected3.3same/other-security and3.7fund-distribution exclusions used; complete regulations/judgments remain pending.",
+      "bytes": 261503,
+      "sha256": "9ab261ff65e00be3fdd0d691a4381f5ee9e16f8cfea7dda7de37004e650246ea"
+    }
+  ],
+  "additionalTaxBasis": "Existing independently tested2025/2026component and retained instruction5/2025; no new general annual-tax engine or credit ordering.",
+  "examples": "Constructed arithmetic, not official personalized/portfolio worked assessments."
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      146,
+      147
+    ],
+    "scope": "Actual187/187Afull/half/quarter,132condition,increase-order power and ordering.187(a)(1)does not itself supply referenced tail-relief quantum; full current chain pending.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/deposit-annual2025.pdf",
+    "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+    "readPages": [
+      121
+    ],
+    "scope": "Actual2025guide printed119explains interest relief by January/February/March, separately from debt/payment allocation. Not an operative deadline/current-order certificate.",
+    "bytes": 4991233,
+    "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/advance-discount-law-index.json",
+    "url": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Law?$filter=substringof(%27%D7%94%D7%A0%D7%97%D7%94%20%D7%9C%D7%9E%D7%A7%D7%93%D7%99%D7%9E%D7%99%D7%9D%27,Name)&$format=json",
+    "scope": "Official metadata19records.1986LawID2117947Gazette4905p535;1989repealLawID2121356Gazette5236p172. DocumentLawqueries both empty. No final body/repeal/current chain established.",
+    "bytes": 14154,
+    "sha256": "b130e7e555f409289574ed044e3e630384c7d5bbce6eab1a67601059c3c63ac9",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/advance-uplift-law-index.json",
+    "url": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Law?$filter=substringof(%27%D7%94%D7%92%D7%93%D7%9C%D7%AA%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%20%D7%94%D7%9E%D7%A7%D7%93%D7%9E%D7%95%D7%AA%27,Name)&$format=json",
+    "scope": "Official metadata64returned records through2018publication. Not evidence of absence of later orders or any operative2026rate/schedule.",
+    "bytes": 43564,
+    "sha256": "08ef19198a1f0774e70fd5dd7235fc1fa1fe905b897d7163e49a818f0f15d646",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "research/advance-instruments/circular25-2004.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-25-2004/he/Policy_IncomeTaxInst_hoz25-2004.pdf",
+    "textReadPages": [
+      11,
+      12
+    ],
+    "scope": "Separate foreign-income advance/reporting discovery only. Historical2003ceilings/rates not current presets and not used for187Aarithmetic.",
+    "bytes": 93101,
+    "sha256": "66df719697e15af04cf908305af6a98259051e8d496f13e403d2ebe609d87113",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/advance-order-2026.pdf",
+    "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4ZjxRTNUYdd9IAna2IN29RUlU=",
+    "readPages": [
+      1,
+      2
+    ],
+    "pageCount": 2,
+    "scope": "Actual Gazette12187,1Jan2026,printed712. Clauses1(a),1(b),2 read in text and visually. Rates27/18/13/10 and5%2025return/floor;2026advance-year application. No complete later/current/category/schedule review.",
+    "bytes": 75611,
+    "sha256": "879f189a3f8a90bf89638d9871f56b02550b26ff7c4174473d346c85514f99f3",
+    "checked": "2026-11-10"
+  },
+  {
+    "file": "dist/legal/evidence/followup-advance-order-2025.pdf",
+    "url": "https://olaw.org.il/takanot/takanot-11660.pdf",
+    "readPages": [
+      2
+    ],
+    "scope": "Gazette 11660, 31 December 2024, printed p. 770. Visually verified clauses 1(a), 1(b) and 2 for advances on account of 2025 tax.",
+    "bytes": 107941,
+    "sha256": "aeb69c31f69eb302b0ae40df0294e2e8e96f36a1fb4ac71cb02c635ac223f88b",
+    "checked": "2026-11-26"
+  }
+]

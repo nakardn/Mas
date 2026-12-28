@@ -1,0 +1,27 @@
+{
+  "checked": "2026-11-23",
+  "sources": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "review": "PDF37–38:21–24 and27; actual pages rendered and read. Consolidation retained, not a comprehensive effective-date certificate."
+    },
+    {
+      "path": "dist/legal/evidence/depreciation-regulations.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100026.pdf",
+      "bytes": 625269,
+      "sha256": "f96bd7da91c57f988c707bc3454311bfbe4d8bb2a59325c257cf03ad98f6781c",
+      "review": "Actual official 11-page regulations retrieved. PDF2,7,9,11 visually checked for the six selected categories; regulation3 reporting and4 rate/extra-shift delegation read. Vehicle schedules differ from the simplified guide and are excluded. The six rate categories and their page references were rechecked on 23 November 2026 for the ordinary 2026 component."
+    },
+    {
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "review": "2025 Tax Authority guide PDF81/printed79 rendered/read: ordinary rates, ownership/use, Form1342 and special regimes. Guide over49 wording differs from statute49or more; lease qualification excluded."
+    }
+  ],
+  "scope": "Selected 2025 and 2026 ordinary full-year assets and statutory §§21–24 and 27 components. Comprehensive effective-date, amendment and instrument review remains pending."
+}

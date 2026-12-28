@@ -1,0 +1,45 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Selected order and amendment. Case-specific applicability and comprehensive legal review remain open.",
+  "findings": [
+    {
+      "id": "סעיף_16ג",
+      "number": "16ג",
+      "capturedTextSha256": "eb96c9eb1e3c7abcdacce045d29211b7bbfd87c9c8f7477464a5dc3805c03a74",
+      "snapshotHtmlSha256": "f1f311bbcd841039f0bc49006112d573e9a9fd3ed05fbae67dbb64585a384701",
+      "question": "What income and suppliers does the water-sale order cover, and what year does it apply from?",
+      "result": "supported",
+      "conclusion": "The 1979 order under §16ג exempts a qualifying water association’s own water-sale income. The order defines the eligible supplier and requires evidence on customers, pricing, loans, reinvestment and the founding documents. The 1980 amendment moves the application start from tax year 1978 to tax year 1975.",
+      "basis": [
+        {
+          "sourceId": "gazette4013",
+          "pdfPages": [
+            1,
+            6
+          ],
+          "reference": "Original order §§1–3, printed 1690",
+          "finding": "Section 1 defines the association and conditions, §2 identifies water-sale income and §3 originally specifies tax year 1978 onward."
+        },
+        {
+          "sourceId": "gazette4112",
+          "pdfPages": [
+            1,
+            13
+          ],
+          "reference": "Amendment §1, printed 1391",
+          "finding": "Replaces 1978 with 1975 in §3 and leaves the operating-history condition in §1 intact."
+        }
+      ],
+      "temporalLimits": [
+        "Distinguish the 1979 and 1980 publication dates from the tax years specified by the two texts. The operating-history condition refers to activity before tax year 1975."
+      ],
+      "remaining": [
+        "Verify the applicable pricing arrangements, the supplier’s actual facts and any later instruments or binding determinations for the selected year. Review other receipts independently."
+      ],
+      "sources": [
+        "gazette4013",
+        "gazette4112"
+      ]
+    }
+  ]
+}

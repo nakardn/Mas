@@ -1,0 +1,71 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette3631",
+      "title": "Foreign social insurance exemption order · Gazette 3631",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KyvxBcEw7jx5BmW90PVjDKaf+wzYpZLGpnLPvbMT6eU=",
+      "path": "research/legal-resolution-foreign-social/mas-social-3631.pdf",
+      "readScope": "PDF 1–2. Cover and full 1976 order, printed 490.",
+      "capture": "Official Gazette. Selected pages inspected visually.",
+      "bytes": 265440,
+      "sha256": "c7cbd3822ced954db0a53c03e27d55237fc455d814d972dd6199acfe3871dab9"
+    },
+    {
+      "id": "gazette6108",
+      "title": "French government compensation exemption order · Gazette 6108",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/mh6R6bmXcoR6N~XeNh6QPmp4zpqqsS9zwA2HURVIe4s=",
+      "path": "research/legal-resolution-foreign-social/mas-social-6108.pdf",
+      "readScope": "PDF 1, 3–4. Cover and full 2001 order, printed 837–838.",
+      "capture": "Official Gazette. Selected pages inspected visually.",
+      "bytes": 234122,
+      "sha256": "40926ee88fbaf7ad279923eb6c07e16b8138f0a96aa27a648ccd3473fd2c2476"
+    },
+    {
+      "id": "gazette1881",
+      "title": "Amendment of Amendment 132 · Gazette 1881",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300606.pdf",
+      "path": "research/legal-resolution-foreign-social/mas-social-1881.pdf",
+      "readScope": "PDF 1, 4, 22. Publication footer, addition of §14ב, commencement and continued effect of the two orders.",
+      "capture": "Official Gazette. Selected pages inspected visually.",
+      "bytes": 720104,
+      "sha256": "84905884fa88e9ca72f4fda0e3053c3be83f7aec1750d8219268fa77f13faf77"
+    },
+    {
+      "id": "gazette5454",
+      "title": "1992 Gazette cross-reference check · Gazette 5454",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/gRZAx227hPCwS7bvkJGkVc~UceCPxxCZ5LtpAdYeI04=",
+      "path": "research/legal-resolution-foreign-social/mas-social-5454.pdf",
+      "readScope": "PDF 1 and 6. Cover and exact cited printed page 1210, which contains unrelated rules.",
+      "capture": "Official Gazette. Selected pages inspected visually.",
+      "bytes": 548968,
+      "sha256": "0c61e4433995940c73cadcb910faa6e182f98aaf20b83c716a0bf507cca9cefd"
+    },
+    {
+      "id": "guide2025",
+      "title": "Tax Authority 2025 annual guide · foreign social insurance",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "readScope": "PDF 53, 55 and 91. Chapter D item 45, paragraph (i), footnote 92 and Chapter F summary row.",
+      "capture": "Retained Tax Authority PDF. All three cited pages were visually checked.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "form2025",
+      "title": "Tax Authority Form 1301 for 2025 · Part J",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "path": "dist/legal/evidence/followup-donations-form1301-2025-print.pdf",
+      "readScope": "PDF 3, Part J, items 45–46 and field 209.",
+      "capture": "Retained Tax Authority printable PDF, page 3 visually checked.",
+      "bytes": 1745508,
+      "sha256": "4a08b47df48805e1577e72c34d0d0b9bc9630499093666e0bfa1585983c87c2a"
+    }
+  ],
+  "renderedProofs": [
+    {"path": "research/legal-resolution-foreign-social/form1301-3.png", "bytes": 335380, "sha256": "18c2f06d9715942912e5897a6da0c9b73c90b9ea6f49250aa167a25202c3c555"},
+    {"path": "research/legal-resolution-foreign-social/guide2025-053.png", "bytes": 267664, "sha256": "3dd09a318e52c7fbd08d190e334a80213fa0941332fc65f7411204b08ad3b0f4"},
+    {"path": "research/legal-resolution-foreign-social/guide2025-055.png", "bytes": 314016, "sha256": "712eeff8ef0e59a44bddadc533eb0c87231f65a46ab8a5b9ecfcd92d337f113c"},
+    {"path": "research/legal-resolution-foreign-social/guide2025-091.png", "bytes": 178395, "sha256": "6f6d2c7ddfa3aac9a8ad80c1b81cf2424aa6e88663c51575a10c7a964357b690"}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette6214",
+      "title": "Nonresident and first-time resident orders · Gazette 6214",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/SJCa7BPhZiMZ9l0U5Xe3n7vDlZAqFcmNW1LZdFh7qw8=",
+      "path": "dist/legal/evidence/followup-deposit-history-gazette6214.pdf",
+      "readScope": "PDF 1, 6–7, 9–10. Original orders with both effective-date and declaration transitions.",
+      "capture": "Official Gazette publication. Relevant pages inspected visually.",
+      "bytes": 652256,
+      "sha256": "ef279566e12de6f5624962d4f3d4dba9f237a61d805dd392e2c749b19dc8e109"
+    },
+    {
+      "id": "gazette6270",
+      "title": "Returning-resident order · Gazette 6270",
+      "url": "https://olaw.org.il/takanot/takanot-6270.pdf",
+      "path": "research/legal-resolution-deposit-residency/mas-fxdep-6270.pdf",
+      "readScope": "PDF 1, 7–8. Full original order, printed 19–20.",
+      "capture": "Original official Gazette scan from an identified legal archive. Cover and both order pages inspected visually.",
+      "bytes": 453904,
+      "sha256": "2d316fa5e2faba6d4ebca7cdaa3fddfd47ed0881bcf1f1b64d562c3d9a38d18b"
+    },
+    {
+      "id": "circular9",
+      "title": "Tax Authority Circular 9/2011 · Chapter 4.2",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-9-2011/he/Policy_IncomeTaxInst_hoz9-2011.pdf",
+      "path": "dist/legal/evidence/newcomer-circular9-2011.pdf",
+      "readScope": "PDF 2–3. §4.2 on first-time and returning residents, declaration dates and vintage interpretation.",
+      "capture": "Official Tax Authority publication. PDF pages 2–3 inspected visually.",
+      "bytes": 151210,
+      "sha256": "010753b46e81d86569b037177e8d4f62c1dc65c01679805a9cf30d14cb5c549c"
+    }
+  ],
+  "renderedProofs": []
+}

@@ -1,0 +1,44 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "law",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "204ordinary individual cap;207D/210PDF155; retained structured Hebrew",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "creditCircular",
+      "path": "dist/legal/foreign-credit-circular26-2002.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-26-2002/he/Policy_IncomeTaxInst_hoz26-2002.pdf",
+      "readScope": "PDF21 restriction on any foreign business and income-versus-loss comparison;PDF22assessment correction",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 158112,
+      "sha256": "db86fede0b75984fcfc1eadce5d8b4058c7ba5531cf17d3e0efcf386c5ac68f5"
+    },
+    {
+      "id": "lossExample",
+      "path": "dist/legal/foreign-loss-circular18-2002.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-18-2002/he/Policy_IncomeTaxInst_hoz18-2002.pdf",
+      "readScope": "PDF14–16 historical company example:250income/90tax/83credit/200restriction;16.6recomputed credit,73.4subtotal; historical36%not current rate",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 92322,
+      "sha256": "3ab209bdaab19ce225de498a3d50c8b68097f7c963726fbe642ec13de3de84f6"
+    }
+  ],
+  "decisions": [
+    "Compare the loss used with income, not with tax. Keep worldwide taxable income and Israeli ordinary tax unchanged.",
+    "Income-base allocation/year ordering is independently supplied, not automatically inferred; one shared event budget.",
+    "Use uniform proportional foreign-tax attribution and the204ordinary individual cap; no old excess cohorts or mixed restrictions.",
+    "Historical company arithmetic is shown only as a scenario; future affected years require scenario labels."
+  ],
+  "open": [
+    "Actual mandatory year/source allocation and multi-event overlap reconciliation",
+    "Uniformity, treaty/source/foreign-payment eligibility and old excess cohorts",
+    "Actual assessment correction, payment, interest and210decision/deadline handling",
+    "Comprehensive historical/amendment/regulation/effective-date review"
+  ]
+}

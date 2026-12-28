@@ -1,0 +1,57 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "file": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "pageCount": 165,
+      "readPages": [
+        47,
+        48
+      ],
+      "readScope": "Full section47 structured text read; official consolidation PDF47–48 text and rendered pages visually read. Other provisions on these pages are context, not new complete reviews.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "file": "research/foreign-credit/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "pageCount": 152,
+      "readPages": [
+        62,
+        63,
+        64
+      ],
+      "partialReadPages": [
+        65
+      ],
+      "readScope": "PDF62–64 individually read in extracted text and visually inspected; only pension continuation at top of65 read. Ordinary and privileged examples, age50 summary and source arithmetic conflicts checked. Other guide sections not claimed newly reviewed.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "file": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "pageCount": 32,
+      "readPages": [
+        12
+      ],
+      "readScope": "Complete official2026 amount table onPDF12 read in extracted text and visually checked; ceiling and published membership reference rows, not full current regulations.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "file": "research/pension-deduction/age50-regulations.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100099.pdf",
+      "pageCount": 1,
+      "readPages": [
+        1
+      ],
+      "readScope": "Complete one-page official-hosted age50 regulations read in rendered original and text, including definitions, unchanged ceiling, higher rates, actual-base-plus5percent trigger and operation from1979. Complete later amendment-chain audit not claimed.",
+      "bytes": 47801,
+      "sha256": "791501fa9ac39fdcf0b34281c9838245e78977fde928615dbb364e6658bf1958"
+    }
+  ],
+  "scope": "Bounded pension deduction research; current full legal/commencement/regulation review remains pending."
+}

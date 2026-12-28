@@ -1,0 +1,998 @@
+{
+  "chains": {
+    "amendment-277-retained-profits": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 277,
+        "sourceId": "followup/retained-dividends/amendment277"
+      }
+    },
+    "amendment-283": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 283,
+        "sourceId": "followup/reserve-credit/gazette3461"
+      }
+    },
+    "amendment-288": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 288,
+        "sourceId": "followup/historical/a288-brackets"
+      }
+    },
+    "amendment-276-freeze-and-surcharge": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 276,
+        "sourceId": "followup/historical/a276-surcharge"
+      }
+    },
+    "amendment-275-pension": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 275,
+        "sourceId": "exemptions/amendment275"
+      }
+    },
+    "amendment-289-locality-credit": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 289,
+        "sourceId": "followup/historical/locality-a289-a290"
+      }
+    },
+    "amendment-274-provider-privacy": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 274,
+        "sourceId": "returns/amendment274"
+      }
+    },
+    "amendment-286-provider-reporting": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 286,
+        "sourceId": "followup/historical/a286-provider-reporting"
+      }
+    },
+    "amendment-280-expense-deductions": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 280,
+        "sourceId": "followup/historical/a280-expense-deductions"
+      }
+    },
+    "amendment-282-public-pay": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 282,
+        "sourceId": "followup/historical/demerger-279"
+      }
+    },
+    "amendment-272-reporting": {
+      "checked": "2026-11-17",
+      "registerSourceId": "ordinance/knesset-register-2026-11-17",
+      "throughAmendment": 292,
+      "subsequent": [
+        {
+          "numbers": [
+            273
+          ],
+          "sourceId": "entities/amendment273",
+          "pdfPages": [
+            2
+          ],
+          "affected": "Adds §53A for qualifying 2024 training-fund and pension deposits by self-employed reservists or spouses, with specified 2023 tax treatment."
+        },
+        {
+          "numbers": [
+            274
+          ],
+          "sourceId": "returns/amendment274",
+          "pdfPages": [
+            62,
+            67
+          ],
+          "affected": "Updates §141A privacy-law references and sets the privacy Act commencement."
+        },
+        {
+          "numbers": [
+            275
+          ],
+          "sourceId": "exemptions/amendment275",
+          "pdfPages": [
+            2
+          ],
+          "affected": "Changes the qualifying-pension exemption phase-in in §9A."
+        },
+        {
+          "numbers": [
+            276
+          ],
+          "sourceId": "followup/historical/a276-surcharge",
+          "pdfPages": [
+            2,
+            4
+          ],
+          "affected": "Freezes covered amounts under §120B and adds the §121B capital-income surcharge."
+        },
+        {
+          "numbers": [
+            277
+          ],
+          "sourceId": "followup/retained-dividends/amendment277",
+          "pdfPages": [
+            2,
+            6,
+            11,
+            12
+          ],
+          "affected": "Closely held company income attribution, distributions and the retained-profits addition, including §§81A–81F."
+        },
+        {
+          "numbers": [
+            278
+          ],
+          "sourceId": "restructuring/amendment279",
+          "pdfPages": [
+            7
+          ],
+          "affected": "Extends the municipal water and sewerage benefit period in §9(2)(a1). A signed correction in Gazette 3449 makes the extension continuous through 2026."
+        },
+        {
+          "numbers": [
+            279
+          ],
+          "sourceId": "restructuring/amendment279",
+          "pdfPages": [
+            7,
+            8,
+            9
+          ],
+          "affected": "Revises statutory restructuring conditions and transitional rules."
+        },
+        {
+          "numbers": [
+            280
+          ],
+          "sourceId": "followup/historical/a280-expense-deductions",
+          "pdfPages": [
+            10,
+            11
+          ],
+          "affected": "Changes expense restrictions and withholding conditions in §§32 and 32A."
+        },
+        {
+          "numbers": [
+            281
+          ],
+          "sourceId": "followup/historical/a280-expense-deductions",
+          "pdfPages": [
+            24
+          ],
+          "affected": "Adds the temporary §247 treatment for the 2025 recuperation-pay participation amount."
+        },
+        {
+          "numbers": [
+            282
+          ],
+          "sourceId": "followup/historical/demerger-279",
+          "pdfPages": [
+            39,
+            40
+          ],
+          "affected": "Adds a temporary §235 information-sharing power for public-service pay estimates."
+        },
+        {
+          "numbers": [
+            283
+          ],
+          "sourceId": "followup/reserve-credit/gazette3461",
+          "pdfPages": [
+            2
+          ],
+          "affected": "Combatant reserve-service credit under §39B."
+        },
+        {
+          "numbers": [
+            284
+          ],
+          "sourceId": "followup/historical/a284-top-up-tax",
+          "pdfPages": [
+            9
+          ],
+          "affected": "Adds a separate nondeductibility provision for multinational minimum corporate tax in §32(7)."
+        },
+        {
+          "numbers": [
+            285
+          ],
+          "sourceId": "followup/historical/reit-amendment285",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "affected": "Real-estate investment trusts and related transition rules."
+        },
+        {
+          "numbers": [
+            286
+          ],
+          "sourceId": "followup/historical/a286-provider-reporting",
+          "pdfPages": [
+            3
+          ],
+          "affected": "Adds quarterly activity or no-activity reporting and seven-year retention under §141A and the separate no-activity penalty under §195B(c)."
+        },
+        {
+          "numbers": [
+            287
+          ],
+          "sourceId": "followup/historical/a286-provider-reporting",
+          "pdfPages": [
+            3
+          ],
+          "affected": "Changes the control and material-holding definitions under §9(2)(b) for provident funds."
+        },
+        {
+          "numbers": [
+            288
+          ],
+          "sourceId": "followup/historical/a288-brackets",
+          "pdfPages": [
+            4
+          ],
+          "affected": "Changes individual income-tax brackets in §121 and sets the income application date and indexation transition."
+        },
+        {
+          "numbers": [
+            289
+          ],
+          "sourceId": "followup/historical/locality-a289-a290",
+          "pdfPages": [
+            2
+          ],
+          "affected": "Changes the ordinary eligibility population condition in §11(a)."
+        },
+        {
+          "numbers": [
+            290
+          ],
+          "sourceId": "followup/historical/locality-a289-a290",
+          "pdfPages": [
+            2
+          ],
+          "affected": "Adds the temporary Tekuma-adjacent locality rule in §11(b2) for 2026–2029."
+        },
+        {
+          "numbers": [
+            291
+          ],
+          "sourceId": "followup/historical/locality-a291",
+          "pdfPages": [
+            2
+          ],
+          "affected": "Additional locality relief under §11."
+        },
+        {
+          "numbers": [
+            292
+          ],
+          "sourceId": "followup/historical/locality-a292",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "affected": "Eastern confrontation-zone locality relief under §11."
+        }
+      ],
+      "enactment": {
+        "number": 272,
+        "sourceId": "followup/historical/a272-newcomer"
+      }
+    },
+    "amendment-279-restructuring": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 279,
+        "sourceId": "restructuring/amendment279"
+      }
+    },
+    "amendment-281-recuperation-pay": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 281,
+        "sourceId": "followup/historical/a280-expense-deductions"
+      }
+    },
+    "amendment-285-reit": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 285,
+        "sourceId": "followup/historical/reit-amendment285"
+      }
+    },
+    "amendment-273-reserve-deposits": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 273,
+        "sourceId": "entities/amendment273"
+      }
+    },
+    "amendment-278-municipal-income": {
+      "laterAmendmentsFrom": "amendment-272-reporting",
+      "enactment": {
+        "number": 278,
+        "sourceId": "restructuring/amendment279"
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "סעיף_81א",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "adfb6ba8df18ff1cc04b5955ba3ee7bc83d691804bbe45677e91986c8bd2330c",
+      "htmlSha256": "2ab906bea39f7e169c27850c0346824efddbabbb06f3dd52410625f1b1259e01",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        6,
+        7,
+        11,
+        12,
+        13
+      ],
+      "summary": "Amendment 277 inserted §81A. It defines accumulated, exempt and taxable accumulated profits for the retained-profits division. The later amendments listed below leave this wording in place.",
+      "application": "Sections 2 and 3(b) apply the division from 1 January 2025, including profits accumulated before that date. The seven-year exempt-profit option looks to the seven tax years preceding the year under review. The alternative measures specified historical profits after deducting qualifying special-asset cost.",
+      "remaining": "Verify each profit source, income already attributed to shareholders, the elected exemption method and the relevant special assets. Classifying those inputs requires additional evidence."
+    },
+    {
+      "id": "סעיף_81ב",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "1cd038bfd060a9ac9249a009dcc653d83f4cabdeae6078ce67f444cdabba0463",
+      "htmlSha256": "78d7d4a5d62261f5ec33a970dfb65fde75e3781e0bc0468c16c90550db46fac8",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "summary": "Amendment 277 inserted §81B. It imposes the 2% addition and sets ordinary loss and dividend exceptions. The later amendments listed below leave this wording in place.",
+      "application": "The ordinary rule starts on 1 January 2025. The Act’s §5(a) applies a separate annual transition in tax years 2025–2030. Section 5(b) uses qualifying distributions received by 30 November 2025 for adjustments in specified later years. Section 5(c) is a separate 2025 exception with a statutory 31 December 2025 tax-payment condition.",
+      "remaining": "Verify each dividend route and its filing and payment evidence. The reader records differences between the enacted thresholds or dates and the Tax Authority circulars."
+    },
+    {
+      "id": "סעיף_81ג",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "fd6ac963a4c4f6c2a27fae6532a3430fa0937a642cc6992f220d0b2ca4184298",
+      "htmlSha256": "78094dec4f66c12a108edba805e157204052a8ffcede755104b76d03d3b596d6",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "summary": "Amendment 277 inserted §81C. It sets the excess-profit calculation and the available cash, expense and asset protections. The later amendments listed below leave this wording in place.",
+      "application": "The division starts on 1 January 2025. Section 81C uses prior year-end taxable accumulated profits and protections determined for the tax year. The Act’s §5(d) excludes certain qualifying loans made before commencement, at their value at commencement, from special assets, subject to its stated conditions.",
+      "remaining": "Verify eligible expenses, asset costs, control, allocation and whether the earlier-loan conditions or expense rules apply. The source check below identifies the separate powers to set expense rules and designate investment assets."
+    },
+    {
+      "id": "סעיף_81ד",
+      "textSha256": "fb64920402c6b5bbff000ed640fe1d80cf19c0c012384300ddd3223c06afa81f",
+      "htmlSha256": "9b7911d614a5632dd80a369bc690532519dbe5af53d61aa9ec7a53a14c48bbac",
+      "summary": "Amendment 277 inserted §81D. The section disallows a deduction for the 2% addition whether paid or payable. The amendments listed below leave that wording in place.",
+      "effectiveFrom": "2025-01-01",
+      "application": "Sections 2 and 3(b) bring the new division into force on 1 January 2025 and allow its application to earlier accumulated profits. Section 5 supplies transition rules for the addition itself.",
+      "remaining": "This check covers the enacted wording and dates through the cited amendment chain. Company classification, dividend qualification, transitional amounts and the full regulations review remain separate.",
+      "chain": "amendment-277-retained-profits",
+      "enactmentPages": [
+        6,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "סעיף_81ה",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "a09cb51075303de263572f2d700ed1a0a4422af062bd3257e15c7ac8426baef7",
+      "htmlSha256": "1508ed59e468f439400c38b1885adc7645aae3efe0667c88860047a2560df057",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        11
+      ],
+      "summary": "Amendment 277 inserted §81E. It requires a company to report the addition or its absence and include the calculation in the §131 annual return. The later amendments listed below leave this wording in place.",
+      "application": "Sections 2 and 3(b) apply the reporting provision from 1 January 2025 as part of the new division. The relevant report is the annual return for the tax year in question. Forms and electronic instructions follow that return year.",
+      "remaining": "Use the applicable forms and online instructions, including the separately recorded 2025 field 169 discrepancy. Verify company-specific filing obligations and any later form changes."
+    },
+    {
+      "id": "סעיף_81ו",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "eed421bf0f773d20363a1862fd91fc11becf552f5a0e1bade3967daa1c9fab9c",
+      "htmlSha256": "44315eba766e226522a3118108bdf1d09381ba87b30c70575f82c530e5e7fde2",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        11
+      ],
+      "summary": "Amendment 277 inserted §81F. It sets the addition’s relationship to corporate tax, a separate rule on advances and the interest and indexation rule. The later amendments listed below leave this wording in place.",
+      "application": "The division starts on 1 January 2025. Section 81F(c) uses the earlier of the §132 return date and the end of the following tax year for the interest and indexation rule. Section 81F(b) excludes the Part X ordinary advance rules and authorizes separate measures. The circular names Part V, as documented below.",
+      "remaining": "Verify the applicable §132 date, extensions, any advances made under the separate authority, and the payment balance. December dividend withholding follows its own rules."
+    },
+    {
+      "id": "סעיף_39ב",
+      "chain": "amendment-283",
+      "textSha256": "0edc3213642791ba0254dc78f88329479c13013542c75e03fca9e2c31066f631",
+      "htmlSha256": "2dce81a4cb1fbe942fc0384406a57ca290bc0f2ea9986384bbb766948bbdf36e",
+      "effectiveFrom": "2026-01-01",
+      "enactmentPages": [
+        2
+      ],
+      "summary": "Amendment 283 inserted §39B and a temporary rule for the first two tax years. The subsequent amendments through 292 leave these schedules in place.",
+      "application": "The Act commenced on 1 January 2026. In tax years 2026 and 2027, prior-year qualifying combatant reserve service gives half a point at 30–39 days, three quarters at 40–49 days and one at 50 days, plus a quarter for each complete five days above 50, up to four points. After 31 December 2027 the enacted ordinary schedule starts at three quarters of a point at 20 days, then adds a quarter for each complete five days above 20, up to four points, subject to any later law.",
+      "remaining": "Verify the qualifying service certificate, the prior-year day total and available tax capacity. The same Act changes the minimum National Insurance reserve payment separately. This record covers the enacted credit and the named later amendments."
+    },
+    {
+      "id": "סעיף_121",
+      "chain": "amendment-288",
+      "textSha256": "b5dcf3b6c0b938af07eacaeaece819114e8c50f522308fd92445392cc72346b0",
+      "htmlSha256": "72b744b298be0fd52de9c856fb6320b9bddf9029c456db72cf512b52622ad8cc",
+      "effectiveFrom": "2026-01-01",
+      "enactmentPages": [
+        4
+      ],
+      "summary": "Amendment 288 widened the middle individual tax bands in §121. Amendments 289 through 292 concern locality relief and leave these bands in place.",
+      "application": "Chapter C was published on 31 March 2026 and applies to income derived or accrued from 1 January 2026. Section 5 moves the upper boundary of the 20% band to ₪228,000 and of the 31% band to ₪301,200 in §121(b)(1), and sets the corresponding ₪301,200 threshold in §121(a). Under section 7 those amounts are treated as adjusted to 1 January 2024 for the §120B(e) indexation rule.",
+      "remaining": "Verify which rate scale applies to the taxpayer and the actual income period. Payroll withholding and coordination are separate from this enacted tax-year calculation. Later years require their own indexation and law checks."
+    },
+    {
+      "id": "סעיף_120ב",
+      "chain": "amendment-276-freeze-and-surcharge",
+      "textSha256": "a388f7e0445d8d01f205a8a2c27acffb0ebaf6eaccf99c246378d9497f1f6a1d",
+      "htmlSha256": "875928a6e02dddae960fcf780cfe0a1f44fd7a943292487de8bcd0ca2fb29ee0",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        2,
+        4
+      ],
+      "summary": "Amendment 276 added §120B(e), freezing regular index adjustments for tax years 2025–2027 and setting a specific restart rule. The later Ordinance amendments through 292 did not replace this subsection.",
+      "application": "The freeze applies from 1 January 2025 and uses the amounts rounded on 1 January 2024 for the covered adjustments. The enacted 1 January 2028 restart uses the unrounded 1 January 2024 amounts and the index for tax year 2027. Amendment 288 separately deems its new 2026 bracket amounts already adjusted to 1 January 2024 for this rule.",
+      "remaining": "Verify that the amount is covered by §120B or a specific cross-reference. Use the enacted 2026 brackets and any provision-specific rule. This record establishes the restart method while its future inputs and amounts still require verification."
+    },
+    {
+      "id": "סעיף_121ב",
+      "chain": "amendment-276-freeze-and-surcharge",
+      "textSha256": "a9d84a1d9b67da771c1d8c9236a1f26c6d8588751004ed18c8844f69afe4d168",
+      "htmlSha256": "30e600b2e30a6c4ead5bc6a5c0a7e71d52288ff65eefae964090b9c27f18b5c5",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        2,
+        4
+      ],
+      "summary": "Amendment 276 kept the general 3% additional tax and added a separate 2% tax on taxable capital-source income above the same annual threshold. Amendments 277 through 292 did not change §121B.",
+      "application": "The new 2% layer applies to qualifying capital-source income produced or received from 1 January 2025. During the 2025–2027 freeze the annual threshold is ₪721,560 for each test. For the separate residential sale inclusion test the Gazette specifies ₪5,385,285 and names the index published on 15 January 2027.",
+      "remaining": "Apply each rate to the excess on its own taxable base. Verify any residential sale exemption, sale value, taxable gain and applicable index evidence. The Tax Authority instruction gives two different home-sale figures, as explained in the source comparison."
+    },
+    {
+      "id": "סעיף_62א",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "ccbdc9d3b4a227c092f3cca7d76907c938dcffbfb6d1a0add109c9a2920e75af",
+      "htmlSha256": "c3a707584f0587f29ef49aa3a17a1be2e285bae8f96a7e51d974e1379338e433",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        11,
+        12
+      ],
+      "summary": "Amendment 277 revised §62A(a) and added owner attribution rules for activities relying on personal work, certain partnerships and certain dividend income. The amendments listed below did not replace these clauses.",
+      "application": "Sections 2 and 3(a) apply the revised section to income produced from 1 January 2025. For tax year 2025 only, section 5(e) permits an election to test profitability using the 2023–2025 average instead of the 2025 rate.",
+      "remaining": "Verify the company, owner and partnership tests, the actual election and income classification. The separate issue of qualifying 2025 advances and current filing belongs to the reporting guidance."
+    },
+    {
+      "id": "סעיף_77",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "a5fa32858a740ec292be96ed8f689dee02991dd433e6ff87c381df78120f0f67",
+      "htmlSha256": "2e4cce96cb19cd43acd7cf34c8531e0ee31df49247db22c90ba17688b05e1c22",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        6,
+        11
+      ],
+      "summary": "Amendment 277 revised §77(a), which permits a Director’s instruction treating certain undistributed profits as dividends. It raised the accumulated-profit threshold to more than ₪10 million and the required remaining balance to at least ₪6 million. It also changed the accumulated-profit definition.",
+      "application": "Section 2 commences the amendment on 1 January 2025. Under §77(a), the 50% actual-distribution test is assessed at the end of five years following the profit year. The retained-balance floor applies both at the end of that profit year and at the end of the tax year before the Director’s instruction.",
+      "remaining": "Verify the profit year, governing wording, company records, qualifying losses and transparent-entity profits, procedural protections and any actual Director’s instruction. The separate 2% addition under §§81A–81F has its own tests."
+    },
+    {
+      "id": "סעיף_191",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "66afcf5a8a303ebc8d02300ed2604d0f20ed6ef51dd6f963a9e48324b57a389d",
+      "htmlSha256": "73d9b293f433cf20c6c336fa12665020b1d08d6c48ce7253e09cde3d4bbea897",
+      "effectiveFrom": "2025-01-01",
+      "returnTaxYear": 2029,
+      "enactmentPages": [
+        11
+      ],
+      "summary": "Amendment 277 replaced the §191(a) deficiency definition with separate definitions for ordinary tax and the retained-profits addition. The later amendments checked did not replace this scheduled definition.",
+      "application": "The Act commenced on 1 January 2025. Its section 3(c) specifically applies the replaced definition to a return for tax year 2029 or later. The tax year covered by the return governs this transition.",
+      "remaining": "Use the earlier definition for returns covering earlier years and verify the provisions governing the actual assessment and penalty. The future definition does not determine whether a particular penalty applies."
+    },
+    {
+      "id": "סעיף_9א",
+      "chain": "amendment-275-pension",
+      "textSha256": "11ca020a83caf1be121158a2587a963ed2074c6d6d2453be999ddb883d6d2dcc",
+      "htmlSha256": "fb919772862b9ae0e245f50dd1a3854bbc00525075672402ec807edb663e990f",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        2
+      ],
+      "summary": "Amendment 275 extended the phase-in of the qualifying-pension exemption under §9A. The later amendments through 292 did not replace its scheduled percentages.",
+      "application": "The amendment applies to income produced or received from 1 January 2025. The enacted maximum exemption percentages of the qualifying-pension ceiling are 57% in 2025, 57.5% in 2026 and 62.5% in 2027. The ordinary 67% provision is scheduled to apply from 2028.",
+      "remaining": "Verify the tax year, pension ceiling, entitlement and any reduction for earlier exempt retirement grants or pension commutation. The percentage does not independently establish the exemption for a particular pensioner."
+    },
+    {
+      "id": "סעיף_11",
+      "chain": "amendment-289-locality-credit",
+      "textSha256": "e57525c574259a4e701224cda1d9e434d217a7e94bf46566002ee8f00e43fead",
+      "htmlSha256": "1902bcb027ad945f3e21fa5d0efaaae24976d1918071d72b168e6909dafad21a",
+      "effectiveFrom": "2026-01-01",
+      "enactmentPages": [
+        2
+      ],
+      "summary": "Amendment 289 revised the ordinary eligible-locality population test to fewer than 100,000. Amendments 290–292 added distinct routes for residents near the Tekuma region, eligible mixed urban localities and the eastern confrontation zone.",
+      "application": "The Amendment 289 act was published on 31 March 2026 and commenced on 1 January 2026. Sections 11(b2) and 11(b3) use tax years 2026–2029. Section 11(b4) starts on 1 January 2026 with a stated end date of 31 December 2027, subject to an authorized extension. The same March act separately extends the southern measure to 2029.",
+      "remaining": "Verify the selected route, the locality list and residence conditions for the tax year, and any necessary choice between credits. The Gazette wording does not decide a claimant’s residence or establish a later extension."
+    },
+    {
+      "id": "סעיף_14",
+      "chain": "amendment-272-reporting",
+      "textSha256": "f44af065111368e50b0c54eae3d96107059756ea6ccfb46f6dc9b50342a646fd",
+      "htmlSha256": "60c9e40adf1a7509091638435748506d8de4b52000ee79bde6227b200465612f",
+      "effectiveFrom": "2026-01-01",
+      "residenceCohort": true,
+      "enactmentPages": [
+        2,
+        4
+      ],
+      "summary": "Amendment 272 modifies specified adaptation-year and extension cross-references in §14(b)(2) and (d)(1). The changes leave the §14(a) ten-year exemption for qualifying foreign income in place.",
+      "application": "Section 12(a) applies these changes to first-time Israeli residents and veteran returning residents who acquire that status from 1 January 2026. Exempt foreign income may still need to be reported under the applicable return rules.",
+      "remaining": "Verify the legal date of residence, any adaptation-year election, the foreign source and any separate filing duty. The later temporary relief for income earned in Israel has its own residence window and conditions."
+    },
+    {
+      "id": "סעיף_75טז1",
+      "chain": "amendment-272-reporting",
+      "textSha256": "ad4345738f900e2d88dc9eb39b8e1822507835f8150958f5d7404fa6b021e372",
+      "htmlSha256": "6a06f82079395b52ac3ffa4e11dc93824c27117dd7d72046d5982bc6595bf29c",
+      "effectiveFrom": "2026-01-01",
+      "residenceCohort": true,
+      "enactmentPages": [
+        2,
+        4
+      ],
+      "summary": "Amendment 272 repeals subsection (a1) and removes paragraph (c)(2), changing specified settlor-notice exceptions.",
+      "application": "Section 12(a) applies the changes to first-time Israeli residents and veteran returning residents from 1 January 2026. Identify the trust event and the settlor before deciding which notice applies.",
+      "remaining": "Verify the trust classification, settlor residence and governing notice requirements and forms."
+    },
+    {
+      "id": "סעיף_75טז2",
+      "chain": "amendment-272-reporting",
+      "textSha256": "7d6188c438819e3cbee6ad400cc088b41c6e900f4d89d7a75bdf007252c1059e",
+      "htmlSha256": "b3ed9f70a9a1f965e46facb3f3988df88034d0cef416eb3f6fe3a11485ea7de7",
+      "effectiveFrom": "2026-01-01",
+      "residenceCohort": true,
+      "enactmentPages": [
+        2,
+        4
+      ],
+      "summary": "Amendment 272 changes the newcomer exception in §75טז2(a)(2) and inserts a separate controlling-person notice in subsection (c).",
+      "application": "The 1 January 2026 residence cutoff applies to the change in subsection (a)(2). Subsection (c) has its own rules. For covered Israeli-resident trustees outside §131(a)(5B), it sets a 90-day creation notice and an update by 30 April of the following tax year after a reported change. Section 13 gives relevant trusts created before publication a separate 120-day window starting on 1 January 2026.",
+      "remaining": "Verify trustee residence, any annual return obligation and the actual creation or change event. The trust notice requirements and the newcomer residence cutoff serve different purposes."
+    },
+    {
+      "id": "סעיף_131",
+      "chain": "amendment-272-reporting",
+      "textSha256": "73e5c8e268c18f6f0f290db3ab5dacb7e157236eb743a858c9573151a6cc9245",
+      "htmlSha256": "e853b6b70f37aaefeb2ae7ae312da938ac34a0237e715a0050265d7a8c11e58a",
+      "effectiveFrom": "2025-01-01",
+      "returnTaxYear": 2025,
+      "enactmentPages": [
+        2,
+        3,
+        4
+      ],
+      "summary": "Amendment 272 expands controlling-person details in covered trust and entity returns and adds authority for implementing rules.",
+      "application": "The amendment was published on 7 April 2024. Section 12(b) applies the changes made by section 4 to returns required for tax year 2025 onward. This date follows the tax year covered by the return.",
+      "remaining": "Check who must file, which controlling persons and residences must be reported, and the applicable form or rules made under subsection (h)."
+    },
+    {
+      "id": "סעיף_134ב",
+      "chain": "amendment-272-reporting",
+      "textSha256": "bbd001b0c02c0d08a13ce29576b70b7d4b5afc3dafcc7a117543c64959a0cb33",
+      "htmlSha256": "198a50ddbe142badbdb0c26433d0b406fefe2df164b7b2a24b8a89dbfa780eb6",
+      "effectiveFrom": "2026-01-01",
+      "residenceCohort": true,
+      "enactmentPages": [
+        3,
+        4
+      ],
+      "summary": "Amendment 272 repeals the former exemption from reporting specified foreign income, gains and assets under §134B for the new residence cohort.",
+      "application": "Section 12(a) ties the repeal to a person becoming a first-time resident or veteran returning resident from 1 January 2026. Earlier cohorts require review under the earlier reporting rules. The underlying foreign-income or capital-gain exemptions have separate conditions.",
+      "remaining": "Verify the legal residence date, actual income and asset classes, and other current exemptions from filing."
+    },
+    {
+      "id": "סעיף_135",
+      "chain": "amendment-272-reporting",
+      "textSha256": "26900f059b1b08465acb30479d69e3921afa70bb8f5a20837c17d760f8e84188",
+      "htmlSha256": "c58eb2aba5a9acdc909401afd63f99aa9e528f2927239ee5a8650939d0908cab",
+      "effectiveFrom": "2026-01-01",
+      "residenceCohort": true,
+      "enactmentPages": [
+        3,
+        4
+      ],
+      "summary": "Amendment 272 deletes the specified foreign-asset exception in §135(1)(b) for the new residence cohort.",
+      "application": "Under section 12(a), the deletion applies to first-time Israeli residents and veteran returning residents from 1 January 2026. Identify any actual information or asset-declaration demand and its scope.",
+      "remaining": "Verify the demand, receipt and applicable residence history before deciding what records to report."
+    },
+    {
+      "id": "סעיף_135א1",
+      "chain": "amendment-272-reporting",
+      "textSha256": "0995135163882e4862204f8edb4e86cfe4338eef9c12c214b788a53e28cc012a",
+      "htmlSha256": "956e62b8926019784255a573e67cde57e65a98e11e013dabd24bf1abad4dbc5b",
+      "effectiveFrom": "2026-01-01",
+      "residenceCohort": true,
+      "enactmentPages": [
+        3,
+        4
+      ],
+      "summary": "Amendment 272 adds the power to issue a written demand to a covered company managed and controlled by a qualifying newcomer.",
+      "application": "Section 12(a) links the rule to the qualifying person’s residence from 1 January 2026. If requested, a §131 return must be allowed at least 90 days from the demand and a §135 report at least 120 days.",
+      "remaining": "Verify that the company meets the statutory nonresident exclusion and that an actual written demand identifies the required report and date."
+    },
+    {
+      "id": "סעיף_214ב",
+      "chain": "amendment-272-reporting",
+      "textSha256": "259d240d3453e9340056c740583876b54f6ec88a090f938c6814b1987aad7665",
+      "htmlSha256": "73127f17ae1614da19a732c404970f9ccd4db310f6788146e00fd70f6db6d39b",
+      "effectiveFrom": "2024-10-01",
+      "enactmentPages": [
+        3,
+        4
+      ],
+      "summary": "Amendment 272 adds a route for exchanging specified anti-money-laundering customer identification data to implement an international agreement.",
+      "application": "Section 11 brings the change into force on 1 October 2024. The identification must be needed for the international agreement and its use is limited by §214C(c).",
+      "remaining": "Verify the applicable agreement and the actual information request."
+    },
+    {
+      "id": "סעיף_214ג",
+      "chain": "amendment-272-reporting",
+      "textSha256": "19bee572d3c731c9f0b9c59e87b91e1a6126bc11919bb8f1547d5d8ba7425a61",
+      "htmlSha256": "c3d8553f4deb3529121a7005632646a54db800e531a4c2f3279b54d04160ebdd",
+      "effectiveFrom": "2024-10-01",
+      "enactmentPages": [
+        3,
+        4
+      ],
+      "summary": "Amendment 272 adds subsection (c), limiting the Director’s use of specified customer identification information.",
+      "application": "Section 11 brings the change into force on 1 October 2024. Transfer to a foreign tax authority requires the information to be needed to implement the international agreement in response to a qualifying written request.",
+      "remaining": "Verify the requesting authority, the written request and the applicable agreement."
+    },
+    {
+      "id": "סעיף_141א",
+      "chain": "amendment-274-provider-privacy",
+      "textSha256": "ee5f86df225b554180b62af6a590aec248c28bfc2d7dd7161c85dee2f4418523",
+      "htmlSha256": "0c64998bddb4b2b57b54d3f055af0f4803460218c935caebe856e55cdea52619",
+      "effectiveFrom": "2025-08-14",
+      "enactmentPages": [
+        62,
+        67
+      ],
+      "summary": "Amendment 274 updates references to the Head of the Privacy Protection Authority and the handling of personal information in the financial-service reporting rules. Amendment 286 adds quarterly reporting of activity or no activity and changes database retention from three to seven years.",
+      "application": "The privacy changes start on 14 August 2025. Amendment 286 applies from the third-quarter 2026 reporting date, ordinarily 10 October 2026. The Tax Authority extended filing for that report to 10 December 2026.",
+      "remaining": "Verify licensing, which transactions and groups must be reported, the filing channel and any applicable deadline extension. Database access depends on the authorized purpose and the applicable privacy rules."
+    },
+    {
+      "id": "סעיף_195ב",
+      "chain": "amendment-286-provider-reporting",
+      "textSha256": "06dfd6c784efd2197db525ba15285e7350adea7932342f06df13347bf0574955",
+      "htmlSha256": "0f5664925bf547bd9840064dbaee5f0e44f77a6649eb8c8bc1a99e5dc33b11e2",
+      "effectiveFrom": "2026-10-10",
+      "enactmentPages": [
+        3
+      ],
+      "summary": "Amendment 286 adds §195B(c). The Director may impose the penalty amount referenced in §195B(a) for each full month a required no-activity report is late, where the Director has reasonable grounds to believe it was not filed.",
+      "application": "The rule applies from the third-quarter 2026 reporting date, ordinarily 10 October 2026. The Tax Authority extended filing for that quarter to 10 December 2026. To assess lateness, use the filing deadline that applies to the report.",
+      "remaining": "Verify the actual notice, whether the missing report concerns activity or no activity, the applicable deadline, full months of delay and the applicable indexed amount."
+    },
+    {
+      "id": "סעיף_32",
+      "chain": "amendment-280-expense-deductions",
+      "textSha256": "1ee28c36db3c0b046d928aa67c8792c104152d6abda882bb1b963ac68b7753e7",
+      "htmlSha256": "6ad3d9dcc0e6a600ac96b453976fda3d1504a5467f1e737550588ecf738a6d1c",
+      "effectiveFrom": "2025-08-01",
+      "enactmentPages": [
+        10,
+        11
+      ],
+      "summary": "Amendment 280 introduces two business deduction restrictions. Section 32(18) covers expenses for which input VAT was denied under VAT Law §38(a1). Section 32(16A) covers payments found to breach the Cash Reduction Law for which a §9 monetary sanction was imposed.",
+      "application": "Section 32(18) applies to expenses paid from 1 August 2025. Section 32(16A) applies to payments from 1 January 2026. If the court allows an appeal against the sanction, the statute provides for refund of overpaid tax with indexation and interest. Separately, Amendment 284 excludes domestic top-up tax from deduction under §32(7) for a participating Israeli entity’s tax year beginning on or after 1 January 2026.",
+      "remaining": "Verify the actual payment date, grounds for the VAT denial or the cash-law decision and sanction, any appeal, and the date and scope of any domestic top-up tax."
+    },
+    {
+      "id": "סעיף_32א",
+      "chain": "amendment-280-expense-deductions",
+      "textSha256": "d1ab9292f281ef46075a71dde48c9aefaa89a9227eb811496cb6be31c6d570eb",
+      "htmlSha256": "9bbb84ef121838a8593b028d885b369bbfb432bb68c45c401c1992fe21a8466e",
+      "effectiveFrom": "2026-01-01",
+      "enactmentPages": [
+        10,
+        11
+      ],
+      "summary": "For covered payments, amended §32A requires the payer to withhold and remit tax and identify the recipient in the required report before claiming a deduction or reduction of advances. Three exceptions apply where the taxpayer establishes the relevant facts.",
+      "application": "The amended rule applies to payments from 1 January 2026. The taxpayer can establish an exception to the assessing officer’s satisfaction by showing that the recipient included the payment in a §131 return and paid the tax, that withholding was remitted under the assessing officer’s approval, or that no withholding obligation applied.",
+      "remaining": "Verify the payment, the withholding obligation and actual remittance and reporting records. Where relying on an exception, verify the evidence and the applicable assessment decision."
+    },
+    {
+      "id": "סעיף_235",
+      "chain": "amendment-282-public-pay",
+      "textSha256": "246ecbfe94edf6f4214121651b60797e386da435a84818f23d4005d03609f05b",
+      "htmlSha256": "cc5d48bd43f3501cb2d715ce4632e6baa5951e498390cfeb67ea8fb185297284",
+      "effectiveFrom": "2025-04-01",
+      "enactmentPages": [
+        39,
+        40
+      ],
+      "summary": "Amendment 282 temporarily allows the transfer of information from an employer’s §166 report to the Accountant General or a designated recipient, to the extent needed for the statutory public-service pay estimate. The provision excludes protected personal information.",
+      "application": "The temporary §235 power runs from 1 April 2025 through 30 June 2027. It initially excludes information about a person’s private affairs under the earlier privacy terminology. From 14 August 2025 it uses the updated statutory definition of personal information.",
+      "remaining": "Verify the authorized recipient, the disclosure’s purpose and scope, the privacy rule in effect on the transfer date and any later extension. The older COVID grant rule has a separate timeline."
+    },
+    {
+      "id": "סעיף_103",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "6be6ba613fabd7c36883fd6f45db299fca76fedcd3282c0fab63dfe3ae1c12d7",
+      "htmlSha256": "ca7e5de05cce984781f3f4df6f98d5cee6efbecab7140eb5036b1b7e4038af00",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        7,
+        9
+      ],
+      "summary": "Lowers the share-exchange merger threshold from 80% to 70% of the transferred company’s rights.",
+      "application": "Section 8(a) uses the restructuring date. It applies the new threshold to restructurings on or after 1 May 2025.",
+      "remaining": "Verify the share-exchange route, the rights actually transferred and separate post-merger holding and approval conditions."
+    },
+    {
+      "id": "סעיף_103ג",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "eaeaf3b202d4d732c5254dc4cfcddb6fb706388683d251f335306aeadf3fdb55",
+      "htmlSha256": "283c3ec6a0f32abccb8096d56a547a5997417bf364c9e66c5e9d51cf6c1fdad4",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        7,
+        8,
+        9
+      ],
+      "summary": "Lowers the merger rights threshold to 5% and raises the company-value ratio ceiling to 19:1. The enacted advance-approval bands include 5% through 10% and 9:1 through 19:1 at the boundaries. Paragraph (8) loses specified ongoing holding conditions and paragraph (9A) is deleted.",
+      "application": "Section 8(a) applies from 1 May 2025. For earlier mergers, §8(b)(1) covers paragraph (8) only. It requires notice to the Director, an unexpired required period on 1 May 2025, and compliance with the prior Part V2 rules.",
+      "remaining": "Check holdings and market values at the merger date and any other approval grounds. The Tax Authority circular describes the original 10% and 9:1 boundaries with narrower wording. Use the enacted wording and verify the actual approval."
+    },
+    {
+      "id": "סעיף_103ד",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "19b938ae188a54de33fff16ee7d1aba09c672dd3bad58224e40957d4ade41e01",
+      "htmlSha256": "f55cb94670c2794e7c41160f75829795e555c153b67d6d82d731b92704fd7cf8",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        8,
+        9
+      ],
+      "summary": "Raises the §103D(a1)(2) cash-consideration ceiling from 40% to 49% of total consideration for the covered merger route.",
+      "application": "Section 8(a) applies the changed ceiling to restructurings on or after 1 May 2025.",
+      "remaining": "Verify the consideration mix, allocation among rights holders and the required approval."
+    },
+    {
+      "id": "סעיף_103ו",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "20de457196be78253e99030a3e43eff4a13f8ae3a02409ccf90531c0ab997c2f",
+      "htmlSha256": "4b7086471fb2eee53a7c7faa633c709c66b317cf9fbdc62f2cd0d121e48e13f8",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        8,
+        9
+      ],
+      "summary": "Adds §103F(4C) for certain substantial shareholders selling replacement shares. It allocates pre-merger gain by elapsed time and specifies how substantial-shareholder status can affect the rate.",
+      "application": "Section 8(a) uses the underlying restructuring date from 1 May 2025 onward. The later share sale is the event at which the gain allocation and rate are tested.",
+      "remaining": "Check old acquisition, merger and new sale dates, shareholder status in both relevant 12-month windows and the applicable tax rate."
+    },
+    {
+      "id": "סעיף_104א",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "bf02a142c638a014fa7ccbae14d971d4a081c88247fb91a38105bf34a6441d9b",
+      "htmlSha256": "24f4f12d909ff202c9c3c63be22721e6155e4cd7bbbf29ffd4db855149a09309",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        8,
+        9
+      ],
+      "summary": "Deletes the specified holding condition in §104A(a)(1)(b) and removes the final land-development wording in §104A(b1).",
+      "application": "Section 8(a) applies from 1 May 2025. For an earlier restructuring, §8(b)(1) applies to the holding change with notice, an unexpired required period and compliance with prior Part V2. Section 8(b)(2) separately applies to the land change if five years had yet to elapse and the earlier Part V2 conditions were met.",
+      "remaining": "Check the applicable provision, the prior transaction’s conditions, any actual notice and the relevant period as of 1 May 2025."
+    },
+    {
+      "id": "סעיף_104ב",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "77ee2d45867a52d993da68e40a18a5b8eb836fbea70eb68cd1390cbe9df1612f",
+      "htmlSha256": "0370d78160d90b09b9e90a9b8eb3d6a179b35d259b75f8db4c11c3cfc582472b",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        8,
+        9
+      ],
+      "summary": "Removes specified holding and land conditions, makes the sister-company transfer route under subsection (f) subject to conditions set by the Finance Minister, and repeals subsection (f1).",
+      "application": "Section 8(a) applies from 1 May 2025. Section 8(b)(1) names §104B(a)(1)(c) and (f) for prior restructurings with notice, an unexpired required period and prior Part V2 compliance. Section 8(b)(2) names §104B(a)(4) for the separate five-year land transition, subject to prior Part V2 compliance.",
+      "remaining": "Verify the transfer route, land and holding dates, legal conditions in force and any notice or approval."
+    },
+    {
+      "id": "סעיף_104ג",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "1bcce83c34629a7051d3bd966888a67fb27a9feac615d011a8fb1a2c6554f3a2",
+      "htmlSha256": "07bbd2c477fd123a28e2771124f8bacedc7d28d685aaa45f2519a77627ffadb8",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        8,
+        9
+      ],
+      "summary": "Deletes the specified holding condition in §104C(a)(4).",
+      "application": "Section 8(a) applies from 1 May 2025. Section 8(b)(1) extends that change to an earlier restructuring with notice to the Director, an unexpired required period on 1 May 2025 and compliance with the prior Part V2 rules.",
+      "remaining": "Check the parent and subsidiary relationship and the prior event’s holding period, conditions and notice."
+    },
+    {
+      "id": "סעיף_104ד",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "ad7202afd6715c5eedceef9b72dfd9ff6becdb850a9dede2d57fbd9f8f95c7bf",
+      "htmlSha256": "a462c0cb1da95060f5be3fb2578d4b57e620ebfb2536d56bf9cc02d482a64619",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        8,
+        9
+      ],
+      "summary": "Deletes paragraph (1A) from the rules for selling rights received in a covered transfer.",
+      "application": "Section 8(a) applies the deletion to restructurings on or after 1 May 2025. Section 8(b) identifies selected earlier changes by subsection and does not list §104D(1A).",
+      "remaining": "Verify the original transfer date and which sale or holding conditions attach to the rights."
+    },
+    {
+      "id": "סעיף_105ג",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "885c614868672d256abb5778827ed2f76a840553112c606c4497c579adedc8e9",
+      "htmlSha256": "3c3a55dc3048f57fb3f886bc7d8608a11a26e0683b9c0a8c59be3a16e8b01a2b",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        8,
+        9
+      ],
+      "summary": "Raises the covered demerger value ratio from 4:1 to 9:1 and deletes specified holding, approval and land-development conditions.",
+      "application": "Section 8(a) applies from 1 May 2025. For an earlier demerger, §8(b)(1) covers the changes in §105C(a)(7)(a) and (b) with notice, an unexpired required period and prior Part V2 compliance. Section 8(b)(2) separately covers §105C(a)(14) under the unexpired five-year condition and prior Part V2 rules.",
+      "remaining": "Verify the demerger route, valuations, approvals and the exact transition provision. The older reading copy retains holding wording that Amendment 279 deletes."
+    },
+    {
+      "id": "סעיף_105י",
+      "chain": "amendment-279-restructuring",
+      "textSha256": "7ab77daa51457b6eed4d06ef46d21ed754fd54c0ac35cb57c4f7f3c928b4120d",
+      "htmlSha256": "79395c608558fbc30223d5d7812fed9eac4fa286631035ce93400e9e6a02cc62",
+      "effectiveFrom": "2025-05-01",
+      "enactmentPages": [
+        9
+      ],
+      "summary": "Updates the cross-references in §105J to keep §104A(b1) and §104H after removing the references to §104B(a)(4) and §105C(a)(14).",
+      "application": "Section 8(a) applies the revised cross-references to restructurings on or after 1 May 2025. The earlier-event rules in §8(b)(2) refer directly to the provisions it lists.",
+      "remaining": "Check the underlying transaction route and any relevant authorized adjustment under the applicable version."
+    },
+    {
+      "id": "סעיף_247",
+      "chain": "amendment-281-recuperation-pay",
+      "textSha256": "e71f9de5e87302232f5c0fb7dfd4069dc11d92a05159bc61eae4f818e3533630",
+      "htmlSha256": "00255dcc0733feaf4b902b0718050eb7a7adff2d5c78721cba4c9fc677d94aa7",
+      "effectiveFrom": "2025-03-27",
+      "enactmentPages": [
+        1,
+        24
+      ],
+      "summary": "Amendment 281 temporarily treats the 2025 recuperation-pay participation amount as tax withheld under §164 for Ordinance purposes, with remittance by the employer under §166.",
+      "application": "The law was published on 27 March 2025. The withholding event follows the 2025 recuperation-pay date or, for the specified full-payment cases and office holders who received no recuperation pay, the July 2025 salary date. The temporary §247 wording is in force through 31 December 2030.",
+      "remaining": "Verify the applicable employee or office-holder category, the actual payroll event and the amount reported and remitted. The temporary provision’s sunset and the year of the payroll events are separate."
+    },
+    {
+      "id": "סעיף_64א2",
+      "chain": "amendment-285-reit",
+      "textSha256": "968e01e5c0e65327f9f94f607ff049c633ba823cd482690c7012414ea67f899f",
+      "htmlSha256": "eec551a13ef2607c2da8adb79e779900b62351aa89943faa0b8438caa8c36f5e",
+      "effectiveFrom": "2026-03-31",
+      "enactmentPages": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Amendment 285 adds a property-under-construction category. It requires a plan in force at purchase that allows the property to become income-producing. A sale of property bought while under construction can generate irregular income if it occurs before four years have elapsed from the start of rental use.",
+      "application": "The amendment took effect on publication, 31 March 2026. Under §4, the rental-housing definition change in §1(3) also applies to earlier purchases if the former construction-completion period had yet to expire. The ordinary period is five years, or seven in the stated regional or planning cases. For recorded special reasons, the Director can grant up to three extra years, or up to seven extra years for projects planned for more than 250 residential units.",
+      "remaining": "Verify the plan, purchase and rental dates, the actual extension decision and the other classification conditions. The 31 December 2033 acquisition cutoff remains a separate date."
+    },
+    {
+      "id": "סעיף_64א3",
+      "chain": "amendment-285-reit",
+      "textSha256": "3f4f3c4dc4c4d0a5045771a002c5fb35f0b239bce5ac00dc865567c176652b96",
+      "htmlSha256": "6af2dd38ba254671a256945af3923593c836ffd936e0d67e1348492f2b18c755",
+      "effectiveFrom": "2026-03-31",
+      "enactmentPages": [
+        1,
+        2
+      ],
+      "summary": "Amendment 285 adds property under construction to the permitted assets in §64A3(a)(5)(a) if the purchase cost actually paid is at most 20% of the value of all fund assets at the measurement date.",
+      "application": "The asset-test change took effect on publication, 31 March 2026. The older-purchase transition in §4 expressly covers the rental-housing definition and the §64A7A conversion provision. The §64A3 test uses cost actually paid at the measurement date.",
+      "remaining": "Verify which properties qualify, their acquisition costs actually paid, consistent valuation, the statutory measurement date and the other fund-status tests."
+    },
+    {
+      "id": "סעיף_64א7א",
+      "chain": "amendment-285-reit",
+      "textSha256": "f5cf040d55aa93195bd8474ca3c794a1b3b8972382e989932ccd19fcdfeef23e",
+      "htmlSha256": "0dcd08f1120c594dde05e5044590b93b89372bfd3992d91301f577535e33b1a7",
+      "effectiveFrom": "2026-03-31",
+      "enactmentPages": [
+        1,
+        2,
+        3
+      ],
+      "summary": "Amendment 285 makes the Director’s approved extra period relevant when checking whether the property became income-producing in time under §64A7A(a)(2). This timing can affect the fund’s reduced purchase tax.",
+      "application": "The amendment took effect on publication, 31 March 2026. Under §4, the additional-period change also applies to earlier purchases whose former construction-completion period was still open on that date. The extra time depends on the Director’s actual approval.",
+      "remaining": "Verify the acquisition, scheduled and actual completion dates, classification, the approved period and any purchase-tax clawback. The buyer’s purchase-tax rule and the seller’s incentive have separate conditions."
+    },
+    {
+      "id": "סעיף_53א",
+      "chain": "amendment-273-reserve-deposits",
+      "textSha256": "854fd178aeb54ae567d80a581c49127d4e958c30dbbfaac5e9ae8ca9106af588",
+      "htmlSha256": "654e6b7b2c646c292a0d1f13ad4dcf7822ff68f341808aadd798784367e6e12d",
+      "effectiveFrom": "2024-08-01",
+      "enactmentPages": [
+        1,
+        2
+      ],
+      "summary": "Amendment 273 lets a qualifying self-employed individual whose own or spouse’s reserve service fell between 7 October and 31 December 2023 request that all or part of a qualifying 2024 training-fund or pension deposit be treated as paid in 2023.",
+      "application": "The amendment commenced on 1 August 2024 and covers eligible amounts paid during tax year 2024. Requests to the institution ran from commencement through 31 December 2024. For §9(16B), the rule deems the first payment made on 1 January 2024.",
+      "remaining": "Verify the service, income source, qualifying deposit, actual classification request and institutional confirmation. Apply the relevant tax-year limits under §§9(16B), 17(5A), 45A and 47."
+    },
+    {
+      "id": "סעיף_9",
+      "chain": "amendment-278-municipal-income",
+      "textSha256": "6217085e7d9b18cbcaad666a69e3b8999acbb9b77f227aeb13d70d2deb636dbd",
+      "htmlSha256": "892128a1d344ce949638a8a3c38d70fb615f8ec96cb3b62eed617716c59a3c27",
+      "effectiveFrom": "2025-03-27",
+      "enactmentPages": [
+        1,
+        7
+      ],
+      "summary": "Amendment 278 and its official correction extend the §9(2)(a1) municipal benefit period through 2026. Later Amendment 287 changes the provident-fund control and material-holding definitions in §9(2)(b).",
+      "application": "Gazette 3384 originally added 2025 and 2026. The signed correction published on 24 July 2025 changes the previous endpoint from 2023 to 2026, so the continuous period includes 2024. From publication on 31 March 2026, Amendment 287 broadens the entity reference for the specified control rule and ties material holdings to supervision limits, conditions and restrictions, unless approved alternatives apply.",
+      "remaining": "For municipal income, check the payer, ownership, accrual and payment or distribution dates. For a provident fund, check the statutory investment limits and actual holding, any approved alternatives and all other conditions for the exemption. Other §9 exemptions have their own rules."
+    },
+    {
+      "id": "סעיף_93",
+      "chain": "amendment-277-retained-profits",
+      "textSha256": "7593b5f8f26a5f63511fcf0af4d928d6f2145026de1eec7a4ab940f83f7b2b94",
+      "htmlSha256": "f55c4784ea2347cd58003ad22f42ab9dd0e61f8d1fa234e8e3e3f3c449825285",
+      "effectiveFrom": "2025-01-01",
+      "enactmentPages": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "summary": "Section 6 of the Act enacting Amendment 277 temporarily displaces the ordinary §93 treatment for a qualifying closely held company liquidation that began in 2025. It provides a separate election for eligible transfers to a substantial shareholder outside liquidation.",
+      "application": "The Act commenced on 1 January 2025. Section 6(a) requires a liquidation begun in 2025 and states a full tax payment condition by year-end. Section 6(c) uses the statutory transfer window through 30 November 2025. The Tax Authority’s conditional application notices give 31 December 2025 for asset transfers and 31 January 2026 for liquidation. Position 118/2025 separately excludes specified cases from that reporting position, including documented timely transactions with applications by 30 June 2026.",
+      "remaining": "Review the signed decision or agreement, each actual transfer and payment date, the request, approval, and any real estate filing. Later application or reporting dates do not establish a new qualifying transaction or approve relief. Check basis and the tax treatment of a later sale separately."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Selected charter exemption regulations and §5 amendment history.",
+  "findings": [
+    {
+      "id": "סעיף_5",
+      "number": "5",
+      "capturedTextSha256": "64f516bf317bf6997aa8024bae477b8062a49179527f0402b11859cdb43356a8",
+      "snapshotHtmlSha256": "d7768db0ea69f84f51df3abd2c0e5e4db093e3ff4b873e4a4a329e38a86b52e0",
+      "question": "What payments does the 1976 charter order cover after the 1978 amendment?",
+      "result": "supported",
+      "conclusion": "The order covers rent and specified supplier or institutional acquisition interest paid by an Israeli resident to a nonresident. It defines international aircraft transport of passengers or cargo and international vessel transport of cargo. The amendment adds sellers and two specified forms of after-delivery acquisition finance.",
+      "basis": [
+        {
+          "sourceId": "gazette3534",
+          "pdfPages": [
+            7,
+            8
+          ],
+          "reference": "Order §§1–3, printed 1727–1728",
+          "finding": "Defines the assets and sets the three payment routes, original institutional financing condition and 31 January 1975 commencement."
+        },
+        {
+          "sourceId": "gazette3880",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Amendment §§1–3, printed 1918",
+          "finding": "Replaces the bank and financial institution definition, adds sellers, adds refinancing of earlier qualifying credit and adds secured financing received within three months after delivery. It states the same commencement date."
+        }
+      ],
+      "temporalLimits": [
+        "The original order and its amendment each state commencement on 31 January 1975, which precedes their respective publication dates."
+      ],
+      "remaining": [
+        "Verify any later applicable instrument, the transaction facts and classification, the scope of any indexation component and the actual withholding procedure."
+      ],
+      "sources": [
+        "gazette3534",
+        "gazette3880"
+      ]
+    },
+    {
+      "id": "סעיף_5",
+      "number": "5",
+      "capturedTextSha256": "64f516bf317bf6997aa8024bae477b8062a49179527f0402b11859cdb43356a8",
+      "snapshotHtmlSha256": "d7768db0ea69f84f51df3abd2c0e5e4db093e3ff4b873e4a4a329e38a86b52e0",
+      "question": "Did Amendment 198 delete the surviving charter exemption power?",
+      "result": "supported",
+      "conclusion": "Section 1 of Amendment 198 renames §5 and removes its opening text and paragraph (5). It leaves §5(4)(b) in place. The general commencement and income-application date is 1 January 2014.",
+      "basis": [
+        {
+          "sourceId": "amendment198",
+          "pdfPages": [
+            7
+          ],
+          "reference": "Amendment §1, printed 158",
+          "finding": "Renames §5 and deletes its opening text and paragraph (5), with §5(4)(b) left in place."
+        },
+        {
+          "sourceId": "amendment198",
+          "pdfPages": [
+            6
+          ],
+          "reference": "Amendment §5(a), printed 163",
+          "finding": "Starts the Act on 1 January 2014 and applies it to income produced or accrued from that date."
+        }
+      ],
+      "temporalLimits": [
+        "The final Act was published 25 December 2013. Its commencement differs from the order and amendment dates."
+      ],
+      "remaining": [
+        "Check the applicable statutory version, treaty, order and payment documentation for the actual transaction."
+      ],
+      "sources": [
+        "amendment198"
+      ]
+    }
+  ]
+}

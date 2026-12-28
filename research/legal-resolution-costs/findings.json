@@ -1,0 +1,1462 @@
+{
+  "checked": "2026-11-10",
+  "scope": "Selected source finding only; complete current-law, original publication authentication, amendment/effective-date and all comprehensive legal reviews remain pending.",
+  "findings": [
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "question": "What do the actual1977lease rules and2000amendment say, and can a guide or locator replace their exact terms?",
+      "result": "supported",
+      "conclusion": "Gazette3769p85already states less than49years. Rules2–5separate equal annual lease fees, investment from completion to lease end, full return of fixture value using statutory depreciation, and partial-return formula. Gazette6022p370adds relative/control exclusions where the lease is a land-tax sale, with application to deductions from2000. The2025guide corroborates the selected broad treatment but its up-to49summary does not replace the strict published boundary. A locator link labelled2000p103opened Gazette4006from1979and is not used as that amendment.",
+      "basis": [
+        {
+          "sourceId": "gazette3769",
+          "pdfPages": [
+            3
+          ],
+          "reference": "1977rules1–7,printed85",
+          "finding": "Definitions,including strict<49lessee boundary and separate>25year predetermined land-payment exclusion/section17position/maxrights; annual fees, investment completion period, full/partial value-return formula;1975tax-year start."
+        },
+        {
+          "sourceId": "gazette6022",
+          "pdfPages": [
+            6
+          ],
+          "reference": "2000amendmentno2,middle instrument,printed370",
+          "finding": "Adds relative/mutual/common-control exclusions for land-tax-sale leases and actual definitions; applies to deductions from2000. Does not create the original49year boundary."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            81
+          ],
+          "reference": "2025guidePDF81/printed79",
+          "finding": "Selected equal annual fee/investment and full-value-return depreciation corroborated. Guide wording up-to49is not adopted over actual rule strict<49."
+        },
+        {
+          "sourceId": "gazette4006",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Actual wrong-target issue cover",
+          "finding": "Actual issue4006dated19July1979,not a2000p103lease amendment."
+        }
+      ],
+      "temporalLimits": [
+        "The separately cited2000p103amendment, including inflation treatment, has not been established through the wrong locator target.",
+        "Selected calculator supports2025with independently reconciled whole annual periods and actual definitions/rate/history; no current2026preset."
+      ],
+      "remaining": [
+        "Selected source finding only; complete current-law, original publication authentication, amendment/effective-date and all comprehensive legal reviews remain pending.",
+        "Actual land-tax sale, related/control status, fee exclusion, returned-value agreement, statutory asset rate, history, partial periods, inflation and other instruments remain independently reviewed."
+      ],
+      "sources": [
+        "gazette3769",
+        "gazette6022",
+        "guide2025",
+        "gazette4006",
+        "locator"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "question": "How did the protected-premises deduction rules change through the actual1978/1981/1984/1986amendments?",
+      "result": "supported",
+      "conclusion": "The actual1977original and1978scope-wording,1981four-year/transition,1984key-money/advance-rent and1986replacement rules are retained. The1986text establishes key-money-first ordering and a conditional rental top-up to50percent of evacuation costs, a separate acquired-occupied/early-vacation depreciation branch, and a two-year sale/demolition/permit/vacancy restriction tied to the same premises and50percent ceiling. The2025guide corroborates selected broad ordering; neither the original six-year rule nor an unconditional50percent deduction is used as a current preset.",
+      "basis": [
+        {
+          "sourceId": "gazette3769",
+          "pdfPages": [
+            5
+          ],
+          "reference": "Original1977rules,printed87",
+          "finding": "Originalsix-year spread, earlyvacation depreciation, key-money, scope and protected-premises infrastructure rules."
+        },
+        {
+          "sourceId": "gazette3830",
+          "pdfPages": [
+            5
+          ],
+          "reference": "1978lower instrument,printed969",
+          "finding": "Replaces apartment wording with premises and grammatical changes; applies from1975."
+        },
+        {
+          "sourceId": "gazette4237",
+          "pdfPages": [
+            13
+          ],
+          "reference": "1981lower instrument,printed1031",
+          "finding": "Replaces sixyears with four and supplies pre1980transitional deductions; application from1980."
+        },
+        {
+          "sourceId": "gazette4730",
+          "pdfPages": [
+            8
+          ],
+          "reference": "1984lower instrument,printed344",
+          "finding": "Replacesrule2with key-money or advance-rent setoff at receipt; applies from1983."
+        },
+        {
+          "sourceId": "gazette4956",
+          "pdfPages": [
+            4
+          ],
+          "reference": "1986rules1–3,printed1176",
+          "finding": "Replacesrules1/2with ordering, earlyvacation and two-year restrictions; specific pre1985transition and1985onwardapplication."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            38
+          ],
+          "reference": "2025guidePDF38/printed36",
+          "finding": "Selected key-money-first/rentaltop-up, earlyvacation branch, alternative residential depreciation and infrastructure allocation. Guide is not the entire regulation chain."
+        }
+      ],
+      "temporalLimits": [
+        "1986commencement and transitional figures are historical, not automatically operative for every supplied current claim.",
+        "No protected-premises deduction calculator is added in this increment."
+      ],
+      "remaining": [
+        "Selected source finding only; complete current-law, original publication authentication, amendment/effective-date and all comprehensive legal reviews remain pending.",
+        "Actual protected status/acquisition/vacation dates, income pools, two-year events, use/area, alternative depreciation and carry histories require complete case reconciliation."
+      ],
+      "sources": [
+        "gazette3769",
+        "gazette3830",
+        "gazette4237",
+        "gazette4730",
+        "gazette4956",
+        "guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "question": "What original replanting rules and later area-limit amendments are established by the actual scanned publications?",
+      "result": "supported",
+      "conclusion": "The1984regulations supply planting/replanting/ownership/cost definitions, exclusions and disposal-proceeds reduction; agriculture-income ceiling and carry; area/entity/partnership limits; no duplicated depreciation/capital basis; declarations within90days, acceptable books and agricultural approval. The1987amendment replaces area limits and distinguishes new/old replanting; the1991amendment changes specified5to8dunum,15to25percent/dunum,10to16percent and300to400dunum limits for replanting begun in1990orafter. Old1984or1987figures are not current presets.",
+      "basis": [
+        {
+          "sourceId": "gazette4618",
+          "pdfPages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "reference": "Original1984regulations and annexes,printed1291–1294",
+          "finding": "Definitions, qualifying period/expenses/exclusions, agriculture-income ceiling/carry, original area/entity/partnership limits, basis coordination,90daydeclarations/acceptablebooks/approval,31March1984start boundary and declaration forms."
+        },
+        {
+          "sourceId": "gazette5004",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "1987replanting amendment,printed406–407",
+          "finding": "Corrects7(1)crossreferences, replacesrules3–5with new/old-area/entity/partnership limits and1986tax-yearapplication."
+        },
+        {
+          "sourceId": "gazette5332",
+          "pdfPages": [
+            5
+          ],
+          "reference": "1991lower instrument,printed523",
+          "finding": "Actual specified8/25/16/400changes and application to replanting begun in1990orafter."
+        }
+      ],
+      "temporalLimits": [
+        "No complete later/current-law chain, actual agricultural approval, declaration timeliness or tax-year-specific arithmetic established.",
+        "No replanting calculator/current preset is added in this increment."
+      ],
+      "remaining": [
+        "Selected source finding only; complete current-law, original publication authentication, amendment/effective-date and all comprehensive legal reviews remain pending.",
+        "Reconcile later amendments, actual project start/completion/firstfruit, qualified entity/area and mixed project/partnership histories before operative calculation."
+      ],
+      "sources": [
+        "gazette4618",
+        "gazette5004",
+        "gazette5332"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "question": "Does the1977additional-depreciation publication establish a universal extra rate for every protected building?",
+      "result": "supported",
+      "conclusion": "Gazette3769p86contains a separate additional-depreciation table keyed to historic construction-completion or acquisition cohorts from1940orbefore through1964–1970, expressed as percentages of the independently available ordinary depreciation amount. Its partial-building rule uses protected-rented area and a more-than-six-month condition. These are not percentages of property market value or a universal contemporary building rate.",
+      "basis": [
+        {
+          "sourceId": "gazette3769",
+          "pdfPages": [
+            4
+          ],
+          "reference": "1977additional-depreciation rules1–4,printed86",
+          "finding": "Historicalcohort multipliers;1975onwardwording; proportional protected area for partial-building condition. Actual later amendment/current eligibility and ordinary depreciation basis not established."
+        }
+      ],
+      "temporalLimits": [
+        "Historicalbase/cohort figures alone do not establish current applicability, remaining basis or an actual deduction."
+      ],
+      "remaining": [
+        "Selected source finding only; complete current-law, original publication authentication, amendment/effective-date and all comprehensive legal reviews remain pending.",
+        "Reconcile current instrument chain, building cohort, actual ordinary-depreciation entitlement/basis, area/use months and prior allowance history."
+      ],
+      "sources": [
+        "gazette3769"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "question": "Does the2025guide establish a full-payment key-money offset for acquired-occupied premises vacated before three years, overriding the retained annual-rate wording?",
+      "result": "not-established",
+      "conclusion": "Gazette4956p1176rule1(b)specifies deduction at the property statutory depreciation rate beginning in the payment year, with that rate-based amount applied to same-premises key money first when received. The2025guidePDF38has a shorter key-money/no-key-money explanation. Those texts do not establish an authenticated current-law override or a full-payment key-money allowance. The selected early-vacation worksheet therefore retains a nominal annual-rate reference and leaves usable deduction and pool allocation unresolved.",
+      "basis": [
+        {
+          "sourceId": "gazette4956",
+          "pdfPages": [
+            4
+          ],
+          "reference": "1986replacementrule1(b),printed1176",
+          "finding": "Explicit annual-property-rate wording and same-premises key-money-first ordering, distinct from general-rule1(a). Does not state a universal full-cost deduction whenever key money exists."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            38
+          ],
+          "reference": "2025guidePDF38/printed36,left column",
+          "finding": "Early acquired-occupied/vacated-before3yearparagraph refers to same-premises key money and depreciation where key money is absent; complete current-rule reconciliation is not supplied by this paragraph."
+        }
+      ],
+      "temporalLimits": [
+        "Actual2025guide and1986published amendment both retained. Full later/current law,case interpretation and any operative instruction remain open.",
+        "This is not a determination that either source is repealed or that any actual claim is denied."
+      ],
+      "remaining": [
+        "Retrieve and reconcile any later actual amendments, administrative instruction and relevant case law before automating early-vacation usable deduction or treating guide shorthand as a full-payment override.",
+        "Actual three-year legal time/category, rule2events, accepted expenses, alternative depreciation, income history and comprehensive legal/regulatory/effective-date reviews remain pending."
+      ],
+      "sources": [
+        "gazette4956",
+        "guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-12",
+      "question": "Does the consolidated replanting copy reflect the 1991 changes to the older-area branch?",
+      "result": "conflicting",
+      "conclusion": "The published 1991 amendment expressly changes both the new and the older replanting branches to an eight-dunam threshold and the stated 25 percent / 25-dunam limits. The National Insurance Institute consolidation retains five dunams and 15 percent / 15 dunams in rule 3(2), although its footnote cites the 1991 amendment. The consolidation also shows a five-dunam expense minimum in the new branch. The applicable monetary minimum, cost allocation and complete current chain need separate reconciliation. The Finance Committee minutes describe a general expansion from five to eight dunams. The discussion does not address the expense minimum separately.",
+      "basis": [
+        {
+          "sourceId": "gazette5332",
+          "pdfPages": [
+            5
+          ],
+          "reference": "1991 amendment clauses 1(1)–(4) and 4, printed page 523",
+          "finding": "Changes both rule 3 branches, with application to replanting started in 1990 or later."
+        },
+        {
+          "sourceId": "replanting-btl",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Consolidated rules 3(1) and 3(2), plus amendment footnote",
+          "finding": "The new-area threshold and percentage/cap reflect 8 / 25 / 25. The older-area text shows 5 / 15 / 15. The minimum is stated in expenses."
+        },
+        {
+          "sourceId": "replanting-finance-committee-1991",
+          "pdfPages": [
+            15
+          ],
+          "reference": "Minutes 355, Income Tax Commissioner’s explanation",
+          "finding": "Describes recognition of replanting costs for a larger area and records the committee’s approval. It does not distinguish the amount floor from the area threshold."
+        }
+      ],
+      "temporalLimits": [
+        "The retained consolidation is dated 2012. No newer complete official amendment chain was established."
+      ],
+      "remaining": [
+        "Reconcile the old-area text and minimum against the full publication history and operative instructions.",
+        "Independently establish plot costs, qualifying income, commencement and completion, declarations and approval before applying a monetary deduction."
+      ],
+      "sources": [
+        "gazette5332",
+        "replanting-btl",
+        "replanting-finance-committee-1991"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "checked": "2026-11-25",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "question": "Which enacted replanting limits apply across the historical periods, and what starts the two filing periods?",
+      "result": "supported",
+      "scope": "Ordinary-tax-year area references under the retained 1984, 1987 and 1991 Gazette instruments, and the original rule 7 declaration deadlines. Expense allocation and mixed project cohorts require separate review.",
+      "conclusion": "The 1984 regulations apply to projects begun after 31 March 1984. They set a single five-dunam individual threshold, a 15%/15-dunam area limit above it, a 10%/50-dunam qualifying entity limit and a 20%/35-dunam partnership limit. From tax year 1986, the 1987 amendment applies a separate new and older individual test and raises the entity and partnership maxima to 300 dunams. The 1991 amendment applies to replanting begun in tax year 1990 or later. It gives both individual branches an eight-dunam threshold and 25%/25-dunam area reference, a 16%/400-dunam entity limit and a 20%/400-dunam partnership limit. Rule 7 requires signed start and completion declarations, each filed within 90 days of its own event, acceptable books and confirmation from the Ministry of Agriculture.",
+      "basis": [
+        {
+          "sourceId": "gazette4618",
+          "pdfPages": [
+            6,
+            7,
+            8
+          ],
+          "reference": "Rules 3–8 and Annexes A and B, printed pp. 1292–1294",
+          "finding": "Gives the original area limits, commencement and the separate declarations with the 90-day calendar triggers."
+        },
+        {
+          "sourceId": "gazette5004",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Amendment rules 1–4, printed pp. 406–407",
+          "finding": "Introduces individual new and older area branches and replaces the entity and partnership limits, commencing from tax year 1986. The new and older branches each express the minimum in actual costs relating to five dunams."
+        },
+        {
+          "sourceId": "gazette5332",
+          "pdfPages": [
+            5
+          ],
+          "reference": "Amendment rules 1–4, printed p. 523",
+          "finding": "Changes both individual area thresholds and maxima, as well as entity and partnership limits, by reference to the project commencement tax year."
+        },
+        {
+          "sourceId": "historical-ordinary-tax-year",
+          "pdfPages": [
+            1,
+            5,
+            6,
+            9
+          ],
+          "reference": "Amendment 71, sections 1, 30 and 35",
+          "finding": "Ordinary tax years before 1987 began in April. Tax year 1986 ended on 31 December. Calendar tax years begin in 1987."
+        }
+      ],
+      "temporalLimits": [
+        "The interactive comparison uses the ordinary April-start years through 1986, the 31 December 1986 transition and calendar years from 1987. Rule 7 dates are calculated separately from their recorded events."
+      ],
+      "remaining": [
+        "The five-dunam monetary expense floor after the 1991 substitutions remains under review. Verify actual plot costs, projects subject to different periods and partner allocation under regulation 5."
+      ],
+      "sources": [
+        "gazette4618",
+        "gazette5004",
+        "gazette5332",
+        "historical-ordinary-tax-year"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-22",
+      "question": "Which dated registry expense limits can be traced to the regulations and published annual figures?",
+      "result": "supported",
+      "conclusion": "The regulations distinguish a qualifying direct payment to the state from approved software used to secure lawful registry data. Both are taken in the payment tax year, with separate delegated ceilings. The original 1991 rules supply a ₪1,000 direct ceiling for 1990 and software ceilings of ₪1,750, ₪2,000 and ₪2,450 for 1988, 1989 and 1990. The retained amendments each supply ₪2,400 direct and ₪6,000 software for one year in 2006–2011. The 2024 guide supplies both figures for 2024. The 2025 guide supplies ₪2,400 direct for 2025. The 2022 Tax Authority guide documents both 2022 payment-year ceilings. The 2020, 2021 and 2023 guides independently give NIS 2,400 and NIS 6,000 for those payment years. See printed page 77 of the 2023 guide.",
+      "basis": [
+        {
+          "sourceId": "gazette5190",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Regulations 1–3, printed 898",
+          "finding": "State payee, direct connection, payment year and delegated cap."
+        },
+        {
+          "sourceId": "gazette5322",
+          "pdfPages": [
+            3
+          ],
+          "reference": "1991 amendment, printed 413",
+          "finding": "Published software approval and use to secure lawfully received data. The amendment applies to payments from 1988."
+        },
+        {
+          "sourceId": "gazette5346",
+          "pdfPages": [
+            14,
+            15
+          ],
+          "reference": "Rules 1–2, printed 796–797",
+          "finding": "The direct table starts with 1990. The software table names 1988–1990."
+        },
+        {
+          "sourceId": "gazette6544",
+          "pdfPages": [
+            15
+          ],
+          "reference": "Rule 1 amendment, printed 379",
+          "finding": "Each table explicitly labels the two amounts 2006."
+        },
+        {
+          "sourceId": "gazette6623",
+          "pdfPages": [
+            8
+          ],
+          "reference": "Rule 1 amendment, printed 116",
+          "finding": "Each table explicitly labels the two amounts 2007."
+        },
+        {
+          "sourceId": "gazette6724",
+          "pdfPages": [
+            15
+          ],
+          "reference": "Rule 1 amendment, printed 131",
+          "finding": "Each table explicitly labels the two amounts 2008."
+        },
+        {
+          "sourceId": "gazette6822",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Rule 1 amendment, printed 100",
+          "finding": "Each table explicitly labels the two amounts 2009."
+        },
+        {
+          "sourceId": "gazette7023",
+          "pdfPages": [
+            7
+          ],
+          "reference": "Rule 1 amendment, printed 1259",
+          "finding": "Each table explicitly labels the two amounts 2010."
+        },
+        {
+          "sourceId": "gazette7068",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Rule 1 amendment, printed 497",
+          "finding": "Each table explicitly labels the two amounts 2011."
+        },
+        {
+          "sourceId": "registryguide2024",
+          "pdfPages": [
+            78,
+            79
+          ],
+          "reference": "Item 6(b), printed 76–77",
+          "finding": "Names 2024 for each of the direct and approved software ceilings."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            82
+          ],
+          "reference": "Item 6(b), printed 80",
+          "finding": "Names 2025 for the ₪2,400 direct ceiling."
+        },
+        {
+          "sourceId": "registryguide2022",
+          "pdfPages": [
+            79
+          ],
+          "reference": "Item 6(b), printed 77",
+          "finding": "Explicitly dates the NIS 2,400 direct-connection ceiling and NIS 6,000 approved-software ceiling to 2022."
+        },
+        {
+          "sourceId": "registryguide2020",
+          "pdfPages": [
+            75
+          ],
+          "reference": "Initial deduction (b), printed 74",
+          "finding": "The guide names 2020 and gives NIS 2,400 for a direct state connection and NIS 6,000 for approved registry data security software."
+        },
+        {
+          "sourceId": "registryguide2021",
+          "pdfPages": [
+            77
+          ],
+          "reference": "Initial deduction (b), printed 77",
+          "finding": "The guide names 2021 and gives NIS 2,400 for a direct state connection and NIS 6,000 for approved registry data security software."
+        }
+      ],
+      "temporalLimits": [
+        "The 2006–2011 amendments each apply only to the year named. The 2022 and later guide amounts are used for the payment years specified in the guides."
+      ],
+      "remaining": [
+        "Complete the annual instrument chain, including unmodeled years and underlying annual instruments for guide-based figures. Establish the actual state payment, published product approval, eligible use and payment year."
+      ],
+      "sources": [
+        "gazette5190",
+        "gazette5322",
+        "gazette5346",
+        "gazette6544",
+        "gazette6623",
+        "gazette6724",
+        "gazette6822",
+        "gazette7023",
+        "gazette7068",
+        "registryguide2024",
+        "guide2025",
+        "registryguide2022",
+        "registryguide2020",
+        "registryguide2021",
+        "registryguide2023"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-12",
+      "question": "Does the retained 2025 guide establish a 2025 ceiling for approved security software?",
+      "result": "not-established",
+      "conclusion": "The guide expressly dates the software ceiling of ₪6,000 to 2024, while it separately dates the direct ceiling to 2025. The 2024 guide independently confirms the 2024 software figure. The worksheet leaves the 2025 software component open.",
+      "basis": [
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            82
+          ],
+          "reference": "Item 6(b), printed 80",
+          "finding": "The software figure is explicitly qualified by the 2024 tax-year label."
+        },
+        {
+          "sourceId": "registryguide2024",
+          "pdfPages": [
+            78,
+            79
+          ],
+          "reference": "Item 6(b), printed 76–77",
+          "finding": "The 2024 publication dates the ₪6,000 figure to 2024."
+        }
+      ],
+      "temporalLimits": [
+        "A figure labelled 2024 does not establish a ceiling for a payment in 2025 or 2026."
+      ],
+      "remaining": [
+        "Locate a matching 2025 annual instrument or dated correction and verify the operative 2026 position separately."
+      ],
+      "sources": [
+        "guide2025",
+        "registryguide2024"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-12",
+      "question": "Do the Gazette, National Insurance Institute copy and 2025 guide assign the same hire-purchase minimum by bookkeeping category?",
+      "result": "conflicting",
+      "conclusion": "Regulation 1(5) sets a 75% default and 100% for regulation 1(2)(a). The 2008 amendment places individuals and partnerships without double-entry books in (a), and those with double-entry books in (b). The National Insurance Institute consolidation matches this reading. The 2025 guide states 75% generally and 100% for double-entry books. A contract passing only one reading remains open in the worksheet.",
+      "basis": [
+        {
+          "sourceId": "gazette5221",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Regulation 1(5), printed 1466",
+          "finding": "The 100% exception explicitly refers to regulation 1(2)(a). An end-of-term purchase option is part of the definition."
+        },
+        {
+          "sourceId": "gazette6676",
+          "pdfPages": [
+            4
+          ],
+          "reference": "2008 amendment, printed 928",
+          "finding": "Replaces paragraphs (a) and (b) for use periods starting from 1 January 2008."
+        },
+        {
+          "sourceId": "hirepurchasebtl",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Consolidated regulations 1(2) and 1(5)",
+          "finding": "Retains the cross-reference to (a) and the non-double-entry definition of that category."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            79
+          ],
+          "reference": "Hire-purchase item 5(h), printed 77",
+          "finding": "Assigns 100% to double-entry bookkeeping and gives a four-year depreciation illustration."
+        }
+      ],
+      "temporalLimits": [
+        "The worksheet comparison covers the two stated individual or partnership categories for use periods starting on or after 1 January 2008."
+      ],
+      "remaining": [
+        "Check any newer amendment, corrective guidance and relevant case law. Resolve actual asset, user, bookkeeping, use period, depreciation and contract classification separately."
+      ],
+      "sources": [
+        "gazette5221",
+        "gazette6676",
+        "hirepurchasebtl",
+        "guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-12",
+      "question": "What does the retained hire-purchase instrument say about use fees before income-producing use and the election?",
+      "result": "supported",
+      "conclusion": "Rules 2–3 allow qualifying use fees under the approved contract and spread fees from before income-producing use in equal annual shares from first income-producing use until the end of the use term. Rules 5, 7 and 8 require the annual certificate and timely election and restrict cost-based deductions. Rule 4 classifies all consideration on a sale by the user as real capital gain. The 1995 amendment removes the original private-vehicle exclusion from these regulations; other vehicle rules still require separate review.",
+      "basis": [
+        {
+          "sourceId": "gazette5221",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Regulations 1(3)–(5), 2–9, printed 1466–1467",
+          "finding": "Defines the approved agreement and payment terms, fee deduction, equal annual shares, certificate, election, sales and no original-cost-based deduction."
+        },
+        {
+          "sourceId": "gazette5686",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "reference": "1995 amendment, printed 1547–1548",
+          "finding": "Removes regulation 6(1) effective 1 January 1995."
+        },
+        {
+          "sourceId": "hirepurchasebtl",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Consolidated regulations 1–9",
+          "finding": "Corroborates these provisions and marks 6(1) repealed."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            79
+          ],
+          "reference": "Hire-purchase item 5, printed 77",
+          "finding": "Provides annual-return guidance on payment schedule, certificate, irrevocable election and sale treatment."
+        }
+      ],
+      "temporalLimits": [
+        "The worksheet traces independently verified qualifying fees and restricts the equal-share calculation to whole tax years. Both term readings must pass before a fee reference appears."
+      ],
+      "remaining": [
+        "Actual approval, transferor certificate, election timing, partial-year allocation, category and vehicle rules, final deductibility and comprehensive review remain open."
+      ],
+      "sources": [
+        "gazette5221",
+        "gazette5686",
+        "hirepurchasebtl",
+        "guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_17",
+      "number": "17",
+      "capturedTextSha256": "015978e1bd82297280382e8fb0a5ee4c87a1d5b0968673111747546600fde84c",
+      "snapshotHtmlSha256": "f5c43035da7503833f673ea8f4749ac3b3cc20d91c752436ad18a1c25577dc9e",
+      "checked": "2026-11-22",
+      "question": "What is the authority and timing of the cash register and travel-ticket machine deduction?",
+      "result": "supported",
+      "conclusion": "The original 1975 regulations cite then-section 17(10) and section 243. The retained 1981 and later amendments cite sections 17(14) and 243. Rule 1(b) gives a first-year combined amount capped by the schedule and applies 25% of the remaining original cost in each of the following four tax years. Rule 1(c) gives the same mechanism to an Israeli resident who first leases a qualifying new travel-ticket machine for use in an income-producing vehicle. Rule 2 treats the amounts as depreciation for sections 21, 23, 27 and 88. Under rule 1(a) as consolidated, a qualifying cash register purchased and first used within 1973 and 1974 receives a separate additional deduction equal to six times the applicable section 21 amount in each of its first two tax years, capped at 3,000 Israeli pounds per year. Gazette 4291 labels the printed schedule in shekels and expressly names 1981 in its commencement clause. The worksheet expresses the 1981 to 1984 schedules in old shekels, supported by Gazette 4291 for 1981 and the consolidated regulations for 1982 to 1984. It shows 1975 to 1980 amounts as historical references.",
+      "basis": [
+        {
+          "sourceId": "gazette3286",
+          "pdfPages": [
+            2
+          ],
+          "reference": "1975 regulations 1–3, printed 752",
+          "finding": "Original statutory authority and distinct historical 600% branch in lira. Rule 2 coordinates the deduction with depreciation."
+        },
+        {
+          "sourceId": "gazette4291",
+          "pdfPages": [
+            3
+          ],
+          "reference": "1981 amendment, printed 311",
+          "finding": "Creates the schedule in shekels and adds the first-lease route. Clause 3 says regulation 1(b) begins with tax year 1981. The same printed schedule contains 1975 to 1980 rows, which require the earlier instruments."
+        },
+        {
+          "sourceId": "deviceregulations",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Consolidated regulations 1–3",
+          "finding": "Retains the capped initial deduction, four annual residual shares, user and lessor routes and depreciation treatment. Rule 1(a) names 1973 and 1974, even though the original publication also named 1975."
+        },
+        {
+          "sourceId": "new-shekel-currency-law",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Section 2, printed 216",
+          "finding": "The law equates 1,000 old shekels with one new shekel, including amounts stated in law."
+        }
+      ],
+      "temporalLimits": [
+        "The historical calculator uses Israeli pounds for 1973 and 1974. The five-year figures are in old shekels for 1981 to 1984 and new shekels for later cohorts. The earlier rows printed in 1981 are historical references."
+      ],
+      "remaining": [
+        "Verify the first-use or lease date, device definition, actual depreciation records and currency of each record. Establish the operative 1975 to 1980 rules and resolve later currency-transition records, intervening events and comprehensive review."
+      ],
+      "sources": [
+        "gazette3286",
+        "gazette4291",
+        "deviceregulations",
+        "new-shekel-currency-law"
+      ]
+    },
+    {
+      "id": "סעיף_17",
+      "number": "17",
+      "capturedTextSha256": "015978e1bd82297280382e8fb0a5ee4c87a1d5b0968673111747546600fde84c",
+      "snapshotHtmlSha256": "f5c43035da7503833f673ea8f4749ac3b3cc20d91c752436ad18a1c25577dc9e",
+      "checked": "2026-11-22",
+      "question": "Which retained sources establish new-shekel schedule years and the 2023 commencement?",
+      "result": "supported",
+      "conclusion": "The retained consolidated schedule gives new-shekel rows for 1985–2021 and 2023. The 2023 row contains ₪9,100 for a register, ₪5,800 for a travel-ticket machine and ₪13,100 for a terminal. Gazette 10987 was published on 18 December 2023, and the amendment began on 1 January 2024. The consolidated footnote gives 18 December 2024, which conflicts with the actual issue date.",
+      "basis": [
+        {
+          "sourceId": "gazette4928",
+          "pdfPages": [
+            4
+          ],
+          "reference": "1986 amendment no. 2, printed 828",
+          "finding": "Explicit 1985 new-shekel amounts of ₪750 and ₪550."
+        },
+        {
+          "sourceId": "deviceregulations",
+          "pdfPages": [
+            1,
+            2,
+            3
+          ],
+          "reference": "Consolidated schedule and publication footnote",
+          "finding": "Lists the new-shekel rows, with no row labelled 2022. Footnote dates Gazette 10987 to 2024."
+        },
+        {
+          "sourceId": "gazette9862",
+          "pdfPages": [
+            2
+          ],
+          "reference": "2021 amendment, printed 1464",
+          "finding": "Explicit 2021 row of ₪8,400 / ₪5,300 / ₪12,000."
+        },
+        {
+          "sourceId": "gazette10987",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Gazette cover and printed 898",
+          "finding": "Both publication markings show 18 December 2023. Clauses 1 and 2 distinguish the 2023 tax year from commencement on the later of 1 January 2024 and publication."
+        },
+        {
+          "sourceId": "gazette7069",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Schedule amendment, printed 506",
+          "finding": "The amendment inserts the 2011 row. The three columns give NIS 7,900 for a cash register, NIS 5,100 for a travel-ticket machine and NIS 11,400 for a portable terminal."
+        },
+        {
+          "sourceId": "gazette7211",
+          "pdfPages": [
+            8
+          ],
+          "reference": "Schedule amendment, printed 622",
+          "finding": "The amendment inserts the 2012 row. The three columns give NIS 8,100 for a cash register, NIS 5,100 for a travel-ticket machine and NIS 11,600 for a portable terminal. The Gazette was published in January 2013."
+        }
+      ],
+      "temporalLimits": [
+        "The 2024 commencement date does not change the tax year named in the schedule row."
+      ],
+      "remaining": [
+        "Individual Gazette citations remain to be verified across the intermediate years. Verify any additional 2022 or later amendment before adding a statutory amount for another year."
+      ],
+      "sources": [
+        "gazette4928",
+        "deviceregulations",
+        "gazette9862",
+        "gazette10987",
+        "gazette7069",
+        "gazette7211"
+      ]
+    },
+    {
+      "id": "סעיף_17",
+      "number": "17",
+      "capturedTextSha256": "015978e1bd82297280382e8fb0a5ee4c87a1d5b0968673111747546600fde84c",
+      "snapshotHtmlSha256": "f5c43035da7503833f673ea8f4749ac3b3cc20d91c752436ad18a1c25577dc9e",
+      "checked": "2026-11-25",
+      "question": "What first-year equipment deductions applied before the 1981 schedule?",
+      "result": "supported",
+      "scope": "A qualifying new device purchased and first used in the same ordinary tax year, 1975–1980. The 1976 ticket illustration starts at publication.",
+      "conclusion": "The October 1975 amendment removes 1975 from the earlier 600% additional-depreciation branch, sets a combined first-year cap of 10,000 Israeli pounds and spreads the excess over four subsequent tax years. The November 1976 amendment includes purchased travel-ticket machines. The ceiling rises to 16,000 Israeli pounds effective 1 April 1977, then 28,000 Israeli pounds for purchases from 1 April 1979. For tax year 1980 the 1980 Currency Law gives the equivalent ceiling of 2,800 old shekels. The first-lease rule appears in the separate 1981 amendment.",
+      "basis": [
+        {
+          "sourceId": "gazette3419",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Amendment 1, published 26 October 1975",
+          "finding": "Gives the 10,000-pound combined deduction and four annual 25% shares of original cost above it. Removes 1975 from the 600% ordinary-depreciation branch."
+        },
+        {
+          "sourceId": "gazette3620",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Amendment 1, published 18 November 1976",
+          "finding": "Adds a new ticket machine to rule 1(b)(1) and revises the definitions."
+        },
+        {
+          "sourceId": "gazette3826",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Amendment rules 1–2",
+          "finding": "Replaces 10,000 with 16,000 Israeli pounds, effective 1 April 1977."
+        },
+        {
+          "sourceId": "gazette4075",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Amendment rules 1–2",
+          "finding": "Replaces 16,000 with 28,000 Israeli pounds for purchases from 1 April 1979."
+        },
+        {
+          "sourceId": "equipment-currency-1980",
+          "pdfPages": [
+            1,
+            3
+          ],
+          "reference": "Currency Law sections 2 and 12",
+          "finding": "Equates one shekel with ten Israeli pounds and commences on 22 February 1980. The equivalent of 28,000 pounds is 2,800 old shekels."
+        },
+        {
+          "sourceId": "gazette4291",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Regulations 1(3), 2 and 3",
+          "finding": "Introduces the distinct first-lease route and gives retrospective printed rows in shekels. The amendment specifies commencement by reference to tax year 1981."
+        },
+        {
+          "sourceId": "historical-ordinary-tax-year",
+          "pdfPages": [
+            1,
+            5,
+            6,
+            9
+          ],
+          "reference": "Amendment 71, sections 1, 30 and 35",
+          "finding": "Ordinary tax years before 1987 began in April. Tax year 1986 ended on 31 December. Calendar tax years begin in 1987."
+        }
+      ],
+      "temporalLimits": [
+        "Use the year on the assessment. For tax years 1975–1979 the worksheet uses Israeli pounds throughout the schedule for comparison. For tax year 1980 it uses old shekels. Records spanning a change in currency must be reconciled in their actual denomination."
+      ],
+      "remaining": [
+        "Verify qualifying device definitions, purchase date, first use and original cost. Check earlier 1976 ticket cases, different purchase and first-use tax years, and actual accounting conversion separately."
+      ],
+      "sources": [
+        "gazette3419",
+        "gazette3620",
+        "gazette3826",
+        "gazette4075",
+        "equipment-currency-1980",
+        "gazette4291",
+        "historical-ordinary-tax-year"
+      ]
+    },
+    {
+      "id": "סעיף_17",
+      "number": "17",
+      "capturedTextSha256": "015978e1bd82297280382e8fb0a5ee4c87a1d5b0968673111747546600fde84c",
+      "snapshotHtmlSha256": "f5c43035da7503833f673ea8f4749ac3b3cc20d91c752436ad18a1c25577dc9e",
+      "checked": "2026-11-22",
+      "question": "Do the guide amounts for 2022, 2024 and 2025 have matching retained statutory schedule rows?",
+      "result": "not-established",
+      "conclusion": "The 2022 guide gives NIS 8,200 for a register, NIS 5,200 for a travel-ticket machine and NIS 11,800 for a portable terminal. The 2024 and 2025 guides give NIS 9,100, NIS 5,800 and NIS 13,100 for their respective years. The guides describe four equal annual shares of excess cost and the worksheet identifies their schedules as guide-based illustrations. The captured Gazette row names 2023.",
+      "basis": [
+        {
+          "sourceId": "gazette10987",
+          "pdfPages": [
+            2
+          ],
+          "reference": "2023 amendment, printed 898",
+          "finding": "The inserted row explicitly names 2023."
+        },
+        {
+          "sourceId": "registryguide2024",
+          "pdfPages": [
+            78
+          ],
+          "reference": "2024 guide item 6(a), printed 76",
+          "finding": "Names 2024 and gives all three amounts with the residual method."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            82
+          ],
+          "reference": "2025 guide item 6(a), printed 80",
+          "finding": "Names 2025 and gives all three amounts with the residual method."
+        },
+        {
+          "sourceId": "registryguide2022",
+          "pdfPages": [
+            79
+          ],
+          "reference": "Item 6(a), printed 77",
+          "finding": "Names all three initial ceilings and the four-year residual method for 2022."
+        }
+      ],
+      "temporalLimits": [
+        "The 2022, 2024 and 2025 guide references do not establish a 2026 ceiling."
+      ],
+      "remaining": [
+        "Locate matching 2022, 2024 and 2025 statutory rows or other legal instruments, and verify the 2026 position separately."
+      ],
+      "sources": [
+        "gazette10987",
+        "registryguide2024",
+        "guide2025",
+        "registryguide2022"
+      ]
+    },
+    {
+      "id": "סעיף_17",
+      "number": "17",
+      "capturedTextSha256": "015978e1bd82297280382e8fb0a5ee4c87a1d5b0968673111747546600fde84c",
+      "snapshotHtmlSha256": "f5c43035da7503833f673ea8f4749ac3b3cc20d91c752436ad18a1c25577dc9e",
+      "checked": "2026-11-22",
+      "question": "Does the operative retained text expressly apply rule 1(b) to portable terminals?",
+      "result": "not-established",
+      "conclusion": "The 1987 amendment adds a definition of a portable terminal and an amount in the schedule. Its operative amendments cover rule 1(d) and the schedule. The retained rule 1(b) still expressly names cash registers and travel-ticket machines, while the annual guides expressly name new terminals. The worksheet labels terminal results as illustrations.",
+      "basis": [
+        {
+          "sourceId": "gazette5024",
+          "pdfPages": [
+            2
+          ],
+          "reference": "1987 amendment no. 3, printed 806",
+          "finding": "Replaces rule 1(d) with definitions and adds the terminal column and 1986 row."
+        },
+        {
+          "sourceId": "deviceregulations",
+          "pdfPages": [
+            1,
+            2,
+            3
+          ],
+          "reference": "Rules 1(b), 1(d) and schedule",
+          "finding": "The operative wording names two device classes. Definition and schedule identify terminals separately."
+        },
+        {
+          "sourceId": "registryguide2024",
+          "pdfPages": [
+            78
+          ],
+          "reference": "2024 guide item 6(a), printed 76",
+          "finding": "Expressly includes a new portable terminal."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            82
+          ],
+          "reference": "2025 guide item 6(a), printed 80",
+          "finding": "Expressly includes a new portable terminal."
+        },
+        {
+          "sourceId": "registryguide2022",
+          "pdfPages": [
+            79
+          ],
+          "reference": "Item 6(a), printed 77",
+          "finding": "The 2022 guide expressly includes a new portable terminal and gives its initial ceiling."
+        }
+      ],
+      "temporalLimits": [
+        "The 1987 schedule starts the terminal amounts with tax year 1986."
+      ],
+      "remaining": [
+        "Reconcile the operative wording, relevant device and bookkeeping definitions and any later instruction or case law."
+      ],
+      "sources": [
+        "gazette5024",
+        "deviceregulations",
+        "registryguide2024",
+        "guide2025",
+        "registryguide2022"
+      ]
+    },
+    {
+      "id": "סעיף_17",
+      "number": "17",
+      "capturedTextSha256": "015978e1bd82297280382e8fb0a5ee4c87a1d5b0968673111747546600fde84c",
+      "snapshotHtmlSha256": "f5c43035da7503833f673ea8f4749ac3b3cc20d91c752436ad18a1c25577dc9e",
+      "checked": "2026-11-22",
+      "question": "Do the 2020 and 2021 annual guides agree with the regulatory first-year ceilings?",
+      "result": "conflicting",
+      "conclusion": "The 2020 guide lists NIS 11,900 for a terminal and Gazette 9014 lists NIS 11,800. The 2021 guide lists NIS 8,200, NIS 5,200 and NIS 11,800 for a register, ticket machine and terminal respectively. Gazette 9862 gives NIS 8,400, NIS 5,300 and NIS 12,000. MAS shows the differences and applies the regulatory schedule to the calculation. For 2023, Gazette 10987 and the figures in the body of the guide agree.",
+      "basis": [
+        {
+          "sourceId": "deviceregulations",
+          "pdfPages": [
+            3
+          ],
+          "reference": "2020 and 2021 rows",
+          "finding": "The consolidated table gives NIS 11,800 for a 2020 terminal and verifies the same 2021 amounts as Gazette 9862."
+        },
+        {
+          "sourceId": "gazette9862",
+          "pdfPages": [
+            2
+          ],
+          "reference": "2021 amendment",
+          "finding": "The published 2021 schedule gives NIS 8,400, NIS 5,300 and NIS 12,000."
+        },
+        {
+          "sourceId": "registryguide2020",
+          "pdfPages": [
+            75
+          ],
+          "reference": "Initial deduction (a), printed 74",
+          "finding": "The 2020 guide gives NIS 11,900 for a terminal."
+        },
+        {
+          "sourceId": "registryguide2021",
+          "pdfPages": [
+            77
+          ],
+          "reference": "Item 6(a), printed 77",
+          "finding": "The guide gives NIS 8,200, NIS 5,200 and NIS 11,800 for the 2021 device types."
+        },
+        {
+          "sourceId": "gazette9014",
+          "pdfPages": [
+            1
+          ],
+          "reference": "2020 schedule amendment, printed 1036",
+          "finding": "The Gazette page issued 24 December 2020 adds the 2020 schedule row. It gives NIS 8,200 for a cash register, NIS 5,200 for a ticket machine and NIS 11,800 for a portable terminal."
+        }
+      ],
+      "temporalLimits": [
+        "The figures apply to the tax year named by the source."
+      ],
+      "remaining": [
+        "Check for any corrections to the guide figures. Actual terminal eligibility still requires review."
+      ],
+      "sources": [
+        "deviceregulations",
+        "gazette9862",
+        "registryguide2020",
+        "registryguide2021",
+        "gazette10987",
+        "registryguide2023",
+        "gazette9014"
+      ]
+    },
+    {
+      "id": "סעיף_17",
+      "number": "17",
+      "capturedTextSha256": "015978e1bd82297280382e8fb0a5ee4c87a1d5b0968673111747546600fde84c",
+      "snapshotHtmlSha256": "f5c43035da7503833f673ea8f4749ac3b3cc20d91c752436ad18a1c25577dc9e",
+      "checked": "2026-11-26",
+      "question": "How does first-year ordinary depreciation fit into the initial equipment deduction?",
+      "result": "supported",
+      "conclusion": "Rule 1(b) sets a combined first-year amount that includes the ordinary section 21 deduction. Rule 2 treats the special deduction as depreciation for sections 21, 23, 27 and 88. The worksheet can subtract verified first-year ordinary depreciation already accounted for on the same asset from the combined schedule amount. A recorded amount above that figure requires reconciliation. The four later shares continue to use the original cost remaining after the combined first-year amount.",
+      "basis": [
+        {
+          "sourceId": "deviceregulations",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Rules 1(b), 1(c) and 2",
+          "finding": "The first-year comparison includes section 21 depreciation. The four later shares are calculated on original cost remaining after the first-year amount. The ticket-machine first-lease provision refers to the same calculation."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            82
+          ],
+          "reference": "2025 annual guide item 6(a), printed 80",
+          "finding": "Describes the capped first-year deduction and four subsequent 25% shares of excess cost. The 2025 amounts remain guide-based in MAS."
+        }
+      ],
+      "remaining": [
+        "Verify the ordinary depreciation from the asset record, legal eligibility, original cost and any intervening event. The separate 1973 and 1974 rule and unresolved terminal wording retain their existing treatment."
+      ],
+      "sources": [
+        "deviceregulations",
+        "guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-26",
+      "result": "supported",
+      "question": "Which Tax Authority guide figures are available for registry connections and software from 2012 through 2019?",
+      "conclusion": "The guides identify a ₪2,400 direct state connection ceiling in all eight years. They identify a ₪6,000 approved-software ceiling in 2012–2014 and 2016–2019. The 2015 software sentence refers to 2014, so the 2015 software deduction remains open.",
+      "basis": [
+        {
+          "sourceId": "registryguide2012",
+          "webPages": [
+            1
+          ],
+          "reference": "Chapter D, initial deduction sub-item (b)",
+          "finding": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2012."
+        },
+        {
+          "sourceId": "registryguide2013",
+          "webPages": [
+            1
+          ],
+          "reference": "Chapter D, initial deduction sub-item (b)",
+          "finding": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2013."
+        },
+        {
+          "sourceId": "registryguide2014",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Printed page 62, initial deduction (b)",
+          "finding": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2014."
+        },
+        {
+          "sourceId": "registryguide2015",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Printed page 62, initial deduction (b)",
+          "finding": "The direct connection paragraph names 2015 and states a ₪2,400 ceiling. The software sentence labels the ₪6,000 figure as 2014."
+        },
+        {
+          "sourceId": "registryguide2016",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Printed page 62, initial deduction (b)",
+          "finding": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2016."
+        },
+        {
+          "sourceId": "registryguide2017",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Printed page 65, initial deduction (b)",
+          "finding": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2017."
+        },
+        {
+          "sourceId": "registryguide2018",
+          "webPages": [
+            1
+          ],
+          "reference": "Chapter D, page 138",
+          "finding": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2018."
+        },
+        {
+          "sourceId": "registryguide2019",
+          "webPages": [
+            1
+          ],
+          "reference": "Chapter D, initial deduction sub-item (b)",
+          "finding": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2019."
+        }
+      ],
+      "remaining": [
+        "Verify the applicable annual instrument, payment records, and any published software approval for the actual product and year."
+      ],
+      "sources": [
+        "registryguide2012",
+        "registryguide2013",
+        "registryguide2014",
+        "registryguide2015",
+        "registryguide2016",
+        "registryguide2017",
+        "registryguide2018",
+        "registryguide2019"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-26",
+      "result": "not-established",
+      "question": "What is the approved security software ceiling for payments made in 2015?",
+      "conclusion": "The 2015 guide names the 2015 direct-connection ceiling explicitly. Its software paragraph repeats the 2014 year label and the ₪6,000 value from the 2014 guide. The dates in these two editions establish the 2014 amount. The 2015 software result remains open.",
+      "basis": [
+        {
+          "sourceId": "registryguide2014",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Printed page 62, initial deduction (b)",
+          "finding": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2014."
+        },
+        {
+          "sourceId": "registryguide2015",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Printed page 62, initial deduction (b)",
+          "finding": "The direct connection paragraph names 2015 and states a ₪2,400 ceiling. The software sentence labels the ₪6,000 figure as 2014."
+        }
+      ],
+      "remaining": [
+        "Locate a 2015 annual rule, year-specific official confirmation or a dated correction."
+      ],
+      "sources": [
+        "registryguide2014",
+        "registryguide2015"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-26",
+      "result": "supported",
+      "question": "Which published rules set the direct connection and approved software ceilings for tax years 1991 to 2005?",
+      "conclusion": "Fourteen individual Gazette issues name their tax years and amounts for 1991–2001 and 2003–2005. The direct ceiling runs from NIS 1,000 in 1991 to NIS 2,400 in 2003–2005, and the software ceiling runs from NIS 2,800 in 1991 to NIS 6,000 in 2000, 2001 and 2003–2005. The rules for 1993 and 2004 were published in the following calendar year. MAS uses each tax year named in the rule.",
+      "basis": [
+        {
+          "sourceId": "gazette5420",
+          "pdfPages": [
+            7
+          ],
+          "reference": "Rule 1(a) and (b), printed 753",
+          "finding": "For tax year 1991, the Amending Rules give NIS 1,000 under regulation 1(a) for direct connection and NIS 2,800 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette5486",
+          "pdfPages": [
+            10
+          ],
+          "reference": "Rule 1(a) and (b), printed 182",
+          "finding": "For tax year 1992, the Amending Rules give NIS 1,100 under regulation 1(a) for direct connection and NIS 3,100 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette5571",
+          "pdfPages": [
+            29
+          ],
+          "reference": "Rule 1(a) and (b), printed 349",
+          "finding": "For tax year 1993, the Amending Rules give NIS 1,200 under regulation 1(a) for direct connection and NIS 3,400 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette5646",
+          "pdfPages": [
+            15
+          ],
+          "reference": "Rule 1(a) and (b), printed 439",
+          "finding": "For tax year 1994, the Amending Rules give NIS 1,400 under regulation 1(a) for direct connection and NIS 4,000 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette5717",
+          "pdfPages": [
+            23
+          ],
+          "reference": "Rule 1(a) and (b), printed 187",
+          "finding": "For tax year 1995, the Amending Rules give NIS 1,500 under regulation 1(a) for direct connection and NIS 4,300 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette5797",
+          "pdfPages": [
+            28
+          ],
+          "reference": "Rule 1(a) and (b), printed 186",
+          "finding": "For tax year 1996, the Amending Rules give NIS 1,700 under regulation 1(a) for direct connection and NIS 4,900 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette5862",
+          "pdfPages": [
+            12
+          ],
+          "reference": "Rule 1(a) and (b), printed 92",
+          "finding": "For tax year 1997, the Amending Rules give NIS 1,900 under regulation 1(a) for direct connection and NIS 5,300 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette5939",
+          "pdfPages": [
+            16
+          ],
+          "reference": "Rule 1(a) and (b), printed 124",
+          "finding": "For tax year 1998, the Amending Rules give NIS 2,000 under regulation 1(a) for direct connection and NIS 5,500 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette6008",
+          "pdfPages": [
+            10
+          ],
+          "reference": "Rule 1(a) and (b), printed 124",
+          "finding": "For tax year 1999, the Amending Rules give NIS 2,200 under regulation 1(a) for direct connection and NIS 5,900 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette6069",
+          "pdfPages": [
+            8
+          ],
+          "reference": "Rule 1(a) and (b), printed 168",
+          "finding": "For tax year 2000, the Amending Rules give NIS 2,300 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette6142",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Rule 1(a) and (b), printed 259",
+          "finding": "For tax year 2001, the Amending Rules give NIS 2,300 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette6278",
+          "pdfPages": [
+            8
+          ],
+          "reference": "Rule 1(a) and (b), printed 90",
+          "finding": "For tax year 2003, the Amending Rules give NIS 2,400 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette6360",
+          "pdfPages": [
+            24
+          ],
+          "reference": "Rule 1(a) and (b), printed 314",
+          "finding": "For tax year 2004, the Amending Rules give NIS 2,400 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software."
+        },
+        {
+          "sourceId": "gazette6440",
+          "pdfPages": [
+            7
+          ],
+          "reference": "Rule 1(a) and (b), printed 129",
+          "finding": "For tax year 2005, the Amending Rules give NIS 2,400 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software."
+        }
+      ],
+      "remaining": [
+        "The separate 2002 finding remains open. Verify actual payment, approved software and eligible use."
+      ],
+      "sources": [
+        "gazette5420",
+        "gazette5486",
+        "gazette5571",
+        "gazette5646",
+        "gazette5717",
+        "gazette5797",
+        "gazette5862",
+        "gazette5939",
+        "gazette6008",
+        "gazette6069",
+        "gazette6142",
+        "gazette6278",
+        "gazette6360",
+        "gazette6440"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "checked": "2026-11-26",
+      "result": "not-established",
+      "question": "Which registry connection and approved software limits apply to 2002 payments?",
+      "conclusion": "Gazette 6142 names tax year 2001. Gazette 6278 names tax year 2003 and cites the 2001 amendment as its predecessor. Neither issue establishes a 2002 ceiling. MAS leaves both 2002 expenses open.",
+      "basis": [
+        {
+          "sourceId": "gazette6142",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Rule 1(a) and (b), printed 259",
+          "finding": "Names tax year 2001."
+        },
+        {
+          "sourceId": "gazette6278",
+          "pdfPages": [
+            8
+          ],
+          "reference": "Rule 1(a) and (b) and footnote 2, printed 90",
+          "finding": "Names tax year 2003 and cites Gazette 6142 printed page 259."
+        }
+      ],
+      "remaining": [
+        "Locate a 2002 annual rule, authoritative dated direction or other operative basis for the actual payment."
+      ],
+      "sources": [
+        "gazette6142",
+        "gazette6278"
+      ]
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "checked": "2026-11-30",
+      "result": "supported",
+      "question": "Which dates govern the three-year acquisition comparison and the two-year restriction for protected premises?",
+      "conclusion": "Rule 1 compares the vacation of a property acquired occupied with three years from acquisition. Rule 2 starts a separate two-year period at vacation and lists sale, demolition, an application for a demolition permit and a property remaining mostly vacant. The worksheet gives calendar references from the independently recorded dates.",
+      "sources": [
+        "gazette4956",
+        "protected-tenancy-interpretation-calendar"
+      ],
+      "basis": [
+        {
+          "sourceId": "gazette4956",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Gazette 4956, replacement rules 1 and 2",
+          "finding": "Rule 1 uses acquisition for the three-year comparison. Rule 2 uses the date the protected tenant vacates for its subsequent two-year restriction. If the restriction applies, it limits the permitted income pools to the same relet premises and sets a 50% ceiling."
+        },
+        {
+          "sourceId": "protected-tenancy-interpretation-calendar",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Interpretation Law §10(b)",
+          "finding": "A years-based period compares the matching day of the final month, using its last day if the corresponding day is absent."
+        }
+      ],
+      "temporalLimits": [
+        "Calendar references only. The actual acquisition, cessation and later event dates, exact-boundary treatment and any applicable adjustments must be checked before a deduction branch is selected."
+      ],
+      "remaining": [
+        "Check the protected tenancy and ownership facts, any continuing majority vacancy, and whether a specific statutory calendar adjustment applies. The early-vacation annual-rate versus usable deduction question remains open."
+      ],
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e"
+    }
+  ]
+}

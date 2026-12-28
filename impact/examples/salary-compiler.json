@@ -1,0 +1,18 @@
+{
+  "module": "tax.mjs",
+  "name": "calculate",
+  "args": [{"salary": 24000, "pensionRate": 6, "points": 2.25}],
+  "proposed": {
+    "set": {"0.pensionRate": 7},
+    "edits": [
+      {"module":"tax.mjs","key":"SALARY_POLICY.nationalHigh","expected":0.07,"value":0.06},
+      {"module":"tax.mjs","key":"SALARY_POLICY.healthHigh","expected":0.0517,"value":0.045}
+    ]
+  },
+  "axis":"0.salary",
+  "from":0,
+  "to":40000,
+  "step":10,
+  "output":"net",
+  "higherBetter":true
+}

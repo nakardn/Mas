@@ -1,0 +1,31 @@
+# Investment withholding and specific relief components · 8 November 2026
+
+This increment adds selected 162, 163 and 16א components. All three remain partial coverage. In particular, the complete monetary relief calculation under163 and its rate-to-amount conversion remain unfinished; the new163tool does not infer a formula from a headline rate. No comprehensive legal, regulations or effective-date review is closed.
+
+## Sources actually reviewed
+
+The retained official-hosted BTL Ordinance PDF142 and33 were rendered and visually read.162 concerns actual withholding from included interest/dividends.163(a) provides the same-pool Israeli-income proportion;163(b) the lower actual eligible company-paid income-tax and recipient top-slice rate;163(c) adds the monetary relief to dividend income;163(d)/201 affect the tax reference;163(e) defines ordinary/preference dividend and excludes corporation tax.165(b) supplies the controlling-holder remittance condition and stated below50% proof exception.16A is an all-or-part discretionary refund power, including the stated residence-country foreign-loss-credit clause.
+
+The retained official Tax Authority2025positions PDF11 was rendered and visually read:17/2016is struck through and expressly cancelled from2022returns onward. Search snippets can reproduce its old restrictive text without the adjacent cancellation. The current component does not revive a chained-dividend-only condition from that cancelled position. Cancellation itself does not prove case-specific entitlement or resolve all judgments.
+
+The official2025annual guide PDF75–76 / printed73–74text was read for withholding/certificate separation,867evidence, deposit-interest versus other income deductions, foreign taxes separately and prior-refund reconciliation. The guide's2025form fields are contextual and are not mapped automatically to a2026return. Exact retained PDFs, URLs, hashes and limits are in `investment-relief/sources.json`. Live web opens of the large guide/positions PDFs encountered timeout/403; already retained official bytes and actual rendered pages supplied the reading evidence. Primary official search results independently exposed the position cancellation.
+
+## Three distinct routes
+
+- `#year-end/investment-relief/withholding`: one recipient/assessment, up to12distinct certificate/payment rows. Separate actual gross, included gross, actual Israeli deduction, independently mapped deduction, prior uses/credited refunds and actual matching remittance. No automatic pro rata mapping of mixed certificates. A supplied165(b)remittance-required rule caps eligible mapped deduction to matching remittance; the selected under50exception needs actual share and independently established proof. Apply available deduction to remaining established tax in supplied analytical row order after disjoint prior credits. This is not an official account allocation or statutory priority.
+- `#year-end/investment-relief/dividend`: same-pool Israeli-income proportion and lower actual rate, followed by a trace of separately established monetary relief through the163(c)income addition and201tax reference. Corporation tax is excluded. The complete monetary163relief, rate-to-amount conversion, recipient assessment, surcharge and actual foreign credit are not calculated.
+- `#year-end/investment-relief/refund`: retained actual Israeli paid tax versus matched actual residence-country allowance. Foreign-loss-denied credit is already part of the difference, not added twice. An actual competent direction and receipts are separate supplied records. The difference is neither an approved refund nor an invented statutory refund ceiling. The law's all-or-part discretionary wording is preserved.
+
+Every route exports a local CSV with spreadsheet-formula guarding, clears stale results/confirmations after input changes and keeps identifiers outsideMAS.
+
+## Verification and browser evidence
+
+32new focused tests cover certificate mapping, uniqueness, remittance versus ordinary deduction, under50accepted-proof gates, prior-use/tax-capacity conservation, analytical row order,163proportion/lower rate/supplied relief addition/201reference, explicit missing monetary computation, cancelled17/2016, foreign-loss denial once, prior refunds, actual direction versus comparison amount, invalid inputs, source hashes, route binding and CSV safety. The complete suite passes1,322tests.
+
+Browser: default ledger has30,000included gross,6,500actual deduction,1,000earlier use and1,000other credits against8,000established tax;5,500new credit leaves500selected tax. Changing the first record to remittance-required with400remitted gives4,400new total credit,1,100held and1,600remaining tax. Input changes clear confirmations/result; the under50control field appears only for that branch. Record add/remove works. The163example shows40%of75,000=30,000Israeli dividend,20%lower rate, separately supplied7,500relief,82,500income-with-relief and13,125tax reference. It visibly says complete monetary relief is not computed. Unknown16Ascope blocks; the pending comparison gives15,000difference composed of5,000foreign-loss denial and10,000other unallowed credit. An actual separately supplied20,000direction with8,000received yields12,000unreceived reference; it is not silently capped to15,000. CSV download event completes.
+
+The refund component fits320×740. A mobile check caught certificate-table overflow; its own keyboard-focusable horizontal scroll region now holds420pxcontent inside187pxwithout page overflow (305pxdocument width in320pxviewport). Viewport reset after checks. Desktop result colors were visually inspected.
+
+## Inventory and work remaining
+
+The inventory becomes117limited-calculation-backed /334workflow-backed /130reading-only entries;53reading paths;194destinations (88calculation /97preparation /9forms), now17directory pages. All581entries retain explanations; every comprehensive review remains pending. A limited component is not complete implementation. Full163monetary relief and judicial/proof/foreign-tax interaction, complete162/164/165histories and coordination,16Aauthority/foreign-law/decision histories, other remaining reading-only rules and comprehensive verification remain active goal work.

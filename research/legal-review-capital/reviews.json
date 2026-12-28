@@ -1,0 +1,1968 @@
+{
+  "checked": "2026-11-07",
+  "scope": "All31capturedPartV/V1entriescomparedagainstactualretainedofficialPDF89–101,includingnestedconditions,inactiveslotsandselectedfinalAmendment150.Wholelegal/temporal/regulationschainnotcertified.",
+  "reviews": [
+    {
+      "number": "88",
+      "id": "סעיף_88",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "The complete definitions were compared. Inactive-definition labels, a duplicate inactive definition and inactive-marker wording differ; no operative numerical difference is inferred.",
+      "pdfPages": [
+        89,
+        90
+      ],
+      "checks": [
+        {
+          "clause": "88 control rights (1)–(5)",
+          "finding": "Profit, director/CEO appointment, voting, liquidation residue and instruction rights all included, irrespective of shares, voting agreements or trust.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 substantial shareholder / together",
+          "finding": "At least 10% direct/indirect holding alone or together; relatives and permanent contractual cooperation included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 asset (1)–(4)",
+          "finding": "Worldwide property/rights included; personal-use chattels, inventory, non-income residential possession and specified real-estate-tax rights excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 depreciable asset / inventory",
+          "finding": "21 depreciation/amortization and income-use conditions; inventory cross-reference85 agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 index",
+          "finding": "Latest preceding CPI; pre1951 prescribed index; eligible foreign-resident purchase currency election; foreign-currency individual securities use exchange rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 determining date / inactive adjusted depreciation",
+          "finding": "1 January2003 agrees. Reading copy names adjusted depreciation twice; print first names adjusted depreciation from the determining date and contains one inactive definition.",
+          "result": "difference"
+        },
+        {
+          "clause": "88 original cost (1)–(2)",
+          "finding": "Purchase expenditure or exchange consideration.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 original cost (3)(a)–(b)",
+          "finding": "Before3 December1951 gift uses receipt value; then through31 March1968 prior nongift acquirer remaining cost, with depreciation continuity.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 original cost (3)(c)(I)–(II)",
+          "finding": "From1 April1968 nonrelative gift uses disposal consideration; exempt97(a)(4)/(5) gift preserves prior nonexempt-gift acquirer remaining cost and depreciation continuity.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 original cost (4)",
+          "finding": "Inheritance death value/estate-tax value, but death after31 March1981 hypothetical donor disposal basis; applies to21.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 original cost (5)–(6) / expenditure suffix",
+          "finding": "Creation cost/other acquisition expenditure plus subsequent improvement/maintenance not previously deducted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 acquisition day (1)–(2)",
+          "finding": "Earlier receipt/entitlement; old or exempt gifts trace prior acquirer; post31 March1981 inheritance/renunciation preserves deceased acquisition date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 depreciation / remaining cost",
+          "finding": "Allowable21 and amounts deducted from income; remaining original cost subtracts depreciation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 adjusted remaining cost",
+          "finding": "Excludes remaining improvements and half remaining maintenance before acquisition-date indexation; each improvement separately indexed from completion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 sale",
+          "finding": "Exchange, waiver, assignment, transfer, grant, gift, redemption and other direct/indirect exits included; inheritance excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 securities / commercial security / future transaction",
+          "finding": "Statutory expanded instruments, foreign securities, real-estate entity rights, listed participation units, future currency/index/interest/property rights and short sales agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 oil/film participation",
+          "finding": "Regulations under20,31,98 define the units.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 consideration",
+          "finding": "Unencumbered willing-buyer/seller value; accepted good-faith price unaffected by special relations (real estate written); selling expenses deducted; bond/commercial redemption index differences included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 relative (1)–(2)",
+          "finding": "Spouse, siblings, ancestors, descendants and named spouses, sibling descendants and parent siblings agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 relative (3)–(4) / exemption limitation",
+          "finding": "Corporate25% control links and specified trustee/settlor/beneficiary relationships;97 exemption only individuals in(1)/(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 capital gain / inflation amount / taxable inflation",
+          "finding": "Gain exceeds remaining cost; inflation is adjusted-minus-nominal component; pre31 December1993 hypothetical inflation rule; inactive slots retained. Print calls deleted inflation slots repealed.",
+          "result": "difference"
+        },
+        {
+          "clause": "88 real gain / pre2003 / 2003–2011 / post2011",
+          "finding": "Real gain subtracts inflation; chronological fractions and1 January2012 change date; remaining postchange difference agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 capital loss / regulated market / REIT",
+          "finding": "Cost-over-consideration loss, inactive regulated-market slot and64A2REIT cross-reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 mutual fund terms / taxable fund",
+          "finding": "Investment-funds law terms and agreement/prospectus election agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88 exempt fund (1)–(2)",
+          "finding": "Irrevocable exempt designation or taxable-fund notice at least30days before yearstart and88A payment; firstday conversion.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The inactive names differ: print has “פחת מתואם מהמועד הקובע” where the snapshot first has “פחת מתואם”; snapshot later repeats “פחת מתואם” after the depreciation definition. Print has one inactive adjusted-depreciation definition.",
+        "Reading copy uses deleted markers for inflation slots and taxable-inflation slot; print calls the same slots repealed. No live rule or monetary consequence is inferred.",
+        "The reading copy adds a publication locator for pre1951-index regulations. Parent statutory power was compared, not the complete regulations."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d418797b6a633b646c43b17e5097450bb30202ee595019df03beec557009af98",
+      "snapshotHtmlSha256": "ab58b04eb6ce86d6f4c6db1046e3536fee136eb97f560f5a014063fbde3f3b80",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "88א",
+      "id": "סעיף_88א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both conversion consequences agree.",
+      "pdfPages": [
+        90
+      ],
+      "checks": [
+        {
+          "clause": "88א(1)",
+          "finding": "All fund assets deemed sold and income received on final day of notice year; manager pays within30days.",
+          "result": "aligned"
+        },
+        {
+          "clause": "88א(2)",
+          "finding": "For an exempt-on-sale unit holder, final day becomes acquisition date and that day value becomes original cost.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "058b8f3426faa5dfb3bddb909f0335abec954a641a31acf68751177d500ac797",
+      "snapshotHtmlSha256": "d0db71c66e42d80c8bfd4bfad32b052c4927d09a0961293c82857c4128036c5e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "89",
+      "id": "סעיף_89",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All charging, source and priority provisions agree.",
+      "pdfPages": [
+        91
+      ],
+      "checks": [
+        {
+          "clause": "89(א)",
+          "finding": "Consideration treated as2income and capital gain as taxable income, subject to PartV/V1 express/implied exceptions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "89(ב)(1)–(2)",
+          "finding": "Resident worldwide; specified area-resident Israeli citizen included; nonresident Israeli gain only.",
+          "result": "aligned"
+        },
+        {
+          "clause": "89(ב)(3)(א)–(ב)",
+          "finding": "Israeli located asset; overseas direct/indirect principal right to Israeli property/inventory/real-estate right, attributable consideration only.",
+          "result": "aligned"
+        },
+        {
+          "clause": "89(ב)(3)(ג)–(ד)",
+          "finding": "Resident-company share/right; foreign-entity principal Israeli property right, attributable consideration only.",
+          "result": "aligned"
+        },
+        {
+          "clause": "89(ג)",
+          "finding": "Business-source charge prevails over capital PartsV/V1/V3; conditional delegated intangible-right classification.",
+          "result": "aligned"
+        },
+        {
+          "clause": "89(ד)",
+          "finding": "Life-policy receipt less nondeducted32(10)premiums under capital part only.",
+          "result": "aligned"
+        },
+        {
+          "clause": "89(ה)",
+          "finding": "Nonbusiness bond/commercial-note redemption index differences charged solely under capital part.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "da536887e4e7295f5714b672d5df11d7d60706f272c0c98af5d26f36abe729e2",
+      "snapshotHtmlSha256": "4142da4f8ecba1c439439a98c69de1a99c2fe3ed1385e99be3688cc1cdf1076f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "90",
+      "id": "סעיף_90",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Explicit repeal is printed.",
+      "pdfPages": [
+        91
+      ],
+      "checks": [
+        {
+          "clause": "90",
+          "finding": "Section90 individually printed repealed on page91.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "91",
+      "id": "סעיף_91",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All rate, advance-payment, spreading and historic branches were compared. Conditional online commencement remains distinct from an active filing mandate.",
+      "pdfPages": [
+        91,
+        92,
+        93
+      ],
+      "checks": [
+        {
+          "clause": "91(א)",
+          "finding": "Corporate real gain at126(a)rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ב)(1)",
+          "finding": "Individual121bands capped25%; highest income slice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ב)(2)",
+          "finding": "Security in entity with substantial individual holder at disposal or during preceding12months capped30%.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ב)(3)(א)–(ג)",
+          "finding": "Specified unindexed bond/commercial/debt/loan gain15% or substantial holder20%, all real; index-linked definition and ministerial index-change power.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ב1)(1)(א)(1)–(3)",
+          "finding": "Prechange nonunpaid-goodwill assets: pre2003ordinary;2003–2011cap20/25or debt rule;post2011current branches.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ב1)(1)(ב)",
+          "finding": "Postdetermining/prechange acquisition uses midperiod and postchange branches.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ב1)(1א)",
+          "finding": "For pre2003securities subtract94Bdistributable profits before temporal split.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ב1)(1ב)–(2)",
+          "finding": "Listed-before-change securities and exempt-fund units excluded from temporal regime; highest-slice rule.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ב2)",
+          "finding": "Oil/film participation gain recaptures specified permitted deductions at121/126rates.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ג)",
+          "finding": "Taxable inflation component10%.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(1)",
+          "finding": "Within30days of disposal submit prescribed gain/loss and tax calculation and pay advance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(1א)",
+          "finding": "Online report text printed, footnote56 makes commencement conditional on prescribed order after131G(d)rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(2)",
+          "finding": "Missing report permits7daydemand; nonresponse permits determined cost/value/advance, payable7days after service.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(2א)",
+          "finding": "Reasonable expected advance at least20%higher permits uplift; difference due30days fromdecision.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(2ב)",
+          "finding": "Objection/appeal as145(b)assessment; missing-report determination objected by report only.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(2ג)(א)",
+          "finding": "Listed-security/unit advance branch displaced where164withheld at sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(2ג)(ב)–(ג)",
+          "finding": "No withholding plus131return duty: semiannual31July/31January report and advance; delegated further cases.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(2ד)",
+          "finding": "Liquidation-start notice30days; later property-transfer gain report and tax30days;93(b6)assetdefinition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(2ה)",
+          "finding": "Officer may extend advance payment, defer or reduce for sufficient/reasonable grounds.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(3)(א)–(ב)",
+          "finding": "Unpaid/underpaid advance index and159Ainterest after30days; inactive(b)printed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(3א)–(4)",
+          "finding": "Real-estate assessment shortfall interest/index and prevention of duplicate187/190charges.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(5)(א)–(ב)",
+          "finding": "Overpaid advance/real-estate amount refunded under159A(b)with payment-to-refund index/interest;159A(c)/(d),160excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ד)(6)",
+          "finding": "Written withholding proof for93(b4)/164/170credit; substantial holder requires remittance, except under50%control with accepted ignorance/reasonable steps.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ה)(1)",
+          "finding": "Request equal annual shares over shorter of4taxyears/defined ownership period ending gainyear; rates/unused credits and advance adjustments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ה)(2)(א)–(ג)",
+          "finding": "Pre2003/real-estate precommencement retains unspread temporal components,121/48Arates and defined terms.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ה)(3)",
+          "finding": "No spreading for listed securities.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ו)(1)–(2)",
+          "finding": "1948or earlier12%;1949–1960increment1%peracquisitionyear;from2005annual1%addition capped relevant currentordinary/corporate ceilings.",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ז)",
+          "finding": "Expropriation tax half of(a)–(f).",
+          "result": "aligned"
+        },
+        {
+          "clause": "91(ח)",
+          "finding": "Treasury/FinanceCommittee may prescribe special related/control-transfer ordinary rates.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Both copies retain a reference to subparagraph(1) in91(d)(2c)(b) although the preceding withholding paragraph is lettered(a); this is a shared cross-reference issue, not a between-copy discrepancy.",
+        "Reading copy supplies conditional-start annotation and subordinate-rate regulation locator. Footnote56 corroborates conditional online commencement; no current order or full regulation chain was established here."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "Actual online-report commencement order, reporting exceptions/extensions, all loss and highest-slice coordination, spreading entitlement/years and surcharge remain separate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "9d0f976542a9f2456152f00ee56a4859b0da0c8d7a5a7fb5c34a33f8fb3581b1",
+      "snapshotHtmlSha256": "7914e40bba62381f735227046a173ad681178e608ad197cfff35818889048a63",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "92",
+      "id": "סעיף_92",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All loss rules agree; the same inactive slot is labelled deleted versus repealed.",
+      "pdfPages": [
+        93
+      ],
+      "checks": [
+        {
+          "clause": "92(א)(1)",
+          "finding": "Only loss whose corresponding gain taxable; first real gain then1loss against3.5taxable-inflation;real-estategain/loss included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92(א)(2)",
+          "finding": "Snapshot deleted marker; official print repealed marker.",
+          "result": "difference"
+        },
+        {
+          "clause": "92(א)(3)",
+          "finding": "Taxable overseas asset loss first offsets overseas gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92(א)(4)(א)",
+          "finding": "Current security loss also offsets interest/dividend on same security.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92(א)(4)(ב)",
+          "finding": "Other-security interest/dividend subject to126(a)corporate or125B(1)/125G(b)individual rate limit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92(א)(5)",
+          "finding": "Prescribed undeducted security expenses treated as security capital loss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92(ב)",
+          "finding": "Unused loss carries to consecutive future years against capital gain only, original-year131/132return condition;overseas priority retained.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92(ג)",
+          "finding": "Approved delegated evidence/reporting, restrictions/prohibitions, order and attribution powers.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "92(a)(2)is inactive in both copies: snapshot “נמחקה”, print “בוטל”. This does not establish a missing live clause or justify revival."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a98bb528ad2a132f0a4a9a6d1fd443fc34b4ecb503c7ac34a0c5d16b40428749",
+      "snapshotHtmlSha256": "e96453766ba51d75ea785516095ae220d6a6b1b5cab086c8650c89b4234512dd",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "92א",
+      "id": "סעיף_92א",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "Complete R&D investment provision compared; the source-copy start-year annotation conflicts with the printed footnote and selected historical guidance.",
+      "pdfPages": [
+        93,
+        94
+      ],
+      "checks": [
+        {
+          "clause": "92א temporary annotation",
+          "finding": "Snapshot introduction1July2017;print footnote57says1July2016through31December2028.",
+          "result": "difference"
+        },
+        {
+          "clause": "92א(א) issued capital / qualifying investment",
+          "finding": "Companies-law capital; cash investment and sameyear shares.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(א) R&D company (1)–(3)",
+          "finding": "Israeli incorporation/management; firstIsraeliIPO duringperiod;no priorforeignlisting;exchangeR&Dstatus retained.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(א) R&D company (4)–(5)",
+          "finding": "Market100million–1billionor prescribed value;eachyear to firstinvestment70%R&D-product expenses and InnovationAuthority approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(א) issue unit / minimum price",
+          "finding": "Mixed securities unit;IPOprice less warrants/purchaseoptions under exchangeformulas.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(א) share / authority / market value",
+          "finding": "Companies-law share;InnovationLawauthority;preIPOplusoffered shares timesminimumprice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(א) determining period / inactive benefit period",
+          "finding": "1July2016–30June2019 and2023Act commencement–31December2026;benefitperioddeleted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(א) exchange rules / prospectus",
+          "finding": "46exchange rules and SecuritiesLaw prospectus.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(ב)(1)–(2)",
+          "finding": "Up to5millioninvestment loss in investmentyearor later years;publicIsraeliIPOduringperiod;avoidance/improperreduction notprincipalpurpose.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(ג)",
+          "finding": "Maximum aggregates direct investor and relative qualifying investments in company.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(ד)",
+          "finding": "Later share basis reduced by investment already allowed as loss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(ה)",
+          "finding": "Authority tests firstpostinvestmentyear70%expenses.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(ו)",
+          "finding": "Failure makescompany liable on fullqualifyinginvestments at125B(2)plusindex/interest fromfailurefindingto payment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "92א(ז)",
+          "finding": "Company debt assessment/collection provisions apply.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Reading copy additionally glosses2023Actcommencement as31July2023;printed determining-period definition names the Act without the calendar gloss. Full final2023Act and amendments remain pending."
+      ],
+      "amendmentChecks": [
+        "Historical TaxAuthorityInstruction03/2017PDF17section4.6 explicitly describes Amendment220 and1July2016commencement. It corroborates the printed2016year, not a full final-enactment audit or current investment eligibility."
+      ],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "FinalAmendment220and2023extensionoriginals/completechain,approvalandIPOqualification,maxaggregation,currenttemporaryavailability require separate verification."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "instruction03-2017"
+      ],
+      "capturedTextSha256": "9395afc6e7849f890187cd1ff3162ffaaa77b8e5ff44e4041eeeee8c2e02628e",
+      "snapshotHtmlSha256": "c31231416ff44375c0a827a58afee3f4e4037f04dc7879a40c91ba2991965ec2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "93",
+      "id": "סעיף_93",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All liquidation, basis, withholding and definition branches agree.",
+      "pdfPages": [
+        94
+      ],
+      "checks": [
+        {
+          "clause": "93(א)(1)–(2)",
+          "finding": "The entity is taxed on a liquidator disposal; an in-kind transfer to a member uses disposal-day consideration.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93(א)(3)–(4)",
+          "finding": "Member shares or rights are deemed sold against distributed assets. Calculation follows distribution of all assets; after two years a deemed completion applies unless the Director extends for reasonable cause.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93(ב)–(ב1)",
+          "finding": "Subsection(b) is expressly repealed; liquidation of a real-estate entity is included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93(ב2)(1)",
+          "finding": "A section71-exempt real-estate transfer reduces share basis by the specified proportion of property value to combined consideration and property value at liquidation start.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93(ב2)(2)–(ב3)",
+          "finding": "Section94B distributable profits are reduced by positive hypothetical additional gain; real-estate-law terms, including71A, apply.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93(ב4)(1)–(3)",
+          "finding": "Withholding is at the corporate rate for an entity,30% for a substantial individual holder at liquidation start or in the preceding12months,25% for another individual, unless the officer approves otherwise in writing.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93(ב5)",
+          "finding": "Payment, report and withholding certificate are due within seven days of transfer.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93(ב6)",
+          "finding": "The specified branches use a worldwide property-and-right definition excluding section71(a)-exempt real-estate rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93(ג)",
+          "finding": "Treasury with Finance Committee approval may prescribe asset, consideration and real-estate-entity adjustments.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Snapshot adds2004asset-regulations publication locator; full regulation text not reviewed."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7593b5f8f26a5f63511fcf0af4d928d6f2145026de1eec7a4ab940f83f7b2b94",
+      "snapshotHtmlSha256": "f55c4784ea2347cd58003ad22f42ab9dd0e61f8d1fa234e8e3e3f3c449825285",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "93א",
+      "id": "סעיף_93א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Every condition and delegated adjustment in the historical2003liquidation rule agrees.",
+      "pdfPages": [
+        95
+      ],
+      "checks": [
+        {
+          "clause": "93א(א) introduction",
+          "finding": "The historical route concerns voluntary liquidation begun and completed in2003, displacing section93 and named inflation-adjustment tax only on the stated conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93א(א)(1)–(2)",
+          "finding": "The company was formed in2002 through1June2003, or was previously dormant, by an individual service provider who controls it.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93א(א)(3)–(5)",
+          "finding": "Activity and assets transferred without change of use; return is without consideration to original contributors in proportion; the company and shareholders request application.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93א(א)(6)–(7)",
+          "finding": "All distributable profits, surplus and cash must be paid and taxed under2(1)/(2); prescribed conditions also apply.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93א(ב)",
+          "finding": "Qualifying liquidation alone does not breach PartV2 Chapter3 conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93א(ג)(1)–(2)",
+          "finding": "The Director may approve later completion only if there is no income after2003 and all activity, assets and surplus were returned by2003 year-end.",
+          "result": "aligned"
+        },
+        {
+          "clause": "93א(ד)",
+          "finding": "Approved regulations may address basis, date, losses, surplus and gain; a possible company-tax credit for a2004 carryforward loss from surplus is capped at the relevant tax.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Historical2003route, not a new2026election. Publication locator for2004regulations not complete regulations review."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "cb9ca01e025e5e9760476ad4b6c682109d02c16aea2d97d7ca4d8172d0741360",
+      "snapshotHtmlSha256": "231d4118c76cc31f076f31ec6fae8e5f02577c023fb30b0f00485031ea84593b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "94",
+      "id": "סעיף_94",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All bonus-share, warrant and delegated-definition provisions agree.",
+      "pdfPages": [
+        95
+      ],
+      "checks": [
+        {
+          "clause": "94(א)(1)–(2)",
+          "finding": "Bonus shares inherit the principal acquisition date. Original cost is allocated by nominal value across principal and bonus shares; fund units are included with necessary changes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94(ב)",
+          "finding": "Subsection(b) is expressly repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94(ג)",
+          "finding": "For unlisted-company warrants and resulting shares, approved regulations set original cost and acquisition dates for the originating security, warrant and exercise shares.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94(ד)",
+          "finding": "The warrant definition includes its exercise price and terms; bonus shares include the benefit element of rights and resulting shares.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94(ה)",
+          "finding": "Treasury with Finance Committee approval may prescribe benefit-component calculation rules.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b8093e1813f07f1e278841f64ed1b07cd8d73315f714dc2283f7403abc61dfae",
+      "snapshotHtmlSha256": "c5b35e70da5b519604681561172b1ee05b75b756b4a3b1c7923ec95d6ed8771b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "94א",
+      "id": "סעיף_94א",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "The three-year loan/share sale and adjusted allocation match; the final currency wording differs.",
+      "pdfPages": [
+        95
+      ],
+      "checks": [
+        {
+          "clause": "94א qualifying loan",
+          "finding": "An unindexed, interest-free shareholder loan must have been outstanding at least three years and be sold with the shareholder shares or rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94א allocation",
+          "finding": "Loan consideration is allocated at its adjusted remaining original cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94א offset wording",
+          "finding": "The resulting share loss offsets loan gain. The snapshot says “לירה כנגד לירה”; the print says “שקל כנגד שקל”.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Currency-unit wording differs literally. Both describe unit-for-unit offset; no substantive currency conversion or silently rewritten law is inferred."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "44734cf3b62c15dfa6395a9502c4f89a713c10450c7287f29c8259d4de11fcfa",
+      "snapshotHtmlSha256": "5d57840efcb8a70ceceab28213098ee470ed1bb8b0289f7e1e1528b77c450fad",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "94ב",
+      "id": "סעיף_94ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Complete distributable-profit computation, rates, scope and evidence conditions agree.",
+      "pdfPages": [
+        95,
+        96
+      ],
+      "checks": [
+        {
+          "clause": "94ב(א) opening",
+          "finding": "The opening covers unlisted shares sold by a pre2003 individual acquirer or by an entity.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ב(א)(1)",
+          "finding": "The proportional distributable-profit real-gain component uses the hypothetical immediately preceding dividend rate under125B or126(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ב(א)(2)",
+          "finding": "The pre2003 distributable component is taxed at10%, after subtracting the named2009 temporary dividend income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ב(א1)",
+          "finding": "Listed shares are included for a substantial holder at sale or during the preceding twelve months.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ב(ב)(1) period",
+          "finding": "The profit period begins at the end of the year before acquisition and ends at the end of the year before disposal; liquidation and balance-sheet dates are specified, profits before1January1996 are excluded, and capitalized profits included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ב(ב)(1) exclusions",
+          "finding": "The specified53YA/53YZ capital-stabilization amounts and cooperative56/57/61/62 profits already in basis are excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ב(ב)(1) cap",
+          "finding": "The cap uses taxed profits including real-estate gain, less tax, distributed dividends and unoffset company losses, plus profits otherwise exempt from tax.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ב(ב)(2)",
+          "finding": "An increase in the seller profit rights within two years before disposal is ignored.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ב(ג)",
+          "finding": "The seller must provide the officer with the distributable-profit calculation.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "10d18c0f8036fb5eccaa5962b91a51d2ee19c175ab95e5a3cba0529864b56ec5",
+      "snapshotHtmlSha256": "72a17f9560352cd0b1612a6755fb9101f50df51861f0788491c71bbe5b1c9a09",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "94ג",
+      "id": "סעיף_94ג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All dividend loss-reduction boundaries agree.",
+      "pdfPages": [
+        96
+      ],
+      "checks": [
+        {
+          "clause": "94ג loss reduction",
+          "finding": "Corporate share-sale loss is reduced by dividends on the share in the preceding24months, capped at the loss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ג definitions",
+          "finding": "Dividends taxed at15% or more are excluded; foreign tax does not count for this tax definition.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "9a43d0da8f784118ecf8366887722a230db16545db07e24a265d012f9971db0d",
+      "snapshotHtmlSha256": "ed5951b0cfc2af5ea2f1c66d74a771b12d75f2c4347a8156c33434bd2be55936",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "94ד",
+      "id": "סעיף_94ד",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All cooperative-redemption conditions, temporal allocation and limits agree.",
+      "pdfPages": [
+        96
+      ],
+      "checks": [
+        {
+          "clause": "94ד(א) entry",
+          "finding": "A cooperative redeems a pre2003-acquired share on retirement after25years of work or membership, incapacity or death.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ד(א)(1)",
+          "finding": "The acquisition-to-cutoff monthly fraction is exempt up to317000; the remaining redemption is taxable.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ד(א)(2)",
+          "finding": "Basis of the taxable portion subtracts original cost multiplied by the exemption-period fraction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ד(א)(3)",
+          "finding": "The acquisition date generally remains. If the specified exempt amount less adjusted cost is below317000, the later of actual acquisition or1961 year-start applies.",
+          "result": "aligned"
+        },
+        {
+          "clause": "94ד(ב)",
+          "finding": "The registered cooperative must operate in transport, haulage, manufacturing or services.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Print footnote58 says317000in(a)(1)isadjustedfor2026. Snapshot body prints same number without that year footnote. Separate annual-indexation verification remains pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d160994371dd6629add54369c6fb38af0125ad009f40b921da992bdb69daa73f",
+      "snapshotHtmlSha256": "8c684e3b94b31bdfe9e5d9d709e8692ee0fcaa41bd02d7bd77cc83bbdec16b05",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "95",
+      "id": "סעיף_95",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All historical asset-for-share relief and carryover clauses agree.",
+      "pdfPages": [
+        96
+      ],
+      "checks": [
+        {
+          "clause": "95(א)",
+          "finding": "The historical exchange requires shares-only consideration and at least90% voting power immediately after disposal.",
+          "result": "aligned"
+        },
+        {
+          "clause": "95(ב)",
+          "finding": "The company asset and received shares preserve the transferred remaining original cost; the acquisition date traces the transferor.",
+          "result": "aligned"
+        },
+        {
+          "clause": "95(ג)",
+          "finding": "The section applies only to assets sold through1January1994.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "0d3f5b4f8d7128251a9b37aee6814ae8cf1faaa046a90f5a0d24665a1b307259",
+      "snapshotHtmlSha256": "72705c3cfaa33ff3d9a901ffd36b604011f2de0913fe9d626d3cafa17ae5b6dc",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "96",
+      "id": "סעיף_96",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Complete replacement-asset deferral and foreign-property credit mechanisms agree.",
+      "pdfPages": [
+        96,
+        97
+      ],
+      "checks": [
+        {
+          "clause": "96(א) window / entry",
+          "finding": "Replacement of a depreciable asset must occur within twelve months after disposal or four months before it, at a price exceeding the disposed asset remaining original cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "96(א) election / carryover",
+          "finding": "The taxpayer may claim gain limited to consideration above replacement price, for total or real gain. Deferred gain reduces replacement basis and depreciation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "96(א) pre2003component",
+          "finding": "The deferred pre2003 chronological component preserves section121/126 rates.",
+          "result": "aligned"
+        },
+        {
+          "clause": "96(ב)(1)–(3)",
+          "finding": "Private passenger cars used for rental, foreign real-estate rights and100A1 deemed disposals are excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "96(ג) opening",
+          "finding": "The separate credit mechanism concerns foreign property replaced with property in the same country where foreign tax was deferred solely by foreign replacement law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "96(ג)(1)",
+          "finding": "On replacement disposal, credit for tax on deferred gain first offsets foreign gain, then other foreign income, then Israeli income; an unusable amount is refunded at the end of that disposal year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "96(ג)(2)(א)–(ב)",
+          "finding": "The original transaction would otherwise qualify, and the officer must accept proof that similar foreign law caused the deferral.",
+          "result": "aligned"
+        },
+        {
+          "clause": "96(ג)(3)",
+          "finding": "The credit is limited by the ordinary foreign-credit amount or the Israeli tax on deferred gain, indexed from thirty days after original sale to the end of replacement-disposal year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "96(ג)(4)",
+          "finding": "Residual foreign tax is governed by PartX Chapter3B.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d980835e4ff586df005044074e16aac8b1cafe3f6e8569e63c51c600595a2658",
+      "snapshotHtmlSha256": "4c6b0cb17ea5b8cb665ffc30b15af9802a172a4040d7465201d5d00d216a6aff",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "97",
+      "id": "סעיף_97",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All capital exemptions, nonresident/newcomer rules, exceptions and powers agree.",
+      "pdfPages": [
+        97,
+        98
+      ],
+      "checks": [
+        {
+          "clause": "97(א)(1)–(2)",
+          "finding": "The named nonconvertible listed bond and State or guaranteed bond require issuance before8May2000; the first branch also requires listing before the determining date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(א)(3)–(7)",
+          "finding": "Slots3/6 are inactive. Gifts to named public bodies and good-faith gifts to relatives or other individuals require the stated conditions, including a nonforeign recipient; individual taxable-fund unit gain is exempt.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב)(1)",
+          "finding": "First residents and veteran returners have the stated ten-year foreign-asset relief, excluding exempt gifts received under97(a)(5) from1January2007.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב)(2)",
+          "finding": "An ordinary returner must have acquired the foreign asset while foreign-resident; favored securities are included, indirect Israeli property rights excluded, and the ten-year window applies.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב)(3)",
+          "finding": "After ten years, the real-gain fraction through the ten-year endpoint is exempt; the remainder uses91(b), with the full acquisition-to-sale period as denominator.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב1)",
+          "finding": "Subsection(b1) is expressly repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב2) listed exemption / prelistinggain",
+          "finding": "The nonresident listed exemption requires no Israeli permanent-establishment gain. Specified prelisting gain is capped at actual gain and requires the positive-value conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב2) exclusions",
+          "finding": "REIT/former-REIT shares, State or guaranteed debt due within thirteen full months, and futures with that short-debt underlying are excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב3)(1)(א)–(ו)",
+          "finding": "The nonresident Israeli or principally Israeli-asset entity security exemption requires no Israeli permanent establishment, no relative acquisition or PartV2/70 rollover, and no Israeli listing at sale; inactive slots remain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב3)(2)(א)–(ד)",
+          "finding": "The exemption excludes an entity whose principal asset value at acquisition and in the two years before sale derives from the listed Israeli land, use, attached-property, natural-resource or land-fruit rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ב3)(3)–(4)",
+          "finding": "The first-resident/veteran-returner case requires foreign residence at acquisition and uses(b) relief; approved delegated conditions remain possible.",
+          "result": "aligned"
+        },
+        {
+          "clause": "97(ג)–(ג1)",
+          "finding": "Subsection(c) is repealed. Approved ministerial orders may exempt the specified nonlisted-asset transactions and convertible-bond gains, by class and conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Reading copy adds publication locators for1981Negevcompensationorder,2003foreign-listedbondorderand2004State-loanregulations. Their full instruments/current applicability are not verified merely by parent power."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "Residence,treaty,PE,indirectpropertytracing,gifts/cohortsandallactualorders require separate current review."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "96dd4ee6e43372486a708b5ecd7bab0a5fec5dc365844701727c139e6abdbf92",
+      "snapshotHtmlSha256": "adbd39cd905bcc03c112d0067e4a7be4405ccbcae7ba1d918b77a8671a55e258",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "98",
+      "id": "סעיף_98",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Capital calculation regulation power and approval condition agree.",
+      "pdfPages": [
+        98
+      ],
+      "checks": [
+        {
+          "clause": "98",
+          "finding": "Treasury may prescribe capital-gain calculation methods generally or for withholding; a general method requires Finance Committee approval.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Five publication locators addedinreadingcopy:vehicle,fund/listedsecurity,futures,real-estateentityandassetregulations. Noneisatranscribedoperativeparentclauseorafullyreviewedregulationhere."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "78e810c3a315033a07579823268ef66bb10279346932979836897fc0c1202303",
+      "snapshotHtmlSha256": "f21519f43a7990a122fa7bdf6512797d0e08f065af0d74ccb5e6b0d3d5e25eab",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "98א",
+      "id": "סעיף_98א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Individual repeal is printed.",
+      "pdfPages": [
+        98
+      ],
+      "checks": [
+        {
+          "clause": "98א",
+          "finding": "Section98A is individually printed repealed; its status is not inferred from a numbering gap.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "99",
+      "id": "סעיף_99",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Complete information-demand power agrees.",
+      "pdfPages": [
+        98
+      ],
+      "checks": [
+        {
+          "clause": "99",
+          "finding": "The Director may require full trading or holding details from a defined bank, a dealer trading securities for others, or a nominee holder.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "74d68a58bd642b438cf12ce3bc5ec69c6e259f5a9ced3975224537de071a0f1e",
+      "snapshotHtmlSha256": "ed026cdfdc7bebe2abf3b2434754524a8823951c816998be65cf4898770a45e3",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "100",
+      "id": "סעיף_100",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All inventory-conversion boundaries and timing agree.",
+      "pdfPages": [
+        98
+      ],
+      "checks": [
+        {
+          "clause": "100 opening",
+          "finding": "The officer must be satisfied that a personal asset or business fixed asset was converted to business inventory.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100(1)",
+          "finding": "After at least four years of holding, conversion is a deemed sale but payment waits until inventory sale; partial-sale tax payment cannot exceed that consideration.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100(2)",
+          "finding": "Before four years, conversion is not a sale and remaining original cost becomes inventory cost.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7453ada9c60796e6e2dcba06bee5d9564dbae02285e53e8b32ebf1b42e145b49",
+      "snapshotHtmlSha256": "bbd7a37449ab6bbf0ec69149d48662e4a87b8e0783926717e50cd4ee2d2de006",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "100א",
+      "id": "סעיף_100א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Full exit-tax deemed sale, deferral and definitions agree.",
+      "pdfPages": [
+        98
+      ],
+      "checks": [
+        {
+          "clause": "100א(א)",
+          "finding": "The resident asset is deemed sold on the day before the person ceases Israeli residence.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א(ב)",
+          "finding": "Nonpayment is treated as a deferral request until actual realization, with tax on the chargeable fraction; indexation and interest begin only at realization.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א(ג)",
+          "finding": "If actual disposal is taxable in Israel, its tax replaces the deferred-fraction tax.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א(ד)",
+          "finding": "The chargeable fraction is actual real gain times acquisition-to-exit holding over acquisition-to-realization holding; realization means actual sale and assets include3(t)/102 rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א(ה)",
+          "finding": "Treasury with Finance Committee approval may prescribe implementation, double-tax and reporting rules.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "Residencecessation,date/valuation,stockrights,crossborderworkdays,treaties,creditandactualdeferralevidenceunresolvedbytextcomparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3e6e3847143ba938a8be6641a8cb00a9440dbecee850930e30af68ff0c8c3b1a",
+      "snapshotHtmlSha256": "08dc3be21f174dbe815aafc478a62707f47fbe463f8b5389e736f3d7609d8261",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "100א1",
+      "id": "סעיף_100א1",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All revaluation-distribution arithmetic and classifications match; a preceding reading-copy note belongs to the following restructuring part.",
+      "pdfPages": [
+        98,
+        99
+      ],
+      "checks": [
+        {
+          "clause": "100א1 preceding note",
+          "finding": "The snapshot prefixes1996 restructuring/split-benefit instrument references. The print places that note after102 at PartV2 footnote60, not before100A1.",
+          "result": "difference"
+        },
+        {
+          "clause": "100א1(א) company / distribution",
+          "finding": "Family companies and REITs are excluded; the distribution is a dividend from revaluation surplus.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א1(א) revaluation / surplus",
+          "finding": "The rule concerns prescribed untaxed corporate surplus exceeding1million cumulatively from acquisition; reviewed or audited GAAP equity excludes share capital and premium.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א1(ב) entry",
+          "finding": "A distribution deems the relevant asset sold and reacquired on that day.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א1(ב)(1)(א)–(ב)",
+          "finding": "Consideration is grossed-up distribution plus remaining cost. Gross-up normally divides by one minus126(a), with an officer-accepted alternative tax amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א1(ב)(2)–(3)",
+          "finding": "The deemed date and consideration reset date and basis; depreciation basis subtracts the deemed inflation component.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א1(ב)(4)–(6)",
+          "finding": "Later inflation uses updated basis; a real deemed loss increases adjusted remaining basis, while later capital loss is reduced by deemed inflation, capped at that loss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א1(ב)(7)",
+          "finding": "The named house-company, agricultural-cooperative and liquidated real-estate-owner cases preserve actual acquisition dates for temporal components when the hypothetical disposal meets91(b1)(1)/48A(b1)(1).",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א1(ג)",
+          "finding": "The company may choose the order of distribution among surplus accounts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "100א1(ד)",
+          "finding": "An approved order may change the million threshold, first no earlier than1August2019.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The REIT cross-reference reads64A in both copies, while the REIT definitions are in64A2. This shared cross-reference is preserved and not counted as a between-copy difference.",
+        "Official footnote59 makes the rule for assets outside Israel conditional on prescribed double-tax rules. The reading-copy body lacks this footnote. General activation and prescribed surplus types remain pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "Fullactivation,foreignassetdoubletaxrules,prescribedsurplustypes,actuallawfuldistributionandlateramendmentchainrequireseparateverification;nogrossup/basisresetelectioncertified."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "550aaf48b0591ca402f1b73c24235f6db72498cbf4916b5dc8cb95a9e23f153b",
+      "snapshotHtmlSha256": "b51f03c9e85df1058d30e47cded378378818c3de3af456825c564de50e1dd30e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "100ב",
+      "id": "סעיף_100ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Explicit historical repeal is printed.",
+      "pdfPages": [
+        99
+      ],
+      "checks": [
+        {
+          "clause": "100ב",
+          "finding": "Section100B is individually printed repealed on page99.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "100ג",
+      "id": "סעיף_100ג",
+      "checked": "2026-11-07",
+      "result": "inconclusive",
+      "summary": "Historical slot is in the reading copy but not individually printed or included in an explicit repeal group on the inspected reference pages.",
+      "pdfPages": [
+        99,
+        100
+      ],
+      "checks": [
+        {
+          "clause": "100ג",
+          "finding": "The reading copy has a repealed marker. Official page99 passes from100B to101 and page100 continues101; no individual repeal text or explicit repeal group for this slot was seen.",
+          "result": "inconclusive"
+        }
+      ],
+      "observations": [
+        "Absence from the retained consolidation is not confirmation of the reading-copy repeal marker."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "Locate the original insertion/repeal and historical amendment chain for this section number; do not reconstruct its former text from neighbouring provisions."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "100ד",
+      "id": "סעיף_100ד",
+      "checked": "2026-11-07",
+      "result": "inconclusive",
+      "summary": "Historical slot is in the reading copy but not individually printed or included in an explicit repeal group on the inspected reference pages.",
+      "pdfPages": [
+        99,
+        100
+      ],
+      "checks": [
+        {
+          "clause": "100ד",
+          "finding": "The reading copy has a repealed marker. Official page99 passes from100B to101 and page100 continues101; no individual repeal text or explicit repeal group for this slot was seen.",
+          "result": "inconclusive"
+        }
+      ],
+      "observations": [
+        "Absence from the retained consolidation is not confirmation of the reading-copy repeal marker."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "Locate the original insertion/repeal and historical amendment chain for this section number; do not reconstruct its former text from neighbouring provisions."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "100ה",
+      "id": "סעיף_100ה",
+      "checked": "2026-11-07",
+      "result": "inconclusive",
+      "summary": "Historical slot is in the reading copy but not individually printed or included in an explicit repeal group on the inspected reference pages.",
+      "pdfPages": [
+        99,
+        100
+      ],
+      "checks": [
+        {
+          "clause": "100ה",
+          "finding": "The reading copy has a repealed marker. Official page99 passes from100B to101 and page100 continues101; no individual repeal text or explicit repeal group for this slot was seen.",
+          "result": "inconclusive"
+        }
+      ],
+      "observations": [
+        "Absence from the retained consolidation is not confirmation of the reading-copy repeal marker."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "Locate the original insertion/repeal and historical amendment chain for this section number; do not reconstruct its former text from neighbouring provisions."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "101",
+      "id": "סעיף_101",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Every pre2006 listing-election, basis, profit and delegated rule agrees.",
+      "pdfPages": [
+        99,
+        100
+      ],
+      "checks": [
+        {
+          "clause": "101(א)(1)",
+          "finding": "A pre2006 Israeli listing or resident-company foreign listing is a deemed sale unless the first postlisting131 return opts out.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101(א)(2)",
+          "finding": "Opting out taxes first actual sale and disapplies97(b2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "101(א)(3)",
+          "finding": "Withdrawal on first sale requires listing tax with indexation/interest plus the later component; a taxed listing resets date and cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101(ב)(1)–(2)",
+          "finding": "Shares include rights but exclude the named postprospectus acquisitions. An exempt or untaxed transfer does not count as first sale; the recipient subsequent sale does.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101(ג)(1)–(2)",
+          "finding": "The named post1991 and post1999 inflation/accounts cases are excluded, subject to the exception where those regimes did not apply at listing and the election is withdrawn at sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101(ד)",
+          "finding": "Bonus shares and benefit components are treated as part of the listed shares.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101(ה)",
+          "finding": "Section94B profits generally stop at the year before listing; an unwithdrawn opt-out continues to the year before actual sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101(ו)–(ז)",
+          "finding": "Approved rules may address cost, acquisition date, listing without public issue and predetermining-date adjustments.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7c8eab01d09f1291dff5c36085b6dd8417f2e25eb51ceba9a1beafda0bbe4449",
+      "snapshotHtmlSha256": "f94c96d3258c5517ef4bab7527faefc9213383a56cc2f59a8aa836eb1972ff80",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "101א",
+      "id": "סעיף_101א",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All twelve printed powers and interim interest-expense rule match. The reading-copy thirteenth power is absent from the consolidation but directly supported by selected final Amendment150.",
+      "pdfPages": [
+        100
+      ],
+      "checks": [
+        {
+          "clause": "101א(א)(1)–(2)",
+          "finding": "The first two powers concern gain, real gain, timing, tax, withholding-loss methods and expense allocation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101א(א)(3)",
+          "finding": "Transition powers cover predetermining-date or prelisting acquisitions and inflation/accounts regimes, including rate, gain and loss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101א(א)(4)–(5)",
+          "finding": "Business classification can include holding periods; discount computation and inclusion in consideration can be prescribed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101א(א)(6)",
+          "finding": "The hedging power addresses futures, business income or attribution to a hedged item, with protection and reporting conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101א(א)(7)–(8)",
+          "finding": "Powers address futures, securities lending/borrowing, shorts and related transactions, plus nonresident listed/bank/unit exemption or reduced rates.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101א(א)(9)–(10)",
+          "finding": "Powers cover real-interest/index expense conditions, related-party rate limits and evidential tracing, plus related-party consideration, basis and dates.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101א(א)(11)–(12)",
+          "finding": "Additional substantial-holder conditions for PartV2 and deemed sale/reacquisition of exempt fund units may be prescribed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "101א(א)(13)",
+          "finding": "The snapshot repo/exposure-transfer loan-classification power is missing from the print, which ends at(12) before(b). Final Gazette2054 section6 explicitly inserts(13).",
+          "result": "difference"
+        },
+        {
+          "clause": "101א(ב)",
+          "finding": "Until(a)(9) rules are prescribed, an individual claiming real-interest/index expenses pays30% securities-gain tax.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The snapshot adds regulations publication locators; their complete operative instruments have not all been audited. The verified insertion is a power to prescribe tax rules, not automatic loan classification for every repo or exposure transfer."
+      ],
+      "amendmentChecks": [
+        "Freshly captured official government-hosted Gazette2054,12March2006, Financial Assets Agreements Act section6 on PDF27/printed289 explicitly inserts101A(a)(13). The actual final clause matches the reading-copy power to treat a repo or exposure transfer as a loan despite section4 sale characterization.",
+        "The actual final Act body on PDF24–27, definitions and sections2–6, was read visually. No express separate commencement clause appears within these six sections. Later amendments, subordinate instruments and current applicability remain pending."
+      ],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment150"
+      ],
+      "capturedTextSha256": "12f9bd0f5f8de7e0f96438eaf1093a07dc38df969a3dc33dbeb467c0cba439c2",
+      "snapshotHtmlSha256": "c743bf024f6b0442154e08be1d6e3ef415974dc42b74007ed1d7162175eba093",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "101ב",
+      "id": "סעיף_101ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Complete reporting-rule delegation agrees.",
+      "pdfPages": [
+        100
+      ],
+      "checks": [
+        {
+          "clause": "101ב",
+          "finding": "The Director may prescribe reports by taxpayers, exchange members, banks, portfolio managers and REITs, and certificates to taxpayers; portfolio manager uses the named1995 law definition.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c3ec643017e79f0b92205872c329fa585e68b765062ebf44f5464d6443719562",
+      "snapshotHtmlSha256": "5a0d7d85a112b63e5edb2bef218c7dbf93e170a11b54a3e30ccb67b0ca85a2d6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "102",
+      "id": "סעיף_102",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The complete employee-share statute agrees, including current holding periods, listed split and early capital-route treatment.",
+      "pdfPages": [
+        100,
+        101
+      ],
+      "checks": [
+        {
+          "clause": "102(א) election / control",
+          "finding": "The employer elects a wage or capital trustee route; controller uses32(9).",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(א) trustee allocation (1)–(3)",
+          "finding": "The employee cannot be a controller at or after allocation. All rights must be deposited on allocation through the minimum period; the employer applies/elects at least thirty days before allocation, and plan/trustee approval includes the stated conditional ninety-day nonresponse mechanism.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(א) employing company (1)–(3)",
+          "finding": "The employer definition covers an approved Israeli employer or foreign employer with Israeli permanent establishment/R&D centre, and the named parent, subsidiary or common-controller relationships.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(א) realization (1)–(2)",
+          "finding": "Trustee realization is the earlier sale or transfer to the employee. Nontrustee realization is sale, including a share originating in a purchase right.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(א) share / listed share / trustee / employee",
+          "finding": "Share includes a purchase right; listed includes partially listed domestic or foreign companies. Trustee must be approved and may be an employee; employee includes an officer but excludes a controller.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(א) benefit",
+          "finding": "Benefit is realization value or consideration less acquisition expenditure indexed from expenditure to realization, and sale expenses.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(א) period end (1)–(3)",
+          "finding": "The minimum periods are twelve months for wage and twenty-four for capital from allocation and deposit; involuntary103 or another prescribed sale may end the period at sale.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ב) / (1)",
+          "finding": "Qualifying trustee allocation is not taxed at allocation. The wage route taxes realization benefit under2(1)/(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ב)(2)",
+          "finding": "After completion of the capital period, benefit is capital gain taxed at25%.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ב)(3) listed entry / benchmark",
+          "finding": "The listed split applies to a share listed at grant or a company listed within ninety days, using the thirty trading days before allocation or after listing respectively.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ב)(3) split / expense index",
+          "finding": "The benchmark subtracts indexed acquisition expenses and is adjusted to realization. Wage is capped at actual benefit and the remaining capital component taxed at25%.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ב)(4)",
+          "finding": "Early capital-route realization is wholly income under2(1)/(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ג)(1)–(2)",
+          "finding": "Ordinary nontrustee allocation is wage at grant and later PartV/V3 income. An unlisted nontrustee purchase right is not taxed at grant but is wholly wage on realization.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ד)(1)",
+          "finding": "For the named branches, employer wage deduction is the lower of employee wage income and participation charge, in the year tax is withheld and remitted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ד)(2)",
+          "finding": "A capital-route employer deduction is denied even for early realization.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ה)",
+          "finding": "Section3(t) does not apply, including to the allocation commitment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ו)(1)–(3)",
+          "finding": "The100A exit chargeable fraction uses121 rates for the wage route, early capital route and the unlisted nontrustee-right branch.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ז)",
+          "finding": "The election covers all affected employees and subsequent allocations; a change requires at least a year after the end of the first-allocation year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "102(ח)(1)–(5)",
+          "finding": "The Director powers cover allocation conditions, involuntary-sale condition failures, the deleted slot3, foreign employees for Israeli work periods, and employer/trustee withholding, reports and deadlines.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy adds locators for2017 period-end regulations and2003 rules. This batch compares the parent statute, not the complete rules/amendment chain. The historical2003 circular holding-period wording cannot replace the printed current twelve/twenty-four month periods."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment chain, commencement, savings, transitions and later overrides remain pending. This comparison of retained copies is not a certificate of current governing law.",
+        "Applicable regulations, orders, judgments, treaty interaction, classifications and actual taxpayer facts require separate review; no comprehensive legal, effective-date or subordinate-instrument review is claimed.",
+        "Fullplanandindividualqualification,controllertests,currentrules/administrativeapproval,foreignworkdays/treaty/exitallocations,actualwithholdingandannualtaxcoordinationremainseparate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8a654896af1369eb9c16fa9a228199ae8cd7ba000b0ee83f41c3cbf34f6ecc3c",
+      "snapshotHtmlSha256": "748a0eb563dd92a9037287a10c2b7665d77b61a67d8b96a2f8129cc30f2483ed",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

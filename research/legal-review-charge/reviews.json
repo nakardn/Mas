@@ -1,0 +1,745 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Four section-specific manual text comparisons; all comprehensive reviews pending.",
+  "reviews": [
+    {
+      "checked": "2026-11-06",
+      "structuredRevision": 3080806,
+      "comparisonMethod": "Manual operative-clause comparison using extracted text and visual PDF review. Punctuation, spelling and source editorial notes are not silently normalized into statutory amendments.",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "references": [
+        {
+          "sourceId": "ordinance-official",
+          "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf"
+        },
+        {
+          "sourceId": "structured-snapshot",
+          "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806"
+        }
+      ],
+      "noCurrentVersionCertification": true,
+      "number": "2",
+      "id": "סעיף_2",
+      "pages": [
+        7,
+        8
+      ],
+      "result": "difference",
+      "operativeComparison": "aligned-except-recorded-literal-wording-difference",
+      "summary": "All ten source categories and the charging introduction were compared. One literal wording difference is retained; editorial benefit amounts remain distinct from the charging statute.",
+      "checks": [
+        {
+          "reference": "2, opening",
+          "name": "Resident worldwide / nonresident Israeli-source annual charge",
+          "pages": [
+            7
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(1)",
+          "name": "Business, profession and commercial occasional transaction",
+          "pages": [
+            7
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(2)(a)",
+          "name": "Employment income, benefits, expense reimbursements and use value",
+          "pages": [
+            7
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(2)(b)",
+          "name": "Ministerial use-value regulation authority",
+          "pages": [
+            7
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(3)",
+          "name": "Repealed slot",
+          "pages": [
+            7
+          ],
+          "result": "historical-marker-aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(4)",
+          "name": "Dividend, interest, indexation and discount",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(5)",
+          "name": "Pension, maintenance or annuity",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(6)",
+          "name": "Land/buildings rent, royalties, key money and subsequent transfer rule",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(7)",
+          "name": "Other property",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(8)",
+          "name": "Agriculture and in-kind/profit shares",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(9)",
+          "name": "Inventor/creator patent, specimen/design and copyright sale outside ordinary occupation",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2(10)",
+          "name": "Residual income source with explicit exclusion/exemption boundary",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        }
+      ],
+      "differences": [
+        {
+          "reference": "2(10)",
+          "kind": "literal-wording",
+          "structured": "אך לא הוצא מהם בפירוש",
+          "official": "אך לא מוצא מהם בפירוש",
+          "page": 8,
+          "impact": "Literal wording differs. No substantive effect is inferred or text silently corrected."
+        }
+      ],
+      "observations": [
+        {
+          "reference": "2(2)/2(6)",
+          "kind": "editorial-annotation",
+          "text": "Structured mobile-use/regulation and residential-exemption amounts are source notes, not additional operative clauses of2. Related rules/current-year values require their own instruments."
+        }
+      ],
+      "amendmentsChecked": [
+        {
+          "sourceId": "designs-enactment",
+          "reference": "DesignsLaw2017 §115 and§128",
+          "pages": [
+            25,
+            28
+          ],
+          "finding": "Final Ordinance amendment243 changes2(9),8(b),125 frompatent/specimen to patent/specimen/design. Default commencement is one year from7Aug2017 publication;§128(b) exceptions do not name115, giving7Aug2018. Only this identified amendment/commencement was verified."
+        }
+      ],
+      "pending": [
+        "Complete enactment/amendment chain for all categories and current-through-date completeness.",
+        "2(2) car/mobile valuation regulations, annual notices and special arrangements; note amounts are not complete valuations.",
+        "Separate residential exemption statute and all actual source/residency/classification/treaty/judgment applications."
+      ],
+      "pdfPages": [
+        7,
+        8
+      ],
+      "sources": [
+        {
+          "id": "ordinance-official",
+          "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "structured-snapshot",
+          "revision": 3080806
+        }
+      ]
+    },
+    {
+      "checked": "2026-11-06",
+      "structuredRevision": 3080806,
+      "comparisonMethod": "Manual operative-clause comparison using extracted text and visual PDF review. Punctuation, spelling and source editorial notes are not silently normalized into statutory amendments.",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "references": [
+        {
+          "sourceId": "ordinance-official",
+          "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf"
+        },
+        {
+          "sourceId": "structured-snapshot",
+          "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806"
+        }
+      ],
+      "noCurrentVersionCertification": true,
+      "number": "2א",
+      "id": "סעיף_2א",
+      "pages": [
+        8
+      ],
+      "result": "aligned",
+      "operativeComparison": "aligned-within-compared-capture",
+      "summary": "The charge, its loss-offset exclusion and all three statutory exceptions align in the compared copies. This is not a review of every exemption order or prize classification.",
+      "checks": [
+        {
+          "reference": "2א(א)",
+          "name": "Resident worldwide / nonresident Israeli-source gambling, lottery and prize income; loss-offset exclusion",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2א(ב)(1)",
+          "name": "Income already classified under another source",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2א(ב)(2)",
+          "name": "Prizes in a personal setting",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "2א(ב)(3)",
+          "name": "Minister/FinanceCommittee designated lotteries or prizes",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        }
+      ],
+      "differences": [],
+      "observations": [],
+      "amendmentsChecked": [],
+      "pending": [
+        "Final amendment134/2003 enactment and commencement chain not independently captured here.",
+        "All ministerial orders under2A(b)(3), separate9(28)/124B exemption/rate/withholding instruments and current amounts.",
+        "Gambling versus business/personal prize classification, international/treaty treatment and judgments."
+      ],
+      "pdfPages": [
+        8
+      ],
+      "sources": [
+        {
+          "id": "ordinance-official",
+          "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "structured-snapshot",
+          "revision": 3080806
+        }
+      ]
+    },
+    {
+      "checked": "2026-11-06",
+      "structuredRevision": 3080806,
+      "comparisonMethod": "Manual operative-clause comparison using extracted text and visual PDF review. Punctuation, spelling and source editorial notes are not silently normalized into statutory amendments.",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "references": [
+        {
+          "sourceId": "ordinance-official",
+          "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf"
+        },
+        {
+          "sourceId": "structured-snapshot",
+          "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806"
+        }
+      ],
+      "noCurrentVersionCertification": true,
+      "number": "3",
+      "id": "סעיף_3",
+      "pages": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "result": "difference",
+      "operativeComparison": "aligned-within-compared-capture",
+      "summary": "All twenty-one top-level subsection slots and their operative nested conditions were compared. No operative mismatch was found; historical-marker omissions and a version-limited2017 circular are recorded separately.",
+      "checks": [
+        {
+          "reference": "3(א)",
+          "name": "Profit/disability insurance, definition and receipt forms",
+          "pages": [
+            8
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ב)(1)–(5)",
+          "name": "Debt cancellation, loan/grant substitution,50% cap,28/92 links,agricultural carve-out/loss reduction and deemed waiver",
+          "pages": [
+            8,
+            9
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ג)(1)–(4)",
+          "name": "Redeemable shares, pre-determining-date35%, remaining25/30/company rate, withholding/payment,denied deduction,nonresident FX exception",
+          "pages": [
+            9
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ג)(5)",
+          "name": "Deleted historical slot",
+          "pages": [
+            9
+          ],
+          "result": "historical-marker-difference",
+          "observation": "Structured source retains a deleted marker, referencePDF does not separately print it."
+        },
+        {
+          "reference": "3(ג1)",
+          "name": "Returned petroleum/excess natural-resource levy as receipt-year business income",
+          "pages": [
+            9
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ד)(1)–(2)",
+          "name": "Employer provident-fund returns and transfer/change-of-purpose rule power",
+          "pages": [
+            9
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה)",
+          "name": "Employer training deposits,8.4/7.5limits,qualifying salary/teacher definitions",
+          "pages": [
+            9
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה1)",
+          "name": "Deleted historical slot",
+          "pages": [
+            9
+          ],
+          "result": "historical-marker-aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה2)",
+          "name": "Own training-fund receipts, nondeducted principal and timely growth classification",
+          "pages": [
+            9
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה3)(1),(1a),(1b),(2)",
+          "name": "Employer pension/compensation excess timing,oldfund exception,2018annualwageadjustment and all current definitions",
+          "pages": [
+            9,
+            10
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה4)(1)–(3)",
+          "name": "Training/pension/investment-fund interest,indexation and proportionate partial withdrawals",
+          "pages": [
+            10
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה5)",
+          "name": "Life-policy savings gains/indexation classification",
+          "pages": [
+            10
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה6)",
+          "name": "Partial indexation as interest and9(13)(1)definition",
+          "pages": [
+            10
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה7)(1)–(3)",
+          "name": "Former-spouse pension division attribution and statutory6subparagraph links",
+          "pages": [
+            10
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ה8)",
+          "name": "Specified23(b3)provident-fund withdrawal as2(1)/(8)income",
+          "pages": [
+            10
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ו)",
+          "name": "Cash-basis cessation/change/death receipts; retained historical estate-tax wording",
+          "pages": [
+            10
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ז)(1)–(3)",
+          "name": "Specified exempt/nonprofit entity90%charge on listed outlays with no exemption/deduction/offset",
+          "pages": [
+            10
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ח)(1)–(2)",
+          "name": "Accrued bond interest, qualifying fund continuity,indexed/unindexed timing and basis adjustment;9(13B)discount link",
+          "pages": [
+            10,
+            11
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ח1)",
+          "name": "Minister/FinanceCommittee exclusions power",
+          "pages": [
+            11
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ט)(1)–(5)",
+          "name": "Options/loans benefit classification,5%control definition,excluded loans,six-year request spreading,rule power,deleted4 andcorporate loan exception",
+          "pages": [
+            11
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(ט1)(1)–(9)",
+          "name": "Material-shareholder withdrawal/assets definitions,100000aggregate exclusion,tax date,classification order,2year/60day redraw,3year asset reuse,18month credit repayment,bank/credit deductions,use-value floor,interimloan rule,nontransparent economic-company loan exception",
+          "pages": [
+            11,
+            12
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3(י)(1)–(2)",
+          "name": "Lender below-market related-party interest,all12loan exceptions incl deleted groups,5/25control,88/76crossrefs andrule power",
+          "pages": [
+            12,
+            13
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        }
+      ],
+      "differences": [
+        {
+          "reference": "3(ג)(5),3(ה3)(2)",
+          "kind": "historical-marker",
+          "structured": "Deleted(5)in3(ג); deleteddefinitions הכללים and סכומים לפיצויים in3(ה3)(2).",
+          "official": "These historical slots/definitions are not separately printed among current operative text.",
+          "pages": [
+            9,
+            10
+          ],
+          "impact": "Presentation/history difference, not an identified omitted operative rule."
+        },
+        {
+          "reference": "3(י)(1), loan definition",
+          "kind": "historical-marker-grouping",
+          "structured": "Individual deleted2,3and5,6,7markers.",
+          "official": "Grouped deleted2–3and5–7markers.",
+          "page": 12,
+          "impact": "Same deleted slots, different editorial grouping."
+        }
+      ],
+      "observations": [
+        {
+          "reference": "3(ט1)(1)",
+          "kind": "official-guidance-version-difference",
+          "sourceId": "circular07-2017",
+          "page": 2,
+          "text": "2017circular says material-shareholder rule does not distinguish individual/corporate shareholders. Both compared current law copies exclude a company which is not transparent. The old circular cannot certify the current corporate definition."
+        },
+        {
+          "reference": "3(ה),3(ה3),3(ט)",
+          "kind": "current-amount-corroboration",
+          "sourceId": "payroll-2026",
+          "pages": [
+            12,
+            15
+          ],
+          "text": "Actual2026published rows corroborate annual training salary188544, business training293397, employer pension34423/month, compensation45600, loan8640 and3(ט)rate6.53%. This does not verify every annotation/year or the complete underlying Gazette regulation chain."
+        },
+        {
+          "reference": "3(י)",
+          "kind": "annotation-not-certified",
+          "text": "Structured2026rate4.9%is an editorial annotation; the operative statute delegates the rate. Its exact annual Gazette notice was not captured in this review."
+        }
+      ],
+      "amendmentsChecked": [
+        {
+          "sourceId": "circular07-2017",
+          "reference": "Circular07/2017 §1.1, PDF2",
+          "finding": "Official historical guidance attributes3(ט1)toamendment235, published29Dec2016 and commencing1Jan2017 with transitions. The final Gazette and all subsequent changes were not independently reviewed; this is guidance evidence, not final-chain certification."
+        }
+      ],
+      "pending": [
+        "Full final amendments/commencement/transitions for all3subsections, including the later corporate-shareholder exclusion.",
+        "All loan-rate/benefit/deposit/transfer/volunteer/investment exclusion regulations and annual notices;3(י)2026notice and full historical annotations.",
+        "All statutory-reference changes, current positions/judgments, entity classification,actual receipt-year/timing and detailed relief/credit interactions.",
+        "Historical estate-tax and deleted-slot reconstruction; current legality is not inferred from retained old wording."
+      ],
+      "pdfPages": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sources": [
+        {
+          "id": "ordinance-official",
+          "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+          "pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "id": "structured-snapshot",
+          "revision": 3080806
+        }
+      ]
+    },
+    {
+      "checked": "2026-11-06",
+      "structuredRevision": 3080806,
+      "comparisonMethod": "Manual operative-clause comparison using extracted text and visual PDF review. Punctuation, spelling and source editorial notes are not silently normalized into statutory amendments.",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "references": [
+        {
+          "sourceId": "ordinance-official",
+          "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf"
+        },
+        {
+          "sourceId": "structured-snapshot",
+          "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806"
+        }
+      ],
+      "noCurrentVersionCertification": true,
+      "number": "3א",
+      "id": "סעיף_3א",
+      "pages": [
+        13
+      ],
+      "result": "difference",
+      "operativeComparison": "aligned-within-compared-capture",
+      "summary": "Definitions and the source/attribution/credit/industrial-incentive clauses align in the compared operative text. One deleted-definition marker appears only in the structured copy.",
+      "checks": [
+        {
+          "reference": "3א(א)",
+          "name": "Israeli citizen four-category definition,area,resident-area/profits and32(9)/1crossrefs",
+          "pages": [
+            13
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3א(ב)",
+          "name": "Area income deemed Israeli-source",
+          "pages": [
+            13
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3א(b1)",
+          "name": "Area-resident citizen outside-Israel/outside-area income",
+          "pages": [
+            13
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3א(ג)(1)–(3)",
+          "name": "Area entity profit-share attribution,source split and already-taxed dividend exemption",
+          "pages": [
+            13
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3א(ד)",
+          "name": "Repealed historical slot",
+          "pages": [
+            13
+          ],
+          "result": "historical-marker-aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3א(ה)",
+          "name": "Area tax credit and exclusion from199foreign-tax definition",
+          "pages": [
+            13
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3א(ו)",
+          "name": "Ordinance applies as resident subject to this section and necessary changes",
+          "pages": [
+            13
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        },
+        {
+          "reference": "3א(ז)",
+          "name": "Area investment-grant incentive parity and administrativearrangement/incentive-laws definitions",
+          "pages": [
+            13
+          ],
+          "result": "aligned",
+          "observation": "Operative content, conditions and cross-references align within this compared capture."
+        }
+      ],
+      "differences": [
+        {
+          "reference": "3א(א)",
+          "kind": "historical-marker",
+          "structured": "Retains deleteddefinition הכנסה שהופקה באזור.",
+          "official": "Does not separately print that deleted definition.",
+          "page": 13,
+          "impact": "Historical presentation difference; no operative definition is silently restored."
+        }
+      ],
+      "observations": [
+        {
+          "reference": "3א(ה)",
+          "kind": "classification-boundary",
+          "text": "Both law copies expressly say tax paid under this section is notforeign tax as defined199; ordinary foreign-credit tooling must not silently substitute for this area-specific rule."
+        }
+      ],
+      "amendmentsChecked": [],
+      "pending": [
+        "Complete final amendment132and226enactments,commencement and transition history; a located2016proposal is not used as final law.",
+        "Actual area law/administrative grant arrangements and investment-incentive regulations,eligible entity/person/status,treaties and judgments.",
+        "Historical deleted-definition reconstruction and full current-through-date verification."
+      ],
+      "pdfPages": [
+        13
+      ],
+      "sources": [
+        {
+          "id": "ordinance-official",
+          "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+          "pages": [
+            13
+          ]
+        },
+        {
+          "id": "structured-snapshot",
+          "revision": 3080806
+        }
+      ]
+    }
+  ]
+}

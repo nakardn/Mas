@@ -1,0 +1,70 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "circular26-2002.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-26-2002/he/Policy_IncomeTaxInst_hoz26-2002.pdf",
+      "bytes": 158112,
+      "sha256": "db86fede0b75984fcfc1eadce5d8b4058c7ba5531cf17d3e0efcf386c5ac68f5",
+      "pageCount": 22,
+      "readPages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        22
+      ],
+      "printedVersion": "31 December 2002",
+      "readScope": "Relevant general eligibility, individual ceiling, excess/FIFO, special employee and correction provisions read in extracted text. Title/date onp1checked; otherpages notclaimed read. Pages16and18 also rendered and visually checked for FIFO and the actual printed arithmetic typo."
+    },
+    {
+      "file": "form1324-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1324-2025.pdf",
+      "bytes": 421003,
+      "sha256": "741a1ea645b6bf39392f3464e2966a27ce23e2abcc46c9b2665c87634fce9b93",
+      "pageCount": 2,
+      "readPages": [
+        1,
+        2
+      ],
+      "printedVersion": "Tax year2025; revision1.2026",
+      "readScope": "Both complete pages extracted and rendered/visually inspected."
+    },
+    {
+      "file": "form1323-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2026_1323-2025.pdf",
+      "bytes": 414595,
+      "sha256": "c331f9f7221602d97c52027f3d1960dcad4289144479b3bf41718b921a639b4f",
+      "pageCount": 2,
+      "readPages": [
+        1,
+        2
+      ],
+      "printedVersion": "Tax year2025; revision1.2026",
+      "readScope": "Both complete pages read in extracted text; original PDF retained."
+    },
+    {
+      "file": "annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "pageCount": 152,
+      "readPages": [
+        51,
+        84,
+        85,
+        86
+      ],
+      "printedVersion": "2025 annual guide",
+      "readScope": "PDFp85(print83) foreign-income section/ordinary salaryexample extracted and visually checked. p51foreign-income return explanation read; pp84/86 read but belong to rental/historical adjacentsections. Otherpages notclaimed newly reviewed."
+    }
+  ]
+}

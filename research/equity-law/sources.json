@@ -1,0 +1,43 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "scope": "Complete current102 onPDF100–101readandvisuallycheckedagainstfullstructuredsection. UnrelatedPDF81/82initialreference-locationreadsnotreliedupon. No wholeordinanceaudit.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "research/equity-law/circular3-2003.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-3-2003/he/Policy_IncomeTaxInst_hoz3-2003.pdf",
+      "scope": "PDF1–11read; PDF5–6listedformulas/workedexamplesvisuallychecked. PDF12–15historicaltransitionmaterialnotread. Holdingperiodyear-endwordingandoldregulations/reportingstatementsareobsolete;currentstatute/currentprocedurerulescontrol.",
+      "bytes": 131114,
+      "sha256": "7ca21d2d8266642146d52101e66f667ec92add309094de5d43997027fac169ca"
+    },
+    {
+      "path": "research/equity-law/rules-original-6222.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-6222.pdf",
+      "hosting": "OriginalgovernmentGazettepublicationcapturedfromidentifiedthird-partyarchive,notgovernmenthost",
+      "scope": "Cover/tableofcontentsPDF1andcompleteoperative2003RulesbodyPDF8–12/printed448–452visuallyread. Originalannexesnotcomprehensivelyread. Rule7PDF10–11directlyverified;ordinaryearlyhighercomparisoniswithholdingonly,capitalearlyhasnormalwagewithholding.",
+      "bytes": 622345,
+      "sha256": "238f58cfaaeb8c0ad382b2ec90fcedc877d6575b40e535ea16fb6afca1f9a7a3"
+    },
+    {
+      "path": "research/equity-law/rules-amendment-11461.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-11461.pdf",
+      "hosting": "OriginalgovernmentGazettepublicationcapturedfromidentifiedthird-partyarchive,notgovernmenthost",
+      "scope": "AmendingprovisionsPDF2–3readandvisuallychecked;PDF8effective-dateparagraphread. QuestionnairePDF4–8notcomprehensivelyreviewed. Changes1/2/4/5/8/9andannexes,notrule7. Effective1Jan2025forrequests/reportsfiledthenorlater. Noexhaustiveamendment-chaincertification.",
+      "bytes": 175225,
+      "sha256": "9a49f01cb66b123cde90ad3f3b390a9e3221b83ed2ab0239bd9530648d0ec2bb"
+    },
+    {
+      "path": "research/investments/capital-loss-circular-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-271125-1/he/IncomeTax_professional-directives-271125-1.pdf",
+      "scope": "Reusedcapturedoriginal;PDF8sec6.6readandvisuallycheckedonly. CurrentwebURL403observed. Allowseligible92lossagainst102capitalcomponent,not2(1)/(2)component. Otherprovisionsnotreviewedbythisagent.",
+      "bytes": 261503,
+      "sha256": "9ab261ff65e00be3fdd0d691a4381f5ee9e16f8cfea7dda7de37004e650246ea"
+    }
+  ]
+}

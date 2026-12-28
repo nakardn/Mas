@@ -1,0 +1,155 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Amendment history for §15ב and selected CPI-linked bank-deposit components under §3(ה6) and §9(13).",
+  "findings": [
+    {
+      "id": "סעיף_15ב",
+      "number": "15ב",
+      "capturedTextSha256": "6d0f273b1e9f9b4bab82387a7a89da5cc8c5e4fc757defa7799d78cc056a29bf",
+      "snapshotHtmlSha256": "5208b2581401225503a7adfe5233758afbb0a2ecc4787e1d39efc49ea3f80d48",
+      "question": "How did the real-interest rulemaking power change?",
+      "result": "supported",
+      "conclusion": "Amendment 132 inserted the power to prescribe a method for the part of interest above the index rise. Amendment 147 replaced its parenthetical real-interest wording with power to prescribe conditions and adjustments and distinguish assets, taxpayers, holding periods or other tests.",
+      "basis": [
+        {
+          "sourceId": "amendment132",
+          "pdfPages": [
+            8,
+            52
+          ],
+          "reference": "Amendment 132 §§12 and 89(a)",
+          "finding": "Adds §15ב. The general reform starts on 1 January 2003."
+        },
+        {
+          "sourceId": "amendment147",
+          "pdfPages": [
+            3,
+            55
+          ],
+          "reference": "Amendment 147 §§5 and 80(a)",
+          "finding": "Changes the delegated scope with general commencement on 1 January 2006."
+        }
+      ],
+      "temporalLimits": [
+        "The August publication dates are distinct from the general January commencement dates."
+      ],
+      "remaining": [
+        "Find the actual instrument and version for any claimed §15ב method."
+      ],
+      "sources": [
+        "amendment132",
+        "amendment147"
+      ]
+    },
+    {
+      "id": "סעיף_15ב",
+      "number": "15ב",
+      "capturedTextSha256": "6d0f273b1e9f9b4bab82387a7a89da5cc8c5e4fc757defa7799d78cc056a29bf",
+      "snapshotHtmlSha256": "5208b2581401225503a7adfe5233758afbb0a2ecc4787e1d39efc49ea3f80d48",
+      "question": "Do the partial-indexation regulations establish a general calculation under §15ב?",
+      "result": "not-established",
+      "conclusion": "The original partial-indexation regulations and their 2005 amendment cite §§9(13) and 243. These instruments establish the categories for their own scope. A general §15ב calculation method was not established in this review.",
+      "basis": [
+        {
+          "sourceId": "gazette6227",
+          "pdfPages": [
+            9
+          ],
+          "reference": "Gazette 6227, printed 525",
+          "finding": "Preamble cites §§9(13) and 243."
+        },
+        {
+          "sourceId": "gazette6377",
+          "pdfPages": [
+            8
+          ],
+          "reference": "Gazette 6377, printed 568",
+          "finding": "The amendment cites the same powers and adds an index cross-reference."
+        }
+      ],
+      "temporalLimits": [],
+      "remaining": [
+        "Review any instrument expressly prescribing a §15ב method for the relevant taxpayer, asset and period."
+      ],
+      "sources": [
+        "gazette6227",
+        "gazette6377"
+      ]
+    },
+    {
+      "id": "סעיף_9",
+      "number": "9",
+      "capturedTextSha256": "6217085e7d9b18cbcaad666a69e3b8999acbb9b77f227aeb13d70d2deb636dbd",
+      "snapshotHtmlSha256": "892128a1d344ce949638a8a3c38d70fb615f8ec96cb3b62eed617716c59a3c27",
+      "question": "What linkage falls outside the ordinary individual exemption in §9(13)?",
+      "result": "supported",
+      "conclusion": "Regulation 1 lists linkage calculated on part of the amount or debt, part of the index rise, the part above the index rise, and linkage for part of the accrual period. Section 9(13) requires nonpartial linkage, no claimed related deduction and no business or required bookkeeping treatment. For the worksheet’s full-CPI route, only the excess above the independently verified CPI-linked amount is partial.",
+      "basis": [
+        {
+          "sourceId": "gazette6227",
+          "pdfPages": [
+            1,
+            9
+          ],
+          "reference": "Regulations 1–2, printed 525",
+          "finding": "Defines the four categories and states commencement from 1 January 2003."
+        },
+        {
+          "sourceId": "gazette6377",
+          "pdfPages": [
+            1,
+            8
+          ],
+          "reference": "2005 amendment, printed 568",
+          "finding": "Adds an index definition by reference to former §105יא. The worksheet is confined to CPI and uses a verified reference amount."
+        },
+        {
+          "sourceId": "amendment147",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Amendment 147 §3(3), printed 767",
+          "finding": "Sets out the individual exemption conditions after the reform. Check subsequent amendments for other asset types."
+        }
+      ],
+      "temporalLimits": [
+        "The three ordinary personal-bank-deposit conditions are applied using the captured current §9(13). No historical provident-fund conclusion follows."
+      ],
+      "remaining": [
+        "Verify index definitions, any non-CPI or special product, earlier accrual transitions, and applicable rates."
+      ],
+      "sources": [
+        "gazette6227",
+        "gazette6377",
+        "amendment147"
+      ]
+    },
+    {
+      "id": "סעיף_3",
+      "number": "3",
+      "capturedTextSha256": "661fc18d6c549ebe985b76d634ca03971d741398f8601f05e6a73ac662676cc8",
+      "snapshotHtmlSha256": "e203d02ea3e6b998d9b2330b96214ddae373a5446c6f0026b87ddcc30476fb4b",
+      "question": "How does §3(ה6) treat partial indexation?",
+      "result": "supported",
+      "conclusion": "The 2005 amendment treats partial indexation as interest and uses the §9(13)(1) definition with CPI, currency rates or another index for this subsection. The worksheet confines the arithmetic to verified CPI amounts from an ordinary deposit.",
+      "basis": [
+        {
+          "sourceId": "amendment147",
+          "pdfPages": [
+            3,
+            55
+          ],
+          "reference": "Amendment 147 §§2(5), 80(a)",
+          "finding": "Adds §3(ה6) and its broader index definition, with general commencement in 2006."
+        }
+      ],
+      "temporalLimits": [],
+      "remaining": [
+        "Determine the applicable year, current interest rate under §125ג and any special or foreign-currency rules separately."
+      ],
+      "sources": [
+        "amendment147"
+      ]
+    }
+  ]
+}

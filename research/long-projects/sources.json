@@ -1,0 +1,47 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "income-tax-ordinance-btl",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "review": "PDF15:8A; PDF35–36:18(d). All rendered and read.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "exam2020",
+      "path": "dist/legal/evidence/long-projects-exam2020.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/taxes_b_fall_2020/he/roei_heshbon_test_exmes_spring2020_taxes_b_fall_2020.pdf",
+      "review": "QuestionPDF7/solutionPDF22 read. Actual solution visually rendered. Original amounts in thousands of shekels. Rounded84.51%and84.50%appear; exact ratio differs from printed67608.",
+      "bytes": 1980181,
+      "sha256": "ad1945f239d239920fc456d69b61d9a6b7086a46f3acfd5f4fbe326dacf47671"
+    },
+    {
+      "id": "exam2021",
+      "path": "dist/legal/evidence/long-projects-exam2021.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/taxes_b_spring_2021/he/roei_heshbon_test_exmes_spring2021_taxes_b_spring_2021.pdf",
+      "review": "QuestionPDF7–8 and solutionPDF22 read; solution rendered.13.5m8Acomponent independently checks.41%head-office allocation is rounded; exact7/17gives411764.71rather than410000.",
+      "bytes": 1662521,
+      "sha256": "5798a6bdc379a7e693533dc8483f845db236b2e1357c85770650d8a8d3dbf916"
+    },
+    {
+      "id": "position2019",
+      "path": "dist/legal/evidence/long-projects-position2019.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/tax-report-station-2019/he/IncomeTax_ReportStation_2019_tax-report-station-2019itc_1.pdf",
+      "review": "Positions63/2019and64/2019PDF25–26 read. PDF25 rendered. Proportional loss and statutory allocation, with circular7/2001exception.",
+      "bytes": 992522,
+      "sha256": "11c6e13540045519bf9c6ed01a380fcdb6835bc243d451c11fe2d1f22c6ffe0c"
+    },
+    {
+      "id": "position2025",
+      "path": "dist/legal/evidence/long-projects-position2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/news/sa301225-3/en/ReportStation_2025_1.pdf",
+      "review": "Cover actually identifies2025despite search metadata2022. PDF28–29 rendered/read confirms retained63/64and direct-attribution exception. This is not a2026disclosure certificate.",
+      "bytes": 699212,
+      "sha256": "6070295e85f406fb90ad7ea8465451d73afa51a3aa470c5cad5ddd3e1e1800d7"
+    }
+  ],
+  "unretrievedReferencedInstrument": "https://taxes.gov.il/IncomeTax/Documents/Hozrim/h7-2001.pdf",
+  "scope": "Selected retained-rule calculations; comprehensive historical/effective-date, case-law and instrument review pending."
+}

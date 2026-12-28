@@ -1,0 +1,74 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "manifest-directory",
+  "lawReference": {
+    "file": "../../dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "pagesVisuallyRead": [
+      156,
+      157,
+      158,
+      159
+    ],
+    "readScope": "All captured Part XV provisions 215–228A, with structured full text separately read; this is not full amendment, criminal-procedure, general Penal Law fine or case-law reconciliation."
+  },
+  "documents": [
+    {
+      "file": "compounding-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/enforcment-koffer/he/Publications_koffer-committee_ransom-committees-2024.pdf",
+      "pageCount": 37,
+      "printedVersion": "2024 decisions; published 8 July 2025",
+      "readPages": [
+        1,
+        2
+      ],
+      "visualReadPages": [
+        2
+      ],
+      "readScope": "Title/date and full introduction only. Accepted decisions only; individual cases on pages 3–37 not reviewed.",
+      "bytes": 406303,
+      "sha256": "d38d856847275af7b3fdea6cff40a71f95a5dae3d11ecda671a0e51495c552c6"
+    },
+    {
+      "file": "disclosure-procedure-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/procedures-250825/he/IncomeTax_procedures-250825.pdf",
+      "pageCount": 10,
+      "printedVersion": "2 September 2025; validity through 31 August 2026",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "visualReadPages": [
+        4,
+        5
+      ],
+      "readScope": "Procedure paragraphs 1–33, expiry and offence-list annex read completely; annex B pages 7–8 partially read, remainder of annex B and annex C not audited. Filename date 250825 differs from printed first-page date; instructions explain initial publication 25 August 2025.",
+      "bytes": 246278,
+      "sha256": "0974430df323f2fabf72c432d7f737660dafeedbc5eebf9d73b26f58ff0140ef"
+    },
+    {
+      "file": "disclosure-instructions-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-10-2025/he/IncomeTax_inst-10-2025.pdf",
+      "pageCount": 19,
+      "printedVersion": "Instructions 10/2025; 2 September 2025",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "visualReadPages": [],
+      "readScope": "Introduction, expiry, general instructions 2.1–2.11 and application introduction/trust 3.1.1 read in text. Later detailed civil processing, computation, annexes and operational screens not audited.",
+      "bytes": 381447,
+      "sha256": "e34f38aec33411d7830d68471e3b3438d814a856bbc6060f30489c61e450e77c"
+    }
+  ]
+}

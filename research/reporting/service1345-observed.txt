@@ -1,0 +1,174 @@
+Browser tab: 1, Title: "דיווח לרשות המסים בעקבות חוות דעת מומחה (טופס 1345) | רשות המסים בישראל", URL: "https://www.gov.il/he/service/itc1345".
+0 AXWebArea דיווח לרשות המסים בעקבות חוות דעת מומחה (טופס 1345) | רשות המסים בישראל, URL: gov.il/he/service/itc1345
+	1 container
+		2 link Description: דלג לתוכן האתר, Value: gov.il/he/service/itc1345#content, ID: skip-to-site-btn
+		3 link Description: לדף הבית של Gov.il, Value: gov.il/he, ID: mainlogo-h
+		4 pop up button חיפוש שירות או מידע
+			5 text חיפוש שירות או מידע
+		6 content list topmenu
+			7 button (collapsed) שירותים, ID: tm-1, Secondary Actions: Expand
+			8 link Description: משרדים וגופי ממשל, Value: gov.il/he/departments/govil-landing-page, ID: tm-2
+			9 button (collapsed) מידע, ID: tm-3, Secondary Actions: Expand
+			10 link Description: קבלת קהל, Value: gov.il/he/government-service-branches, ID: tm-4
+		11 button (collapsed) Description: בחירת שפה, ID: lang-menu, Secondary Actions: Expand
+			12 text עברית
+			13 image
+			14 text |
+		15 link Description: לחצו לחיוג למוקד מענה ממשלתי מרכזי שמספרו 1 2 9 9, Value: tel:1299, ID: phone
+		16 link Description: כניסה לאזור האישי הממשלתי, Value: my.gov.il/, ID: private-zone
+		17 container
+			18 container Description: מיקום באתר, ID: breadcrumbs
+				19 content list
+					20 container
+						21 link Description: gov.il, Value: gov.il/he
+					22 container
+						23 link Description: מסים ותשלומים, Value: gov.il/he/subjects/economy_and_finance
+					24 container
+						25 link Description: דיווחים ואישורי מס, Value: gov.il/he/subjects/economy_and_finance/taxonomyterm7620
+					26 text דיווח לרשות המסים בעקבות חוות דעת מומחה (טופס 1345)
+			27 container content
+				28 container
+					29 heading דיווח לרשות המסים בעקבות חוות דעת מומחה (טופס 1345), Value: 1
+						30 text דיווח לרשות המסים בעקבות חוות דעת מומחה (טופס 1345)
+					31 heading Value: 2, שירות זה מספק מידע ומאפשר להעביר לרשות המיסים דיווח, לאחר קבלת חוות דעת של מומחה למסים על חישוב המס המגיע, על הפחתתו או על זמן התשלום שלו.
+						32 text שירות זה מספק מידע ומאפשר להעביר לרשות המיסים דיווח, לאחר קבלת חוות דעת של מומחה למסים על חישוב המס המגיע, על הפחתתו או על זמן התשלום שלו.
+					33 text שתפו:
+					34 content list
+						35 link Description: שתפו בטלגרם נפתח בחלון חדש, Value: t.me/share/url?url=
+						36 link Description: שתפו באימייל נפתח בחלון חדש, Value: gov.il/he/service/itc1345
+						37 link Description: שתפו בטוויטר נפתח בחלון חדש, Value: twitter.com/intent/tweet?url=, ID: TwitterURL
+						38 link Description: שתפו בלינקדאין נפתח בחלון חדש, Value: linkedin.com/shareArticle?mini=true&url=, ID: LinkedinURL
+						39 link Description: שתפו בפייסבוק נפתח בחלון חדש, Value: facebook.com/sharer.php?u=, ID: FacebookURL
+						40 link Description: שתפו בוואטסאפ נפתח בחלון חדש, Value: web.whatsapp.com/send?text=, ID: WhatsappURL_Desktop
+					41 link Description: לקבלת הטופס, Help: לקבלת הטופס - דיווח לרשות המסים בעקבות חוות דעת מומחה (טופס 1345), Value: gov.il/BlobFolder/service/itc1345/he/Service_Pages_Income_tax_itc1345.pdf
+					42 tab group accordion
+						43 container collapseItem1
+							44 heading מי צריך להגיש את הדיווח, Value: 3
+								45 text מי צריך להגיש את הדיווח
+							46 content list
+								47 container
+									48 AXListMarker • 
+									49 text משלמי מסים - המדווחים לפי חוות דעת כתובה של מומחה מסים והחתומה על ידו, ביחס לחישוב המס המגיע, הפחתתו או מועד תשלומו.
+								50 container
+									51 AXListMarker • 
+									52 text נישומים (חייבים במס) שהפיקו בשנת המס:
+									53 content list
+										54 container
+											55 AXListMarker ◦ 
+											56 text הכנסה העולה על 3 מיליון שקלים ₪.
+										57 container
+											58 AXListMarker ◦ 
+											59 text תמורה העולה על 1.5 מיליון ₪.
+								60 container
+									61 AXListMarker • 
+									62 text נישומים עוסקים שמחזור עסקאותיהם עולה על 3 מיליון ₪.
+							63 heading מהי חוות הדעת של מומחה המסים, Value: 3
+								64 text מהי חוות הדעת של מומחה המסים
+							65 text על חוות הדעת לקיים אחד מהתנאים הבאים:
+							66 content list
+								67 container
+									68 AXListMarker • 
+									69 text שכר הטרחה על חוות הדעת, כולו או חלקו, תלוי בסכום יתרון המס שייווצר למקבלי חוות הדעת.
+								70 container
+									71 AXListMarker • 
+									72 text חוות דעת כוללת בעיקר תוכן אחיד באותו נושא, שניתנה בתוך תקופה של שנתיים לשלושה מדווחים לפחות, או שחוות הדעת הוצעה לנישומים ומוטלת עליהם חובת סודיות לגבי תוכנה.
+							73 heading איך מגישים את הבקשה, Value: 3
+								74 text איך מגישים את הבקשה
+							75 container
+								76 text  יש להדפיס את 
+								77 link Description: הטופס דיווח בגין חוות דעת (טופס 1345, Value: gov.il/BlobFolder/service/itc1345/he/Service_Pages_Income_tax_annual-report-2021_1345-2021.pdf
+								78 text ) ולמלא בכתב יד. לאחר מכן יש לצרפו לדו"ח המס השנתי המקוון ולהגיש.
+							79 container
+								80 text שימו לב שימו לב
+								81 content list
+									82 container
+										83 AXListMarker • 
+										84 text אם חוות הדעת ניתנה לאחר הגשת הדו"ח השנתי – יש לדווח עליה בתוך 60 יום מיום קבלתה .
+									85 container
+										86 AXListMarker • 
+										87 text יש לדווח על חוות הדעת למס ערך מוסף (מע"מ), מכס ומס קנייה - בתוך 60 ימים מתום שנת המס שבה התקבלה חוות הדעת.
+					88 link Description: לקבלת הטופס, Help: לקבלת הטופס - דיווח לרשות המסים בעקבות חוות דעת מומחה (טופס 1345), Value: gov.il/BlobFolder/service/itc1345/he/Service_Pages_Income_tax_itc1345.pdf
+					89 text u
+					90 text שימו לב, במקרה של סתירה או אי התאמה בין המידע המופיע בדף המידע לבין הוראות הדין הרלוונטיות יגברו הוראות הדין
+					91 tab group Description: קבצים מצורפים, ID: accordion-files
+						92 tab (selectable, settable, boolean) Description: קבצים מצורפים, ID: heading, קבצים מצורפים
+קבצים מצורפים
+קבצים מצורפים, Value: 0
+2
+קבצים מצורפים
+						93 button להורדת כל הקבצים
+						94 container Description: קבצים מצורפים, ID: file_collapseItems
+							95 container
+								96 container Description: קבצים מצורפים, ID: file_collapseItem0
+									97 link Description: טופס מס הכנסה 1345 - דיווח בגין חוות דעת דו"ח שנתי סוג הקובץ : pdf משקל : 207.31 Kb, Value: gov.il/BlobFolder/service/itc1345/he/Service_Pages_Income_tax_annual-report-2021_1345-2021.pdf
+								98 container Description: קבצים מצורפים, ID: file_collapseItem1
+									99 link Description: טופס מכס 1345 - דיווח בגין חוות דעת סוג הקובץ : pdf משקל : 244.33 Kb, Value: gov.il/BlobFolder/service/itc1345/he/Service_Pages_Customs_meches1345.pdf
+								100 container Description: קבצים מצורפים, ID: file_collapseItem2
+									101 link Description: טופס מע"מ 1345 - דיווח בגין חוות דעת סוג הקובץ : pdf משקל : 212.81 Kb, Value: gov.il/BlobFolder/service/itc1345/he/Service_Pages_VAT_maam1345.pdf
+								102 container Description: קבצים מצורפים, ID: file_collapseItem3
+									103 link Description: טופס מס קניה 1345 - דיווח בגין חוות דעת סוג הקובץ : pdf משקל : 221.48 Kb, Value: gov.il/BlobFolder/service/itc1345/he/Service_Pages_Purchase_and_Excise_tax_Mas_knia_1345.pdf
+								104 container Description: קבצים מצורפים, ID: file_collapseItem4
+									105 link Description: מונגש לתוכנות הקראה - טופס מס הכנסה 1345 - דיווח בגין חוות דעת דו"ח שנתי סוג הקובץ : docx משקל : 19.15 Kb, Value: gov.il/BlobFolder/service/itc1345/he/Service_Pages_Income_tax_annual-report-2021_accessible_1345-2021.docx
+				106 container
+					107 heading 2
+					108 heading רשות המסים בישראל, Value: 3
+						109 link Description: רשות המסים בישראל, Value: gov.il/he/departments/israel_tax_authority
+					110 heading מרכז המידע והשירותים המקוונים, Value: 2
+						111 text מרכז המידע והשירותים המקוונים
+					112 link tel:
+					113 content list
+						114 container
+							115 heading פנייה מקוונת:, Value: 3
+								116 text פנייה מקוונת:
+							117 text פנו אלינו בנושא 
+							118 link Description: דו"ח מס שנתי ליחידים, Value: go.gov.il/IncomeTax
+							119 heading טלפון: , Value: 3
+								120 text טלפון:
+							121 link Description: 4954*, Value: tel:*4954
+							122 text או:
+							123 link Description: 02-5656400, Value: tel:02-5656400
+							124 heading שעות פעילות:, Value: 3
+								125 text שעות פעילות:
+							126 text בימים א'-ה' מהשעה 08:15 עד 15:45
+							127 heading לאזור האישי באתר רשות המסים, Value: 4
+								128 link Description: לאזור האישי באתר רשות המסים, Value: secapp.taxes.gov.il/srsherutatzmi
+					129 container MoreOnTheSameSubject
+						130 heading עוד באותו נושא, Value: 2
+							131 text עוד באותו נושא
+						132 content list
+							133 link Description: דיווח ותשלום - דו"ח מס שנתי 2021 ליחידים ובעלי עסקים שאינם חברה (טופס 1301), Value: gov.il/he/service/annual-tax-report-2021
+		134 text דף זה עודכן לאחרונה בתאריך 02.01.2023
+		135 button (collapsed) Description: עוזר ה-AI הממשלתי, ID: chat-pill-button, Secondary Actions: Expand
+		136 button Description: חזרה לראש הדף, ID: backToTop
+		137 container footerContainer
+			138 heading מידע שימושי, Value: 5
+				139 text מידע שימושי
+			140 content list supportLinks_0
+				141 link Description: לכל השירותים, Value: gov.il/he/services
+				142 link Description: RSS, Value: gov.il/he/general/gov-rss
+				143 link Description: צרו קשר עם משרדי הממשלה, Value: gov.il/he/departments/contact
+				144 link Description: תנאי שימוש, Value: gov.il/he/general/terms_of_use
+			145 heading תמיכה, Value: 5
+				146 text תמיכה
+			147 content list supportLinks_1
+				148 link Description: התקשרו למוקד 1299, Value: tel:1299
+				149 link Description: למענה אנושי בצ'אט - מוקד 1299, Value: mygovchat.gov.il/icr/bot.aspx?l=3
+				150 link Description: תמיכה טכנית בשירותים מקוונים, Value: gov.il/he/departments/topics/online_forms1
+				151 link Description: מוקד מענה ממשלתי מרכזי, Value: gov.il/he/departments/central-government-call-center/govil-landing-page
+				152 link Description: פנייה לאבטחת מידע, Value: gov.il/he/departments/general/contact-sec
+			153 heading מידע נוסף, Value: 5
+				154 text מידע נוסף
+			155 content list supportLinks_2
+				156 link Description: אודות האתר, Value: gov.il/he/general/aboutus
+				157 link Description: הצהרת נגישות, Value: gov.il/he/general/accessibility_statement
+				158 link Description: מפת האתר, Value: gov.il/he/sitemap
+				159 link Description: חופש המידע, Value: gov.il/he/general/gov_freedom_of_information
+				160 link Description: שימוש בקבצי "cookies", Value: gov.il/he/departments/general/using_files_cookies
+			161 content list networksList
+				162 link Description: פייסבוק מערך הדיגיטל הלאומי, Value: facebook.com/israelGov
+				163 link Description: טוויטר מערך הדיגיטל הלאומי, Value: twitter.com/israelgov
+				164 link Description: יו טיוב מערך הדיגיטל הלאומי, Value: youtube.com/channel/UCqGqEABdf5Q0wlxEnc6RH5w
+				165 link Description: לינקדאין מערך הדיגיטל הלאומי, Value: linkedin.com/company/gov.il/
+				166 link Description: טלגרם מערך הדיגיטל הלאומי, Value: t.me/israelgov
+
+The focused UI element is 0 AXWebArea דיווח לרשות המסים בעקבות חוות דעת מומחה (טופס 1345) | רשות המסים בישראל, URL: gov.il/he/service/itc1345

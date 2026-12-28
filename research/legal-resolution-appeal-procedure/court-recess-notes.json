@@ -1,0 +1,24 @@
+{
+  "checked": "2026-11-19",
+  "title": "Ordinary court recesses and Civil Procedure Regulation 179(b)",
+  "civilProcedure": "https://olaw.org.il/takanot/takanot-8085.pdf#page=41",
+  "passoverAmendment": "https://olaw.org.il/takanot/takanot-6588.pdf#page=2",
+  "summerAmendment": "https://olaw.org.il/takanot/takanot-7498.pdf#page=2",
+  "sukkotAmendment": "https://olaw.org.il/takanot/takanot-8055.pdf#page=7",
+  "courtDirections": "https://www.gov.il/BlobFolder/policy/manager_of_courts_directives_courts_recess_duty/he/mva625.pdf#page=1",
+  "fridayAmendment": "https://olaw.org.il/takanot/takanot-6936.pdf#page=3",
+  "fridayDecision": "https://psikan.com/rulings/%D7%A8%D7%A2%D7%90-6297-02",
+  "interpretationLaw": "https://www.btl.gov.il/Laws1/00_0086_000000.pdf#page=2",
+  "statutoryRestDays": "https://www.btl.gov.il/Laws1/00_0032_000000.pdf",
+  "independenceDayOriginal": "https://fs.knesset.gov.il/1/law/1_lsr_208424.PDF",
+  "independenceDayMondayAmendment": "https://fs.knesset.gov.il/16/law/16_lsr_299641.pdf",
+  "independenceDayOfficialOverview": "https://main.knesset.gov.il/About/Occasion/Pages/Independence.aspx",
+  "notes": [
+    "Court Recess Regulations regulation 1 covers the Supreme Court and the other listed courts. The current ordinary intervals are 14–21 Nisan, 21 July–5 September, and 14–22 Tishri, inclusive.",
+    "Civil Procedure Regulation 179(b) excludes recess days while counting days prescribed by the civil procedure rules, subject to a contrary direction by the court.",
+    "The Courts Administration directions confirm the three recesses and distinguish registry operating hours from recess. The worksheet excludes the regular statutory intervals when the user confirms the rule and checks any contrary directions.",
+    "Court Recess Regulation 4 treats Friday as a recess day when it is the final day for opening or acting in a court proceeding. Interpretation Law §10(c) distinguishes a final day of rest, recess or statutory holiday from the same day inside the period. Law and Administration Ordinance §18A names Saturday as a statutory rest day.",
+    "The last-day reference follows consecutive applicable days of rest, regular recess or statutory holiday. It covers the Israeli Jewish rest days under §18A and Independence Day. The latter ordinarily falls on 5 Iyar, moves to 6 Iyar if 5 Iyar is Monday, 4 Iyar if Friday and 3 Iyar if Saturday.",
+    "Other applicable days or special directions require verification. For the District Court worksheet, the regular recess check only advances a final date inside the recess when the user confirms the rule. The distinct Supreme Court option under Regulation 179(b) excludes applicable recess days throughout the count."
+  ]
+}

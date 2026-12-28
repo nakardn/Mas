@@ -1,0 +1,77 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      138,
+      139,
+      140
+    ],
+    "scope": "Actual154–157and158F(a)–(d), with surrounding153/158C/Dcontext. Full current chains/instruments remain pending.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/court-judgment5072-19.pdf",
+    "url": "https://www.gov.il/BlobFolder/legalinfo/law5072-19/he/LegalInformation_kesher_5072-19.pdf",
+    "readPages": [
+      14,
+      15,
+      19,
+      20,
+      21
+    ],
+    "textMetadataPages": [
+      1,
+      23
+    ],
+    "printedDate": "2021-05-09",
+    "scope": "Selected Supreme Court discussion of ultimate persuasion, respondent justification, evidence order and books/outside-books issues. Not all23pages/subsequent history or complete case-law review.",
+    "bytes": 509911,
+    "sha256": "22610daa22f54fdbcb2bc48e3876b2990d0390b2981c45778e0edd80610a6021",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/court-appeal-regulations-reading.pdf",
+    "url": "https://www.btl.gov.il/Laws1/02_0103_100079.pdf",
+    "readPages": [
+      1,
+      2
+    ],
+    "scope": "Official-hosted2pagereading copy lists amendments through2012and old1984civil/1987fee references. No current copies/deadlines/fees/security preset; full current amendment/transition chain pending.",
+    "bytes": 63085,
+    "sha256": "f44e4d6854c3e817eca91e840fb49ec7c4a76c57ecc961967dfa55b694c9f06a",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/court-amendment147.pdf",
+    "url": "https://www.gov.il/BlobFolder/reports/multi-annual-tax-plan-committee-report-2005/he/Publications_CommitteesReports_multi-annual-tax-plan-committee-report-2005_taxesplanlow147.pdf",
+    "readPages": [
+      42,
+      55
+    ],
+    "scope": "Final Gazette2023,10Aug2005. Original158F(a)–(d)and80(a)general1Jan2006commencement, subject to actual special provisions. No full later/current amendment/commencement certificate.",
+    "bytes": 361878,
+    "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db",
+    "checked": "2026-11-09"
+  },
+  {
+    "url": "https://www.gov.il/he/service/preliminary-taxation-decisions",
+    "checked": "2026-11-09",
+    "capture": "direct403; prior direct official service observation7Nov retained in legal-review-assessment/sources.json",
+    "scope": "Actual issued decision/request remains required; no current full portal directions inferred."
+  },
+  {
+    "url": "https://www.gov.il/he/service/finding-extract-from-preliminary-taxation-decision",
+    "checked": "2026-11-09",
+    "capture": "official-indexed-text;direct403",
+    "scope": "Selected anonymised decision extracts, identifying details/unique characteristics protected. A public extract is not a personal issued ruling."
+  },
+  {
+    "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-16-2018/he/Policy_IncomeTaxProfessionalInst_hoz-16-2018-acc.pdf",
+    "checked": "2026-11-09",
+    "capture": "search locator only;not relied on as final guidance",
+    "scope": "Indexed header includes draft wording. Final status not established; not used for current rule presets."
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "checked": "2026-11-06",
+  "published": [
+    {
+      "id": "guide2025-section77",
+      "year": 2025,
+      "source": "2025annualguidePDF72printed70",
+      "claimantTaxableIncome": 80000,
+      "qualifyingActualPayment": 14000,
+      "threshold": 10000,
+      "excess": 4000,
+      "nominalCredit": 1400,
+      "scope": "Source prints these exact figures. It does not supply actual taxcapacity, medical/statuscertification, relativeincome records or a finalrefund."
+    }
+  ],
+  "constructed": [
+    {
+      "claimantTaxableIncome": 200000,
+      "qualifyingActualPayment": 40000,
+      "threshold": 25000,
+      "excess": 15000,
+      "nominalCredit": 5250
+    },
+    {
+      "claimantTaxableIncome": 80000,
+      "qualifyingActualPayment": 10000,
+      "nominalCredit": 0
+    },
+    {
+      "claimantTaxableIncome": 80000,
+      "qualifyingActualPayment": 9999.99,
+      "nominalCredit": 0
+    },
+    {
+      "relativeHasSpouse": false,
+      "relativeTaxableIncome": 100000,
+      "relativeExemptIncome": 88000,
+      "relativeTestIncome": 188000,
+      "ceiling": 188000,
+      "incomeTestPasses": true
+    },
+    {
+      "relativeHasSpouse": false,
+      "relativeTaxableIncome": 100000,
+      "relativeExemptIncome": 88000.01,
+      "relativeTestIncome": 188000.01,
+      "ceiling": 188000,
+      "incomeTestPasses": false
+    },
+    {
+      "relativeHasSpouse": true,
+      "relativeTaxableIncome": 150000,
+      "relativeExemptIncome": 50000,
+      "relativeSpouseTaxableIncome": 101000,
+      "relativeSpouseExemptIncome": 0,
+      "relativeTestIncome": 301000,
+      "ceiling": 301000,
+      "incomeTestPasses": true
+    }
+  ],
+  "limits": [
+    "Constructedboundaryfixturesarenotprintedofficialpersonalassessments.",
+    "Thresholdbaseisindependentlyestablishedclaimanttaxableincome;noautomaticspouseincomeaggregationorelection.",
+    "Relativeregulatoryincomeincludesexemptincome;doNOTapply301000toclaimantparentincome.",
+    "Paymentallocation,multiplepayers/relatives,medical/institutionstatusandtaxcapacityremainexternallyverified."
+  ]
+}

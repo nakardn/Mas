@@ -1,0 +1,23 @@
+✔ 272cohort boundary includes1January2026 and preserves31December2025earlier cohort (1.5898ms)
+✔ Arrival date never substitutes for the actual independently established legal date (0.2076ms)
+✔ An elected or uncertain adjustment year remains unresolved without actual cohort review (0.099ms)
+✔ Actual class, earlier history and date after return year remain separate branches (0.0741ms)
+✔ Earlier-cohort income,wealth andForm150contexts stay candidates with no exemption award (0.3533ms)
+✔ Earlier relief requires actual remaining period and both independent exclusions (0.1668ms)
+✔ Mixed or Israeli source cannot become foreign just because a payer/account is abroad (0.1485ms)
+✔ 2026cohort removes these reporting shields without changing tax or deciding annual filing (0.1199ms)
+✔ Company return and information demands preserve distinct90/120wording without date calculation (0.2481ms)
+✔ No company demand,company exclusion or qualifying cohort is invented (0.2654ms)
+✔ Invalid dates,classes,states,coercions and duplicate aliases are rejected (0.3355ms)
+✔ Export preserves every item fact,unresolved/no-award status and formula-safe aliases without mutation (0.7322ms)
+✔ Actual enacted and Authority source hashes and bounded read scopes remain retained (7.3976ms)
+✔ Actual workflows preserve134B/135A1provenance and comprehensive reviews remain pending (4.1056ms)
+✔ Workspace binds its real host,escapes aliases and clears stale preparation on edits (1.4213ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 114.2839

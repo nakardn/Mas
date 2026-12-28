@@ -1,0 +1,36 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "ordinance",
+      "title": "Income Tax Ordinance · section 13א",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "readScope": "PDF 31, section 13א(a)–(b), preferred-income definition and profit-year ratio.",
+      "capture": "Retained National Insurance Institute consolidation. Visually checked.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "order1963",
+      "title": "1963 preferred-income dividend order · Gazette 1520",
+      "url": "https://www.btl.gov.il/Laws1/03_0103_000003.pdf",
+      "path": "research/legal-resolution-preferred-dividend/order1963.pdf",
+      "readScope": "PDF 1, preamble, clauses 1–4 and Gazette publication footnote.",
+      "capture": "National Insurance Institute transcription of the published order. Visually checked.",
+      "bytes": 27737,
+      "sha256": "b32b1740c45d222c8419f3639ab36598be6e7ba6460983f4816ba1adcf0658fe"
+    },
+    {
+      "id": "gazette6214",
+      "title": "2002 repeal of specified interest and dividend rules · Gazette 6214",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/SJCa7BPhZiMZ9l0U5Xe3n7vDlZAqFcmNW1LZdFh7qw8=",
+      "path": "dist/legal/evidence/followup-deposit-history-gazette6214.pdf",
+      "readScope": "PDF 12, printed 296, regulations 1(1) and 2 and Gazette publication footer.",
+      "capture": "Official publication. Selected pages inspected visually.",
+      "bytes": 652256,
+      "sha256": "ef279566e12de6f5624962d4f3d4dba9f237a61d805dd392e2c749b19dc8e109"
+    }
+  ],
+  "renderedProofs": []
+}

@@ -1,0 +1,34 @@
+{
+  "checked": "2026-11-08",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "review": "PDF121 and154 rendered/read: actual126(a-f), corporate203cap/gross-up,201/206context.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "dist/legal/foreign-credit-circular26-2002.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-26-2002/he/Policy_IncomeTaxInst_hoz26-2002.pdf",
+      "review": "PDF9–11 text read; PDF10 rendered/read. Historic36%/oldcontrolcross-reference not current presets. Gross-up/credit mechanics checked against current statute.",
+      "bytes": 158112,
+      "sha256": "db86fede0b75984fcfc1eadce5d8b4058c7ba5531cf17d3e0efcf386c5ac68f5"
+    },
+    {
+      "path": "dist/legal/evidence/long-projects-position2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/news/sa301225-3/en/ReportStation_2025_1.pdf",
+      "review": "Actual2025document:PDF37position87rendered/read;PDF52position117rendered/read;PDF53replacement timing text read.117replaces90from2025onward, covers same-country and mixed direct/indirect records. Its example expressly assumes25%.",
+      "bytes": 699212,
+      "sha256": "6070295e85f406fb90ad7ea8465451d73afa51a3aa470c5cad5ddd3e1e1800d7"
+    },
+    {
+      "path": "dist/legal/evidence/corporate-form1323-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2026_1323-2025.pdf",
+      "review": "Actual2025form, revision1.2026:bothpages text read;PDF1rendered/read. Ordinary/indirect23% rows and some25%dividend rows are retained/disclosed rather than silently repaired or auto-filled.",
+      "bytes": 414595,
+      "sha256": "c331f9f7221602d97c52027f3d1960dcad4289144479b3bf41718b921a639b4f"
+    }
+  ],
+  "scope": "Selected2026ordinary and corporatecredit arithmetic. All actual facts, qualification, adjustments, underlying-tax allocation, treaty alternatives, special regimes, form discrepancies and comprehensive reviews remain separate."
+}

@@ -1,0 +1,23 @@
+{
+  "checked": "2026-11-23",
+  "scope": "Digital correspondence concerning Income Tax Ordinance §238; selection of evidence for the registered-post and hand-delivery equivalents.",
+  "primarySources": [
+    {
+      "url": "https://fs.knesset.gov.il/24/law/24_lsr_628378.pdf",
+      "check": "Gazette 2980, 27 June 2022. PDF 4–7, §§3ג–3ה, address and approved-system requirements, separate statutory communication, documented dispatch and conditions for treating electronic mail as post. PDF 7–9, §§3ו–3ח, registered-post alternatives, confirmation or hand-delivery equivalence and the conditional timing rules."
+    },
+    {
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_14184753.pdf",
+      "check": "Gazette 3560, 20 July 2026. PDF 2, amendment §§2, 3 and 5, recorded voice alternatives for covered messages sent to mobile numbers unable to receive SMS and stepped implementation."
+    },
+    {
+      "url": "https://www.gov.il/he/service/personal_area_taxes",
+      "check": "The Tax Authority's personal-area service asks users to enter email and phone details and select a preferred contact method. It does not describe when a particular tax notice is deemed served under §238."
+    },
+    {
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/pages/lawprimary.aspx?lawitemid=2073987",
+      "check": "The Knesset record lists the latest amendment as Amendment 5, published 20 July 2026."
+    }
+  ],
+  "remaining": "Verify whether the sender, notice category and delivery route are covered, current opt-out and address rules, security and implementing instruments, the actual dispatch history or acknowledgement and the applicable event for any service deadline. The selected sources do not establish how a live Tax Authority system dispatched any particular notice."
+}

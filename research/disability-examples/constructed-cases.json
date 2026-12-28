@@ -1,0 +1,20 @@
+{
+  "classification": "Constructed independent arithmetic from official formula; not published assessments",
+  "checked": "2026-11-07",
+  "long": {
+    "totalDays": 365,
+    "days2025": 184,
+    "days2026": 181,
+    "exempt2025": 224429.5890410959,
+    "exempt2026": 148767.12328767125
+  },
+  "short": {
+    "totalDays": 212,
+    "days2025": 122,
+    "days2026": 90,
+    "priorActualExemption": 33424.65753424657,
+    "apportioned2026": 73972.60273972603,
+    "remainingSharedCeiling": 48535.34246575343,
+    "exempt2026": 48535.34246575343
+  }
+}

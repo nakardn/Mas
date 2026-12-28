@@ -1,0 +1,42 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "scope": "Bounded section35 source research. No whole-instrument/current-law-chain certification.",
+  "documents": [
+    {
+      "file": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Full section35 including subsection(e) and historical-cohort footnote: PDF42 plus continuation at top of PDF43, extracted and visually inspected. No whole-Ordinance audit.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "file": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "Section69 on PDF68–69 and section35 summary on PDF94 individually read and visually inspected. Other unrelated portions not reviewed for this task. Summary strict>6 absence wording conflicts with full guide and law inclusive>=6.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "file": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "readScope": "Extracted PDF4 reviewed only to distinguish separate2026temporary newcomer employment-income exemption from35points. Point value already separately verified by parent research; no full-booklet audit.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "file": "research/immigrant-credit/knesset-analysis-2025.pdf",
+      "url": "https://fs.knesset.gov.il/25/Committees/25_cs_bg_7708617.pdf",
+      "readScope": "15July2025 Knesset MMM report. PDF1–2 read for definitions/context, section35table and cited actualTaxAuthorityguide URL. PDF2table visually inspected. Other policy/property portions not relied upon. Native web fetch failed492; unchanged original downloaded successfully through shell.",
+      "bytes": 198133,
+      "sha256": "05feb832f01c5d2216570ad66194e92eab1f94841a5f6f37e8152dab3c80b230"
+    },
+    {
+      "file": "research/immigrant-credit/adaptation-2009.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/reforms-immigrants-income-tax-reduction/he/generalInformation_reforms_meyatzgim020309new_04.pdf",
+      "readScope": "2March2009 TaxAuthorityinstruction, all3extractedpages read; PDF3 visually checked. Confirms adaptationyearnonresident/residentpointsexclusion, not modern35clock suspension. Historicalinstruction notcurrentcohortfixture.",
+      "bytes": 122817,
+      "sha256": "61bf1012360433049a8c27712e21d72894632d4f433069284727c322b475d8e6"
+    }
+  ]
+}

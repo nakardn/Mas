@@ -1,0 +1,317 @@
+{
+  "checked": "2026-11-07",
+  "scope": "Complete captured section1 retained-source comparison, not complete legal applicability review.",
+  "reviews": [
+    {
+      "id": "סעיף_1",
+      "number": "1",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All operative definitions and nested residence/personal-exertion rules were compared. The retained print omits the employer definition corroborated by final Amendment201 and preserves an inactive former exchange slot omitted by the reading copy.",
+      "pdfPages": [
+        5,
+        6,
+        7
+      ],
+      "checks": [
+        {
+          "clause": "1 / person",
+          "finding": "Person includes company and body of persons as defined here.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / house property",
+          "finding": "Urban house property has the1940 urban-property-ordinance meaning.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / exchange",
+          "finding": "The operative exchange definition includes the Securities Law exchange, qualifying foreign exchange and regulated market unless expressly otherwise, with Ministerial power to impose conditions/restrictions by order.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / spouses",
+          "finding": "Spouse requires marriage plus living and running a common household; registered spouse is determined/chosen under64B.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / industrial building and retirement age",
+          "finding": "Nonurban industrial building refers to the1942 agricultural-property ordinance; retirement age refers to the2004 Retirement Age Law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / income",
+          "finding": "Income includes all section2/3 sources plus amounts treated by other law as income for this ordinance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / taxable income",
+          "finding": "Taxable income is income after legally permitted deductions, offsets and exemptions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / linkage differences",
+          "finding": "The general definition covers currency/CPI/other-index additions including exchange differences; the exemption-specific limb restricts the index/currency categories as printed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / linkage and interest; exchange differences",
+          "finding": "Linkage/interest refers to159A(a); exchange differences are additions from exchange-rate changes to the principal of a foreign-currency deposit or repayable foreign-currency loan.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / employment income and real-estate rights",
+          "finding": "Employment income refers to2(2); real-estate and real-estate-entity rights refer to their stated definitions in the real-estate tax law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / body of persons",
+          "finding": "Public/incorporated/united bodies, companies, fraternities, societies and associations are included whether incorporated or not.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / company and month",
+          "finding": "Company covers incorporation/registration under valid Israeli or foreign law including a cooperative; month includes part of a month.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / inflation statutes",
+          "finding": "The1982 taxation-under-inflation and1985 inflation-adjustment temporary-law references agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / capital encouragement and pension division statutes",
+          "finding": "The1959 capital-investment and2014 separated-spouse pension-division statute references agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / real-estate and VAT statutes",
+          "finding": "The1963 real-estate tax and1975 VAT law titles/years agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / companies ordinance and Companies Law",
+          "finding": "The1983 new-version Companies Ordinance and1999 Companies Law references agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / savings; securities; associations; industry statutes",
+          "finding": "The1956 savings encouragement,1968 securities,1980 associations and1969 industry encouragement tax law references agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / provident supervision; economic efficiency; mutual investments",
+          "finding": "The2005 provident-supervision,2017/2018 economic-efficiency enacted2016 and1994 mutual-investment statutes agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / adjusted amount",
+          "finding": "An adjusted amount adds the original amount multiplied by the index-rise rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / former exchange definition",
+          "finding": "After adjusted amount, the printed PDF explicitly retains a second exchange definition slot marked repealed; the reading copy omits that inactive slot. This does not repeal the operative earlier exchange definition.",
+          "result": "difference"
+        },
+        {
+          "clause": "1 / resident(a) and (a)(1)",
+          "finding": "Individual residence is centre of life; all family/economic/social links are considered, including permanent home, individual/family residence, normal/permanent occupation/employment, active substantial economic interests and organizations/institutions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / resident(a)(2)(a)",
+          "finding": "The183-or-more-day tax-year presence creates a residence presumption.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / resident(a)(2)(b)",
+          "finding": "The alternative is30-or-more days in the current year and425-or-more days across that year plus the preceding two; part of a day counts as a day for this paragraph.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / resident(a)(3)",
+          "finding": "Either the individual or assessing officer can rebut the paragraph2 presumption. Counts alone do not conclusively decide residence.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / resident(a)(4)",
+          "finding": "Minister/Finance Committee may prescribe residency conditions for the six listed service/employment categories and exclusions for otherwise resident classes, subject to prescribed conditions. State/local authority/Jewish Agency/JNF-Foundation Fund/government company/statutory body categories all agree.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / resident(b)(1)",
+          "finding": "A body incorporated in Israel meets the first corporate residence branch.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / resident(b)(2)",
+          "finding": "Control and management exercised in Israel is the second branch, with the complete ten-year first/veteran-returner individual-or-agent exception, independent-residence counterfactual and company-request override.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / foreign resident",
+          "finding": "Foreign resident includes nonresident plus an individual satisfying all four-year tests: at least183days abroad in each first two years and centre of life outside Israel in the following two.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / personal exertion(1)",
+          "finding": "The inclusive definition covers pension from a former employer.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / personal exertion(2)",
+          "finding": "Work-based or at-least-five-year-membership provident pension qualifies with the printed majority-personal-exertion-income test in the five years before pension starts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / personal exertion(3)",
+          "finding": "Survivor pension follows a person falling within(1)/(2) and that pension entitlement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / personal exertion(3A)",
+          "finding": "Loss-of-work-capacity pension covers the listed funds/insurance; incapacity is illness/disability/accident causing lost2(1)/(2) earnings/profits.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / personal exertion(4)–(6)",
+          "finding": "Taxable National Insurance pension, retirement/death grant and capitalization of the(1)–(4) pensions are separate included categories.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / personal exertion(7)",
+          "finding": "Rent from property used by the person for at least ten years before leasing to generate business/professional personal-exertion income is included; person includes the spouse immediately before death.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / index",
+          "finding": "Index is the CBS consumer price index.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / index-rise rate",
+          "finding": "The difference between last published index before end/start is divided by the last published index before start.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / preferred loans",
+          "finding": "The definition covers loans/savings-plan deposits with fully/partly exempt interest unless the law says otherwise, plus participation certificates.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / income tax; foreign tax; reciprocal state",
+          "finding": "Income tax includes company tax; foreign tax refers to199 and reciprocal state to196.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / profession; security; taxpayer",
+          "finding": "Profession is a profession/other vocation that is not a business; security refers to88; taxpayer is a person with income in the tax year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / Director",
+          "finding": "The Director appointed under229 includes the deputy. Its different position in the printed definition order does not alter wording.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / employer",
+          "finding": "The reading copy defines both employer terms as one who employs a person within an employment relationship; no such definition appears on printed PDF7 between the surrounding entries. Final Amendment201 directly corroborates its insertion.",
+          "result": "difference"
+        },
+        {
+          "clause": "1 / business and computer output",
+          "finding": "Business includes commerce/craft/agriculture/industry; output refers to the1995 Computers Law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / acceptable books",
+          "finding": "Books are not rejected/disqualified, or the146committee/court reverses rejection; the signed informed admission of unacceptability prevents acceptable status.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / legal incapacity",
+          "finding": "The printed minor/mental-incapacity/other legally incapable-person categories agree; the historical terminology is retained, not rewritten as a present individual determination.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / assessing officer",
+          "finding": "Ministerial assessment authorization and written Director authorization for deputy/assistant/chief collector particular powers/functions agree, as does Gazette publication of appointments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / deposit",
+          "finding": "Deposit covers an Israeli banking corporation or a foreign banking institution operating under its local law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / provident and insurance types",
+          "finding": "All twelve fund/pension/training/insurance labels refer to the provident-supervision law, including central pension and investment funds.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / land",
+          "finding": "Urban/nonurban land refers respectively to the1940 urban and1942 agricultural property ordinances.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / bond interest",
+          "finding": "Corporate interest under/by virtue of bond or trust deed includes mortgage and other debt-acknowledgment instruments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / local authority",
+          "finding": "Municipality/local council/similar statutory local authority includes a cooperative or other body fulfilling that role.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / regulated market",
+          "finding": "The securities-trading system operates under rules set by the legally authorized person in its state.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / urban area",
+          "finding": "Urban area is the area liable for urban-property tax under the1940 ordinance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / tax year",
+          "finding": "Tax year is twelve consecutive months from1January unless a special assessment period has been set.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / banking corporation",
+          "finding": "Banking corporation refers to the1981 Banking Licensing Law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "1 / savings plan",
+          "finding": "Bank savings plans include approved savings-law plans, life-insurance savings components and an attached plan approved by the Insurance Supervision Commissioner under the1981law.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy includes the employer definition; actual printed PDF7 omits it. Final Amendment201 section2 expressly inserts both Hebrew employer terms after Director. Source hosting is not proof of exhaustive consolidation.",
+        "PDF6 preserves a former exchange definition marked repealed; the reading copy omits that inactive duplicate. The active exchange definition on PDF5 agrees.",
+        "The reading copy adds publication locators for the2004 exchange order and2006 individual-residency regulations. They are editorial locators; their full instruments are not verified by comparison of the parent definition."
+      ],
+      "amendmentChecks": [
+        "Fresh official-hosted Gazette2459,15July2014, actual PDF4/printed602, section2 (Income Tax Amendment201), expressly inserts the employer definition after Director. Only the cover and relevant page were visually inspected; the complete act and later chain remain pending."
+      ],
+      "pending": [
+        "Complete final enactment, amendments, commencement, savings and later override chain for every definition remain pending.",
+        "Full residency regulations, exchange orders, linked statutory definitions, judgments, treaties and actual taxpayer classification remain pending. Day-count presumptions and names alone do not establish residence or status."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment201"
+      ],
+      "capturedTextSha256": "5e85523af535c1221576da8b17853594286ee22f1b7cc0dfd67e41d6ebd29729",
+      "snapshotHtmlSha256": "c28a2baa41c08a7e600b2c36d6d675fb3382914ebe038241103be013541b6968",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "original": {
+    "year": 2026
+  },
+  "proposed": {
+    "year": 2026,
+    "pointValue": 250
+  },
+  "periods": 12,
+  "profiles": [
+    {
+      "name": "Resident base",
+      "points": 2.25
+    },
+    {
+      "name": "One child turning 3",
+      "resident": {
+        "base": 2.25,
+        "children": [
+          {
+            "birthYear": 2023,
+            "allocation": "column1"
+          }
+        ],
+        "scopeVerified": true
+      }
+    },
+    {
+      "name": "One child turning 6",
+      "resident": {
+        "base": 2.25,
+        "children": [
+          {
+            "birthYear": 2020,
+            "allocation": "column2"
+          }
+        ],
+        "scopeVerified": true
+      }
+    }
+  ],
+  "property": {
+    "metric": "netChange",
+    "op": "<=",
+    "value": 500
+  }
+}

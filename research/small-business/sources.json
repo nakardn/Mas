@@ -1,0 +1,54 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "instruction-dec2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/represent-info-07122025-1/he/IncomeTax_represent-info-071225-1.pdf",
+      "hosting": "official",
+      "documentDate": "2025-12-04",
+      "pages": 3,
+      "bytes": 130431,
+      "sha256": "ee80930497e061a35ac8ebc9f1bbbf5a138495663a2337b69fdaf30966455e81"
+    },
+    {
+      "file": "turnover-regulations-gazette-mirror.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-12133.pdf",
+      "hosting": "third-party mirror of official document",
+      "documentDate": "2025-12-22",
+      "pages": 4,
+      "reference": "Gazette 12133, p.405, PDF page 3; signed 17 December 2025",
+      "bytes": 78767,
+      "sha256": "1f336e8682e9a20d87d2a3e335d1502c546cd615a756016f18ea9c42dcc4752d"
+    }
+  ],
+  "webEvidence": {
+    "file": "faq-receipts-evidence.json",
+    "url": "https://www.gov.il/he/pages/faq-small-business-owner",
+    "hosting": "official",
+    "updated": "2026-02-24",
+    "access": "Direct browser read succeeded; direct HTTP/web-tool access returned 403.",
+    "limits": "Captured answers support this scoped 2026 receipt model. Complete concession/amendment chain, later updates and all regulatory dependencies remain under review."
+  },
+  "law": {
+    "file": "../ordinance/official-pages.json",
+    "pdf": "../../dist/legal/income-tax-ordinance-btl.pdf",
+    "pages": [
+      87,
+      88
+    ],
+    "sections": [
+      "87ב",
+      "87ג",
+      "87ד",
+      "87ה",
+      "87ו",
+      "87ז"
+    ]
+  },
+  "officialServices": [
+    "https://www.gov.il/he/service/request-transfer-to-micro-business-owner",
+    "https://www.gov.il/he/service/report-and-payment-for-micro-business-owner",
+    "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+    "https://www.gov.il/he/service/tax-coordination-online"
+  ]
+}

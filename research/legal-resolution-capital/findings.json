@@ -1,0 +1,431 @@
+{
+  "checked": "2026-11-14",
+  "scope": "Original §§100א–100ה, their repeal and later reuse of §100א. Original copy-comparison outcomes are retained.",
+  "findings": [
+    {
+      "id": "סעיף_100ג",
+      "number": "100ג",
+      "checked": "2026-11-07",
+      "result": "supported",
+      "question": "Can the historical repeal marker be corroborated by actual final enactment evidence despite omission from the retained consolidated reference?",
+      "conclusion": "Yes, for this selected historical disposition: final Amendment100section8inserted the numbered provision; final Amendment102section5expressly repealed the inclusive100A–100Erange, including this provision. Final102section12sets1January1995commencement, while section11separately repeals100section14(b)–(d).",
+      "summary": "Selected original insertion and express repeal now have direct official primary-publication evidence. The old retained-consolidation comparison remains inconclusive because that copy still does not print this slot.",
+      "scope": "Selected1994insertion/1995repeal and application clauses only; not complete current-law or historical tax certification.",
+      "sources": [
+        "amendment100",
+        "amendment102",
+        "structured-snapshot",
+        "ordinance-official"
+      ],
+      "sourceIds": [
+        "amendment100",
+        "amendment102",
+        "structured-snapshot",
+        "ordinance-official"
+      ],
+      "pdfPages": {
+        "amendment100": [
+          2,
+          4,
+          5,
+          8,
+          9
+        ],
+        "amendment102": [
+          1,
+          2,
+          3
+        ],
+        "ordinanceOfficial": [
+          99
+        ]
+      },
+      "basis": [
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Final Amendment100section8",
+          "finding": "The printed section8heading and inserted100Aopening identify the100A–100Erange. The individually printed target is then found on its actual continuation pages."
+        },
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            4,
+            5
+          ],
+          "reference": "Original 100ג body",
+          "finding": "The original100C imposed the specified10% charge on taxable capital gain when the100B(a)notice was not given or was withdrawn under100B(f). It contained selling-price/original-cost/indexing definitions, a no-negative-offset rule and eleven exceptions. This is historical original wording, not a new current calculation."
+        },
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            8,
+            9
+          ],
+          "reference": "Final Amendment100section14(a)–(d)",
+          "finding": "Section14(a)applies the law to specified listing/sales on or after1January1995. The following transitional bases/elections/industrial-share provisions in(b)–(d)are separately printed, rather than presumed applicable today."
+        },
+        {
+          "sourceId": "amendment102",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Final Amendment102section5",
+          "finding": "The final Act expressly states that100Athrough100Eare repealed. This is an inclusive printed range, not an inference from an absent modern number."
+        },
+        {
+          "sourceId": "amendment102",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Final Amendment102sections11–12",
+          "finding": "Section11repeals final100section14(b)–(d); section12commences the1995Act on1January1995. This retroactive application must not be confused with its17March1995Gazette publication."
+        },
+        {
+          "sourceId": "ordinance-official",
+          "pdfPages": [
+            99
+          ],
+          "reference": "Retained current reference boundary",
+          "finding": "Freshly rendered page99still prints100Brepealed followed by101, without individual100C/100D/100Eslots or a covering range. Its absence remains a distinct consolidation-comparison gap."
+        }
+      ],
+      "temporalLimits": [
+        "Final100was published in Gazette1490on2December1994, target original text printed25–28; section14(a)specifies1January1995application for the named events.",
+        "Final102was published in Gazette1508on17March1995; its section12commences1January1995. No conclusion about a real historic assessment, repayment, reliance, saved right or procedural consequence is made from these clauses alone."
+      ],
+      "remaining": [
+        "Complete subsequent amendment/history scan, judgments, savings, procedural consequences and any actual historical taxpayer facts remain pending.",
+        "This evidence does not remove the original absence-based copy-comparison outcome, reconstruct a full historical tax calculation or certify that no later legislation ever reused a section number.",
+        "Comprehensive legal, effective-date and subordinate-instrument review remains pending."
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "originalTitle": "Securities sales without the securities-return route"
+    },
+    {
+      "id": "סעיף_100ד",
+      "number": "100ד",
+      "checked": "2026-11-07",
+      "result": "supported",
+      "question": "Can the historical repeal marker be corroborated by actual final enactment evidence despite omission from the retained consolidated reference?",
+      "conclusion": "Yes, for this selected historical disposition: final Amendment100section8inserted the numbered provision; final Amendment102section5expressly repealed the inclusive100A–100Erange, including this provision. Final102section12sets1January1995commencement, while section11separately repeals100section14(b)–(d).",
+      "summary": "Selected original insertion and express repeal now have direct official primary-publication evidence. The old retained-consolidation comparison remains inconclusive because that copy still does not print this slot.",
+      "scope": "Selected1994insertion/1995repeal and application clauses only; not complete current-law or historical tax certification.",
+      "sources": [
+        "amendment100",
+        "amendment102",
+        "structured-snapshot",
+        "ordinance-official"
+      ],
+      "sourceIds": [
+        "amendment100",
+        "amendment102",
+        "structured-snapshot",
+        "ordinance-official"
+      ],
+      "pdfPages": {
+        "amendment100": [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        "amendment102": [
+          1,
+          2,
+          3
+        ],
+        "ordinanceOfficial": [
+          99
+        ]
+      },
+      "basis": [
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Final Amendment100section8",
+          "finding": "The printed section8heading and inserted100Aopening identify the100A–100Erange. The individually printed target is then found on its actual continuation pages."
+        },
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            6,
+            7
+          ],
+          "reference": "Original 100ד body",
+          "finding": "The original100D imposed the specified15% charge in the stated no100Bnotice/withdrawal case. It contained unit-price, protected/unprotected-investment and accumulated-profit definitions, no-negative-offset rule, four exceptions and delegated calculation rules. This is historical original wording, not a current fund-tax route."
+        },
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            8,
+            9
+          ],
+          "reference": "Final Amendment100section14(a)–(d)",
+          "finding": "Section14(a)applies the law to specified listing/sales on or after1January1995. The following transitional bases/elections/industrial-share provisions in(b)–(d)are separately printed, rather than presumed applicable today."
+        },
+        {
+          "sourceId": "amendment102",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Final Amendment102section5",
+          "finding": "The final Act expressly states that100Athrough100Eare repealed. This is an inclusive printed range, not an inference from an absent modern number."
+        },
+        {
+          "sourceId": "amendment102",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Final Amendment102sections11–12",
+          "finding": "Section11repeals final100section14(b)–(d); section12commences the1995Act on1January1995. This retroactive application must not be confused with its17March1995Gazette publication."
+        },
+        {
+          "sourceId": "ordinance-official",
+          "pdfPages": [
+            99
+          ],
+          "reference": "Retained current reference boundary",
+          "finding": "Freshly rendered page99still prints100Brepealed followed by101, without individual100C/100D/100Eslots or a covering range. Its absence remains a distinct consolidation-comparison gap."
+        }
+      ],
+      "temporalLimits": [
+        "Final100was published in Gazette1490on2December1994, target original text printed25–28; section14(a)specifies1January1995application for the named events.",
+        "Final102was published in Gazette1508on17March1995; its section12commences1January1995. No conclusion about a real historic assessment, repayment, reliance, saved right or procedural consequence is made from these clauses alone."
+      ],
+      "remaining": [
+        "Complete subsequent amendment/history scan, judgments, savings, procedural consequences and any actual historical taxpayer facts remain pending.",
+        "This evidence does not remove the original absence-based copy-comparison outcome, reconstruct a full historical tax calculation or certify that no later legislation ever reused a section number.",
+        "Comprehensive legal, effective-date and subordinate-instrument review remains pending."
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "originalTitle": "Mutual-fund unit redemption/sale without the securities-return route"
+    },
+    {
+      "id": "סעיף_100ה",
+      "number": "100ה",
+      "checked": "2026-11-07",
+      "result": "supported",
+      "question": "Can the historical repeal marker be corroborated by actual final enactment evidence despite omission from the retained consolidated reference?",
+      "conclusion": "Yes, for this selected historical disposition: final Amendment100section8inserted the numbered provision; final Amendment102section5expressly repealed the inclusive100A–100Erange, including this provision. Final102section12sets1January1995commencement, while section11separately repeals100section14(b)–(d).",
+      "summary": "Selected original insertion and express repeal now have direct official primary-publication evidence. The old retained-consolidation comparison remains inconclusive because that copy still does not print this slot.",
+      "scope": "Selected1994insertion/1995repeal and application clauses only; not complete current-law or historical tax certification.",
+      "sources": [
+        "amendment100",
+        "amendment102",
+        "structured-snapshot",
+        "ordinance-official"
+      ],
+      "sourceIds": [
+        "amendment100",
+        "amendment102",
+        "structured-snapshot",
+        "ordinance-official"
+      ],
+      "pdfPages": {
+        "amendment100": [
+          2,
+          7,
+          8,
+          9
+        ],
+        "amendment102": [
+          1,
+          2,
+          3
+        ],
+        "ordinanceOfficial": [
+          99
+        ]
+      },
+      "basis": [
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Final Amendment100section8",
+          "finding": "The printed section8heading and inserted100Aopening identify the100A–100Erange. The individually printed target is then found on its actual continuation pages."
+        },
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            7
+          ],
+          "reference": "Original 100ה body",
+          "finding": "The original100E addressed shared ownership, spouse/minor-child aggregation and delegated original-cost/acquisition-date rules, with security including a fund unit. These are the1994enacted historical provisions, not present qualification or allocation instructions."
+        },
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            8,
+            9
+          ],
+          "reference": "Final Amendment100section14(a)–(d)",
+          "finding": "Section14(a)applies the law to specified listing/sales on or after1January1995. The following transitional bases/elections/industrial-share provisions in(b)–(d)are separately printed, rather than presumed applicable today."
+        },
+        {
+          "sourceId": "amendment102",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Final Amendment102section5",
+          "finding": "The final Act expressly states that100Athrough100Eare repealed. This is an inclusive printed range, not an inference from an absent modern number."
+        },
+        {
+          "sourceId": "amendment102",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Final Amendment102sections11–12",
+          "finding": "Section11repeals final100section14(b)–(d); section12commences the1995Act on1January1995. This retroactive application must not be confused with its17March1995Gazette publication."
+        },
+        {
+          "sourceId": "ordinance-official",
+          "pdfPages": [
+            99
+          ],
+          "reference": "Retained current reference boundary",
+          "finding": "Freshly rendered page99still prints100Brepealed followed by101, without individual100C/100D/100Eslots or a covering range. Its absence remains a distinct consolidation-comparison gap."
+        }
+      ],
+      "temporalLimits": [
+        "Final100was published in Gazette1490on2December1994, target original text printed25–28; section14(a)specifies1January1995application for the named events.",
+        "Final102was published in Gazette1508on17March1995; its section12commences1January1995. No conclusion about a real historic assessment, repayment, reliance, saved right or procedural consequence is made from these clauses alone."
+      ],
+      "remaining": [
+        "Complete subsequent amendment/history scan, judgments, savings, procedural consequences and any actual historical taxpayer facts remain pending.",
+        "This evidence does not remove the original absence-based copy-comparison outcome, reconstruct a full historical tax calculation or certify that no later legislation ever reused a section number.",
+        "Comprehensive legal, effective-date and subordinate-instrument review remains pending."
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "originalTitle": "Special securities-sale provisions"
+    },
+    {
+      "id": "סעיף_100ב",
+      "number": "100ב",
+      "checked": "2026-11-14",
+      "result": "supported",
+      "question": "How did the former annual securities reporting election work, and when was it repealed?",
+      "conclusion": "Amendment 100 originally combined securities gains and losses in an annual report following an election. Positive net gains were taxed at 20%, and the text allowed limited forward use of net losses. Amendment 102 repealed the rule with effect from 1 January 1995.",
+      "scope": "Original election, annual report, and repeal. Historical assessment and transitional consequences require separate review.",
+      "sources": [
+        "amendment100",
+        "amendment102",
+        "ordinance-official"
+      ],
+      "basis": [
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "reference": "Gazette 1490, former §100ב(a)–(h)",
+          "finding": "Existing holders gave notice before the tax year. A new holder had 30 days from first holding securities during the tax year. Annual positive net securities income was taxed at 20%. A loss could offset gains in successive later years while the election continued, with further use barred after a year under §100ג or §100ד. The report followed the §131 return deadline."
+        },
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            8
+          ],
+          "reference": "Gazette 1490, Amendment 100 §14(a)",
+          "finding": "The original application date for the specified exchange listings and sales was 1 January 1995."
+        },
+        {
+          "sourceId": "amendment102",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Gazette 1508, Amendment 102 §§5, 11, 12",
+          "finding": "The repeal covered §§100א–100ה. It took effect on 1 January 1995, and §11 separately repealed the earlier transitional provisions."
+        },
+        {
+          "sourceId": "ordinance-official",
+          "pdfPages": [
+            99
+          ],
+          "reference": "Consolidated reference, PDF 99",
+          "finding": "The retained reference prints the repeal marker for §100ב."
+        }
+      ],
+      "temporalLimits": [
+        "Amendment 102 was published on 17 March 1995 with effect from 1 January 1995."
+      ],
+      "remaining": [
+        "Confirm the complete law and facts for any historical assessment or transitional claim."
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050"
+    },
+    {
+      "id": "סעיף_100א",
+      "number": "100א",
+      "checked": "2026-11-14",
+      "result": "supported",
+      "question": "Why does the 1994 Gazette use the current exit-tax section number for securities definitions?",
+      "conclusion": "Amendment 100 inserted a securities definitions section under §100א. Amendment 102 repealed it with effect from 1 January 1995. Amendment 132 later used the same number for the exit-tax provision.",
+      "scope": "Selected enactments distinguish the two uses of the same section number.",
+      "sources": [
+        "amendment100",
+        "amendment102",
+        "amendment132-exit"
+      ],
+      "basis": [
+        {
+          "sourceId": "amendment100",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Gazette 1490, Amendment 100 §8",
+          "finding": "The former §100א defined securities, licensed exchanges, fund units, sale dates, and what counted as a sale for §§100ב–100ה. The definitions included a spousal-sale exclusion and specified treatment for transfers between custody accounts."
+        },
+        {
+          "sourceId": "amendment102",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Gazette 1508, Amendment 102 §§5 and 12",
+          "finding": "Section 5 repealed the entire original §§100א–100ה block. Section 12 set commencement on 1 January 1995."
+        },
+        {
+          "sourceId": "amendment132-exit",
+          "pdfPages": [
+            25,
+            52
+          ],
+          "reference": "Gazette 1863, Amendment 132 §§36 and 89(a)",
+          "finding": "Section 36 inserted the exit-tax rule. Section 89(a) sets general commencement on 1 January 2003 and general application to income arising from tax year 2003, subject to express exceptions."
+        }
+      ],
+      "temporalLimits": [
+        "The January 1995 repeal relates to the former securities definitions. The exit-tax provision was enacted in 2002 under the same section number."
+      ],
+      "remaining": [
+        "Verify subsequent amendments and the applicable residence, disposal, treaty and transition rules for an actual exit-tax case."
+      ],
+      "capturedTextSha256": "3e6e3847143ba938a8be6641a8cb00a9440dbecee850930e30af68ff0c8c3b1a",
+      "snapshotHtmlSha256": "08dc3be21f174dbe815aafc478a62707f47fbe463f8b5389e736f3d7609d8261"
+    }
+  ]
+}

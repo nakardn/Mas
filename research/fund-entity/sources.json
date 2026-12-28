@@ -1,0 +1,17 @@
+{
+ "checked":"2026-11-08",
+ "scope":"Selected cooperative129and provident-rental129Bcomponents; not full entity assessment or legal completeness.",
+ "files":[
+  {"path":"dist/legal/income-tax-ordinance-btl.pdf","url":"https://www.btl.gov.il/Laws1/00_0103_000000.pdf","bytes":2823399,"sha256":"6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815","readScope":"Actual PDF122–123 rendered/read.129membership, at-least51%agricultural-member condition, member dealings/predominance, qualifying income, strict>90%own-agriculture branch,20%rate,3%turnover cap and restoration.129B(a)fund-built rental business,1991construction-start cutoff and20%rate.126ordinary23%was already reviewed in corporate components.129C/D/Etext seen but not comprehensively reviewed or implemented here."},
+  {"path":"dist/legal/evidence/cooperative-judgment2020.pdf","url":"https://www.gov.il/BlobFolder/dynamiccollectorresultitem/decision_26214-11-16/he/26214-11-16.pdf","bytes":904795,"sha256":"5c005b9f6bef85b3f24e167b39d6d063a726ac5cad1ea6a12e5f355d61423338","readScope":"Be’er Sheva District Court26214-11-16,5November2020. Actual PDF5and11rendered/read:17(9)/62member-tax mechanisms differ from129reduced entity tax;129conditions expressly NOT met in that case;51%at-least wording and later restoration contrasted with17(9)deduction. PDF1caption and34date/conclusion read as text only. No full35-page judgment analysis or appellate/current-precedent closure."},
+  {"path":"dist/legal/evidence/excess-form1214-2025.pdf","url":"https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2026_1214-2025.pdf","bytes":901154,"sha256":"54e28d14911f3b8ae6d2268ef9746ada1f844f2329a446060476a108cbd6c939","readScope":"Actual Tax Authority2025form PDF2rendered/read: ordinary23%income and distinct62cooperative transferred-income field062. This is reporting context, not a2026ruling or a published129worked example. The2025year is preserved despite2026in the URL. Text extraction emitted CFF font warnings; visual table supplied verification."}
+ ],
+ "limits":[
+  "No operative order increasing the ordinary3%ceiling was established. Tool requires the ordinary3%case to be independently established; the statutory delegation is not used as an automatic increase.",
+  "Restoration arithmetic uses supplied original taxable-profit basis and actual original rates; no net-dividend-to-gross-profit conversion or operative30-day due date is inferred.",
+  "No current Tax Authority129/129B-specific worked example was located. The exact law supplies the calculation; official reporting material and judicial context are separately labeled.",
+  "Third-party references to circular01/2026on closely-held-company classification were located but its official source was not established in this increment. It is a future source-review lead, not a computational authority here.",
+  "Direct web access to the judgment returned403; ordinary authorized HTTP retrieval succeeded and exact bytes were retained. No challenge bypass was used."
+ ],
+ "comprehensiveReviews":{"legal":"pending","regulations":"pending","effectiveDate":"pending"}
+}

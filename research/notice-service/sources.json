@@ -1,0 +1,62 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      140,
+      161
+    ],
+    "scope": "Actual159(a)/(b),237/238conditions. Full current amendment/commencement and implementing/case-law review pending.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/notice-judgment15217-12-20.pdf",
+    "url": "https://www.gov.il/BlobFolder/legalinfo/law15217-12-20/he/LegalInformation_kesher_%D7%A2%D7%9B%D7%95%20%D7%A4%D7%A1%D7%A7%20%D7%93%D7%99%D7%9F%20%D7%90%D7%9C%D7%99%20%D7%A2%D7%9E%D7%A8.pdf",
+    "readPages": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "textMetadataPages": [
+      1,
+      48
+    ],
+    "printedDate": "2023-11-12",
+    "scope": "Bounded159discrepancy, system-entry versus actual delivery to registered authorised representative and later personal knowledge. Not all48pages/current appellate history reviewed.",
+    "bytes": 695304,
+    "sha256": "dee2707fefa0a59c2b1b3bc9645b3ffde366ce0b99bff073fecb05f34a89edb3",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/notice-instruction03-2026.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/inst-3-2026/he/IncomeTax_inst-3-2026.pdf",
+    "readPages": [
+      16
+    ],
+    "textMetadataPages": [
+      1
+    ],
+    "printedDate": "2026-02-03",
+    "scope": "Instruction concerns2024return processing. Selected5.2/5.3address discussion differentiates Population Authority individual postal/residential records, business updates and corporations. Not2026return/deadline instructions.",
+    "bytes": 481799,
+    "sha256": "8e9f894487b5d1f953cd1056630c29f5cb963edad1c8c318390f176392c63a55",
+    "checked": "2026-11-09"
+  },
+  {
+    "url": "https://www.gov.il/en/service/update-addresses",
+    "checked": "2026-11-09",
+    "capture": "direct official service text",
+    "scope": "Business-address updates for individuals/companies with active/inactive file; separate Population Authority link for individual postal/residential address. Lease/ownership proof. No actual account entered."
+  },
+  {
+    "url": "https://www.gov.il/he/service/itc140",
+    "checked": "2026-11-09",
+    "capture": "official-indexed-text",
+    "directFetch": "403",
+    "scope": "Form140addresses/economic-sector service; actual current route/form and taxpayer category independently verified before use."
+  }
+]

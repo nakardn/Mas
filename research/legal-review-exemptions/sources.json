@@ -1,0 +1,259 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance · official-hosted consolidation",
+      "readScope": "Complete target text onPDF16–33 read against structured entries; all target pages16–33 freshly rendered and visually inspected. Page34 incidentally rendered, not reviewed as part of this batch.",
+      "capture": "Existing unchanged original reused and rehashed, not a fresh download.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "readScope": "Only the25target entries read in full. Entire-file hash identifies the snapshot, not full581-entry review.",
+      "capture": "Existing unchanged snapshot reused.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "amendment272",
+      "path": "research/legal-review-exemptions/amendment272.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law272/he/LegalInformation_kesher_%D7%A1%D7%A4%D7%A8%20%D7%94%D7%97%D7%95%D7%A7%D7%99%D7%9D-3205.pdf",
+      "title": "Final Amendment272 · selected2026newcomer transition",
+      "readScope": "All4pages rendered/read to locate exact scope; section1/PDF2 and12(a)/PDF4 directly inspected for14changes and2026cohort. Other enacted changes not comprehensively reviewed.",
+      "capture": "Fresh official government-hosted final Gazette3205 captured6November2026.",
+      "bytes": 216567,
+      "sha256": "66380f3fa933a6e726a0bc9400a3db7dafe28e01bc988ab8053c0e6d7967d80a"
+    },
+    {
+      "id": "pension-instruction-2026",
+      "path": "research/retirement/pension-exemption-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-020226-1/he/IncomeTax_employers-info-020226-1.pdf",
+      "title": "Tax Authority2February2026 pension exemption instruction",
+      "readScope": "PDF1–2 freshly rendered/read: actual staged57/57.5/62.5/67schedule and selected payer/evidence branches, not full payer circular/annex review.",
+      "capture": "Existing official original reused and rehashed.",
+      "bytes": 572287,
+      "sha256": "4b94aa96b6095e14992618b0f2e2b28aa0937e4b2437e1bdd27220236936f33f"
+    },
+    {
+      "id": "payroll-2026",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "title": "April2026 payroll booklet · selected locality rows",
+      "readScope": "ActualPDF18rate/ceiling table andPDF31Sderot row rendered and inspected. Not all491locality rows re-reviewed here.",
+      "capture": "Existing official original reused and rehashed.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "id": "amendment275",
+      "path": "research/retirement/amendment275.pdf",
+      "bytes": 99928,
+      "sha256": "29ee87fdb6308a5dae37b6261d819061810bf551bc9b0cd412de1b6b1a73f984",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_5336499.pdf",
+      "title": "Enacted Amendment 275 · Gazette 3336",
+      "readScope": "PDF pages 1–2. Cover and printed page 136, clauses 1–2, visually verified.",
+      "capture": "Official Knesset PDF retrieved 19 November 2026."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-exemptions/amend272-1.png",
+      "bytes": 38143,
+      "sha256": "349ea4f398b753ac0d000ed5fc5818be9dc574e5345ad6c95f29434f33312e63",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-2.png",
+      "bytes": 152979,
+      "sha256": "d65220e85c2633cebd56c2147574c0e6b6b53a7047e6bead10328b5a4e96d490",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-3.png",
+      "bytes": 167234,
+      "sha256": "ebdd72e4fda4aa72ece61ab6c9d8156ad172bd929fec492b75a0a58e952fcbde",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-4.png",
+      "bytes": 106536,
+      "sha256": "05bb129fb3043bcf49422d46568ee85c11048b0eb373fee814eff1d3d25a6ac9",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-016.png",
+      "bytes": 257679,
+      "sha256": "aa6fd50e54d3cbd377e684c3e788d0129286c529aa0747eaf5584715ed0c5e1d",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-017.png",
+      "bytes": 342664,
+      "sha256": "ec51f8c7a15f0383249ebe936ca98031963efa5f00226fe69561b6d53bfbeb3f",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-018.png",
+      "bytes": 299438,
+      "sha256": "98d2973d58442b74aba6b967f250eff6f0fb2df34d5d45b0abc5bb366c4e4fd5",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-019.png",
+      "bytes": 256349,
+      "sha256": "d047f7c7e5d2fd3b2cd8159a8d459bd6f39a91bf4e31d6148da58c829a0bc704",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-020.png",
+      "bytes": 318812,
+      "sha256": "9fe640d9b9599c2599ce1188b90becd7ebc75b7c5e78e6fbb922d76751d48230",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-021.png",
+      "bytes": 263644,
+      "sha256": "fe41efb214daf57f3598ff418d918c68ac8e6b839f259b3df9866d073a587839",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-022.png",
+      "bytes": 263121,
+      "sha256": "10be52f4177292d3a0ef53351eb594a25f4160672fa50dbbe9909035681c163e",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-023.png",
+      "bytes": 292535,
+      "sha256": "a41a8a17f8141cc25eb244ba983f6a99ec031051e6f07d35657b2288d3bdbe8f",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-024.png",
+      "bytes": 266488,
+      "sha256": "2699494a9ec370c8d60a3548f075edff52d0d484bb210e007dd81c6a47d1aa16",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-025.png",
+      "bytes": 256134,
+      "sha256": "85626635f69828ecdac4e1d0ecce89d49a3d17ab596357cb7d2a4eeb3970e646",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-026.png",
+      "bytes": 312955,
+      "sha256": "b2770a5db9a58f0359ac245594d0487d38127ce4b149b9c88744609497f025c2",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-027.png",
+      "bytes": 324723,
+      "sha256": "2b27dd578e364a269a7b773c970ab93206515d48cd3cd551d3ad76dcadcec8d5",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-028.png",
+      "bytes": 299344,
+      "sha256": "633111d3dedd41b18bb7763c05c9cf566579e5a441a9c48296802c30300ed4f9",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-029.png",
+      "bytes": 161757,
+      "sha256": "dc0fbd851df86bb3f557be543430b1e7b44ac018aa74dbc04ce4966ed69334da",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-030.png",
+      "bytes": 336860,
+      "sha256": "b22d0c60c0db4b158d1ecfba42f388c223f4aebafec2a6129d7c04be568ee06a",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-031.png",
+      "bytes": 302947,
+      "sha256": "8f5a99483f691fb1fb33cdbd8652658eaacd4c9bfa4ed083be9ea07c527d7dd3",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-032.png",
+      "bytes": 279062,
+      "sha256": "e4550279196a0aa0f4195e3dd9597fc166369d25b66600ce86703adb1a6380c6",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-033.png",
+      "bytes": 263860,
+      "sha256": "4bdf5033081527f39836a052a903749a53b81742b7990a55832bce57e6aa375d",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/law-034.png",
+      "bytes": 262524,
+      "sha256": "5604fbc3da12951f5a73112849288875b63af0697d40168c5d8bc0f04388023d",
+      "scope": "Incidental next-chapter page; not a target law comparison."
+    },
+    {
+      "path": "research/legal-review-exemptions/law27-top.png",
+      "bytes": 81731,
+      "sha256": "bf2b8c2c3a1ed035d03b508af0bc5c0b1bde0d9d71397641abf41327194ff2a4",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/payroll-18.png",
+      "bytes": 90673,
+      "sha256": "750e29eeea154c0bf6f331ea7bc8f7ab45f5e4eba0a6582db3f80a0cfa23a1d9",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/payroll-31.png",
+      "bytes": 129517,
+      "sha256": "3398dae3fa72e10e133a914f664481afaa1f3ce17ac07f1ca4fc2812d36f72e7",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/pension2026-1.png",
+      "bytes": 185985,
+      "sha256": "4107af17a8dd094c4cc178f672b3968a4ad417e4fe82eecd5062cb6b81cf5476",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/legal-review-exemptions/pension2026-2.png",
+      "bytes": 245174,
+      "sha256": "83b0e794d7f7fdaa7279acc1d5ca9a6bf7f27da61526f63f0dde70ce86f0a6d8",
+      "scope": "Rendered and visually inspected within the stated source scope."
+    },
+    {
+      "path": "research/retirement/amendment275-1.png",
+      "bytes": 47854,
+      "sha256": "5e4d6c52e97704b5a2f06d6e3262b116eb977844c05bb9b411f551c1c26446e8"
+    },
+    {
+      "path": "research/retirement/amendment275-2.png",
+      "bytes": 109283,
+      "sha256": "8055c30bd49385645d2caaf39f05651cf9172ceb39bdd5a09399b3d8203a2a4c"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/he/pages/tax-return-application-guide?chapterIndex=6",
+      "scope": "Current official indexed2026disability ceilings corroborated; direct fullHTMLbody not claimed read."
+    },
+    {
+      "url": "https://www.gov.il/he/pages/returning-resident-rights?chapterIndex=6",
+      "scope": "Current official indexed2026returning-resident guide discovered; not substituted for final272cohort language."
+    }
+  ],
+  "limits": [
+    "The separately enacted current newcomer Israeli-earned-income temporary scheme is outside this Ordinance14text comparison.",
+    "No complete judgment or final repeal/effective-date chain for9(18B)was established."
+  ]
+}

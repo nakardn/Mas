@@ -1,0 +1,70 @@
+{
+  "checked": "2026-11-07",
+  "scope": "Selected ordinary grant and forward-allocation component; comprehensive review pending.",
+  "sources": [
+    {
+      "id": "ordinance",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Reused retained original; selected PDF19–20 text/render inspected; no complete enactment-chain certificate. Also: Retained source reused; actualPDF15 section8(c)(3) read/rendered; full amendment and regulations reconciliation pending.",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "form161",
+      "url": "https://www.gov.il/BlobFolder/service/notice-of-retirement/he/tofes-161.pdf",
+      "bytes": 1408966,
+      "sha256": "82185e865edb29b6602e198c5db8e35a4437dea69c471e6559bea0ee60eb05e8",
+      "readScope": "New direct official byte capture7Nov2026; current Jan2024 form; physical PDF3–6 text/render inspected.",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "enlargement2018",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/income-tax-represent-info-2019-11-30/he/IncomeTax_IncomeTaxRepresentInfo_meyatzgim-301218-ACC.pdf",
+      "bytes": 149620,
+      "sha256": "af1192832f0dbad8bb6c8b60edb69282fb5f35131ff6ac2d7398329770bf91db",
+      "readScope": "New direct official byte capture7Nov2026; actual1page instruction dated30Dec2018 text/render inspected; web open403 separate from successful byte capture.",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "employers2023",
+      "url": "https://www.gov.il/BlobFolder/service/notice-of-retirement/he/IncomeTax_employers-info-160423-1.pdf",
+      "bytes": 581556,
+      "sha256": "f315c32e8645e45c5170060140a0994b2bb6d54fc126480a34deee1444c70ff2",
+      "readScope": "New direct official byte capture7Nov2026; selected PDF2/4 text/render inspected; other pages extracted only; older form conditions/effective date/2023ceilings not current.",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "annual2025",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Reused retained original; selected physical PDF34/printed32 text/render inspected. Other extracted hits are locators only.",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "payroll2026",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "Reused retained April2026 booklet; selected physical/printed PDF13 exact grant ceilings text/render inspected.",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "form116c",
+      "url": "https://www.gov.il/BlobFolder/service/itc-request-spread-income-over-number-years/he/Service_Pages_Income_tax_itc116c.pdf",
+      "bytes": 458713,
+      "sha256": "533b183d1cc7ea67f9525dc3e8e29e2f68a80d41718cdafce38c544cf460a76e",
+      "readScope": "Both pages actually read from text and rendered page proofs; printed revision12.2023, reserve-benefit wording later; no exhaustive current-law certificate.",
+      "checked": "2026-11-07"
+    },
+    {
+      "id": "circular2-2022",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-02-2022/he/IncomeTax_IncomeTax_professional-directives-02-2022.pdf",
+      "bytes": 1739414,
+      "sha256": "ae1b741e6e73512a57c3541d1e70e6e6245262aa8d4decc63d647cb4599370c3",
+      "readScope": "Actual PDF1,4–6 read/rendered, with selected relevant extracted text; includes7April2024 update. Only ordinary grant forward rules used; later chain, medical advance exceptions and other income classes not comprehensively reviewed.",
+      "checked": "2026-11-07"
+    }
+  ]
+}

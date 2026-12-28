@@ -1,0 +1,46 @@
+✔ worker actual generated form has unique identifiers and separately labelled condition inputs (9.5254ms)
+✔ adaptation actual generated form has unique identifiers and separately labelled condition inputs (3.079ms)
+✔ lease payments actual generated form has unique identifiers and separately labelled condition inputs (2.9037ms)
+✔ protected premises actual generated form has unique identifiers and separately labelled condition inputs (2.3035ms)
+✔ worker bindings use separate legal facts and numeric fields, then clear them for personal records (30.9053ms)
+✔ adaptation bindings read actual evidence separately and trace annual versus net exit components (13.7196ms)
+✔ lease-payment binding reads the partial/full/fee branches and clears all personal-record assumptions (15.0587ms)
+✔ protected-premises binding keeps key/rent pools, early review and infrastructure independent (22.8361ms)
+✔ Selected follow-ups preserve all original copy-comparison outcomes and pending comprehensive flags (2.156ms)
+✔ Final-act basis references and conclusions retain their narrow historical scope (0.5033ms)
+✔ Follow-up binding rejects stale hashes, missing limits, invalid dates, unsupported claims and invented source pages (73.7784ms)
+✔ Follow-up reader keeps supported historical finding alongside the unresolved retained-copy card (23.0221ms)
+✔ Follow-up findings are searchable and compose with the comparison filter (47.6607ms)
+✔ Full and filtered evidence CSV retain follow-up conclusion, basis, limits and source IDs (0.6378ms)
+✔ Follow-up UI escapes text and labels archive links without claiming an official host (5.9265ms)
+✔ All new source bytes, inspected proof hashes and per-entry bindings are reproducible (75.9244ms)
+✔ general payment-year rule uses key money first and rent only to the half-payment threshold (0.9379ms)
+✔ key money above half can support a deduction above half without a rental top-up (0.1703ms)
+✔ rental-income availability limits the top-up; no income is not a refund (0.1122ms)
+✔ restricted cases use only same-premises reletting pools and cap even large key money at half (0.1289ms)
+✔ actual category and two-year position stay unresolved instead of being inferred from money (0.1129ms)
+✔ early vacation shows only the retained annual-rate reference, with and without key money (0.5087ms)
+✔ infrastructure allocates the cost by the payment-year protected area before the life calculation (0.1021ms)
+✔ infrastructure6.5percent ceiling applies at15years,while16years uses6.25percent (0.1247ms)
+✔ zero protected area and zero cost remain zero rather than producing another allowance (0.0926ms)
+✔ infrastructure export retains a recurring exact rational annual reference (0.1902ms)
+✔ every applicable legal/evidence condition gates the component, without making an automatic denial (0.1635ms)
+✔ later-year/prior claims and invalid branches, amounts, areas or rates are rejected (0.5597ms)
+✔ record export keeps evidence, unresolved early claim, sources and spreadsheet-safe notes (0.2891ms)
+✔ source links resolve to retained actual copies and the directory retains section20provenance (6.9968ms)
+✔ every provision-linked destination is discoverable once, with its original section provenance (2.3476ms)
+✔ directory labels preserve partial calculation and preparation distinctions (0.5568ms)
+✔ exact section searches do not accidentally match similarly numbered provisions (1.2122ms)
+✔ layman searches support English, Hebrew, niqqud, subparagraph shorthand and combined terms (0.8403ms)
+✔ topic and capability filters intersect, and impossible combinations have a real empty state (0.2001ms)
+✔ pagination includes every result without duplication and clamps stale pages (0.2364ms)
+✔ unknown or unsafe guide routes fail visibly instead of publishing a silent fallback card (0.3738ms)
+✔ directory form routes have actual selectable goals, and accessibility targets exist (37.0655ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 633.8344

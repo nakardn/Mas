@@ -1,0 +1,83 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "captured": "2026-11-06 (existing original reused)",
+      "readScope": "PDF118-119 read;118 rendered and visually inspected; structured33A/34/36/36A/66 also read separately."
+    },
+    {
+      "id": "annual-guide-2025",
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "captured": "2026-11-06 (existing original reused)",
+      "readScope": "PDF10,37,38,52,53,98 and table excerpts99-100 text;PDF98 rendered and visually inspected."
+    },
+    {
+      "id": "payroll-2023-retained",
+      "path": "research/legal-resolution-historical/payroll2023-annual.pdf",
+      "bytes": 2237812,
+      "sha256": "fa663d8cd154c4a7591010dc66580f0b616d31cf5d6d76cb0345d248fa1eb420",
+      "captured": "Retained Tax Authority booklet, cross-checked against the official annual booklet on 2026-11-20.",
+      "readScope": "PDF 6–7 visually checked. Annual earned and passive tax bands and the ₪698,280 general additional-tax threshold."
+    },
+    {
+      "id": "payroll-2026",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "captured": "2026-11-06 (existing original reused)",
+      "readScope": "April2026 revision;PDF10 text, render and visual review of both ordinary rate tables."
+    },
+    {
+      "id": "additional-tax-5-2025",
+      "path": "research/investments/surcharge-instruction-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "bytes": 236702,
+      "sha256": "f31aa82bcf2983ba0706cb8a007a77c24a30c8dea0e94040569c9af0f6d73e31",
+      "captured": "2026-11-06 (existing original reused)",
+      "readScope": "PDF1-2 text;PDF2 rendered and visually inspected;retained official original reused after fresh web403."
+    },
+    {
+      "id": "residential-exemption-law",
+      "path": "research/rentals/rental-exemption-law.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100002.pdf",
+      "bytes": 48055,
+      "sha256": "8c12f75d1be7cf25365c93be1e99cedda2d239defc19b5c11529987225c8e8fa",
+      "captured": "2026-11-06 (existing original reused)",
+      "readScope": "Previously verified separate-law reference;this research relies on existing rental review for exemption mechanics, not a new full legal review."
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2023.pdf",
+      "status": "Official annual booklet read on 2026-11-20.",
+      "scope": "Chapter B earned and passive bands and the general 3% additional tax above ₪698,280."
+    },
+    {
+      "url": "https://www.gov.il/he/pages/detail-tracks-payment-tax-relief-rental-apartments?chapterIndex=2",
+      "status": "Official search-indexed page read; update1June2026. Direct chapter3 variant emptybody.",
+      "scope": "Per-dwelling route choice,household exemption total,no10%+exemption on same dwelling,122f examples and ordinary-route alternative."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "status": "Directweb403;retainedofficialPDFread."
+    }
+  ],
+  "renderedProofs": [
+    {"path": "research/rental-ordinary/2023-tax-bands-06.png", "bytes": 93770, "sha256": "1118cb4823fc2a6ac241d697f958c2e4f23488e27f4cc61a896adce20496e35f"},
+    {"path": "research/rental-ordinary/2023-tax-bands-07.png", "bytes": 78977, "sha256": "09d3e0e6f99ec223161133ebf2c3969438f524171198c3c688dbb58ec769f109"}
+  ],
+  "limits": [
+    "No published official mixed earned/passive worked example located;mixed fixtures are constructed statutory applications.",
+    "No comprehensive regulation/amendment/effective-date review.",
+    "General-credit and additional-tax residual-credit interaction remains external."
+  ]
+}

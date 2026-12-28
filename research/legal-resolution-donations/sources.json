@@ -1,0 +1,75 @@
+{
+  "checked": "2026-11-14",
+  "sources": [
+    {
+      "id": "ordinance",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance · retained consolidation",
+      "readScope": "PDF 47 · section 46(a) and indexed amounts.",
+      "capture": "Previously retained official-hosted consolidation.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "assessment-2025",
+      "path": "dist/legal/evidence/followup-pension-wage-assessment-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-08-2026/he/IncomeTax_inst-08-2026.pdf",
+      "title": "Tax Authority Instruction 08/2026 · processing 2025 returns",
+      "readScope": "PDF 56–57 and 78 · minimum, annual ceiling and excess donations.",
+      "capture": "Previously retained official PDF. Selected text checked against the source.",
+      "bytes": 952197,
+      "sha256": "235771e3dfff20d97ae29199fac6bb8b7b5abfa648a5b9f3eb49cd49804cdedf"
+    },
+    {
+      "id": "payroll-2026",
+      "path": "research/credits/donations-payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-12-2025/he/IncomeTax_inst-12-2025.pdf",
+      "title": "Tax Authority Instruction 12/2025 · payroll donation credits from 2026",
+      "readScope": "PDF 1–4 · transition, employee consent, payroll limit and other filing routes.",
+      "capture": "Official PDF downloaded directly and retained.",
+      "bytes": 156912,
+      "sha256": "f3c926cff240d75396388c2d2c8c81da48c7e1ab6c052d214becef2d56b70294"
+    },
+    {
+      "id": "administration-2001",
+      "path": "research/legal-resolution-donations/administration-2001.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/hor-malkar/he/targetaudience_malkar_hor03-2001.pdf",
+      "title": "Tax Authority Instruction 3/2001 · Section 46 donations",
+      "readScope": "PDF 2 · §1.2(A) · nominal balances and priority of transferred principal. Historic amounts differ from current limits.",
+      "capture": "Official PDF downloaded directly and retained.",
+      "bytes": 158183,
+      "sha256": "3875977c3fdc98c42337a84aac2429d5f529944cef44789b87eaa8cbabac8cb4"
+    },
+    {
+      "id": "amendment-124",
+      "path": "research/legal-resolution-donations/amendment-124.pdf",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300298.pdf",
+      "title": "Enacted Amendment 124 · Section 46 three-year window",
+      "readScope": "PDF 1 · amended section 46(a) and application clause.",
+      "capture": "Official PDF downloaded directly and retained.",
+      "bytes": 38415,
+      "sha256": "b95ae49da0c7b498855dbd8455ab08a49aef463e0b149b7471cbe2268557398f"
+    },
+    {
+      "id": "form1301-2025-print",
+      "path": "research/ni-deduction/form1301-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "title": "Tax Authority · printable 2025 Form 1301",
+      "readScope": "PDF 4 · rows 78(a)–(c) and 89. Verified text layout against a fresh download with identical bytes.",
+      "capture": "Retained official PDF rechecked against fresh download.",
+      "bytes": 1745508,
+      "sha256": "4a08b47df48805e1577e72c34d0d0b9bc9630499093666e0bfa1585983c87c2a"
+    },
+    {
+      "id": "us-treaty-he",
+      "path": "research/legal-resolution-donations/us-treaty-he.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/usa_dtpa/he/international_agreements_usa_%20dtpa%20-heb.pdf",
+      "title": "Official Hebrew Israel–U.S. income tax treaty",
+      "readScope": "PDF 18 · Article 15A(2), Israeli tax treatment of qualifying U.S. gifts.",
+      "capture": "Retained official treaty PDF.",
+      "bytes": 229498,
+      "sha256": "144e1ca2dae8d1ba315322bb387a12ae64daa152598d87cee3f134319c85c8b0"
+    }
+  ]
+}

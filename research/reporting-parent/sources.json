@@ -1,0 +1,30 @@
+{
+  "checked": "2026-11-06",
+  "source": {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "readPages": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138
+    ],
+    "method": "Structured full-section comparison, extracted text and visually inspected1550px rendered official PDF pages"
+  },
+  "newSections": 32,
+  "sourceConflict": "Structured145B(a)(2)(b):141(b); official PDF137:152(b)",
+  "limits": "Scoped explanations. Full regulations, commencement, historical text and comprehensive legal review pending."
+}

@@ -1,0 +1,20 @@
+{
+  "checked": "2026-11-07",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "review": "Actual PDF115–117 rendered and read:106and108–119. Direct language used; original Hebrew source retained."
+    }
+  ],
+  "observedServices": [
+    {
+      "url": "https://www.gov.il/he/service/itc2279a",
+      "checked": "2026-11-07",
+      "review": "Official current service text read: primary/additional client representation,2279A5/A6, client-signed original forms, connected representative/office submission and subsequent registration checking. This is separate from statutory106–119roles. No fabricated local capture/hash."
+    }
+  ],
+  "comprehensiveReview": "pending"
+}

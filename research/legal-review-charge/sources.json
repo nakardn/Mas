@@ -1,0 +1,125 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "capture": "Existing original reused; bytes rehashed for this review",
+      "readScope": "PDF7–13 text read and all seven pages rendered/visually inspected; operative2,2A,3,3A compared against structured capture."
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "capture": "Captured revision3080806 dated2026-09-06; local original reused",
+      "readScope": "Only entries2,2א,3,3א read; annotations separated from operative text."
+    },
+    {
+      "id": "designs-enactment",
+      "path": "research/legal-review-timing/designs-law-2017.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf",
+      "bytes": 416822,
+      "sha256": "94777297c7d1b0757f826f84ab90a18f8b9822122bda9d8ef575ca30c08bfe4a",
+      "capture": "Fresh official capture by concurrent timing reviewer, independently rehashed and selected pages viewed",
+      "readScope": "Final DesignsLaw2017 §115 PDF25 printed1199 and §128 PDF28 printed1202 visually inspected from timing reviewer capture; no complete DesignsLaw review."
+    },
+    {
+      "id": "circular07-2017",
+      "path": "research/legal-review-charge/circular07-2017.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-07-2017/he/Policy_IncomeTaxProfessionalInst_hoz_07_2017_acc.pdf",
+      "bytes": 556944,
+      "sha256": "ef96e7d7f01bf329d7847570105e80825fa48fe85a34a768a518270e9b4cbaf6",
+      "capture": "Fresh official download2026-11-06; browser fetch403 but direct authorized PowerShell download succeeded",
+      "readScope": "20page original captured. Cover/contents andPDF2 text/render inspected. Extracted example pages17–20 seen incidentally, not validated as fixtures. No complete circular review."
+    },
+    {
+      "id": "payroll-2026",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "capture": "Existing original reused; bytes rehashed for this review",
+      "readScope": "April2026 booklet PDF12/15 visually inspected: training wage188544 annual, training business base293397 annual, employer pension ceiling34423, compensation ceiling45600,3(t)loan8640 and rate6.53%. No full annual Gazette/update chain."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-charge/circular07-01.png",
+      "bytes": 190971,
+      "sha256": "2f03805b5dd2bdb61046eb5275669868864e8d7f4783332a706ead4ace5b7f98"
+    },
+    {
+      "path": "research/legal-review-charge/circular07-02.png",
+      "bytes": 254068,
+      "sha256": "f35b02e9ea4073d28bd622c66a74408acf0dcb7844a0201faff945da0784ab47"
+    },
+    {
+      "path": "research/legal-review-charge/law-007.png",
+      "bytes": 428398,
+      "sha256": "edea3157a6085eff8e4add433eba2640e50d497851dccb0c86bf4af9fb164497"
+    },
+    {
+      "path": "research/legal-review-charge/law-008.png",
+      "bytes": 422072,
+      "sha256": "37f5580b1bf27578ef428c7f1f2a4a73cd05d4453f7839da342db625218a1a14"
+    },
+    {
+      "path": "research/legal-review-charge/law-009.png",
+      "bytes": 491265,
+      "sha256": "92a23a6fb3aa9437cfa2b3982fcb44967947a8c0ee2be8f63157c744f776d49b"
+    },
+    {
+      "path": "research/legal-review-charge/law-010.png",
+      "bytes": 483560,
+      "sha256": "ddfb15248a293e1e79035ef9301dd8f1eb761a3d54ce16e9ab6957bae47e22ea"
+    },
+    {
+      "path": "research/legal-review-charge/law-011.png",
+      "bytes": 414750,
+      "sha256": "ae84ba7b660e2def81318f55c0f1140c6ebd809c39cd25e9a0606a412cddfbf7"
+    },
+    {
+      "path": "research/legal-review-charge/law-012.png",
+      "bytes": 460832,
+      "sha256": "2567547d53082d82ca5fb33b81a4ad53af21f257c871b57b6773565ad8faf93e"
+    },
+    {
+      "path": "research/legal-review-charge/law-013.png",
+      "bytes": 482008,
+      "sha256": "0e4c26be77cd71d3d95204b1e8bac88a1f2cb1c6183ef934661ea42d996562c1"
+    },
+    {
+      "path": "research/legal-review-charge/payroll-12.png",
+      "bytes": 210092,
+      "sha256": "2f471d4ca2691dd7c9f94cec0b5b81b87776e8409ad2152d80c4561d3d5e9af6"
+    },
+    {
+      "path": "research/legal-review-charge/payroll-15.png",
+      "bytes": 228835,
+      "sha256": "942bdd63760d33226254338bd2eb0bc21447edf2f3aa6edee365a35ba06cd5c4"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "status": "Fresh web open succeeded:165pages; retained original separately rehashed. No fresh-byte equality claim from web text alone."
+    },
+    {
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/pages/lawprimary.aspx?lawitemid=2000944",
+      "status": "Official indexed result identifies amendment292 on8June2026; direct body returned no readable lines. This is not proof that no later amendment exists."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-07-2017/he/Policy_IncomeTaxProfessionalInst_hoz_07_2017_acc.pdf",
+      "status": "Web403; direct network-enabled PowerShell capture succeeded."
+    }
+  ],
+  "limits": [
+    "No exhaustive amendment, regulation, order, judgment or current-through-November2026 determination.",
+    "Text comparison is manual clause-by-clause within identified capture, not byte equality or legal applicability certification."
+  ]
+}

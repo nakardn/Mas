@@ -1,0 +1,53 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Selected spouse-payment wording and claimant income base for the institutional-care credit.",
+  "findings": [
+    {
+      "id": "סעיף_44",
+      "number": "44",
+      "capturedTextSha256": "97847e9220b82d7b08ae44b432bb549c0036c4a34f818e32d44d68642d113874",
+      "snapshotHtmlSha256": "f612c820846145c05ab1dfbaa45308a256475f092583b213943961b476695e21",
+      "question": "How do the retained sources describe payments made by the claimant’s spouse?",
+      "result": "supported",
+      "conclusion": "The retained consolidation’s opening clause describes a resident individual who paid. Its credit formula expressly refers to amounts paid by the individual or their spouse. The captured reading copy and the Tax Authority’s Form 127 expressly include either payer in the opening description. Form 116א uses the claimant’s taxable income for the 12.5% expense floor and asks for evidence of actual institutional costs.",
+      "basis": [
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            45
+          ],
+          "reference": "Section 44, opening and formula",
+          "finding": "The opening is narrower than the formula, which expressly includes spouse payments."
+        },
+        {
+          "sourceId": "form127",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Section 44 excerpt below the certificate",
+          "finding": "The Authority’s printed opening expressly includes payment by the individual or spouse."
+        },
+        {
+          "sourceId": "form116a",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Notes 3 and 6 and evidence instructions",
+          "finding": "Calls for evidence of costs and describes the 12.5% floor using the claimant’s taxable income."
+        }
+      ],
+      "temporalLimits": [
+        "Both cited form revisions are dated February 2023. They support the selected administrative wording and evidence, rather than establishing an exhaustive enactment chain."
+      ],
+      "remaining": [
+        "Verify the payer and reimbursement records, the applicable claimant and assessment base, related claims and medical/institutional conditions. The precise enactment history of the differing opening wording and comprehensive review remain open."
+      ],
+      "sources": [
+        "ordinance",
+        "form127",
+        "form116a"
+      ]
+    }
+  ]
+}

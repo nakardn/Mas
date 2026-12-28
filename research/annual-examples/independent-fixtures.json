@@ -1,0 +1,69 @@
+{
+  "checked": "2026-11-06",
+  "method": "Expected results derived directly from official annual bracket widths and credit amounts, without importing or calling product calculation modules. These are constructed examples unless explicitly marked published. Amounts retain agorot; published whole-shekel cumulative table rounding is separate.",
+  "scope": "Resident salary-only annual reconciliation, externally established personal credit units and standard insured-salary employee pension-credit component only. No other income, special pension allocation, capital income, foreign credit, spreading, exempt income or additional-tax boundary cases.",
+  "fixtures": [
+    {
+      "id": "published-donation-2025-guide",
+      "kind": "published-official-example",
+      "source": "Tax Authority 2025 annual guide PDF72-73 / printed70-71",
+      "input": {"taxableIncome": 100000, "donations": 36000},
+      "expected": {"donationBase": 30000, "creditPotential": 10500, "excessDonationPrincipal": 6000, "carryYears": [2026, 2027, 2028]},
+      "limit": "Guide publishes the donation entitlement calculation, not the final personal tax after every other credit. Carry requires the future-year ceiling; unused credit due to insufficient tax is not this excess principal."
+    },
+    {
+      "id": "published-mod-half-year-gross-only",
+      "kind": "published-official-example-with-constructed-extension",
+      "source": "Ministry of Defense discharged-service income-tax article, annual-income explanation",
+      "input": {"year": 2025, "monthlySalary": 10000, "monthsWorked": 6, "startMonth": 7},
+      "published": {"annualSalary": 60000},
+      "constructedExtension": {"taxBeforeCredits": 6000, "fullYearBasicResidentPoints": 2.25, "pointCreditPotential": 6534, "finalIncomeTax": 0},
+      "limit": "Article is written for discharged soldiers; it publishes neither an exact withheld sum nor an exact refund. The extension assumes full-year resident basic credit and does not establish individual 39A entitlement."
+    },
+    {
+      "id": "constructed-annual-216000-2025",
+      "kind": "constructed-independent-arithmetic",
+      "input": {"year": 2025, "taxableSalary": 216000, "insuredSalary": 216000, "employeeContributions": 12960, "pointMonths": 27, "withheld": 30000},
+      "arithmetic": ["84120*0.10 = 8412", "36600*0.14 = 5124", "73080*0.20 = 14616", "22200*0.31 = 6882", "8412+5124+14616+6882 = 35034", "27*242 = 6534", "min(12960,216000*0.07,8148)*0.35 = 2851.80"],
+      "expected": {"taxBeforeCredits": 35034, "pointCredit": 6534, "eligibleEmployeePensionPayment": 8148, "pensionCredit": 2851.8, "annualIncomeTax": 25648.2, "overpaymentEstimate": 4351.8}
+    },
+    {
+      "id": "constructed-annual-216000-2026",
+      "kind": "constructed-independent-arithmetic",
+      "input": {"year": 2026, "taxableSalary": 216000, "insuredSalary": 216000, "employeeContributions": 12960, "pointMonths": 27, "withheld": 30000},
+      "arithmetic": ["84120*0.10 = 8412", "36600*0.14 = 5124", "95280*0.20 = 19056", "8412+5124+19056 = 32592", "27*242 = 6534", "8148*0.35 = 2851.80", "32592-6534-2851.80 = 23206.20"],
+      "expected": {"taxBeforeCredits": 32592, "pointCredit": 6534, "eligibleEmployeePensionPayment": 8148, "pensionCredit": 2851.8, "annualIncomeTax": 23206.2, "overpaymentEstimate": 6793.8},
+      "equivalentSalaryLedgers": [
+        "One payer: 18000 each month January-December",
+        "Payer A: 18000 January-June; payer B: 18000 July-December",
+        "Payers A and B concurrently: 9000 each in each month January-December",
+        "One payer: zero January-June; 36000 July-December"
+      ],
+      "limit": "Equivalence concerns annual income-tax bases and the stated annual facts. Withholding and monthly National Insurance/health liabilities may differ. Credits and annual caps must not duplicate per payer."
+    },
+    {
+      "id": "constructed-calendar-point-change-2026",
+      "kind": "constructed-independent-arithmetic",
+      "input": {"year": 2026, "taxableSalary": 216000, "insuredSalary": 216000, "employeeContributions": 12960, "monthlyPoints": [2.25,2.25,2.25,2.25,2.25,2.25,3.25,3.25,3.25,3.25,3.25,3.25]},
+      "arithmetic": ["6*2.25+6*3.25 = 33 point-months", "33*242 = 7986", "32592-7986-2851.80 = 21754.20"],
+      "expected": {"pointMonths": 33, "pointCredit": 7986, "annualIncomeTax": 21754.2, "reductionVs27PointMonths": 1452},
+      "limit": "Calendar inputs represent externally verified statutory entitlement. This example does not assert that every credit changes monthly or prorates on the event date. The same month is counted once across all employers."
+    },
+    {
+      "id": "constructed-two-payer-pension-cap-2026",
+      "kind": "constructed-independent-arithmetic",
+      "input": {"year": 2026, "payers": [{"salary": 60000,"insuredSalary":60000,"employeeContribution":4200},{"salary":60000,"insuredSalary":60000,"employeeContribution":4200}], "pointMonths":27, "donation":1000},
+      "arithmetic": ["84120*0.10+(120000-84120)*0.14 = 13435.20", "min(4200+4200,8148,(60000+60000)*0.07) = 8148", "8148*0.35 = 2851.80", "13435.20-6534-2851.80 = 4049.40", "1000*0.35 = 350", "4049.40-350 = 3699.40"],
+      "expected": {"taxBeforeCredits":13435.2,"eligibleEmployeePensionPayment":8148,"pensionCredit":2851.8,"annualTaxBeforeDonation":4049.4,"donationCredit":350,"annualIncomeTax":3699.4},
+      "limit": "Only the standard insured-salary employee-credit component is demonstrated. Actual 45A/47 privileged-member and uninsured-income allocations require separate facts. 8148 is one annual payment base, not a cap for each employer."
+    },
+    {
+      "id": "constructed-confirmed-deduction-order-2026",
+      "kind": "constructed-independent-arithmetic",
+      "input": {"year":2026,"taxableSalaryBeforeDeduction":216000,"externallyConfirmedSection47Deduction":6000,"donations":70000,"pointMonths":27,"pensionCredit":0},
+      "arithmetic": ["216000-6000 = 210000", "8412+5124+(210000-120720)*0.20 = 31392", "210000*0.30 = 63000", "63000*0.35 = 22050", "31392-6534-22050 = 2808"],
+      "expected": {"taxableIncomeAfterDeduction":210000,"taxBeforeCredits":31392,"donationBase":63000,"excessDonationPrincipal":7000,"annualIncomeTax":2808},
+      "limit": "The 6000 deduction is a supplied verified fact, not a computed entitlement. Pension credit is zero to prevent reusing the same contribution as both deduction and credit. Donation share uses taxable income after permitted deductions."
+    }
+  ]
+}

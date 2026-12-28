@@ -1,0 +1,185 @@
+Browser tab: 2, Title: "בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס (טופס 159) | רשות המסים בישראל", URL: "https://www.gov.il/he/service/itc-financial-compensation-without-deduction-tax".
+1 AXWebArea בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס (טופס 159) | רשות המסים בישראל, URL: gov.il/he/service/itc-financial-compensation-without-deduction-tax
+	2 container
+		3 link Description: דלג לתוכן האתר, Value: gov.il/he/service/itc-financial-compensation-without-deduction-tax#content, ID: skip-to-site-btn
+		4 link Description: לדף הבית של Gov.il, Value: gov.il/he, ID: mainlogo-h
+		5 pop up button חיפוש שירות או מידע
+			6 text חיפוש שירות או מידע
+		7 content list topmenu
+			8 button (collapsed) שירותים, ID: tm-1, Secondary Actions: Expand
+			9 link Description: משרדים וגופי ממשל, Value: gov.il/he/departments/govil-landing-page, ID: tm-2
+			10 button (collapsed) מידע, ID: tm-3, Secondary Actions: Expand
+			11 link Description: קבלת קהל, Value: gov.il/he/government-service-branches, ID: tm-4
+		12 button (collapsed) Description: בחירת שפה, ID: lang-menu, Secondary Actions: Expand
+			13 image
+			14 text |
+		15 link Description: לחצו לחיוג למוקד מענה ממשלתי מרכזי שמספרו 1 2 9 9, Value: tel:1299, ID: phone
+		16 link Description: כניסה לאזור האישי הממשלתי, Value: my.gov.il/, ID: private-zone
+		17 container
+			18 container Description: מיקום באתר, ID: breadcrumbs
+				19 content list
+					20 container
+						21 link Description: gov.il, Value: gov.il/he
+					22 container
+						23 link Description: מסים ותשלומים, Value: gov.il/he/subjects/economy_and_finance
+					24 container
+						25 link Description: דיווחים ואישורי מס, Value: gov.il/he/subjects/economy_and_finance/taxonomyterm7620
+					26 text בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס (טופס 159)
+			27 container content
+				28 container
+					29 heading בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס (טופס 159), Value: 1
+						30 text בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס (טופס 159)
+					31 heading שירות זה מאפשר הגשת בקשה למשיכת כספי תגמולים מקופת גמל ללא ניכוי מס. , Value: 2
+						32 text שירות זה מאפשר הגשת בקשה למשיכת כספי תגמולים מקופת גמל ללא ניכוי מס. 
+					33 text שתפו:
+					34 content list
+						35 link Description: שתפו בטלגרם נפתח בחלון חדש, Value: t.me/share/url?url=
+						36 link Description: שתפו באימייל נפתח בחלון חדש, Value: gov.il/he/service/itc-financial-compensation-without-deduction-tax
+						37 link Description: שתפו בטוויטר נפתח בחלון חדש, Value: twitter.com/intent/tweet?url=, ID: TwitterURL
+						38 link Description: שתפו בלינקדאין נפתח בחלון חדש, Value: linkedin.com/shareArticle?mini=true&url=, ID: LinkedinURL
+						39 link Description: שתפו בפייסבוק נפתח בחלון חדש, Value: facebook.com/sharer.php?u=, ID: FacebookURL
+						40 link Description: שתפו בוואטסאפ נפתח בחלון חדש, Value: web.whatsapp.com/send?text=, ID: WhatsappURL_Desktop
+					41 link Description: לקבלת הטופס, Help: לקבלת הטופס - בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס (טופס 159), Value: gov.il/BlobFolder/service/itc-financial-compensation-without-deduction-tax/he/IncomeTax_itc159.pdf
+					42 tab group accordion
+						43 container collapseItem1
+							44 heading מי יכול לבקש משיכת כספי תגמולים ללא ניכוי מס, Value: 3
+								45 text מי יכול לבקש משיכת כספי תגמולים ללא ניכוי מס
+							46 text ניתן למשוך כספים מקופת גמל באחד מהמקרים הבאים: 
+							47 content list
+								48 container
+									49 AXListMarker • 
+									50 text נקבעה למבקשים  או לקרוביהם נכות רפואית קבועה בשיעור של 75% לפחות, שתחילתה  לאחר  הפקדת הכספים הראשונה בקופה.
+								51 container
+									52 AXListMarker • 
+									53 text במקרה של הוצאות על טיפול רפואי עבור "קרוב", כאשר ההוצאות עולות על 50% מהכנסות המבקשים  או מהכנסות בני הזוג. יובאו בחשבון גם הוצאות בני הזוג של ה"קרוב".
+							54 text הגדרת "קרוב" לעניין זה:  בן או בת הזוג, הורה, הורי הורה, צאצאים ובני הזוג של כל אחד מהם.
+							55 heading מה צריך לצרף לבקשה , Value: 3
+								56 text מה צריך לצרף לבקשה 
+							57 content list
+								58 container
+									59 AXListMarker • 
+									60 text אישור מקופת הגמל הכולל את סכום כספי התגמולים למשיכה ומספר תיק הניכויים של הקופה.
+								61 container
+									62 AXListMarker • 
+									63 text בבקשה למשיכה בגין נכות בשיעור 75%: פרוטוקולים רפואיים של המוסד לביטוח הלאומי או של משרד הביטחון, לפיהם נקבעה לנכה נכות רפואית קבועה בשיעור 75% לפחות. 
+								64 container
+									65 AXListMarker • 
+									66 text שימו לב:  אין צורך להציג תיעוד במקרה והנכות היא של ילדים מתחת לגיל 18 אשר נקבעה על ידי המוסד לביטוח לאומי.
+								67 container
+									68 AXListMarker • 
+									69 text אם מדובר בבקשה למשיכת כספים עקב הוצאות רפואיות חריגות יש לצרף גם:  
+									70 content list
+										71 container
+											72 AXListMarker ◦ 
+											73 text מסמכים המאמתים את ההוצאות (חשבונית, קבלה) 
+										74 container
+											75 AXListMarker ◦ 
+											76 text מסמכים בדבר הכנסות המבקשים, בני זוגם וילדיהם הקטינים, וכן לגבי הקרוב ומשפחתו.
+							77 heading איך מגישים את הבקשה, Value: 3
+								78 text איך מגישים את הבקשה
+							79 text ניתן להגיש את הבקשה באחד מהערוצים הבאים:
+							80 heading באינטרנט, Value: 4
+								81 text באינטרנט
+							82 container
+								83 text יש להיכנס 
+								84 link Description: למערכת פניות הציבור,, Value: secapp.taxes.gov.il/sr-crm-pniyot/main/newIncident#/newPniya?noseRashi=&noseMishni=&utm_source=go.gov.il&utm_medium=referral
+								85 text  למלא את הפרטים  הנדרשים, לצרף את המסמכים ולשלוח
+							86 heading במשרד השומה, Value: 4
+								87 text במשרד השומה
+							88 container
+								89 text יש 
+								90 link Description: להזמין תור למשרד, Value: myvisit.com/#!/home/provider/195
+								91 text  אליו תרצו להגיע.  לא תתאפשר קבלת קהל ללא זימון תור מראש . 
+								92 link Description: לזימון תור למשרדי רשות המסים, Value: myvisit.com/#!/home/provider/195
+							93 container
+								94 text ניתן להגיע למשרד השומה 
+								95 link Description: בשעות קבלת הקהל, Value: gov.il/apps/taxes/taxes/#/kabalat-kahal/he
+								96 text , למלא את 
+								97 link Description: טופס הבקשה, Value: gov.il/BlobFolder/service/itc-financial-compensation-without-deduction-tax/he/Service_Pages_Income_tax_itc159.pdf
+								98 text , לצרף את המסמכים הנדרשים ולהגישם. 
+							99 heading בדואר, Value: 4
+								100 text בדואר
+							101 container
+								102 text ניתן לשלוח את הטופס והמסמכים הנדרשים בדואר ישראל 
+								103 link Description: למשרד השומה הרלוונטי, Value: gov.il/apps/taxes/taxes/#/kabalat-kahal/he
+								104 text .
+							105 heading הערות, Value: 3
+								106 text הערות
+							107 content list
+								108 container
+									109 AXListMarker • 
+									110 text זמן הטיפול בין משרדי השומה השונים משתנה בהתאם לעומס.
+								111 container
+									112 AXListMarker • 
+									113 text יש לוודא צירוף כל המסמכים, אי צירוף כל המסמכים עלול לעכב את הטיפול בבקשה.
+								114 container
+									115 AXListMarker • 
+									116 text במקרים מסויימים יתבקשו מגישי הבקשה לפנות לוועדה רפואית, ואז התהליך עלול להתעכב מספר חודשים.
+					117 link Description: לקבלת הטופס, Help: לקבלת הטופס - בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס (טופס 159), Value: gov.il/BlobFolder/service/itc-financial-compensation-without-deduction-tax/he/IncomeTax_itc159.pdf
+					118 text u
+					119 text שימו לב, במקרה של סתירה או אי התאמה בין המידע המופיע בדף המידע לבין הוראות הדין הרלוונטיות יגברו הוראות הדין
+					120 tab group Description: קבצים מצורפים, ID: accordion-files
+						121 tab (selectable, settable, boolean) Description: קבצים מצורפים, ID: heading, קבצים מצורפים
+קבצים מצורפים
+קבצים מצורפים, Value: 0
+2
+קבצים מצורפים
+						122 button להורדת כל הקבצים
+						123 container Description: קבצים מצורפים, ID: file_collapseItems
+							124 container
+								125 container Description: קבצים מצורפים, ID: file_collapseItem0
+									126 link Description: טופס 159 - בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס סוג הקובץ : pdf משקל : 234.95 Kb, Value: gov.il/BlobFolder/service/itc-financial-compensation-without-deduction-tax/he/Service_Pages_Income_tax_itc159.pdf
+								127 container Description: קבצים מצורפים, ID: file_collapseItem1
+									128 link Description: מונגש לתוכנות הקראה - טופס 159 - בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס סוג הקובץ : pdf משקל : 56.36 Kb, Value: gov.il/BlobFolder/service/itc-financial-compensation-without-deduction-tax/he/IncomeTax_itc159-acc.pdf
+				129 container
+					130 heading 2
+					131 heading רשות המסים בישראל, Value: 3
+						132 link Description: רשות המסים בישראל, Value: gov.il/he/departments/israel_tax_authority
+					133 heading מרכז המידע והשירותים המקוונים, Value: 3
+						134 text מרכז המידע והשירותים המקוונים
+					135 link Description: *4954, Value: tel:%20*4954
+					136 heading או 02-5656400, Value: 3
+						137 text או 
+						138 link Description: 02-5656400, Help: או, Value: tel:%2002-5656400
+					139 heading שעות פעילות:, Value: 4
+						140 text שעות פעילות:
+					141 content list
+						142 container
+							143 text בימים א'-ה' מהשעה 08:15 עד 15:45
+							144 heading לאזור האישי באתר רשות המסים, Value: 4
+								145 link Description: לאזור האישי באתר רשות המסים, Value: secapp.taxes.gov.il/srsherutatzmi
+		146 text דף זה עודכן לאחרונה בתאריך 06.04.2025
+		147 button (collapsed) Description: עוזר ה-AI הממשלתי, ID: chat-pill-button, Secondary Actions: Expand
+		148 button Description: חזרה לראש הדף, ID: backToTop
+		149 container footerContainer
+			150 heading מידע שימושי, Value: 5
+				151 text מידע שימושי
+			152 content list supportLinks_0
+				153 link Description: לכל השירותים, Value: gov.il/he/services
+				154 link Description: RSS, Value: gov.il/he/general/gov-rss
+				155 link Description: צרו קשר עם משרדי הממשלה, Value: gov.il/he/departments/contact
+				156 link Description: תנאי שימוש, Value: gov.il/he/general/terms_of_use
+			157 heading תמיכה, Value: 5
+				158 text תמיכה
+			159 content list supportLinks_1
+				160 link Description: התקשרו למוקד 1299, Value: tel:1299
+				161 link Description: למענה אנושי בצ'אט - מוקד 1299, Value: mygovchat.gov.il/icr/bot.aspx?l=3
+				162 link Description: תמיכה טכנית בשירותים מקוונים, Value: gov.il/he/departments/topics/online_forms1
+				163 link Description: מוקד מענה ממשלתי מרכזי, Value: gov.il/he/departments/central-government-call-center/govil-landing-page
+				164 link Description: פנייה לאבטחת מידע, Value: gov.il/he/departments/general/contact-sec
+			165 heading מידע נוסף, Value: 5
+				166 text מידע נוסף
+			167 content list supportLinks_2
+				168 link Description: אודות האתר, Value: gov.il/he/general/aboutus
+				169 link Description: הצהרת נגישות, Value: gov.il/he/general/accessibility_statement
+				170 link Description: מפת האתר, Value: gov.il/he/sitemap
+				171 link Description: חופש המידע, Value: gov.il/he/general/gov_freedom_of_information
+				172 link Description: שימוש בקבצי "cookies", Value: gov.il/he/departments/general/using_files_cookies
+			173 content list networksList
+				174 link Description: פייסבוק מערך הדיגיטל הלאומי, Value: facebook.com/israelGov
+				175 link Description: טוויטר מערך הדיגיטל הלאומי, Value: twitter.com/israelgov
+				176 link Description: יו טיוב מערך הדיגיטל הלאומי, Value: youtube.com/channel/UCqGqEABdf5Q0wlxEnc6RH5w
+				177 link Description: לינקדאין מערך הדיגיטל הלאומי, Value: linkedin.com/company/gov.il/
+				178 link Description: טלגרם מערך הדיגיטל הלאומי, Value: t.me/israelgov
+
+The focused UI element is 1 AXWebArea בקשת עמית למשיכת כספי תגמולים ללא ניכוי מס (טופס 159) | רשות המסים בישראל, URL: gov.il/he/service/itc-financial-compensation-without-deduction-tax

@@ -1,0 +1,40 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "research/period-examples/discharged-law.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/discharged_soldiers_law_1994/he/discharged_soldiers_law_1994.pdf",
+      "readScope": "Definition section1 on PDF4 read and visually inspected; amendment notes through2017 on PDF3 inspected, not a comprehensive current amendment chain or wholelaw audit. Official-hosted Nevo consolidation. Split/intermediate counting expressly belongs to definition, not automatically imported as tier arithmetic.",
+      "bytes": 531006,
+      "sha256": "769f80b4d9c70be553122837b19e0034191ff6a9dd243f4d5598d6c7eb94105f"
+    },
+    {
+      "path": "research/period-examples/knesset-immigrant-credit.pdf",
+      "url": "https://fs.knesset.gov.il/25/Committees/25_cs_bg_7708617.pdf",
+      "readScope": "15July2025 Knesset research report; PDF1-2 read, PDF2 table visually inspected. PDF3 inspected for context only; not a verification of all foreign-income/newcomer benefits. Table supplies102monthlypoint-equivalents/8.5annualpoints and2025nominal24684; links current authorityguide.",
+      "bytes": 198133,
+      "sha256": "05feb832f01c5d2216570ad66194e92eab1f94841a5f6f37e8152dab3c80b230"
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "Reused source. PDF69 read and visually inspected via sibling rendered image: complete immigrant continuation and39Asectionincludingactual31Aug2022/30service-months/8eligible2025months example. Unrelated study continuation not reviewed.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "path": "research/period-examples/mod-income-tax.html",
+      "url": "https://www.hachvana.mod.gov.il/Benefits/migufey/Pages/kitsbat.aspx",
+      "readScope": "Income-tax article read including2025table, military23/22months, national/civil24and12months,certificate101/130guidance,half-year60kexample. Income thresholds are dated2025guidance not standalone2026fixtures.",
+      "bytes": 118294,
+      "sha256": "c67d1f0e4b8bac89fedfad1d7af14ceab82c5abbc0eddb5e35013eef01141eed"
+    }
+  ],
+  "failedAccess": [
+    {
+      "url": "https://www.gov.il/he/pages/immigrant-guide-1?chapterIndex=3",
+      "result": "web403 and shellCloudflarechallenge; no captured guide content, not bypassed"
+    }
+  ]
+}

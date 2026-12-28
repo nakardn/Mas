@@ -1,0 +1,36 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "ordinance",
+      "title": "National Insurance Institute consolidation · section 44",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "PDF 45, opening clause and statutory credit formula.",
+      "capture": "Official-hosted consolidation already retained in the care-credit comparison.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "form127",
+      "title": "Tax Authority Form 127 · February 2023 revision",
+      "path": "research/legal-resolution-care-payer/form127.pdf",
+      "url": "https://www.gov.il/blobFolder/service/itc-request-for-tax-credits-disabled-relative/he/teuda-refuit.pdf",
+      "readScope": "PDF 1, section 44 wording printed in the box below the medical certificate.",
+      "capture": "Official Tax Authority form. Page visually checked.",
+      "bytes": 183587,
+      "sha256": "43cc13d1bd30c4e9fa058a9f08a6aac2cf3e162e5b4257881471b8edf7bfacae"
+    },
+    {
+      "id": "form116a",
+      "title": "Tax Authority Form 116א · February 2023 revision",
+      "path": "research/care-credit/form116a23.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc-request-for-tax-credits-disabled-relative/en/116a23.pdf",
+      "readScope": "PDF 1–2, documentation of actual institutional costs and note 6 on claimant taxable income.",
+      "capture": "Official Tax Authority form retained in the care-credit research.",
+      "bytes": 253837,
+      "sha256": "6e50a34e2b368ae46746fb9241edf4ae673c457c5d29b70a39caa56bf144e09d"
+    }
+  ],
+  "renderedProofs": []
+}

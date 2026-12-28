@@ -1,0 +1,202 @@
+{
+  "checkedOn": "2026-11-06",
+  "method": "Exact Decimal arithmetic independently from source rates and ceilings; no imports/calls to product modules. Actual published component distinguished from constructed arithmetic.",
+  "fixtures": [
+    {
+      "id": "published-guide-mixed-2025",
+      "kind": "published-official-worked-example",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 140000,
+        "salaryForEmployerTraining": 200000,
+        "ownEligibleDeposits": 7000
+      },
+      "expected": {
+        "salaryReferenceUsed": 188544.0,
+        "coordinatedIncomeBase": 104853.0,
+        "percentageLimit": 4718.385,
+        "deductionExact": 4718.385,
+        "ownPaymentNotDeducted": 2281.615,
+        "publishedWholeShekelDeduction": 4718
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "pure-full-cap",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 400000,
+        "salaryForEmployerTraining": 0,
+        "ownEligibleDeposits": 20000
+      },
+      "expected": {
+        "salaryReferenceUsed": 0.0,
+        "coordinatedIncomeBase": 293397.0,
+        "percentageLimit": 13202.865,
+        "deductionExact": 13202.865,
+        "ownPaymentNotDeducted": 6797.135
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "pure-income-limited",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 100000,
+        "salaryForEmployerTraining": 0,
+        "ownEligibleDeposits": 7000
+      },
+      "expected": {
+        "salaryReferenceUsed": 0.0,
+        "coordinatedIncomeBase": 100000.0,
+        "percentageLimit": 4500.0,
+        "deductionExact": 4500.0,
+        "ownPaymentNotDeducted": 2500.0
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "actual-payment-limited",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 100000,
+        "salaryForEmployerTraining": 0,
+        "ownEligibleDeposits": 2000
+      },
+      "expected": {
+        "salaryReferenceUsed": 0.0,
+        "coordinatedIncomeBase": 100000.0,
+        "percentageLimit": 4500.0,
+        "deductionExact": 2000.0,
+        "ownPaymentNotDeducted": 0.0
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "mixed-income-still-lower",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 100000,
+        "salaryForEmployerTraining": 100000,
+        "ownEligibleDeposits": 7000
+      },
+      "expected": {
+        "salaryReferenceUsed": 100000.0,
+        "coordinatedIncomeBase": 100000.0,
+        "percentageLimit": 4500.0,
+        "deductionExact": 4500.0,
+        "ownPaymentNotDeducted": 2500.0
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "mixed-cap-limited",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 400000,
+        "salaryForEmployerTraining": 200000,
+        "ownEligibleDeposits": 7000
+      },
+      "expected": {
+        "salaryReferenceUsed": 188544.0,
+        "coordinatedIncomeBase": 104853.0,
+        "percentageLimit": 4718.385,
+        "deductionExact": 4718.385,
+        "ownPaymentNotDeducted": 2281.615
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "no-employer-training",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 140000,
+        "salaryForEmployerTraining": 0,
+        "ownEligibleDeposits": 7000
+      },
+      "expected": {
+        "salaryReferenceUsed": 0.0,
+        "coordinatedIncomeBase": 140000.0,
+        "percentageLimit": 6300.0,
+        "deductionExact": 6300.0,
+        "ownPaymentNotDeducted": 700.0
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "zero-verified-business-base",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 0,
+        "salaryForEmployerTraining": 0,
+        "ownEligibleDeposits": 20566
+      },
+      "expected": {
+        "salaryReferenceUsed": 0.0,
+        "coordinatedIncomeBase": 0.0,
+        "percentageLimit": 0.0,
+        "deductionExact": 0.0,
+        "ownPaymentNotDeducted": 20566.0
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "retained-micro-exception-verified-base",
+      "kind": "constructed-independent-arithmetic",
+      "input": {
+        "year": 2025,
+        "verifiedTaxableBusinessBase": 70000,
+        "salaryForEmployerTraining": 0,
+        "ownEligibleDeposits": 5000
+      },
+      "expected": {
+        "salaryReferenceUsed": 0.0,
+        "coordinatedIncomeBase": 70000.0,
+        "percentageLimit": 3150.0,
+        "deductionExact": 3150.0,
+        "ownPaymentNotDeducted": 1850.0
+      },
+      "scope": "Actual statutory base and qualifying full-year salary are assumptions; no global NI/pension ordering, final tax, withdrawal eligibility or refund is determined."
+    },
+    {
+      "id": "current-two-limits-2025-2026",
+      "kind": "published-official-table-plus-literal-percentage",
+      "input": {
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      "expected": {
+        "businessIncomeCap": 293397,
+        "salaryReferenceCap": 188544,
+        "exactFullDeductionLimit": 13202.865,
+        "publishedRoundedDeduction": 13203,
+        "favorableGrowthDepositCeiling": 20566
+      },
+      "scope": "20566 is not the income deduction and not an automatic withdrawal exemption.2024amount20520mustnotbeusedas2025table."
+    },
+    {
+      "id": "historical-classification-conservation",
+      "kind": "constructed-bookkeeping-only",
+      "input": {
+        "actual2024Deposit": 20000,
+        "fundActuallyClassifiedTo2023": 12000
+      },
+      "expected": {
+        "availableFor2023YearRules": 12000,
+        "remainingFor2024YearRules": 8000,
+        "duplicateUseAllowed": false,
+        "deemedFirstPaymentForSpecifiedNewTrainingAccount": "2024-01-01"
+      },
+      "scope": "Actual historical53Aconditions and funddecision are assumed; each taxyear’s real caps/qualification apply. This is not a current2025/2026extension or an actual classification request."
+    }
+  ]
+}

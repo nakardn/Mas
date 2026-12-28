@@ -1,0 +1,19 @@
+{
+  "retrieved": "2026-11-06",
+  "records": [
+    {
+      "file": "surcharge-instruction-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "captured": true,
+      "bytes": 236702,
+      "sha256": "f31aa82bcf2983ba0706cb8a007a77c24a30c8dea0e94040569c9af0f6d73e31"
+    },
+    {
+      "file": "capital-loss-circular-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-271125-1/he/IncomeTax_professional-directives-271125-1.pdf",
+      "captured": true,
+      "bytes": 261503,
+      "sha256": "9ab261ff65e00be3fdd0d691a4381f5ee9e16f8cfea7dda7de37004e650246ea"
+    }
+  ]
+}

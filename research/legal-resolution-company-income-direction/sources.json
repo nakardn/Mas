@@ -1,0 +1,46 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "ordinance",
+      "title": "Income Tax Ordinance · section 14א",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "readScope": "PDF 33, section 14א, company, source, receipt and direction terms.",
+      "capture": "Retained National Insurance Institute consolidation. Visually checked.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "gazette905",
+      "title": "1978 Encouragement of Capital Investments Amendment 17 · Gazette 905",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_211749.pdf",
+      "path": "research/legal-resolution-company-income-direction/gazette905.pdf",
+      "readScope": "PDF 7–8, printed 174–175, §§37(3) and 41(b) and publication footer.",
+      "capture": "Knesset scan of the final Act. Selected pages visually checked.",
+      "bytes": 459420,
+      "sha256": "7ff9e703216394376e02cc2b702e44dbf2c36224a5fbce0aee78d8a13337d24d"
+    },
+    {
+      "id": "gazette933",
+      "title": "Correction to the 1978 Act · Gazette 933",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_ec_317805.pdf",
+      "path": "research/legal-resolution-company-income-direction/gazette933.pdf",
+      "readScope": "PDF 1, printed 92, two corrections to the Act in Gazette 905.",
+      "capture": "Knesset scan of the published correction. Visually checked.",
+      "bytes": 72944,
+      "sha256": "ee818307181817a16464dd7f3245ad73144c46858973e63b8f1188bc3e163528"
+    },
+    {
+      "id": "control2016",
+      "title": "Tax Authority · 2016 supplement to Circular 4/2002 on control and management",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-04-2002/he/Policy_IncomeTaxProfessionalInst_hoz23082016_04_2002_1_acc.pdf",
+      "path": "research/legal-resolution-company-income-direction/control2016.pdf",
+      "readScope": "PDF 1–2 and 5–6, section 1 residence-test context and selected actual decision-making evidence.",
+      "capture": "Tax Authority published circular supplement. Selected pages visually checked.",
+      "bytes": 181709,
+      "sha256": "25675e8e262a76c6e5d670ec86479a82ef5e317255e54cc9bd7ffce3e28b0f65"
+    }
+  ],
+  "renderedProofs": []
+}

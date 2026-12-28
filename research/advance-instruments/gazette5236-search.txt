@@ -1,0 +1,200 @@
+Browser tab: 6, Title: "פרסומי רשומות | רשומות", URL: "https://www.gov.il/he/Departments/DynamicCollectors/gazette-official?skip=0&limit=10&FolderType=3&DocSummary=&BookletNum=5236".
+0 AXWebArea פרסומי רשומות | רשומות, URL: gov.il/he/Departments/DynamicCollectors/gazette-official?skip=0&limit=10&FolderType=3&DocSummary=&BookletNum=5236
+	1 container
+		2 link Description: דלג לתוכן האתר, Value: gov.il/he/Departments/DynamicCollectors/gazette-official?skip=0&limit=10&FolderType=3#content, ID: skip-to-site-btn
+		3 link Description: לדף הבית של Gov.il, Value: gov.il/he, ID: mainlogo-h
+		4 pop up button חיפוש שירות או מידע
+			5 text חיפוש שירות או מידע
+		6 content list topmenu
+			7 button (collapsed) שירותים, ID: tm-1, Secondary Actions: Expand
+			8 link Description: משרדים וגופי ממשל, Value: gov.il/he/departments/govil-landing-page, ID: tm-2
+			9 button (collapsed) מידע, ID: tm-3, Secondary Actions: Expand
+			10 link Description: קבלת קהל, Value: gov.il/he/government-service-branches, ID: tm-4
+		11 button (collapsed) Description: בחירת שפה, ID: lang-menu, Secondary Actions: Expand
+			12 text עברית
+			13 image
+			14 text |
+		15 link Description: לחצו לחיוג למוקד מענה ממשלתי מרכזי שמספרו 1 2 9 9, Value: tel:1299, ID: phone
+		16 link Description: כניסה לאזור האישי הממשלתי, Value: my.gov.il/, ID: private-zone
+		17 link Description: משרד המשפטים, Value: gov.il/he/departments/ministry_of_justice
+		18 link Description: רשומות, Value: gov.il/he/departments/official_gazette
+		19 content list officeMenu
+			20 link Description: שירותים ומידע, Value: gov.il/he/subjects/certificates_and_passports?OfficeId=2c50a510-1668-4226-9ba3-bb71b1962d85
+			21 link Description: חדשות, Value: gov.il/he/departments/news?OfficeId=2c50a510-1668-4226-9ba3-bb71b1962d85
+			22 link Description: מדיניות ונהלים, Value: gov.il/he/departments/policies?OfficeId=2c50a510-1668-4226-9ba3-bb71b1962d85
+			23 link Description: אודות, Value: gov.il/he/departments/about/official_gazette_about
+			24 link Description: סקר שביעות רצון מהאתר, Value: survey.gov.il/he/satisfaction_internet_official_gazette
+		25 container SearchForm
+			26 text field (settable) query
+			27 button Description: חיפוש באתר רשומות, ID: officeSearchButton
+				28 image
+		29 container
+			30 container Description: מיקום באתר, ID: breadcrumbs
+				31 content list
+					32 container
+						33 link Description: gov.il, Value: gov.il/he
+					34 container
+						35 link Description: משרד המשפטים, Value: gov.il/he/departments/ministry_of_justice
+					36 container
+						37 link Description: רשומות, Value: gov.il/he/departments/official_gazette
+					38 text פרסומי רשומות
+			39 container content
+				40 heading פרסומי רשומות, Value: 1
+					41 text פרסומי רשומות
+				42 container
+					43 heading בדף זה ניתן למצוא את הפרסומים שאותם עורכת ומביאה לדפוס מחלקת רשומות, Value: 2
+						44 text בדף זה ניתן למצוא את הפרסומים שאותם עורכת ומביאה לדפוס מחלקת רשומות
+					45 heading באפשרותכם לבצע חיפוש על ידי בחירה באחת או יותר מהאפשרויות הבאות, Value: 2
+						46 text באפשרותכם לבצע חיפוש על ידי בחירה באחת או יותר מהאפשרויות הבאות
+					47 pop up button (collapsed, settable) Description: סוג חוברת, Value: קובץ התקנות, ID: FolderType, Secondary Actions: Expand
+						48 menu
+							49 סוג חוברת
+							50 ספר החוקים
+							51 דיני מדינת ישראל: נוסח חדש
+							52 דיני מדינת ישראל: הצעת נוסח חדש
+							53 תרגום דיני מדינת ישראל לאנגלית - עד שנת התשמ"א (1981)
+							54 ילקוט הפרסומים
+							55 (selected) קובץ התקנות
+							56 קובץ התקנות – חיקוקי שלטון מקומי
+							57 קובץ התקנות – שיעורי מכס, מס קנייה ותשלומי חובה
+							58 הצעות חוק - הממשלה
+							59 מפתח תחיקה של מדינת ישראל
+							60 הצעות חוק כנסת וממשלה
+							61 תרגום ספר החוקים לאנגלית – עד שנת התש"ן (1990)
+					62 text field (settable) Description: מספר חוברת, Value: 5236, ID: BookletNum_keywords
+					63 text field (settable) Description: תוכן עניינים, ID: DocSummary_keywords
+					64 pop up button (collapsed, settable) Description: שנה עברית, ID: BookletYear, Secondary Actions: Expand
+						65 menu
+							66 (selected) שנה עברית
+							67 התשח
+							68 התשט
+							69 התשי
+							70 התשיא
+							71 התשיב
+							72 התשיג
+							73 התשיד
+							74 התשטו
+							75 התשטז
+							76 התשיז
+							77 התשיח
+							78 התשיט
+							79 התשכ
+							80 התשכא
+							81 התשכב
+							82 התשכג
+							83 התשכד
+							84 התשכה
+							85 התשכו
+							86 התשכז
+							87 התשכח
+							88 התשכט
+							89 התשל
+							90 התשלא
+							91 התשלב
+							92 התשלג
+							93 התשלד
+							94 התשלה
+							95 התשלו
+							96 התשלז
+							97 התשלח
+							98 התשלט
+							99 התשמ
+							100 התשמא
+							101 התשמב
+							102 התשמג
+							103 התשמד
+							104 התשמה
+							105 התשמו
+							106 התשמז
+							107 התשמח
+							108 התשמט
+							109 התשנא
+							110 התשנ
+							111 התשנב
+							112 התשנג
+							113 התשנד
+							114 התשנה
+							115 התשנו
+							116 התשנז
+							117 התשנח
+							118 התשנט
+							119 התשס
+							120 התשסא
+							121 התשסב
+							122 התשסג
+							123 התשסד
+							124 התשסה
+							125 התשסו
+							126 התשסז
+							127 התשסח
+							128 התשסט
+							129 התשע
+							130 התשעא
+							131 התשעב
+							132 התשעג
+							133 התשעד
+							134 התשעה
+							135 התשעו
+							136 התשעז
+							137 התשעח
+							138 התשעט
+							139 התשפ
+							140 התשפא
+							141 התשפב
+							142 התשפג
+							143 התשפד
+							144 התשפה
+							145 התשפו
+					146 text field (settable) Description: חיפוש בחוברת, ID: SearchText_keywords
+					147 text field (settable) ID: PublishDate_from, Description: מ- תאריך פרסום, לחיצה על טאב עובר לשדה הבא יציאה סוגר את רכיב התאריכון ונשאר על השדה - לפתיחת הרכיב קונטרול והבית, אנטר בוחר תאריך, אלט ומקש הבית לבחירת תאריך של היום, אלט וסיום לנקות את הבחירה, חיצים ימינה ושמאלה למעבר ימים - אלט והחיצים ימינה שמאלה למעבר שנים, חיצים מעלה ומטה למעבר שבועות ואלט עם החיצים מעלה ומטה למעבר חודשים
+					148 text F
+					149 text field (settable) ID: PublishDate_to, Description: עד תאריך פרסום, לחיצה על טאב עובר לשדה הבא יציאה סוגר את רכיב התאריכון ונשאר על השדה - לפתיחת הרכיב קונטרול והבית, אנטר בוחר תאריך, אלט ומקש הבית לבחירת תאריך של היום, אלט וסיום לנקות את הבחירה, חיצים ימינה ושמאלה למעבר ימים - אלט והחיצים ימינה שמאלה למעבר שנים, חיצים מעלה ומטה למעבר שבועות ואלט עם החיצים מעלה ומטה למעבר חודשים
+					150 text F
+				151 container
+					152 container searchInfo
+						198 text לא נמצאו תוצאות
+						153 text לקבלת תוצאות יש לבצע חיפוש על ידי בחירה באחד או יותר משדות החיפוש
+					199 button X, Help: הסר אפשרות סינון: מספר חוברת - 5236
+					200 text מספר חוברת : 5236
+					154 button X, Help: הסר אפשרות סינון: סוג חוברת - קובץ התקנות
+					155 text סוג חוברת : קובץ התקנות
+				156 container
+					157 text שתפו:
+					158 content list
+						159 link Description: שתפו בטלגרם נפתח בחלון חדש, Value: t.me/share/url?url=
+						160 link Description: שתפו באימייל נפתח בחלון חדש, Value: gov.il/he/Departments/DynamicCollectors/gazette-official?skip=0&limit=10&FolderType=3&DocSummary=&BookletNum=5236
+						161 link Description: שתפו בטוויטר נפתח בחלון חדש, Value: twitter.com/intent/tweet?url=, ID: TwitterURL
+						162 link Description: שתפו בלינקדאין נפתח בחלון חדש, Value: linkedin.com/shareArticle?mini=true&url=, ID: LinkedinURL
+						163 link Description: שתפו בפייסבוק נפתח בחלון חדש, Value: facebook.com/sharer.php?u=, ID: FacebookURL
+						164 link Description: שתפו בוואטסאפ נפתח בחלון חדש, Value: web.whatsapp.com/send?text=, ID: WhatsappURL_Desktop
+		165 text דף זה עודכן לאחרונה בתאריך 08.11.2026
+		166 button (collapsed) Description: עוזר ה-AI הממשלתי, ID: chat-pill-button, Secondary Actions: Expand
+		167 button Description: חזרה לראש הדף, ID: backToTop
+		168 container footerContainer
+			169 heading מידע שימושי, Value: 5
+				170 text מידע שימושי
+			171 content list supportLinks_0
+				172 link Description: נתוני גלישה, Value: gov.il/he/performance
+				173 link Description: שירותי הממשלה, Value: gov.il/he/services
+				174 link Description: משרדים וגופי ממשלה, Value: gov.il/he/departments/govil-landing-page
+				175 link Description: פרטי קשר משרדי הממשלה, Value: gov.il/he/departments/contact
+			176 heading תמיכה, Value: 5
+				177 text תמיכה
+			178 content list supportLinks_1
+				179 link Description: מוקד מענה ממשלתי מרכזי, Value: gov.il/he/departments/central-government-call-center/govil-landing-page
+				180 link Description: פנייה לאבטחת מידע, Value: gov.il/he/departments/general/contact-sec
+				181 link Description: הצהרת נגישות, Value: gov.il/he/general/accessibility_statement
+			182 heading מידע נוסף, Value: 5
+				183 text מידע נוסף
+			184 content list supportLinks_2
+				185 link Description: אודות האתר, Value: gov.il/he/general/aboutus
+				186 link Description: מפת האתר, Value: gov.il/he/sitemap
+				187 link Description: תנאי שימוש, Value: gov.il/he/general/terms_of_use
+			188 content list networksList
+				189 link Description: פייסבוק מערך הדיגיטל הלאומי, Value: facebook.com/israelGov
+				190 link Description: טוויטר מערך הדיגיטל הלאומי, Value: twitter.com/israelgov
+				191 link Description: יו טיוב מערך הדיגיטל הלאומי, Value: youtube.com/channel/UCqGqEABdf5Q0wlxEnc6RH5w
+				192 link Description: לינקדאין מערך הדיגיטל הלאומי, Value: linkedin.com/company/gov.il/
+				193 link Description: טלגרם מערך הדיגיטל הלאומי, Value: t.me/israelgov
+
+The focused UI element is 63 text field (settable) Description: תוכן עניינים, ID: DocSummary_keywords

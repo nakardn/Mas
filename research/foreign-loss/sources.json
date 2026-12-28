@@ -1,0 +1,35 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "statute",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Sections28(c),29 and207D;PDF39/155 visually inspected; current retained structured Hebrew",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "circular18-2002",
+      "path": "dist/legal/foreign-loss-circular18-2002.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-18-2002/he/Policy_IncomeTaxInst_hoz18-2002.pdf",
+      "readScope": "PDF2–15 selected source/taxability/ILS/baskets/ordering/illustrations; historical/proposed rates and references disclosed",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 92322,
+      "sha256": "3ab209bdaab19ce225de498a3d50c8b68097f7c963726fbe642ec13de3de84f6"
+    }
+  ],
+  "decisions": [
+    "Current retained statute controls25%individual28(c)test and207Dlocation; no historical rate is imported from2002circular.",
+    "Examples reuse official arithmetic in explicitly adapted2025/2026 scenarios; not historical-law or actual current assessments.",
+    "Passive losses before business passive spillover; carried business never becomes a passive loss.",
+    "Within-stage row order/building priority is a reviewed user allocation choice, not a tax optimization."
+  ],
+  "open": [
+    "Actual29(3)taxability/foreign-credit test, Israeli-law source/amount/FX and classification",
+    "Prior mandatory uses and full return history, regulatory proof and mixed regimes",
+    "207Ddenied credit/reassessment calculation, overlapping loss restrictions and annual credit integration",
+    "Comprehensive amendment, effective-date and historical review"
+  ]
+}

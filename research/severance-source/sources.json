@@ -1,0 +1,150 @@
+{
+  "checked": "2026-11-07",
+  "comprehensiveLegalReview": false,
+  "sources": [
+    {
+      "id": "ordinance",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "ordinance",
+      "hostRole": "Official-hosted publication; ordinance is a reference consolidation",
+      "checked": "2026-11-07",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Reused retained original; selected PDF19–20 text/render inspected; no complete enactment-chain certificate.",
+      "proofs": [
+        {
+          "path": "research/severance-source/law-019.png",
+          "sha256": "bca21c53f01bae5b2c23ad5932af0236463391facabb773dd87b1fb4ab4d5f98",
+          "bytes": 386179,
+          "visuallyInspected": true
+        },
+        {
+          "path": "research/severance-source/law-020.png",
+          "sha256": "54edf0ef4a0b886593056455c5c49a8e7dba8a46624ffa11e264cd2b35e07f0d",
+          "bytes": 468789,
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "id": "form161",
+      "path": "research/severance-source/form161.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/notice-of-retirement/he/tofes-161.pdf",
+      "title": "form161",
+      "hostRole": "Official-hosted publication; ordinance is a reference consolidation",
+      "checked": "2026-11-07",
+      "bytes": 1408966,
+      "sha256": "82185e865edb29b6602e198c5db8e35a4437dea69c471e6559bea0ee60eb05e8",
+      "readScope": "New direct official byte capture7Nov2026; current Jan2024 form; physical PDF3–6 text/render inspected.",
+      "proofs": [
+        {
+          "path": "research/severance-source/form161-3.png",
+          "sha256": "fc8ea675214e0738931b85f48b4aa8f01b8845379b0d61648191d8689554d926",
+          "bytes": 522161,
+          "visuallyInspected": true
+        },
+        {
+          "path": "research/severance-source/form161-4.png",
+          "sha256": "4e2a75813e73776b1b93a95ebbf3de0bdf7c5a6216f8fb7ba16be261d1f2ae67",
+          "bytes": 410202,
+          "visuallyInspected": true
+        },
+        {
+          "path": "research/severance-source/form161-5.png",
+          "sha256": "b8c3e64dc7bcce7637ffe7fec8d48565aa4d31d656f9c485fcaf981807e56c07",
+          "bytes": 592376,
+          "visuallyInspected": true
+        },
+        {
+          "path": "research/severance-source/form161-6.png",
+          "sha256": "ee982f71936579bfc5fd428f453886895563040f066dda7ef596760798b23967",
+          "bytes": 676735,
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "id": "enlargement2018",
+      "path": "research/severance-source/enlargement2018.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/income-tax-represent-info-2019-11-30/he/IncomeTax_IncomeTaxRepresentInfo_meyatzgim-301218-ACC.pdf",
+      "title": "enlargement2018",
+      "hostRole": "Official-hosted publication; ordinance is a reference consolidation",
+      "checked": "2026-11-07",
+      "bytes": 149620,
+      "sha256": "af1192832f0dbad8bb6c8b60edb69282fb5f35131ff6ac2d7398329770bf91db",
+      "readScope": "New direct official byte capture7Nov2026; actual1page instruction dated30Dec2018 text/render inspected; web open403 separate from successful byte capture.",
+      "proofs": [
+        {
+          "path": "research/severance-source/enlargement2018-1.png",
+          "sha256": "3f5c43f15ace13accb29c42a797ab149069460639eb23a37f40c8333a791eb55",
+          "bytes": 323880,
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "id": "employers2023",
+      "path": "research/severance-source/employers2023.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/notice-of-retirement/he/IncomeTax_employers-info-160423-1.pdf",
+      "title": "employers2023",
+      "hostRole": "Official-hosted publication; ordinance is a reference consolidation",
+      "checked": "2026-11-07",
+      "bytes": 581556,
+      "sha256": "f315c32e8645e45c5170060140a0994b2bb6d54fc126480a34deee1444c70ff2",
+      "readScope": "New direct official byte capture7Nov2026; selected PDF2/4 text/render inspected; other pages extracted only; older form conditions/effective date/2023ceilings not current.",
+      "proofs": [
+        {
+          "path": "research/severance-source/employers2023-2.png",
+          "sha256": "bcc02f8ee0c7966ba5e57144f30a878b5d2217a8d835bdfbbbe6635f0ef67719",
+          "bytes": 339943,
+          "visuallyInspected": true
+        },
+        {
+          "path": "research/severance-source/employers2023-4.png",
+          "sha256": "f7e9de925b0e5f010b880538240251000e9ebaae229a28eaa04e0149c3b6e9c9",
+          "bytes": 386674,
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "id": "annual2025",
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "title": "annual2025",
+      "hostRole": "Official-hosted publication; ordinance is a reference consolidation",
+      "checked": "2026-11-07",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Reused retained original; selected physical PDF34/printed32 text/render inspected. Other extracted hits are locators only.",
+      "proofs": [
+        {
+          "path": "research/severance-source/annual2025-34.png",
+          "sha256": "c5f9800a7dcd861b96559ed4c9fd3d5527d03d9206fe0a8c869c4ab2a21a8bc5",
+          "bytes": 520842,
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "id": "payroll2026",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "title": "payroll2026",
+      "hostRole": "Official-hosted publication; ordinance is a reference consolidation",
+      "checked": "2026-11-07",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "Reused retained April2026 booklet; selected physical/printed PDF13 exact grant ceilings text/render inspected.",
+      "proofs": [
+        {
+          "path": "research/severance-source/payroll2026-13.png",
+          "sha256": "c649e85e342549f0bd099bd5fba42ebb366c9898620cf74f7f5fb992fdf02449",
+          "bytes": 235226,
+          "visuallyInspected": true
+        }
+      ]
+    }
+  ]
+}

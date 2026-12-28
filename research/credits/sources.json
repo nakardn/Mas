@@ -1,0 +1,32 @@
+[
+  {
+    "file": "annual-routing-2024.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/inst-07-2025/he/IncomeTax_inst-07-2025.pdf",
+    "sha256": "8495a5f54cb608bb94db884ef3ea707ec58db0ca648164769f734b69460ea020",
+    "bytes": 928875,
+    "retrieved": "2026-11-06"
+  },
+  {
+    "file": "combatant-points.pdf",
+    "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info161225-1/he/IncomeTax_employers-info161225-1.pdf",
+    "sha256": "54f0f4168a95b74ab32dda2c1f6b490663fd375dacde78ae4c86670aa4648f31",
+    "bytes": 430803,
+    "retrieved": "2026-11-06"
+  },
+  {
+    "file": "form-116d.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2022-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_itc116d-acc.pdf",
+    "sha256": "e02fa6ad1f76723ca4ad90fdff90e9df399f33bceceb374239ad699499c9345d",
+    "bytes": 95531,
+    "retrieved": "2026-11-06",
+    "note": "Official birth-year election form; historical path does not set the worksheet tax year."
+  },
+  {
+    "file": "form-116a.pdf",
+    "url": "https://www.gov.il/BlobFolder/guide/guide-to-tax-rights-for-people-with-disabilities/he/IncomeTax_itc116a.pdf",
+    "sha256": "fabc6b3176d916caeb7fced390626dbfbb0a0c1a212b60a3e2f9f2345807a246",
+    "bytes": 37473,
+    "retrieved": "2026-11-06",
+    "note": "Legacy form captured for comparison; the product links the current official service."
+  }
+]

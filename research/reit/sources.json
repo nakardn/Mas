@@ -1,0 +1,95 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "circular04-2018.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-4-2018/he/Policy_IncomeTaxProfessionalInst_hoz_04_2018_ACC.pdf",
+      "date": "2018-02-18",
+      "hosting": "official",
+      "bytes": 637806,
+      "sha256": "d9aef68074e233b27b765d3813a9b1558d5b8d9d13f8832c0aa191479bc1722f",
+      "pages": 31,
+      "readPages": [
+        1,
+        2,
+        3,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "file": "amendment285-gazette-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/31032026.pdf",
+      "date": "2026-03-31",
+      "hosting": "third-party-mirror-of-original-gazette",
+      "bytes": 31830,
+      "sha256": "6a0d928ce61a902a1b76a2e4bd3ef2fe930f2ba4f8fc18f9a00891e88c7cd7ff",
+      "pages": 2,
+      "readPages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "position05-2026-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/09042026.pdf",
+      "date": "2026-04-09",
+      "hosting": "third-party-mirror-of-original-tax-authority-document",
+      "bytes": 117501,
+      "sha256": "25715ce49f843f7c0198d0a128cde142adffaaf8ce4fb4b134b954d8138796a4",
+      "pages": 1,
+      "readPages": [
+        1
+      ]
+    }
+  ],
+  "officialConsolidation": {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "chapterPages": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "visuallyCheckedPages": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "scope": "Read all nine rendered REIT chapter pages and compared the scoped principles/checkpoints with captured structured text; not a comprehensive legal, regulations or effective-date audit."
+  },
+  "metadataCrossChecks": [
+    {
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/pages/LawBill.aspx?lawitemid=1056856&t=LawReshumot",
+      "scope": "Indexed amendment number/date; direct page redirected to location-maintenance notice."
+    },
+    {
+      "url": "https://www.gov.il/he/collectors/policies/?TopicId=d4bd9e40-c777-4f25-9b36-cc48432da172&officeId=c0d8ba69-e309-4fe5-801f-855971774a90",
+      "scope": "Search-index entry confirms position 05/2026 title and 9 April 2026 date. Collector browser body did not render; official attachment not captured."
+    }
+  ],
+  "pending": [
+    "Full 2018 circular outside listed readPages",
+    "All operative regulations and detailed historical transfer windows",
+    "Property/fund eligibility, approvals, valuations and transitions",
+    "Complete shareholder/fund tax, institutional exemptions, treaties, losses and additional tax"
+  ]
+}

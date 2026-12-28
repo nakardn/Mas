@@ -1,0 +1,17 @@
+{
+  "checked": "2026-11-22",
+  "sources": [
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/3-2020-income-tax-inst-/he/Policy_IncomeTaxInst_hor-03-2020.pdf",
+      "readScope": "Tax Authority Instruction 3/2020, section 2.17, assessment code 11. The instruction describes the arrangement from 1 January 2018 following a cessation notice, the later-of due date, the tax-law period to that date, and the Interest and Linkage Law period until actual repayment."
+    },
+    {
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf",
+      "readScope": "Enacted Interest and Linkage Law Amendment 9. The worksheet flags the change and asks the user to verify the amounts and transition applicable to their judgment."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf",
+      "readScope": "Gazette 11484, commencement-deferral order. Amendment 9 commenced on 1 January 2025."
+    }
+  ]
+}

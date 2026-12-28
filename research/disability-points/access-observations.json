@@ -1,0 +1,18 @@
+{
+  "checked": "2026-11-06",
+  "observations": [
+    {
+      "url": "https://www.gov.il/he/service/itc-request-for-tax-credits-disabled-relative",
+      "directAccess": "HTTP403 in web open and shell retrieval",
+      "indexedReadUrl": "https://www.gov.il/he/service/itc-request-for-tax-credits-disabled-relative?trigger=sugg",
+      "indexedReadScope": "Complete indexed service body read in web result; no live HTML original captured, no current linked form bytes captured; no fabricated source hash.",
+      "status": "Service-route evidence attributed to indexed body; law controls conflicts"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/itc-request-for-tax-credits-disabled-relative/he/teuda-refuit.pdf",
+      "discovery": "Official-domain web search returned official PDF indexed excerpt as Form127 medicalcertificate",
+      "directAccess": "HTTP403 in shell and web open",
+      "readScope": "Indexed title and excerpt only, not full originalPDF; no actual bytes or filehash; latestrevision not verified."
+    }
+  ]
+}

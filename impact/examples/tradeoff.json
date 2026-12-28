@@ -1,0 +1,31 @@
+{
+  "original": {
+    "year": 2026
+  },
+  "proposed": {
+    "year": 2026,
+    "pointValue": 250,
+    "changes": [
+      {
+        "band": 3,
+        "percent": 21,
+        "ceiling": 18500
+      }
+    ]
+  },
+  "income": [
+    0,
+    40000
+  ],
+  "profiles": [
+    {
+      "name": "2.25 points",
+      "points": 2.25
+    }
+  ],
+  "property": {
+    "metric": "netChange",
+    "op": ">=",
+    "value": 0
+  }
+}

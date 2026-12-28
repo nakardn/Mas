@@ -1,0 +1,27 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Independent component fixtures only; no official mixed-income example was found. Credits, classification and actual bases must be independently established.",
+  "publishedTableChecks": [
+    {"source":"annual-guide-2025 PDF100 printed98","year":2025,"income":60000,"initial10Tax":6000,"initial31Tax":18600,"rounding":"whole-shekel source; these figures are exact"},
+    {"source":"annual-guide-2025 PDF99 printed97","year":2025,"income":10000,"initial10Tax":1000,"initial31Tax":3100,"rounding":"whole-shekel source; these figures are exact"},
+    {"source":"annual-guide-2025 PDF98 printed96","year":2025,"income":560280,"initial10TaxPrinted":153401,"initial31TaxPrinted":185327,"initial10TaxExact":153400.8,"initial31TaxExact":185326.8,"rounding":"published cumulative table rounds to whole shekels; preserve raw arithmetic"}
+  ],
+  "constructedOrdinary": [
+    {"year":2025,"earned":0,"passive":60000,"age60DuringYear":false,"earnedTax":0,"passiveTax":18600,"taxBeforeCredits":18600},
+    {"year":2025,"earned":0,"passive":60000,"age60DuringYear":true,"earnedTax":0,"passiveTax":6000,"taxBeforeCredits":6000},
+    {"year":2025,"earned":100000,"passive":100000,"age60DuringYear":false,"earnedTax":10635.2,"passiveTax":31000,"taxBeforeCredits":41635.2},
+    {"year":2025,"earned":100000,"passive":100000,"age60DuringYear":true,"earnedTax":10635.2,"passiveTax":19438.8,"taxBeforeCredits":30074},
+    {"year":2025,"earned":200000,"passive":120000,"age60DuringYear":false,"earnedTax":30074,"passiveTax":39228.8,"taxBeforeCredits":69302.8},
+    {"year":2026,"earned":100000,"passive":150000,"age60DuringYear":true,"earnedTax":10635.2,"passiveTax":31176.8,"taxBeforeCredits":41812},
+    {"year":2026,"earned":280000,"passive":60000,"age60DuringYear":false,"passiveTax":20152,"formula":"21200*0.31 +38800*0.35; passive high-band capacity is reduced by earned income"}
+  ],
+  "constructedAdditionalTaxBeforeRelief": [
+    {"label":"No-expense special route; passive rent remains capital source even at60","year":2026,"otherEarned":100000,"rentalBase":800000,"totalBase":900000,"capitalBase":800000,"general":5353.2,"capital":1568.8,"sum":6922,"special10Tax":80000},
+    {"label":"Ordinary rent after100000 verified costs","year":2026,"otherEarned":100000,"rentalBase":700000,"totalBase":800000,"capitalBase":700000,"general":2353.2,"capital":0,"sum":2353.2},
+    {"label":"Special route after90000 independently allowed122f deduction; statutory-base inference, not official worked example","year":2026,"otherEarned":100000,"rentalBase":710000,"totalBase":810000,"capitalBase":710000,"general":2653.2,"capital":0,"sum":2653.2,"special10Tax":71000}
+  ],
+  "constructedCreditDifference": [
+    {"label":"One verified general ordinary-tax credit, alternative scenarios, no earned income","year":2026,"age60DuringYear":true,"rentalBase":60000,"verifiedGeneralCredit":6534,"baselineTaxBeforeCredits":0,"baselineCreditUsed":0,"withRentTaxBeforeCredits":6000,"withRentCreditUsed":6000,"incrementAfterGeneralCredit":0,"special10RouteTaxBeforeAdditional":6000},
+    {"label":"Restricted earned-only credit is not entered as general rental credit","assertion":"Do not reuse unused child/study/discharge/locality/shift credit automatically against passive rental or122 tax."}
+  ]
+}

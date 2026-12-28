@@ -1,0 +1,69 @@
+{
+  "checked": "2026-11-22",
+  "references": [
+    {
+      "id": "registryguide2022",
+      "title": "Tax Authority 2022 guide (reproduced)",
+      "url": "https://claltax.com/wp-content/uploads/2023/02/Guides_IncomeTax_da-2022.pdf",
+      "page": 79,
+      "printedPage": 77,
+      "readScope": "Item 6(a) gives 2022 first-year caps of NIS 8,200 for a cash register, NIS 5,200 for a travel-ticket machine and NIS 11,800 for a portable terminal. Excess cost is split over four subsequent years. Item 6(b) gives NIS 2,400 for a direct connection and NIS 6,000 for approved software, both for the 2022 payment year."
+    },
+    {
+      "id": "gazette7069",
+      "title": "Gazette 7069 (reproduced)",
+      "url": "https://olaw.org.il/takanot/takanot-7069.pdf",
+      "page": 4,
+      "printedPage": 506,
+      "readScope": "The amendment inserts the 2011 row. The three columns give NIS 7,900 for a cash register, NIS 5,100 for a travel-ticket machine and NIS 11,400 for a portable terminal."
+    },
+    {
+      "id": "gazette7211",
+      "title": "Gazette 7211 (reproduced)",
+      "url": "https://olaw.org.il/takanot/takanot-7211.pdf",
+      "page": 8,
+      "printedPage": 622,
+      "readScope": "The amendment inserts the 2012 row. The three columns give NIS 8,100 for a cash register, NIS 5,100 for a travel-ticket machine and NIS 11,600 for a portable terminal. The Gazette was published in January 2013."
+    },
+    {
+      "id": "registryguide2020",
+      "title": "Tax Authority 2020 guide (reproduced)",
+      "url": "https://claltax.com/wp-content/uploads/2021/08/Guides_IncomeTax_da2020.pdf",
+      "page": 75,
+      "printedPage": 74,
+      "readScope": "The guide names 2020 and gives NIS 2,400 for a direct state connection and NIS 6,000 for approved registry data security software. The guide lists NIS 11,900 for a portable terminal."
+    },
+    {
+      "id": "registryguide2021",
+      "title": "Tax Authority 2021 guide (reproduced)",
+      "url": "https://www.capitax.co.il/Attachments/da_2021.pdf",
+      "page": 77,
+      "printedPage": 77,
+      "readScope": "The guide names 2021 and gives NIS 2,400 for a direct state connection and NIS 6,000 for approved registry data security software. The guide lists NIS 8,200 for a register, NIS 5,200 for a travel-ticket machine and NIS 11,800 for a portable terminal."
+    },
+    {
+      "id": "registryguide2023",
+      "title": "Tax Authority 2023 guide (reproduced)",
+      "url": "https://claltax.com/wp-content/uploads/2024/03/Guides_IncomeTax_da-2023.pdf",
+      "page": null,
+      "printedPage": 77,
+      "readScope": "The guide names 2023 and gives NIS 2,400 for a direct state connection and NIS 6,000 for approved registry data security software. The three equipment amounts in item 6(a) agree with Gazette 10987. The guide footnote mentions 2021, and the table in the Gazette expressly names 2023."
+    },
+    {
+      "id": "gazette9014",
+      "title": "Gazette 9014 (reproduced)",
+      "url": "https://www.haimasher.com/Media/Uploads/3jr.pdf",
+      "page": 1,
+      "printedPage": 1036,
+      "readScope": "The Gazette page issued 24 December 2020 adds the 2020 schedule row. It gives NIS 8,200 for a cash register, NIS 5,200 for a ticket machine and NIS 11,800 for a portable terminal."
+    },
+    {
+      "id": "new-shekel-currency-law",
+      "title": "New Shekel Currency Law, 1985",
+      "url": "https://fs.knesset.gov.il/%5C11%5Claw%5C11_lsr_210449.PDF",
+      "page": 1,
+      "printedPage": 216,
+      "readScope": "Section 2 sets the 1,000-to-1 conversion. Sections 4 and 5 set the statutory accounting changeover and provide for a possible later date by notice."
+    }
+  ]
+}

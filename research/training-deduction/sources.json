@@ -1,0 +1,173 @@
+{
+  "checkedOn": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "hosting": "official-hosted consolidation",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Personally visually inspected PDF23 and34; relevant53A text on49 and47/47A extracts read; structured17(5A),9(16B),47definitions,53A,87D read separately. No whole-Ordinance review."
+    },
+    {
+      "path": "dist/legal/ordinance.json",
+      "url": null,
+      "hosting": "unofficial structured transcription",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "Read bounded17(5A),9(16B) and relevant9(16A)account cross-references,47definitions,47A,53A,87D(a). Not an independent official publication."
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "hosting": "official original retained shared source",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Personally visually inspected entire PDF61/printed59; read relevant business-field discussion PDF29, training withdrawal discussion PDF42, summary PDF92, bounded searches/read excerpts PDF31/32 and pension sections. Not a whole-guide review."
+    },
+    {
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "hosting": "official original retained shared source",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "Read and visually inspected PDF12 current adjusted-amount table. No whole-booklet review in this task."
+    },
+    {
+      "path": "research/training-deduction/annual-deductions-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "hosting": "official original captured",
+      "bytes": 652237,
+      "sha256": "c86ad63b6ed736bb8429dcc7049f94533325dc27a26267aa8fd58590224e7066",
+      "readScope": "Read and visually inspected PDF12 annual table:293397/188544/20566. No whole-booklet review."
+    },
+    {
+      "path": "research/training-deduction/professional-division-2018.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/tax-professionaldivision/he/%D7%97%D7%98%D7%99%D7%91%D7%94%20%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99%D7%AA%202018.pdf",
+      "hosting": "official original captured",
+      "bytes": 1677593,
+      "sha256": "66c92bfd383fd9b175b43650c3fdb908a17189ac971bc96c81ce5e9f900d5da3",
+      "readScope": "Read training-regulation2(5)discussion PDF99/printed98 and visually inspected that page; read related employer-deposit explanation onPDF96. Historical procedural/rate corroboration, not current2026threshold evidence or whole report review."
+    },
+    {
+      "path": "research/training-deduction/expenses-amendment-2018-gazette-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/02092018.pdf",
+      "hosting": "third-party-hosted original Gazette page",
+      "bytes": 114870,
+      "sha256": "4e04b532aee0f554e0c77e65220e56f133e2e5f19f3f0a0d9ee9befe7e118e09",
+      "readScope": "Read/extracted and visually inspected the sole page, KT8067page2762published2September2018; sectiondeletes2.5%prerequisite inregulation2(5),commences1January2017. Mirror is not represented as official hosting."
+    },
+    {
+      "path": "research/training-deduction/expenses-regulations-wikisource.html",
+      "url": "https://he.wikisource.org/wiki/תקנות_מס_הכנסה_(ניכוי_הוצאות_מסויימות)",
+      "hosting": "unofficial current transcription",
+      "bytes": 105225,
+      "sha256": "25b4e2b90f090f0aa0dcc22095c00bce400b1dd70bacf7ba1b83ff0c2bd5e0f5",
+      "readScope": "Read regulation2(5)and relevant definitions only; no full source/amendment-chain certification. Current guide supplies explicit mixed-income arithmetic."
+    },
+    {
+      "path": "research/training-deduction/reserve-deposits-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-050824-1/he/IncomeTax_IncomeTaxRepresentInfo_represent-info-050824-1.pdf",
+      "hosting": "official original captured",
+      "bytes": 552762,
+      "sha256": "d900a6c5d975180d2bd4a1a8bc7b3f74ac273e5fe9381a50f4c20c9444ad2029",
+      "readScope": "Personally read extracted text of all3pages, visually compared first page; exact53A/9(16B)etc references confirmed against original rather than webOCR. Historical2023/24scheme only."
+    },
+    {
+      "path": "research/training-deduction/form159c.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/itc-159-c/he/IncomeTax_159c.pdf",
+      "hosting": "official original captured",
+      "bytes": 297120,
+      "sha256": "6962282236368755c3d8806ef0956cc3e987d44b4352fa2fa7be0d592250a66c",
+      "readScope": "Read entire one-page original via extraction; actual revised8.2024heading, declarations, both-return attachment and anti-duplicate conditions. No form completed/submitted."
+    },
+    {
+      "path": "research/training-deduction/amendment273-gazette.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_4730155.pdf",
+      "hosting": "official final Gazette captured",
+      "bytes": 105319,
+      "sha256": "a6096c9962ba476d5cdfa1a504e5f80d24859ebb038b6ca4e8b9782149581f13",
+      "readScope": "Read both-page extraction and visually inspected operative PDF2/page1124; final53A and section2 commencement/applicability/requestwindow. Not a proposal or press-release substitute."
+    },
+    {
+      "path": "research/training-deduction/guide-061.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 417121,
+      "sha256": "b99d9ed2ae6ca5e26301c716ee76aca361c962f19c686db0c1ab282bd26b5a29",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    },
+    {
+      "path": "research/training-deduction/payroll-012.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 171201,
+      "sha256": "9e37494822b886e4e6c5684350a9aa46e44d0139fdc16dc0fba398b5c37c9e55",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    },
+    {
+      "path": "research/training-deduction/annual2025-012.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 147843,
+      "sha256": "6bd6557ec303fbbdd6cda4a6c457f4b65364690fadb833cb40af45d5b9a5fa49",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    },
+    {
+      "path": "research/training-deduction/report-099.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 221790,
+      "sha256": "5f4cf050b93f233a5691889137533a85a3102c939e96d53299e6f5cd14838b82",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    },
+    {
+      "path": "research/training-deduction/amendment-001.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 139234,
+      "sha256": "814afca865a34b8169fa48722412ef7c32409f9f0170fdbc8110e147d609f333",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    },
+    {
+      "path": "research/training-deduction/amendment273-002.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 241213,
+      "sha256": "1309b4b89c2af2b5bd0b174c2eee130788f0b2286090b85d4fd797c4e78ce80b",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    },
+    {
+      "path": "research/training-deduction/reserve-deposits-001.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 332479,
+      "sha256": "3443a8ba236737b14f9cde0ba0cbf738705e24e16c0593d12737eb7b7958f633",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    },
+    {
+      "path": "research/training-deduction/law-023.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 374558,
+      "sha256": "d31c5fc1d63a9cfffe105c13243db06599c382b41ec7b7ca3cdb1927e1f56629",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    },
+    {
+      "path": "research/training-deduction/law-034.png",
+      "url": null,
+      "hosting": "derived proof image",
+      "bytes": 333870,
+      "sha256": "051a6262a9a5888dfa0be9a5d9d7b927d0620c90b42fb37b7423225e318b75ff",
+      "readScope": "Personally visually inspected rendered page; source/document scope described above."
+    }
+  ],
+  "unofficialRegulationRevision": "2987393",
+  "accessNotes": [
+    "Initial sandbox shell DNS failed; authorized escalated downloads retained actual originals.",
+    "Webreader403 for some official PDFs does not mean the captured PDFs were inaccessible.",
+    "Wikisource and Gazette mirror are labelled separately from official originals.",
+    "No complete global17(5A)/47/47Aordering or whole-amendment-chain review established."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette4620",
+      "title": "1984 debt indexation exemption order · Gazette 4620",
+      "url": "https://olaw.org.il/takanot/takanot-4620.pdf",
+      "path": "research/legal-resolution-debt-indexation/gazette4620.pdf",
+      "readScope": "PDF 4–6 (printed 1322–1324). Definitions, original exemptions and commencement.",
+      "capture": "Original Gazette scan. Relevant pages inspected visually.",
+      "bytes": 662544,
+      "sha256": "18f7ff517a0ce766800f8be34d10e5933fa74456d544bf9de63b1a4452d8b449"
+    },
+    {
+      "id": "gazette4853",
+      "title": "1985 amendment to cooperative balance relief · Gazette 4853",
+      "url": "https://olaw.org.il/takanot/takanot-4853.pdf",
+      "path": "research/legal-resolution-debt-indexation/gazette4853.pdf",
+      "readScope": "PDF 5 (printed 1875). Replaced opening qualification for the specified tax year.",
+      "capture": "Original Gazette scan. Relevant pages inspected visually.",
+      "bytes": 318595,
+      "sha256": "f80c44f67ca8f8bc19db2a6948d8b7a053c4d5e9ff3e96bac516cafd099e37d3"
+    },
+    {
+      "id": "gazette4968",
+      "title": "1986 amendment to the 1985 cooperative amendment · Gazette 4968",
+      "url": "https://olaw.org.il/takanot/takanot-4968.pdf",
+      "path": "research/legal-resolution-debt-indexation/gazette4968.pdf",
+      "readScope": "PDF 9 (printed 1429). Extended the wording from tax year 1986.",
+      "capture": "Original Gazette scan. Relevant pages inspected visually.",
+      "bytes": 722633,
+      "sha256": "832fa65d204f7c142476345b8d99ab389972afeb4d0612e44a084a87cc3e26ac"
+    },
+    {
+      "id": "gazette5055",
+      "title": "1987 retirement-home deposit amendment · Gazette 5055",
+      "url": "https://olaw.org.il/takanot/takanot-5055.pdf",
+      "path": "research/legal-resolution-debt-indexation/gazette5055.pdf",
+      "readScope": "PDF 2–3 (printed 1342–1343). Added paragraph (9).",
+      "capture": "Original Gazette scan. Relevant pages inspected visually.",
+      "bytes": 898646,
+      "sha256": "bcfa33e32fdd454fb8b3716cb1c2ebfce4b343d6b1c4fe45a54dc17e256e6a93"
+    },
+    {
+      "id": "gazette6676",
+      "title": "2008 cooperative balance amendment · Gazette 6676",
+      "url": "https://olaw.org.il/takanot/takanot-6676.pdf",
+      "path": "research/legal-resolution-debt-indexation/gazette6676.pdf",
+      "readScope": "PDF 6 (printed 930). Replaced opening eligibility from tax year 2008.",
+      "capture": "Original Gazette scan. Relevant pages inspected visually.",
+      "bytes": 202391,
+      "sha256": "4f552d318a151a88ffcc1f1a93c816b0996d5cb37754f209dd388a33cd46b516"
+    },
+    {
+      "id": "gazette5917",
+      "title": "1998 controlling-shareholder balance regulations · Gazette 5917",
+      "url": "https://olaw.org.il/takanot/takanot-5917.pdf",
+      "path": "research/legal-resolution-debt-indexation/gazette5917.pdf",
+      "readScope": "PDF 3–4 (printed 1097–1098). Definitions, calculation, conditions, commencement and transition.",
+      "capture": "Original Gazette scan. Relevant pages inspected visually.",
+      "bytes": 964656,
+      "sha256": "1186e8430ccce7691fdf4f7a229499ff8c33dde2ecd75ddad01e7fc9445642ca"
+    },
+    {
+      "id": "guide2025",
+      "title": "Tax Authority 2025 individual return guide",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "readScope": "PDF 55 (printed 53), sections 4 and 5. Private loans and shareholder balance treatment.",
+      "capture": "Official guide PDF. Relevant page inspected visually.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "renderedProofs": []
+}

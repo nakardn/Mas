@@ -1,0 +1,169 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "research/trusts/circular03-2016.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-03-2016/he/Policy_IncomeTaxProfessionalInst_hor%203.16.pdf",
+      "date": "2016-08-09",
+      "hosting": "official",
+      "pages": 55,
+      "readPages": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        16,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        50,
+        52,
+        53
+      ],
+      "bytes": 786159,
+      "sha256": "4cc1ff07a02c47ca6efb871860d8106f3a4ca758a4ffc84f795e4f62b9633062"
+    },
+    {
+      "file": "research/trusts/amendment272-gazette-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/07042024.pdf",
+      "date": "2024-04-07",
+      "hosting": "third-party-mirror-of-original-gazette",
+      "pages": 3,
+      "readPages": [
+        1,
+        2,
+        3
+      ],
+      "bytes": 73813,
+      "sha256": "234cbaf68c90b71538b37f0d81420adbd50b3ced118efae6d8f1fee3d768c81e"
+    },
+    {
+      "file": "research/trusts/form1327-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1327/he/Service_Pages_Income_tax_annual-report-2024_its1327-2024.pdf",
+      "date": "2024-tax-year",
+      "hosting": "official",
+      "pages": 2,
+      "readPages": [
+        1
+      ],
+      "bytes": 463475,
+      "sha256": "42ca65cfce9501d490f6df49bea3eba926407afab745e64a9982efc6fef36bb9"
+    },
+    {
+      "file": "research/trusts/form147.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc152/he/Service_Pages_Income_tax_itc147.pdf",
+      "date": "2015-09-template",
+      "hosting": "official",
+      "pages": 2,
+      "readPages": [
+        1,
+        2
+      ],
+      "bytes": 345684,
+      "sha256": "f9973c5c749a591bc0845d8428348af16b8e50b4a0ae57a2133bb8ee4b00a210"
+    },
+    {
+      "file": "research/trusts/form143.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1327/he/Service_Pages_Income_tax_itc143.pdf",
+      "date": "2014-12-template",
+      "hosting": "official",
+      "pages": 2,
+      "readPages": [
+        1,
+        2
+      ],
+      "bytes": 276693,
+      "sha256": "6d069ce0cd6660505d1a54b30c87ed48ecb27beb35cdd3c5ebc33f77b7dae4e2"
+    },
+    {
+      "file": "research/trusts/form148.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1327/he/Service_Pages_Income_tax_itc_148e.pdf",
+      "date": "2014-03-template",
+      "hosting": "official",
+      "pages": 2,
+      "readPages": [
+        1
+      ],
+      "bytes": 57912,
+      "sha256": "ea5c4c16226e19a274eee7411403e37cadef025b0ae7e0cacc1009d0483dee76"
+    },
+    {
+      "file": "research/trusts/form151h.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1327/he/Service_Pages_Income_tax_itc_151he.pdf",
+      "date": "2014-03-template",
+      "hosting": "official",
+      "pages": 4,
+      "readPages": [
+        1
+      ],
+      "bytes": 69524,
+      "sha256": "1f7548447aa5afe4b38be0876ca5def7d8a3c3704272e1b4283367e4f407984c"
+    },
+    {
+      "file": "research/trusts/form142.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1327/he/Service_Pages_Income_tax_itc_142e.pdf",
+      "date": "older-linked-template",
+      "hosting": "official",
+      "pages": 2,
+      "readPages": [
+        2
+      ],
+      "bytes": 58367,
+      "sha256": "5f540b462ce06a9c070a6059456a4b386e7e56a53b6a2085b935efa9d4fa383b"
+    }
+  ],
+  "officialConsolidation": {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "readPages": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "scope": "All current trust chapter text read and rendered; scoped principles/checkpoints compared, not complete legal review."
+  },
+  "metadataNotes": [
+    "Circular3/2016 PDF metadata Title retains draft wording; actual rendered dated cover identifies Circular3/2016 of9Aug2016. Search title is not substituted for visible document content.",
+    "Only listed circular pages were read fully; page51 partially read. All55 pages captured, not all reviewed.",
+    "Form1327 service latest displayed year is2024; older supplementary templates retain historic years/wording.",
+    "Captured Form1327 says beneficiary assets exceed500000 while current statutory131 wording is inclusive. No filing exemption calculated.",
+    "151H PDF has4 pages though printed page numbering says3; only p1 visually reviewed for this increment."
+  ],
+  "services": [
+    {
+      "url": "https://www.gov.il/he/service/itc1327",
+      "purpose": "Trustee return/supplement inventory; currently2024"
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc152",
+      "purpose": "Trust registration"
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc153",
+      "purpose": "Asset-holding company notice"
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc154",
+      "purpose": "Relatives-trust route notice"
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc-144",
+      "purpose": "Representative settlor/beneficiary choice"
+    }
+  ],
+  "calculationScope": "One verified ordinary2026 relatives-trust foreign cash event using post2013 untaxed profit first and proportionate proven capital. Separate existing valid25% designated taxable-income component. No eligibility/election, historical transitions, previously taxed designated distributions, Israeli income, credits/losses/newcomer/additional tax or final tax.",
+  "sourceConflicts": [
+    "75H1(i) printed cross-reference to(d)(1) rather than substantive distribution charge(d)(2) retained.",
+    "2016 circular predates amendment272 with2026-cohort changes and2025annual disclosures; original amendment captured with its transition.",
+    "Current04/2026 p4includes designated25% trust route in Form150 and footnote6excludes ordinary30% distribution route from that annex only.",
+    "Full regulations, foreign credits, losses, historic basis/step-up and remaining circular sections pending."
+  ]
+}

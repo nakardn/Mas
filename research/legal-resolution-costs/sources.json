@@ -1,0 +1,1031 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette3769",
+      "title": "Gazette3769 · disclosed third-party reproduction",
+      "path": "dist/legal/evidence/lease-payments-1977.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-3769.pdf",
+      "readScope": "PDF3/printed85lease rules1–7; PDF4/printed86protected-building additional depreciation; PDF5/printed87original protected-premises deductions. Cover visually read. Other instruments not reviewed.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 544641,
+      "sha256": "6ab51ffb5d5fbbbeb7b3be2905b18077a3569b4ba59c48638f0ecb6af8e96960"
+    },
+    {
+      "id": "gazette3830",
+      "title": "Gazette3830 · disclosed third-party reproduction",
+      "path": "research/capital-cost-rules/gazette-3830.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-3830.pdf",
+      "readScope": "PDF5/printed969lower instrument1978protected-premises amendment; cover read. Unrelated upper instrument not substantive scope.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 571537,
+      "sha256": "f7a7a16943aa9d954f185c0b091e73d98c826f9aeb4781f9793a116014e91192"
+    },
+    {
+      "id": "gazette4006",
+      "title": "Gazette4006 · disclosed third-party reproduction",
+      "path": "research/capital-cost-rules/gazette-4006.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-4006.pdf",
+      "readScope": "Cover only: Gazette4006dated19July1979,printedcontents1606onward. Wrong target of locator labelled2000p103; not a2000lease-amendment source.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 547219,
+      "sha256": "131b77fb0cd88719b3ede2651bade74c1394d48378e11063a53bef32ebbbee1e"
+    },
+    {
+      "id": "gazette4237",
+      "title": "Gazette4237 · disclosed third-party reproduction",
+      "path": "research/capital-cost-rules/gazette-4237.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-4237.pdf",
+      "readScope": "PDF13/printed1031lower instrument1981protected-premises amendment; cover read. Upper1981advance-order not a current preset.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 592182,
+      "sha256": "e8720bf4f5cdc00d6c99dd70e2bffdbe16aa9211644d339715380862fa426a94"
+    },
+    {
+      "id": "gazette4618",
+      "title": "Gazette4618 · disclosed third-party reproduction",
+      "path": "research/capital-cost-rules/gazette-4618.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-4618.pdf",
+      "readScope": "PDF5–8/printed1291–1294original1984replanting regulations1–8and annex declarations visually read; cover read.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 978866,
+      "sha256": "c3e2edeb60b64a80da2a2b3e8130daa25fbe32a36d7d02a3dbe8d2ad0adf6775"
+    },
+    {
+      "id": "gazette4730",
+      "title": "Gazette4730 · disclosed third-party reproduction",
+      "path": "research/capital-cost-rules/gazette-4730.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-4730.pdf",
+      "readScope": "PDF8/printed344lower instrument1984protected-premises amendment; cover read. Upper foreign-equity instrument not substantive scope.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 314669,
+      "sha256": "623c31eece7107030ad49f072a3ce5981a1d08b7965c09de741191702c718cae"
+    },
+    {
+      "id": "gazette4956",
+      "title": "Gazette4956 · disclosed third-party reproduction",
+      "path": "research/capital-cost-rules/gazette-4956.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-4956.pdf",
+      "readScope": "PDF4/printed1176entire1986protected-premises amendment and transition; cover read.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 458933,
+      "sha256": "a49c73b3738d40348170aede8ab91d2fedd60326cd616b365123d370f9121840"
+    },
+    {
+      "id": "gazette5004",
+      "title": "Gazette5004 · disclosed third-party reproduction",
+      "path": "research/capital-cost-rules/gazette-5004.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-5004.pdf",
+      "readScope": "PDF2–3/printed406–407replanting amendment provisions and1986tax-year commencement visually read; cover read. Other instruments not substantive scope.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 738394,
+      "sha256": "9fc76aca246a63b53da7aa1e5cc47ef52587586f17906dd5b310a10bfee4b5fa"
+    },
+    {
+      "id": "gazette5332",
+      "title": "Gazette5332 · disclosed third-party reproduction",
+      "path": "research/capital-cost-rules/gazette-5332.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-5332.pdf",
+      "readScope": "PDF5/printed523lower1991replanting amendment; cover read. Upper savings instrument not substantive scope.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 303666,
+      "sha256": "506e66070a24b8056182a74d1f01b677f37368e8bf105eaf252e83bf4932e158"
+    },
+    {
+      "id": "replanting-finance-committee-1991",
+      "title": "Knesset Finance Committee minutes 355 · 14 January 1991",
+      "path": "dist/legal/evidence/replanting-finance-committee-1991.pdf",
+      "url": "https://fs.knesset.gov.il//12/Committees/12_ptv_460421.PDF",
+      "readScope": "PDF 15, explanation by the Income Tax Commissioner and committee approval of the amendment.",
+      "capture": "Official Knesset PDF, located through CommitteeSessionID 2049735 in the Knesset API.",
+      "bytes": 778906,
+      "sha256": "76ddaaf9eec070f4631420214c48544cf6e88b28aa877175d9be8e58ad1d51f0"
+    },
+    {
+      "id": "gazette6022",
+      "title": "Gazette6022 · disclosed third-party reproduction",
+      "path": "dist/legal/evidence/lease-payments-2000.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-6022.pdf",
+      "readScope": "PDF6/printed370middle instrument2000lease amendmentno2; cover read. PDF7printed371is unrelated and not used as lease law.",
+      "capture": "Actual Gazette-page scan captured from third-party mirror; no matching official-hosted-byte authentication or complete later-law audit. No extractable text layer; rendered-page reading supplies substantive evidence.",
+      "bytes": 248923,
+      "sha256": "87caa170d4f9df9c09bc37f0d8bb9192253d236af8ca15c572ddd6d9113111b3"
+    },
+    {
+      "id": "guide2025",
+      "title": "Tax Authority2025annual guide · lease fees and protected-premises deductions",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF38/printed36 and PDF81/printed79 visually and text read; PDF84selectedprotected-premisestext extracted as locator only. Other adjacent regimes not newly reviewed. PDF79/printed77 hire-purchase conditions and PDF82/printed80 registry expenses were also reviewed visually. Item 6(a) on the same page was reviewed for device deductions.",
+      "capture": "Previously captured official-hosted PDF reused and rehashed.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "locator",
+      "title": "Wikisource lease-rule locator · not legal authority",
+      "path": "research/capital-cost-rules/lease-locator.html",
+      "url": "https://he.wikisource.org/wiki/כללי_מס_הכנסה_(ניכוי_דמי_חכירה)",
+      "readScope": "Only publication-reference anchor labels/targets inspected; actual law findings use separately captured Gazette scans.",
+      "capture": "Locator HTML retained to reproduce its2000p103label pointing to Gazette4006from1979; not treated as official publication or current-law certificate.",
+      "bytes": 69106,
+      "sha256": "85f4e857b3908d6303b6df8bf0f9bf9f580684fdddd26809a1e2648c5df092a2"
+    },
+    {
+      "id": "replanting-btl",
+      "title": "Replanting regulations · National Insurance Institute consolidated copy",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100023.pdf",
+      "readScope": "PDF pages 1–2 visually reviewed for rules 1–8 and the amendment footnote. Consolidated PDF metadata dates to 2012.",
+      "capture": "Official-hosted consolidation. Its rule 3(2) differs from the retained original amendment.",
+      "path": "dist/legal/evidence/replanting-consolidated.pdf",
+      "bytes": 79628,
+      "sha256": "b9ed610d0e9ea72f531c06ec09aa970992fa58f623f79a8dba3d69370779fc76"
+    },
+    {
+      "id": "gazette5190",
+      "title": "Gazette 5190 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-5190.pdf",
+      "readScope": "PDF2/printed898. Original computer-connection regulations 1–3.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-5190.pdf",
+      "bytes": 758670,
+      "sha256": "a9b466366f2a93b176d90d374f8e96d6d93d452a6250bfef19674468412cfc96"
+    },
+    {
+      "id": "gazette5221",
+      "title": "Gazette 5221 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-5221.pdf",
+      "readScope": "PDF2–3/printed1466–1467. Original hire-purchase regulations 1–9.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-5221.pdf",
+      "bytes": 623659,
+      "sha256": "d2216f99090383f2c49ab1d047cab702a038d14a4f71cab266c96d3cacef0bb0"
+    },
+    {
+      "id": "gazette5322",
+      "title": "Gazette 5322 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-5322.pdf",
+      "readScope": "PDF3/printed413. Amendment adding approved security software and separate ceilings.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-5322.pdf",
+      "bytes": 931842,
+      "sha256": "d16f8b9a57c6693e034ae793af320d960dee7e81746eb3abf8ff85d42937f935"
+    },
+    {
+      "id": "gazette5346",
+      "title": "Gazette 5346 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-5346.pdf",
+      "readScope": "PDF14–15/printed796–797. Original annual amount tables and effective-year rule.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-5346.pdf",
+      "bytes": 545943,
+      "sha256": "9aeb08ca5d85f9c5d5a35eb2206f57b65afb2e62d3e715c67c2f6f81e8a16da0"
+    },
+    {
+      "id": "gazette5686",
+      "title": "Gazette 5686 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-5686.pdf",
+      "readScope": "PDF3–4/printed1547–1548. Amendment removing hire-purchase regulation 6(1) effective 1 January 1995.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-5686.pdf",
+      "bytes": 470096,
+      "sha256": "707f105be35e7de9ab742dbdfcdbb8115fe2c73cf8737db46a42805b8ee21cf1"
+    },
+    {
+      "id": "gazette6544",
+      "title": "Gazette 6544 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-6544.pdf",
+      "readScope": "PDF15/printed379. 2006 annual limits.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-6544.pdf",
+      "bytes": 196638,
+      "sha256": "aa142d0963ae6a7d3470146f5f0fd7c76c9d94e315c437585613ae141ee17570"
+    },
+    {
+      "id": "gazette6623",
+      "title": "Gazette 6623 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-6623.pdf",
+      "readScope": "PDF8/printed116. 2007 annual limits.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-6623.pdf",
+      "bytes": 169969,
+      "sha256": "d0e1c04c2675e822d41ff2c9be82a6fde24c22963c3c4a922239eba1c7847f7b"
+    },
+    {
+      "id": "gazette6676",
+      "title": "Gazette 6676 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-6676.pdf",
+      "readScope": "PDF4/printed928. Amendment to hire-purchase user categories for use periods starting from 1 January 2008.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-6676.pdf",
+      "bytes": 202391,
+      "sha256": "4f552d318a151a88ffcc1f1a93c816b0996d5cb37754f209dd388a33cd46b516"
+    },
+    {
+      "id": "gazette6724",
+      "title": "Gazette 6724 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-6724.pdf",
+      "readScope": "PDF15/printed131. 2008 annual limits.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-6724.pdf",
+      "bytes": 603161,
+      "sha256": "a3945839ab892c302384563c6f4b0287fe819779ac4021781c5ddda0148f6866"
+    },
+    {
+      "id": "gazette6822",
+      "title": "Gazette 6822 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-6822.pdf",
+      "readScope": "PDF4/printed100. 2009 annual limits.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-6822.pdf",
+      "bytes": 171444,
+      "sha256": "3d69db3c651d874410820fd27cc6b7bc405a134ab2b33f82d05c20116a0f81c6"
+    },
+    {
+      "id": "gazette7023",
+      "title": "Gazette 7023 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-7023.pdf",
+      "readScope": "PDF7/printed1259. 2010 annual limits.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-7023.pdf",
+      "bytes": 386708,
+      "sha256": "e6236845f58ae6cb24fcda67474d1f8970f4a2053671b686d43b7d6fe233f9c6"
+    },
+    {
+      "id": "gazette7068",
+      "title": "Gazette 7068 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-7068.pdf",
+      "readScope": "PDF3/printed497. 2011 annual limits.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. Matching official-hosted bytes and a complete later-law chain were not established.",
+      "path": "research/section20-equipment/gazette-7068.pdf",
+      "bytes": 227609,
+      "sha256": "be0be74f439597d8cf0f5ca7a65df84942a316d008d4cb67f4ab2391213bf833"
+    },
+    {
+      "id": "registryguide2024",
+      "title": "Tax Authority annual guide for 2024 · registry expenses",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2024.pdf",
+      "readScope": "PDF78–79/printed76–77, item 6(b). Both tax-year labels and ceilings were read visually. Item 6(a) on PDF78 was also reviewed for device deductions.",
+      "capture": "Full PDF captured directly from gov.il.",
+      "path": "research/section20-equipment/guide-2024.pdf",
+      "bytes": 8300241,
+      "sha256": "80dea8571f7241a89fe9d6bc59b1716302eb15dfb8c9cd7bb6505228539a93bc"
+    },
+    {
+      "id": "hirepurchasebtl",
+      "title": "National Insurance Institute consolidated hire-purchase regulations",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100024.pdf",
+      "readScope": "PDF1–2. Regulations 1–9 and the cited 1995 and 2008 amendments were read visually.",
+      "capture": "Full consolidated PDF captured from btl.gov.il. The latest amendment cited in this copy is the 2008 amendment.",
+      "path": "research/section20-equipment/hire-purchase-btl.pdf",
+      "bytes": 62922,
+      "sha256": "707e623d04b23204977eeb9f8139af565cabbeeced41811c9df30a380af1ec13"
+    },
+    {
+      "id": "gazette3286",
+      "title": "Gazette 3286 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-3286.pdf",
+      "readScope": "PDF2/printed752. Original 1975 device regulations 1–3.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. A full later-law chain was not established.",
+      "path": "research/initial-device-deduction/gazette-3286.pdf",
+      "bytes": 1011972,
+      "sha256": "32fac73e61c75f9f075bb09411561d8500abaf5fbc67fbe45fab7b74c486a25c"
+    },
+    {
+      "id": "gazette3419",
+      "title": "Device deduction amendment · Gazette 3419",
+      "url": "https://olaw.org.il/takanot/takanot-3419.pdf",
+      "path": "dist/legal/evidence/followup-costs-gazette3419.pdf",
+      "readScope": "PDF 2, 1975 cap and definition, printed p. 298.",
+      "capture": "Retained published Gazette scan from a third-party archive.",
+      "bytes": 566924,
+      "sha256": "b82b2c19e8309e41aa905a9eaa081da2c74761f7905a80a5c557549028c0b7c1"
+    },
+    {
+      "id": "gazette3620",
+      "title": "Device deduction amendment · Gazette 3620",
+      "url": "https://olaw.org.il/takanot/takanot-3620.pdf",
+      "path": "dist/legal/evidence/followup-costs-gazette3620.pdf",
+      "readScope": "PDF 3, 1976 addition of ticket machines, printed p. 375.",
+      "capture": "Retained published Gazette scan from a third-party archive.",
+      "bytes": 674309,
+      "sha256": "0878edfd9fe2b3caf0569e01e1a1e182f61e95181006df6582e1a89d3aee08de"
+    },
+    {
+      "id": "gazette3826",
+      "title": "Device deduction amendment · Gazette 3826",
+      "url": "https://olaw.org.il/takanot/takanot-3826.pdf",
+      "path": "dist/legal/evidence/followup-costs-gazette3826.pdf",
+      "readScope": "PDF 2, 16,000-pound cap and 1 April 1977 commencement, printed p. 874.",
+      "capture": "Retained published Gazette scan from a third-party archive.",
+      "bytes": 743770,
+      "sha256": "fde7af5021f06dd3721beea64869b342532954a360f6ea6dcda3e6f0600b262b"
+    },
+    {
+      "id": "gazette4075",
+      "title": "Device deduction amendment · Gazette 4075",
+      "url": "https://olaw.org.il/takanot/takanot-4075.pdf",
+      "path": "dist/legal/evidence/followup-costs-gazette4075.pdf",
+      "readScope": "PDF 2, 28,000-pound cap and 1 April 1979 purchase commencement, printed p. 728.",
+      "capture": "Retained published Gazette scan from a third-party archive.",
+      "bytes": 513362,
+      "sha256": "5e8a9562e5966d1b70a7ca483a427c96fe91146fb2e0af23caa156405850cce7"
+    },
+    {
+      "id": "equipment-currency-1980",
+      "title": "Shekel Currency Law · Gazette 970",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_208942.pdf",
+      "path": "dist/legal/evidence/equipment-shekel-currency-law-1980.pdf",
+      "readScope": "PDF 1–3, sections 2 and 12, equivalence and commencement.",
+      "capture": "Final published text retained from the Knesset.",
+      "bytes": 144756,
+      "sha256": "9fb29ac334120fdd6f6d86fc92a74696f76ab755378640379ea70220cbc54b89"
+    },
+    {
+      "id": "historical-ordinary-tax-year",
+      "title": "Ordinance Amendment 71 · Gazette 1197",
+      "url": "https://fs.knesset.gov.il/11/law/11_lsr_210522.pdf",
+      "path": "dist/legal/evidence/followup-procedure-tax-period-amendment71.pdf",
+      "readScope": "PDF 1, 5–6 and 9, sections 1, 30 and 35, calendar years and 1986 transition.",
+      "capture": "Final published text retained from the Knesset.",
+      "bytes": 419388,
+      "sha256": "653a906e7b7ca90c4bbabe3666639a58da0cc742b43ab5bfaf269de6d8f279f2"
+    },
+    {
+      "id": "gazette4291",
+      "title": "Gazette 4291 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-4291.pdf",
+      "readScope": "PDF3/printed311. 1981 amendment to the initial deduction regulations, schedule and first-lease route.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. A full later-law chain was not established.",
+      "path": "research/initial-device-deduction/gazette-4291.pdf",
+      "bytes": 728446,
+      "sha256": "3ea4a4d7e921f8bee603c1056aac57053ea8b1417478af522e3722c5850aedb4"
+    },
+    {
+      "id": "gazette4928",
+      "title": "Gazette 4928 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-4928.pdf",
+      "readScope": "PDF4/printed828. 1986 amendment no. 2, adding the 1985 new-shekel schedule row.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. A full later-law chain was not established.",
+      "path": "research/initial-device-deduction/gazette-4928.pdf",
+      "bytes": 310916,
+      "sha256": "02e5dfd4c66c27cf3a0836d34ebaad0dd6305d40008fd383b12c4cda0fab6fd7"
+    },
+    {
+      "id": "gazette5024",
+      "title": "Gazette 5024 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-5024.pdf",
+      "readScope": "PDF2/printed806. 1987 amendment no. 3, terminal definition and 1986 terminal column.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. A full later-law chain was not established.",
+      "path": "research/initial-device-deduction/gazette-5024.pdf",
+      "bytes": 838793,
+      "sha256": "9719bb6e77fe86f2d536116b7e8d5dbcefd3c457fa935ab1ad13afbd5e3df7f0"
+    },
+    {
+      "id": "gazette9862",
+      "title": "Gazette 9862 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-9862.pdf",
+      "readScope": "PDF2/printed1464. 2021 amendment and its row for tax year 2021.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. A full later-law chain was not established.",
+      "path": "research/initial-device-deduction/gazette-9862.pdf",
+      "bytes": 143050,
+      "sha256": "f79c6e45b105cfff79540a0923b4b5c46bcdeb3a1bf9162ac6bbf9ebdb936749"
+    },
+    {
+      "id": "gazette10987",
+      "title": "Gazette 10987 · disclosed third-party reproduction",
+      "url": "https://olaw.org.il/takanot/takanot-10987.pdf",
+      "readScope": "PDF2/printed898. 2023 amendment and its row for tax year 2023. Unrelated order below.",
+      "capture": "Published Gazette pages retained from a third-party archive and read visually. A full later-law chain was not established.",
+      "path": "research/initial-device-deduction/gazette-10987.pdf",
+      "bytes": 104903,
+      "sha256": "f38b33bd8357c30c2d58a4ab8c81bad01aa7ed6f6754a710c5cfc19523e8e256"
+    },
+    {
+      "id": "deviceregulations",
+      "title": "National Insurance Institute · consolidated 1975 cash register deduction regulations",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100054.pdf",
+      "readScope": "All three PDF pages. Regulation 1(a)–(d), regulation 2 and the full retained schedule, with footnote checks against selected actual amendments.",
+      "capture": "Full PDF captured from btl.gov.il. The footnote dates Gazette 10987 to 18 December 2024. Its published cover and page show 18 December 2023.",
+      "path": "research/initial-device-deduction/consolidated.pdf",
+      "bytes": 80119,
+      "sha256": "7c3513a54314e0d8e078397c1c7f6bb1001cc106a434ec825d70a8bed5540320"
+    },
+    {
+      "id": "registryguide2022",
+      "title": "Tax Authority 2022 guide (reproduced)",
+      "url": "https://claltax.com/wp-content/uploads/2023/02/Guides_IncomeTax_da-2022.pdf",
+      "readScope": "Item 6(a) gives 2022 first-year caps of NIS 8,200 for a cash register, NIS 5,200 for a travel-ticket machine and NIS 11,800 for a portable terminal. Excess cost is split over four subsequent years. Item 6(b) gives NIS 2,400 for a direct connection and NIS 6,000 for approved software, both for the 2022 payment year.",
+      "path": "research/legal-resolution-costs/equipment-schedule-source-notes.json",
+      "capture": "Dated research note based on the reproduced primary document. The fingerprint identifies the note.",
+      "bytes": 3669,
+      "sha256": "9501018cf490e8d159140908074ca865f0eae704c2ffd7c82dc05e21718d15ee"
+    },
+    {
+      "id": "gazette7069",
+      "title": "Gazette 7069 (reproduced)",
+      "url": "https://olaw.org.il/takanot/takanot-7069.pdf",
+      "readScope": "The amendment inserts the 2011 row. The three columns give NIS 7,900 for a cash register, NIS 5,100 for a travel-ticket machine and NIS 11,400 for a portable terminal.",
+      "path": "research/legal-resolution-costs/equipment-schedule-source-notes.json",
+      "capture": "Dated research note based on the reproduced primary document. The fingerprint identifies the note.",
+      "bytes": 3669,
+      "sha256": "9501018cf490e8d159140908074ca865f0eae704c2ffd7c82dc05e21718d15ee"
+    },
+    {
+      "id": "gazette7211",
+      "title": "Gazette 7211 (reproduced)",
+      "url": "https://olaw.org.il/takanot/takanot-7211.pdf",
+      "readScope": "The amendment inserts the 2012 row. The three columns give NIS 8,100 for a cash register, NIS 5,100 for a travel-ticket machine and NIS 11,600 for a portable terminal. The Gazette was published in January 2013.",
+      "path": "research/legal-resolution-costs/equipment-schedule-source-notes.json",
+      "capture": "Dated research note based on the reproduced primary document. The fingerprint identifies the note.",
+      "bytes": 3669,
+      "sha256": "9501018cf490e8d159140908074ca865f0eae704c2ffd7c82dc05e21718d15ee"
+    },
+    {
+      "id": "registryguide2020",
+      "title": "Tax Authority 2020 guide (reproduced)",
+      "url": "https://claltax.com/wp-content/uploads/2021/08/Guides_IncomeTax_da2020.pdf",
+      "readScope": "The guide names 2020 and gives NIS 2,400 for a direct state connection and NIS 6,000 for approved registry data security software. The guide lists NIS 11,900 for a portable terminal.",
+      "path": "research/legal-resolution-costs/equipment-schedule-source-notes.json",
+      "capture": "Dated research note based on the reproduced primary document. The fingerprint identifies the note.",
+      "bytes": 3669,
+      "sha256": "9501018cf490e8d159140908074ca865f0eae704c2ffd7c82dc05e21718d15ee"
+    },
+    {
+      "id": "registryguide2021",
+      "title": "Tax Authority 2021 guide (reproduced)",
+      "url": "https://www.capitax.co.il/Attachments/da_2021.pdf",
+      "readScope": "The guide names 2021 and gives NIS 2,400 for a direct state connection and NIS 6,000 for approved registry data security software. The guide lists NIS 8,200 for a register, NIS 5,200 for a travel-ticket machine and NIS 11,800 for a portable terminal.",
+      "path": "research/legal-resolution-costs/equipment-schedule-source-notes.json",
+      "capture": "Dated research note based on the reproduced primary document. The fingerprint identifies the note.",
+      "bytes": 3669,
+      "sha256": "9501018cf490e8d159140908074ca865f0eae704c2ffd7c82dc05e21718d15ee"
+    },
+    {
+      "id": "registryguide2023",
+      "title": "Tax Authority 2023 guide (reproduced)",
+      "url": "https://claltax.com/wp-content/uploads/2024/03/Guides_IncomeTax_da-2023.pdf",
+      "readScope": "The guide names 2023 and gives NIS 2,400 for a direct state connection and NIS 6,000 for approved registry data security software. The three equipment amounts in item 6(a) agree with Gazette 10987. The guide footnote mentions 2021, and the table in the Gazette expressly names 2023.",
+      "path": "research/legal-resolution-costs/equipment-schedule-source-notes.json",
+      "capture": "Dated research note based on the reproduced primary document. The fingerprint identifies the note.",
+      "bytes": 3669,
+      "sha256": "9501018cf490e8d159140908074ca865f0eae704c2ffd7c82dc05e21718d15ee"
+    },
+    {
+      "id": "gazette9014",
+      "title": "Gazette 9014 (reproduced)",
+      "url": "https://www.haimasher.com/Media/Uploads/3jr.pdf",
+      "readScope": "The Gazette page issued 24 December 2020 adds the 2020 schedule row. It gives NIS 8,200 for a cash register, NIS 5,200 for a ticket machine and NIS 11,800 for a portable terminal.",
+      "path": "research/legal-resolution-costs/equipment-schedule-source-notes.json",
+      "capture": "Dated research note based on the reproduced Gazette page. The fingerprint identifies the note.",
+      "bytes": 3669,
+      "sha256": "9501018cf490e8d159140908074ca865f0eae704c2ffd7c82dc05e21718d15ee"
+    },
+    {
+      "id": "new-shekel-currency-law",
+      "title": "New Shekel Currency Law, 1985",
+      "url": "https://fs.knesset.gov.il/%5C11%5Claw%5C11_lsr_210449.PDF",
+      "readScope": "Section 2 sets the 1,000-to-1 conversion. Sections 4 and 5 set the statutory accounting changeover and provide for a possible later date by notice.",
+      "path": "research/legal-resolution-costs/equipment-schedule-source-notes.json",
+      "capture": "Dated research note based on the Knesset Gazette scan. The fingerprint identifies the note.",
+      "bytes": 3669,
+      "sha256": "9501018cf490e8d159140908074ca865f0eae704c2ffd7c82dc05e21718d15ee"
+    },
+    {
+      "id": "registryguide2014",
+      "title": "Tax Authority 2014 annual guide · selected page",
+      "url": "https://www.prisha.co.il/UserFiles/File/pdf/daz2014.pdf#page=63",
+      "path": "research/section20-equipment/registry-guide-2014-excerpt.pdf",
+      "bytes": 992134,
+      "sha256": "830ee29da23f9c7adf6c37e2e0e310d4e8af2a45c24c4f4e452e6ac7b660cc96",
+      "readScope": "Original PDF page 63, printed 62, initial deduction (b). The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2014.",
+      "capture": "One-page excerpt of a visually checked third-party reproduction of the Tax Authority guide. The original PDF is retained and fingerprinted in research/section20-equipment/registry-guides-2012-2019.json."
+    },
+    {
+      "id": "registryguide2015",
+      "title": "Tax Authority 2015 annual guide · selected page",
+      "url": "https://www.prisha.co.il/UserFiles/File/pdf/daz2015.pdf#page=60",
+      "path": "research/section20-equipment/registry-guide-2015-excerpt.pdf",
+      "bytes": 682752,
+      "sha256": "e005a2b4a4bb6ac7d9a946b68d84b9d1ad37c13057215d85753ddf8a08da4e2e",
+      "readScope": "Original PDF page 60, printed 62, initial deduction (b). The direct connection paragraph names 2015 and states a ₪2,400 ceiling. The software sentence labels the ₪6,000 figure as 2014.",
+      "capture": "One-page excerpt of a visually checked third-party reproduction of the Tax Authority guide. The original PDF is retained and fingerprinted in research/section20-equipment/registry-guides-2012-2019.json."
+    },
+    {
+      "id": "registryguide2016",
+      "title": "Tax Authority 2016 annual guide · selected page",
+      "url": "https://www.prisha.co.il/UserFiles/File/pdf/daz2016.pdf#page=62",
+      "path": "research/section20-equipment/registry-guide-2016-excerpt.pdf",
+      "bytes": 721760,
+      "sha256": "101c52c4a391a1762a6eabbacf3cecc01dc9c7e0386cd45740b8ed1bc74e9f9f",
+      "readScope": "Original PDF page 62, printed 62, initial deduction (b). The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2016.",
+      "capture": "One-page excerpt of a visually checked third-party reproduction of the Tax Authority guide. The original PDF is retained and fingerprinted in research/section20-equipment/registry-guides-2012-2019.json."
+    },
+    {
+      "id": "registryguide2017",
+      "title": "Tax Authority 2017 annual guide · selected page",
+      "url": "https://www.haimasher.com/Media/Uploads/da_2017.pdf#page=64",
+      "path": "research/section20-equipment/registry-guide-2017-excerpt.pdf",
+      "bytes": 220339,
+      "sha256": "496f292730c8d6353efa63c09990508cfb9af5616076226d64b7bdfe8830d2ef",
+      "readScope": "Original PDF page 64, printed 65, initial deduction (b). The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2017.",
+      "capture": "One-page excerpt of a visually checked third-party reproduction of the Tax Authority guide. The original PDF is retained and fingerprinted in research/section20-equipment/registry-guides-2012-2019.json."
+    },
+    {
+      "id": "registryguide2012",
+      "title": "Tax Authority 2012 annual guide · indexed page",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_daz2012.pdf",
+      "path": "research/section20-equipment/registry-guides-2012-2019.json",
+      "bytes": 4026,
+      "sha256": "7526c66c07ab1d6583136bec3d1d25afba43b1bd33ff672543ac8dd5d77a243a",
+      "format": "web",
+      "readScope": "Chapter D, initial deduction sub-item (b). The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2012.",
+      "capture": "Official publication text verified via the search index. The fingerprint is for the research note."
+    },
+    {
+      "id": "registryguide2013",
+      "title": "Tax Authority 2013 annual guide · indexed page",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_daz2013.pdf",
+      "path": "research/section20-equipment/registry-guides-2012-2019.json",
+      "bytes": 4026,
+      "sha256": "7526c66c07ab1d6583136bec3d1d25afba43b1bd33ff672543ac8dd5d77a243a",
+      "format": "web",
+      "readScope": "Chapter D, initial deduction sub-item (b). The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2013.",
+      "capture": "Official publication text verified via the search index. The fingerprint is for the research note."
+    },
+    {
+      "id": "registryguide2018",
+      "title": "Tax Authority 2018 annual guide · indexed page",
+      "url": "https://www.gov.il/files/taxes/KnowYourRights2018/files/basic-html/page138.html",
+      "path": "research/section20-equipment/registry-guides-2012-2019.json",
+      "bytes": 4026,
+      "sha256": "7526c66c07ab1d6583136bec3d1d25afba43b1bd33ff672543ac8dd5d77a243a",
+      "format": "web",
+      "readScope": "Chapter D, page 138. The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2018.",
+      "capture": "Official publication text verified via the search index. The fingerprint is for the research note."
+    },
+    {
+      "id": "registryguide2019",
+      "title": "Tax Authority 2019 annual guide · indexed page",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da_2019.pdf",
+      "path": "research/section20-equipment/registry-guides-2012-2019.json",
+      "bytes": 4026,
+      "sha256": "7526c66c07ab1d6583136bec3d1d25afba43b1bd33ff672543ac8dd5d77a243a",
+      "format": "web",
+      "readScope": "Chapter D, initial deduction sub-item (b). The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2019.",
+      "capture": "Official publication text verified via the search index. The fingerprint is for the research note."
+    },
+    {
+      "id": "gazette5420",
+      "title": "Gazette 5420 · registry deduction amounts for 1991",
+      "url": "https://olaw.org.il/takanot/takanot-5420.pdf",
+      "path": "research/section20-equipment/gazette-5420.pdf",
+      "bytes": 298218,
+      "sha256": "83f225e61fae56de4bddbd704b4a3556e46bba5c6829d6c2641f2cac47002f77",
+      "readScope": "PDF 7, printed 753. For tax year 1991, the Amending Rules give NIS 1,000 under regulation 1(a) for direct connection and NIS 2,800 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette5486",
+      "title": "Gazette 5486 · registry deduction amounts for 1992",
+      "url": "https://olaw.org.il/takanot/takanot-5486.pdf",
+      "path": "research/section20-equipment/gazette-5486.pdf",
+      "bytes": 640818,
+      "sha256": "13f727a5d895a33861c1df9139f25756521f5931f690a1c53a92599e66409a96",
+      "readScope": "PDF 10, printed 182. For tax year 1992, the Amending Rules give NIS 1,100 under regulation 1(a) for direct connection and NIS 3,100 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette5571",
+      "title": "Gazette 5571 · registry deduction amounts for 1993",
+      "url": "https://olaw.org.il/takanot/takanot-5571.pdf",
+      "path": "research/section20-equipment/gazette-5571.pdf",
+      "bytes": 873582,
+      "sha256": "c96ba56c70de6bd2a44f7f8933c51c58867198ba825958ec6eb65af2a4b6a0eb",
+      "readScope": "PDF 29, printed 349. For tax year 1993, the Amending Rules give NIS 1,200 under regulation 1(a) for direct connection and NIS 3,400 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette5646",
+      "title": "Gazette 5646 · registry deduction amounts for 1994",
+      "url": "https://olaw.org.il/takanot/takanot-5646.pdf",
+      "path": "research/section20-equipment/gazette-5646.pdf",
+      "bytes": 466209,
+      "sha256": "e84853fbb0bd57ccfc0a74b9832d3fb2a52524e91b83c6ca552c2d5e34525d3b",
+      "readScope": "PDF 15, printed 439. For tax year 1994, the Amending Rules give NIS 1,400 under regulation 1(a) for direct connection and NIS 4,000 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette5717",
+      "title": "Gazette 5717 · registry deduction amounts for 1995",
+      "url": "https://olaw.org.il/takanot/takanot-5717.pdf",
+      "path": "research/section20-equipment/gazette-5717.pdf",
+      "bytes": 786183,
+      "sha256": "0b629b94e6b7fcd528eaa64945f3b84c096dbe17900dbfd32cddc15b707c296c",
+      "readScope": "PDF 23, printed 187. For tax year 1995, the Amending Rules give NIS 1,500 under regulation 1(a) for direct connection and NIS 4,300 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette5797",
+      "title": "Gazette 5797 · registry deduction amounts for 1996",
+      "url": "https://olaw.org.il/takanot/takanot-5797.pdf",
+      "path": "research/section20-equipment/gazette-5797.pdf",
+      "bytes": 996034,
+      "sha256": "ed3019415149f96f6075b2d122fe0f667aa7ed632e6cf8a9ed388cc631d6d5f8",
+      "readScope": "PDF 28, printed 186. For tax year 1996, the Amending Rules give NIS 1,700 under regulation 1(a) for direct connection and NIS 4,900 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette5862",
+      "title": "Gazette 5862 · registry deduction amounts for 1997",
+      "url": "https://olaw.org.il/takanot/takanot-5862.pdf",
+      "path": "research/section20-equipment/gazette-5862.pdf",
+      "bytes": 381545,
+      "sha256": "ad230f9ba4ec39ded71f3c2cc208775a286fbf9ba03e74baac32bccedc9e9ea3",
+      "readScope": "PDF 12, printed 92. For tax year 1997, the Amending Rules give NIS 1,900 under regulation 1(a) for direct connection and NIS 5,300 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette5939",
+      "title": "Gazette 5939 · registry deduction amounts for 1998",
+      "url": "https://olaw.org.il/takanot/takanot-5939.pdf",
+      "path": "research/section20-equipment/gazette-5939.pdf",
+      "bytes": 495344,
+      "sha256": "aa7a53bf4c67c5378792f331cd1107d4415568c6dd0eb39768e0057b06caeda5",
+      "readScope": "PDF 16, printed 124. For tax year 1998, the Amending Rules give NIS 2,000 under regulation 1(a) for direct connection and NIS 5,500 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette6008",
+      "title": "Gazette 6008 · registry deduction amounts for 1999",
+      "url": "https://olaw.org.il/takanot/takanot-6008.pdf",
+      "path": "research/section20-equipment/gazette-6008.pdf",
+      "bytes": 492269,
+      "sha256": "1d530204ab12075378c3b2734d4437965602b203464fa8775eeee4c268d6bf9a",
+      "readScope": "PDF 10, printed 124. For tax year 1999, the Amending Rules give NIS 2,200 under regulation 1(a) for direct connection and NIS 5,900 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette6069",
+      "title": "Gazette 6069 · registry deduction amounts for 2000",
+      "url": "https://olaw.org.il/takanot/takanot-6069.pdf",
+      "path": "research/section20-equipment/gazette-6069.pdf",
+      "bytes": 336371,
+      "sha256": "94aa673ad179f4dc255fa858712a0ba9c84993ebf6a815f516deae333325285d",
+      "readScope": "PDF 8, printed 168. For tax year 2000, the Amending Rules give NIS 2,300 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette6142",
+      "title": "Gazette 6142 · registry deduction amounts for 2001",
+      "url": "https://olaw.org.il/takanot/takanot-6142.pdf",
+      "path": "research/section20-equipment/gazette-6142.pdf",
+      "bytes": 415193,
+      "sha256": "35e225583e76ece254426815da61e29fb37de745f48478cd6b2ab004852ae332",
+      "readScope": "PDF 3, printed 259. For tax year 2001, the Amending Rules give NIS 2,300 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette6278",
+      "title": "Gazette 6278 · registry deduction amounts for 2003",
+      "url": "https://olaw.org.il/takanot/takanot-6278.pdf",
+      "path": "research/section20-equipment/gazette-6278.pdf",
+      "bytes": 278395,
+      "sha256": "40c481ad3d27ede95c76ed3e651a70d379efaf193a9a35cfd39314cd61016375",
+      "readScope": "PDF 8, printed 90. For tax year 2003, the Amending Rules give NIS 2,400 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette6360",
+      "title": "Gazette 6360 · registry deduction amounts for 2004",
+      "url": "https://olaw.org.il/takanot/takanot-6360.pdf",
+      "path": "research/section20-equipment/gazette-6360.pdf",
+      "bytes": 613450,
+      "sha256": "f286556ad7e12709a24d53e2edfd9b23af593021b04c43e4f8601b84f1d94dad",
+      "readScope": "PDF 24, printed 314. For tax year 2004, the Amending Rules give NIS 2,400 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "gazette6440",
+      "title": "Gazette 6440 · registry deduction amounts for 2005",
+      "url": "https://olaw.org.il/takanot/takanot-6440.pdf",
+      "path": "research/section20-equipment/gazette-6440.pdf",
+      "bytes": 193107,
+      "sha256": "c165adfbbd8c7e1548c8d4c9fb77cc4571da3080c456fc059e7974c77ea904b6",
+      "readScope": "PDF 7, printed 129. For tax year 2005, the Amending Rules give NIS 2,400 under regulation 1(a) for direct connection and NIS 6,000 under regulation 1(b) for approved software.",
+      "capture": "Retained original Gazette issue from a third-party archive. The published rows were checked on the Gazette page."
+    },
+    {
+      "id": "protected-tenancy-interpretation-calendar",
+      "title": "Gazette 1030 · Interpretation Law §10(b)",
+      "url": "https://fs.knesset.gov.il/%5C9%5Claw%5C9_lsr_209361.PDF",
+      "path": "dist/legal/evidence/followup-procedure-interpretation-law-1981.pdf",
+      "readScope": "PDF 3, printed 304. Calendar rule for periods of years.",
+      "capture": "Official Gazette scan, cited page verified visually.",
+      "bytes": 293031,
+      "sha256": "73b97aadb492907a1c0e0107e7c61f7792deacf5530b1e92d07199205cb0d148"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/capital-cost-rules/gazette-3769-1.png",
+      "bytes": 81230,
+      "sha256": "55c5940c50478b59d235e3b15b6e1e7f0b604f966f34f5693b90ffe3f6cc8365"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-3769-3.png",
+      "bytes": 116373,
+      "sha256": "09bbac5a3425d328d0510f9dddb13762dede42a4202fe70d63fb9de13be9d53d"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-3769-04.png",
+      "bytes": 113451,
+      "sha256": "17c13a8a28252f2e57dd4e3ec6251be770a689607bf995a4c0763aefdeff9c10"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-3769-05.png",
+      "bytes": 120283,
+      "sha256": "6418d53a44124735f39b63413516848e5185fe84497de55bdcbd5ba53537558a"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-6022-1.png",
+      "bytes": 95598,
+      "sha256": "0a15abbf33c48b6c124f030494b75efea7c6a3509c9b949da45348d09ab771f3"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-6022-6.png",
+      "bytes": 91490,
+      "sha256": "7d169a3f0b2a4848bc81eb1871a330e919b1d23544fc31163e613cf71db736ac"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4006-1.png",
+      "bytes": 92708,
+      "sha256": "e25af7d9d292ca242f91b4bceb7c8f2a9a4ed8e6407923b6fc6b10849adc21a7"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-3830-1.png",
+      "bytes": 79645,
+      "sha256": "0b2d6b11af1669b1cd2013bef6ee9eee163ec1e7da5ebff34d944db85b73c6b3"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-3830-5.png",
+      "bytes": 95264,
+      "sha256": "e5609d98e67ce70d0d87a372777e03a6852b7a3158a2efe2f22b4aa3ce79a3ae"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4237-1.png",
+      "bytes": 103462,
+      "sha256": "7cdaccd1570ee0acaf363041619308ad8b60440e287db7d889be1273fb6b037b"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4237-13.png",
+      "bytes": 98654,
+      "sha256": "5c10065f1881f8b38819a138767842ec6173494bc34dbb790f3f5f9d7467e7c4"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4730-1.png",
+      "bytes": 70376,
+      "sha256": "b49d9cbcb8aff81e50e25b3ba5f22e7c0c697450c0e2510db4070add77e4a288"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4730-8.png",
+      "bytes": 98042,
+      "sha256": "ab3ef32e17391a95126a969ee5004da543c028b9eb9193c4dbb8a9f7072dcd0d"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4956-1.png",
+      "bytes": 87131,
+      "sha256": "c8961d73155f8b14356f19512586b0f014e1001cefea2ca6ec7b711a031a1d16"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4956-4.png",
+      "bytes": 104546,
+      "sha256": "52443167a71d3e006132ae179e4cb898dd4a1b12063e8f839336bfe0c62cb598"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4618-1.png",
+      "bytes": 78910,
+      "sha256": "fb5c3e7199458fe7e091cf7d9ca75b6d9396a3e02d634e2bb3f342e3904b84c7"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4618-05.png",
+      "bytes": 116442,
+      "sha256": "1629844b4a1c6a145d90b74d9e4cdc7a348ee6d20813d296919a6724f86c91d3"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4618-06.png",
+      "bytes": 96089,
+      "sha256": "86dc70410a5fc2c3a024b5872731a999efb781308f0d3251379939cea510204e"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4618-07.png",
+      "bytes": 68561,
+      "sha256": "8330940ced248785b2c74a4704cdd80268d4932830524df0e9ab9985a4fbbab6"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-4618-08.png",
+      "bytes": 68904,
+      "sha256": "9ec401f8eb931629fa88c413588b980845e6a0e5d9bf020bddf9ad437a3bd3de"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-5004-1.png",
+      "bytes": 137401,
+      "sha256": "9adf0bae6f22acea4abe41e53642a1533c4a64293df861540952433ea4643a6f"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-5004-2.png",
+      "bytes": 107983,
+      "sha256": "e5b41883951cc4901485eee62eadbaa8a091a9573c88ab2750b8a8918935a266"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-5004-3.png",
+      "bytes": 105218,
+      "sha256": "ebec6e28206f40001e2336fe1fe9de7be2cc840f3e37f24d5e187c49a322dfaf"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-5332-1.png",
+      "bytes": 66060,
+      "sha256": "7f6735af0ad0c8eec9cc6a9a73f1754314bf42d7a294a315684ef3b373051bc1"
+    },
+    {
+      "path": "research/capital-cost-rules/gazette-5332-5.png",
+      "bytes": 78128,
+      "sha256": "4044355f205f051c7e9dfe592eadc9b9e14698990b2c63113d9a1fbc00b4790b"
+    },
+    {
+      "path": "research/capital-cost-rules/guide-38.png",
+      "bytes": 427006,
+      "sha256": "d8eeef2f61b559a66fe4c37c8d4d27a93028de91cb9795096caff8a3480fc668"
+    },
+    {
+      "path": "research/capital-cost-rules/guide-81.png",
+      "bytes": 368274,
+      "sha256": "8fb194c89a0963cc5211d4399257f6cc06a2ed3db6ed37474c6bfc5681410d82"
+    },
+    {
+      "path": "research/replanting/consolidated-1.png",
+      "bytes": 286327,
+      "sha256": "6b4c06b0a03b93964b60b462d31ccad637f70dccfb53ff6ea5fe201a860315b6"
+    },
+    {
+      "path": "research/replanting/consolidated-2.png",
+      "bytes": 261551,
+      "sha256": "2497ad30cef12567e58b2ffcefc8b85d226c3d70b3d2b6539bd55706eb578954"
+    },
+    {
+      "path": "research/section20-equipment/issue-5190-02.png",
+      "bytes": 91085,
+      "sha256": "5248902db8d14345f7aa7760fd69315fa115b6be1a0936c18abcf1478658b017"
+    },
+    {
+      "path": "research/section20-equipment/issue-5221-02.png",
+      "bytes": 116342,
+      "sha256": "d65d1cc76142c98535ae72f5801e5f110718b7e4d9287344a14c1b3bff8dd5e1"
+    },
+    {
+      "path": "research/section20-equipment/issue-5221-03.png",
+      "bytes": 114687,
+      "sha256": "b57d35c4b3befc62e3f9ababff69c435960ca260e457e2143269b587dc47a8af"
+    },
+    {
+      "path": "research/section20-equipment/issue-5322-03.png",
+      "bytes": 96573,
+      "sha256": "d40f34176be9083cf2d86c5efdb714c3aa344727a6c817e8549ee1f0085c1fb4"
+    },
+    {
+      "path": "research/section20-equipment/issue-5346-14.png",
+      "bytes": 108851,
+      "sha256": "0677447033d9a61169005720b8cb5e0be33597d88e74a89f8ff94cc61d0ed856"
+    },
+    {
+      "path": "research/section20-equipment/issue-5346-15.png",
+      "bytes": 74521,
+      "sha256": "c5326c714dff5ef73089dc6ea5be0373ccb1059a8d17b152a2c55c183c11e05d"
+    },
+    {
+      "path": "research/section20-equipment/issue-5686-03.png",
+      "bytes": 82272,
+      "sha256": "0bd20261b435a4f92928a417133645b7db220b60b8786915d88437920a759cf7"
+    },
+    {
+      "path": "research/section20-equipment/issue-5686-04.png",
+      "bytes": 94192,
+      "sha256": "2a0dfec1315ae62af5a6791375fa8468deb34b265c4dec14708b5ff5a5d79b76"
+    },
+    {
+      "path": "research/section20-equipment/issue-6676-04.png",
+      "bytes": 266406,
+      "sha256": "56d7c64ac912784819e87ae1350adfe035eb574acf8eae0e527fe7e38a6f24a0"
+    },
+    {
+      "path": "research/section20-equipment/issue-6544.png",
+      "bytes": 167580,
+      "sha256": "c44190d34dd895ac2089a27f9b89c27186bd5941d8306186d890eccbdd61db88"
+    },
+    {
+      "path": "research/section20-equipment/issue-6623.png",
+      "bytes": 138799,
+      "sha256": "50b0533962c8ee48beb5175e300afd7aad41d71a12d516e1f63a8691abf57c99"
+    },
+    {
+      "path": "research/section20-equipment/issue-6724.png",
+      "bytes": 159932,
+      "sha256": "66493039a7c8878ec93d5ed27025f971822d6a9077a09b3a3af6843bea2ac8de"
+    },
+    {
+      "path": "research/section20-equipment/issue-6822.png",
+      "bytes": 134665,
+      "sha256": "fa0636a033da322ccc8fece110e3c2fc916697da18100445822404a683011e93"
+    },
+    {
+      "path": "research/section20-equipment/issue-7023-07.png",
+      "bytes": 181995,
+      "sha256": "94d42e8b3b2db53d84da704934fa28ed80c5fc50efe0cd19141454cd49eebf57"
+    },
+    {
+      "path": "research/section20-equipment/issue-7068-3.png",
+      "bytes": 232437,
+      "sha256": "1337a55007b2b2ba17574457eeb792a126d5b30c2862c36b7d02a9689c4318ba"
+    },
+    {
+      "path": "research/section20-equipment/guide-2024-078.png",
+      "bytes": 412606,
+      "sha256": "7669999b5100b257c5cd805184aa97c8d86f06e7751d74bcfeb171f12ea87733"
+    },
+    {
+      "path": "research/section20-equipment/guide-2024-079.png",
+      "bytes": 373571,
+      "sha256": "fd5baed0cd86a24688998919cffdda47fe9a1d0017a8e55761e1ad905a121fe8"
+    },
+    {
+      "path": "research/section20-equipment/guide-2025-079.png",
+      "bytes": 401292,
+      "sha256": "3c3514ffb821bcf1325ba58b95ae43525d0e00322c8ae1be5c31705b2f69ba26"
+    },
+    {
+      "path": "research/section20-equipment/guide-2025-082.png",
+      "bytes": 421896,
+      "sha256": "8d41f50712b8e4c95f8e5e8dd2a9dde1e40da3366df9138d015fbc6a6f234446"
+    },
+    {
+      "path": "research/section20-equipment/hire-btl-1.png",
+      "bytes": 251466,
+      "sha256": "5b7d2c45d57a934a19856c2e3d12f17d8c31d4eb5944ccacd610b7b296d427c3"
+    },
+    {
+      "path": "research/section20-equipment/hire-btl-2.png",
+      "bytes": 93856,
+      "sha256": "cb11445629dce48354fde3eb0c8be9b192d2bfcd25459d85cdeb7eb43ae29228"
+    },
+    {
+      "path": "research/initial-device-deduction/consolidated-1.png",
+      "bytes": 268831,
+      "sha256": "de9ca43ce42c703927f61eeccad9a2cc3136084f14f9c7b92d5d8c97d6e77ddb"
+    },
+    {
+      "path": "research/initial-device-deduction/consolidated-2.png",
+      "bytes": 108482,
+      "sha256": "a87b9b722158ae7aa6a305c7bc81f84b8cce1d5e61507d2a06d53d70ea1f3132"
+    },
+    {
+      "path": "research/initial-device-deduction/consolidated-3.png",
+      "bytes": 92793,
+      "sha256": "5b935a3f8553700e984ac8cc3151af66c6417f3279ac9db7ce12503dcbd69eef"
+    },
+    {
+      "path": "research/initial-device-deduction/page-3286.png",
+      "bytes": 86693,
+      "sha256": "c81bdbb4f2b34d45ee68861651e4a0b32f305723af661dd2528c2e0bbdd3b092"
+    },
+    {
+      "path": "research/initial-device-deduction/page-4291.png",
+      "bytes": 80810,
+      "sha256": "f86c7fed5542c629558ee18c2e616104e89a3f30e606c1967434f61dc7f1075a"
+    },
+    {
+      "path": "research/initial-device-deduction/page-4928.png",
+      "bytes": 87426,
+      "sha256": "1a5acb9efcb49baab5f64dbabec4a7ec04812a3d2a2e326887d5afc9e7a29b01"
+    },
+    {
+      "path": "research/initial-device-deduction/page-5024.png",
+      "bytes": 90653,
+      "sha256": "b3e5b953ca142ec80b8536c46d3e66f232670e3ac0818d85a742b8c22eca581a"
+    },
+    {
+      "path": "research/initial-device-deduction/page-9862.png",
+      "bytes": 189633,
+      "sha256": "7103997c6f9e4a79e54e949358a36a653083da873a9998964a148c45c97ff900"
+    },
+    {
+      "path": "research/initial-device-deduction/cover-10987.png",
+      "bytes": 36551,
+      "sha256": "2727f3f3cf8f4921b7df7701c7b40dccf54f8edcfcf285a15280635ca44cb3af"
+    },
+    {
+      "path": "research/initial-device-deduction/page-10987.png",
+      "bytes": 172494,
+      "sha256": "9387ff00da636dfe1531d71336675c359adbcab8545f144a63c432bd0a80b236"
+    }
+  ]
+}

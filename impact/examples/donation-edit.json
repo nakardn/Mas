@@ -1,0 +1,3 @@
+[
+  {"module":"donations.mjs","key":"DONATION_RULES.creditRate","expected":0.35,"value":0.40}
+]

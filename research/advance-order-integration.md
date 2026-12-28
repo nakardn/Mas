@@ -1,0 +1,22 @@
+# 2026 advance-rate order — 10 November 2026
+
+## Primary evidence
+The Ministry of Justice official Gazette index, accessed through its actual filter UI after direct web retrieval returned403, located Gazette12187, published1January2026, printed712. The actual2page PDF was downloaded from its displayed free-justice.openapi.gov.il link. Both pages were extracted, rendered and visually read. Copy and SHA provenance are retained in advance-instruments/sources.json; public copy is dist/legal/evidence/advance-order-2026.pdf. The source is the enacted order, not the secondary search result dated14April2026. Signing31December2025 and publication1January2026 are distinct.
+
+Clause1(a) lists27%through determining year2021,18%for2022,13%for2023,10%for2024. Clause1(b) increases the selected2025return tax by5%for180(b)(1), preserving the1(a)floor. Clause2applies the order to advances on account of2026tax. The earlier64entryKnesset result ending2018 was not a complete operative order chain; its existing limitation was correct. The new actual source changes the179implementation classification from instrument-review to limited. No claim that all179instruments are resolved.
+
+The5236historic discount Gazette query produced no result in this interface. No actual1989repeal body or complete181Achain was established. This does not establish the instrument's absence, substantive repeal, or a current discount rate. 181A remains instrument-review. 187Ainterest-relief rates remain separate.
+
+## Implementation
+New #year-end/advance-order/rates workspace and advance-order.mjs engine implement fixed-amount175(a) references and the selected2025return comparison/floor. Ten equal statutory components provide like-for-like monthly/annual equivalents only. Actual174/178taxbasis, method, governing order, later instruments, filing, actual demand and floor applicability require independent records or explicit scenario assumptions. A turnover demand, special period, different frequency or actual individual adjustment is outside this selected arithmetic. Determining years2025/2026 are unlisted and unresolved, never assigned0%or extrapolated.
+
+The180(b)(1)comparison must be positive. Equality or a lower return amount does not produce an increase just because a floor exists. A conditional target is the greater of the increased return amount and the1(a)floor only when the selected increase condition is active. The officer retains discretion; no actual demand, change, cash payment, final tax, refund, submission or operative deadline is awarded. Cent inputs use exact integer component arithmetic; monthly figures retain ten-millionth-shekel precision with no invented official rounding. CSV retains figures, condition confirmations, source and unresolved outputs, with quoted/formula-safe references.
+
+The UI offers three constructed examples, editable evidence references and a records mode that clears example amounts/references/confirmations. Editing clears stale results. Sources and limits remain visible. Existing supplied-factor revision route now links to this actual order rather than suggesting its factor1illustration establishes the current annual rule. Section175/179/180links,179explanation,readingpath,tool-directory andcoverageplan are updated; raw Ordinance text is unchanged.
+
+## Verification
+1,719 tests pass, including17new focused tests covering all cohorts,unlistedyears,5%return comparison, bindingfloor,equality,inactivecondition,zero,maximum/decimalprecision,malformedinputs,evidence/scope,immutability,CSVandactualsourcebytes. Final suite rerun is recorded in advance-instruments/order-test-run.txt. Modules parse and no ao-prefix collisions were found.
+
+The first preview server process was running but its port was not host-reachable. It was stopped; the host-accessible replacement returnedHTTP200. Browser preview then visibly loaded the deep route, table, constructed fields, confirmations and source disclosure. Browser tools became unavailable before interaction, screenshot or mobile verification could finish. Those checks are not claimed complete. No substitute browser-control mechanism was used.
+
+Inventory:136limited /347workflow /98reading-only entries;18instrument-review,35explicit reading classifications;71readingpaths;246destinations(118calculation/117preparation/11forms),244provision-linkedroutes,21pages. These are scoped implementation categories, not completed comprehensive legal reviews. Goal remains active.

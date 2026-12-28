@@ -1,0 +1,63 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "scope": "Bounded section45 child disability points, section44 interaction, current2025/26 values and evidence routes",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Full sections 44 and 45 read from existing structured extraction; visually inspected PDF 45 and section45 continuation on PDF46. Entire ordinance not read."
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "PDF68 / printed66 section68 fully read in extraction and image; PDF67 extraction read for context. Remainder not audited by this agent. Additional targeted point-value search located PDF17/66/93/98; read exact matching lines confirming2025 point2904, not full pages."
+    },
+    {
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "PDF12 point value and PDF13 sections44/45 ceilings extracted and visually inspected; remainder not audited."
+    },
+    {
+      "path": "research/credits/form-116a.pdf",
+      "url": "https://www.gov.il/BlobFolder/guide/guide-to-tax-rights-for-people-with-disabilities/he/IncomeTax_itc116a.pdf",
+      "bytes": 37473,
+      "sha256": "fabc6b3176d916caeb7fced390626dbfbb0a0c1a212b60a3e2f9f2345807a246",
+      "readScope": "Both pages visually read. Printed revision7.2013; text extraction unreliable custom encoding. Not asserted newest form."
+    },
+    {
+      "path": "research/disability-points/regulations-btl-stale.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100088.pdf",
+      "bytes": 38450,
+      "sha256": "06555a5f37881627b09a9b03b907349f68ebef5665cfaf2969857bb3a572e0c0",
+      "readScope": "Full one-page extraction read; not visually inspected. Stale official-host consolidation retains repealed2017 procedures and historical base ceilings."
+    },
+    {
+      "path": "research/disability-points/regulations-amendment-2017.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-7871.pdf",
+      "bytes": 126427,
+      "sha256": "62412d6f0705e3add5affb0d1869f689701c8245aa10352e546944eff8e633e7",
+      "readScope": "Gazette7871 cover and complete target amendment PDF6/printed96 read; PDF6 visually inspected. Other unrelated regulations not audited. Original Gazette via identified third-party archive."
+    },
+    {
+      "path": "research/credits/annual-routing-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-07-2025/he/IncomeTax_inst-07-2025.pdf",
+      "bytes": 928875,
+      "sha256": "8495a5f54cb608bb94db884ef3ea707ec58db0ca648164769f734b69460ea020",
+      "readScope": "Instruction07/2025 dated26March2025 for2024returns: PDF1 header, PDF46–47 full extraction, PDF47 visual check. Remainder not read."
+    },
+    {
+      "path": "research/disability-points/instruction-10-2012.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-10-2012/he/Policy_IncomeTaxInst_hor10-2012.pdf",
+      "bytes": 906964,
+      "sha256": "959bfee53258e9b787122722e3124b778340865dc48ca591dc7d4cc138d5808a",
+      "readScope": "Instruction10/2012: full PDF3–9 extraction read, PDF8 guardian provision visually checked. Index reviewed in official search result. Remaining pages/annexes not fully read. Historic evidence requirements superseded where current guidance differs."
+    }
+  ]
+}

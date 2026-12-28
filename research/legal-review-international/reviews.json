@@ -1,0 +1,1877 @@
+[
+  {
+    "number": "66",
+    "id": "סעיף_66",
+    "checked": "2026-11-07",
+    "result": "difference",
+    "summary": "Separate assessment and family credits correspond substantively; two inactive slots use different historical labels.",
+    "pdfPages": [
+      67,
+      68
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)",
+        "finding": "Personal exertion under definition 1(1)–(7), nonregistered spouse request, underlying pension entitlement or prior five-year entitlement all retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(2)–(3)",
+        "finding": "Nonpersonal income joins higher earned-income spouse, default registered spouse, transparent company/REIT/interest/gain income of under-18 child, and section 65 interest definition retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "Property held one year before marriage or inherited during marriage; aggregate with other separately assessed income.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)(1)–(3)",
+        "finding": "All references 34, 35, 36, 45A, 47, 47A, 121A, 10 and 11, spouse without earned income, half-point section 37 restriction, no 38/39 and registered-spouse allowance points compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)(4)(a)/(a1)",
+        "finding": "Woman half-point plus age bands: 2.5 birth, 0.5 at 18, 4.5 ages 1–2, 3.5 age 3, 2.5 ages 4–5, two ages 6–17; birth deferral and 40(b)(3) definitions retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)(4)(b)–(d)",
+        "finding": "Both copies retain inactive b/c; snapshot calls d expired, print calls d deleted, with footnote 50 limiting its former period to 2022–2023. Snapshot also repeats the birth/majority definition after the inactive slots.",
+        "result": "difference"
+      },
+      {
+        "clause": "(c)(4a)/(5)/(6)",
+        "finding": "Remarriage of widows/widowers and male bands: 2.5 birth, 4.5 ages 1–2, 3.5 age 3, 2.5 ages 4–5, one ages 6–17 compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)(5a)",
+        "finding": "Snapshot says expired; print says deleted with footnote 51 stating 2022–2023 period. Neither is a live extra credit.",
+        "result": "difference"
+      },
+      {
+        "clause": "(d)(1)(a)–(c)/(2), (e)",
+        "finding": "All shared-source requirements: necessary work, actual proportional contribution, permanent home use and majority activity there, dependency definition and repealed e compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [
+      "The label differences do not justify changing the existing current child-credit arithmetic. They do require preserving historical status and source annotations."
+    ],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "02da23719f63930e7cf76e4d31662f7615d88d2727486dc7b81c6b529a555b42",
+    "snapshotHtmlSha256": "46c51d645ed51536194f2400fb4e1f02cb48d94812a8f84c0adadf2379f43734",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "66א",
+    "id": "סעיף_66א",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "All spouse procedure, liability and collection paragraphs correspond.",
+    "pdfPages": [
+      68
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)–(2)",
+        "finding": "Own-share objection/appeal and other spouse thirty days after assessing-officer notice to both compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "Own-share collection and offences; defence requires both lack of knowledge and all reasonable prevention measures.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)",
+        "finding": "Notice of actions affecting liability and procedural periods from receipt retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)",
+        "finding": "64B(b) election, marriage-period debts, former/current registered spouses and corresponding refunds retained.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "98d843c434d5988fa14047173fb140cb66a3fa67a7ec97cf7b21bef5a8616609",
+    "snapshotHtmlSha256": "189ea1e5def8c16441baeb2e572e68e87d2ed18aefe6ce32e295de3c23c1f6ef",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "66ב",
+    "id": "סעיף_66ב",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Actual printed repealed slot inspected; no historical operative text reconstructed.",
+    "pdfPages": [
+      68
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Entire slot",
+        "finding": "Printed heading and 66B repeal marker visible on page 68; snapshot also says repealed.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+    "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67",
+    "id": "סעיף_67",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Agricultural shared earned income and inactive paragraph correspond.",
+    "pdfPages": [
+      68
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "Both spouses personal exertion under 2(8), attributed under 66(d), compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)/annotation",
+        "finding": "Repealed b and adjacent 1982 amendment annotation retained; annotation is not an additional tax rule.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "8269fac116b2e31b1099f61c0417b77462c70c74e20332011c94c3c667db6ac0",
+    "snapshotHtmlSha256": "fd12905cbaa90e38843201c0ef00808d56f1c41dabde1bcdda3868b232fb1428",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67א",
+    "id": "סעיף_67א",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Delegated overseas earned-income power corresponds; publication note is an editorial addition.",
+    "pdfPages": [
+      68
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Entire operative paragraph",
+        "finding": "Minister plus Finance Committee, resident individual/transparent company income, deductions, credits, rates including other annual income, stay duration, dispatch from Israel and living conditions compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Publication note",
+        "finding": "Snapshot names the 1982 overseas employment rules. The printed entry ends before that note; it does not itself establish the rules current version.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [
+      "The note is supporting navigation only. Actual 2018 and later rule amendments are not verified by this parent provision."
+    ],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "177f17b3db08122f585c1d6bdddfc98832b7835284bb8131b0889c4add2132a0",
+    "snapshotHtmlSha256": "1b7639368ad6c3214884da9a4fc4b9b6bd8f5d3628cd00c4aa7802f603f3d387",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67ב",
+    "id": "סעיף_67ב",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "All holding-company definitions correspond.",
+    "pdfPages": [
+      68,
+      69
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Definitions before undistributed profits",
+        "finding": "88 substantial shareholder/relative, income including property gain, 67C(a)/67D, ten-percent profit packet held twelve consecutive months, qualifying share, noncompany rights and 64A2 asset definition compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Undistributed profits (1)–(3)",
+        "finding": "Taxable income, property gain and exempt income, less domestic/foreign taxes and distributions in the same year compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Company chain",
+        "finding": "Two or more directly or indirectly holding entities retained.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "67c817b2b0a609a9738a0558d58637eb0229420b308113a034266cf38a4e8dd1",
+    "snapshotHtmlSha256": "f66cadb5f1ccb95b337de697090317b21331bbf775b8cac592f3ebaa4e10ed8a",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67ג",
+    "id": "סעיף_67ג",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Seven cumulative holding-company conditions and cessation rules correspond.",
+    "pdfPages": [
+      69
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)–(4)",
+        "finding": "Israeli incorporation and exclusive Israeli control/management, not public/financial/family/transparent, no Part E2 or property-tax section 70 transfers compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(5)(a)/(b)",
+        "finding": "At least 300 days annually from following year, at least NIS 50 million shares plus loans and at least 75 percent of total original-cost assets including loans compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(6)–(7)",
+        "finding": "Only specified held-company service business income; unanimous notice within ninety days of incorporation compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)–(d)",
+        "finding": "Initial and following-year qualification failure, later loss from year start, unanimous voluntary notice effective following year start compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "11802ee8737eca809c9af1e84fa7b7dbe3f87ac097e33795220d0e8d528eb27e",
+    "snapshotHtmlSha256": "6733d2bc6851c173b0f11b40ab19b45479dd118912e01b0351570da91569e48a",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67ד",
+    "id": "סעיף_67ד",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "All held-company conditions, exclusions and indirect calculations correspond.",
+    "pdfPages": [
+      69
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(1)",
+        "finding": "Foreign treaty-state resident filing there, or first-purchase business tax rate at least fifteen percent compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(2) main condition",
+        "finding": "At least seventy-five percent foreign-source income taxable as business if Israeli; related-company additions and related management-fee, asset-sale and dividend exclusions compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(2) definitions",
+        "finding": "Listed security exclusion tied to no control, at least ten-percent profit right and multiplication through each company in chain retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(3)–(4)",
+        "finding": "Israeli asset cost and Israeli-source income each no more than twenty percent; indirect Israeli asset rights and property/entity-right sale income included.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "a14b8a7496a97097b2fa9f32e4dca13ee81df19d3602b560da343335e2069bd9",
+    "snapshotHtmlSha256": "d47fbad4ffa206388e945562a86db6b8f44d74eb4f40c51a506cff2c126690a6",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67ה",
+    "id": "סעיף_67ה",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Four exemptions, credit exclusion and rule power correspond.",
+    "pdfPages": [
+      69
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)–(4)",
+        "finding": "Qualifying share gain, twelve-month substantial-holder dividend, Israel-listed security interest/dividend/gain and financial-institution interest/linkage compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "No foreign tax credit on exempt income retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)",
+        "finding": "Finance Committee-approved power for held-company interest with prescribed period, rate, conditions and adjustments retained.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "dd59c2e04e99ae0534a590cbb75ff83607571cd4642a6db228764cce81675e21",
+    "snapshotHtmlSha256": "b0a2cf13ddf8e1d363bdca1fdfbdc2fb128d31bb36e77b2e445dba4904403f8d",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67ו",
+    "id": "סעיף_67ו",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Foreign five-percent and resident statutory dividend rates correspond.",
+    "pdfPages": [
+      69,
+      70
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "Nonresident shareholder dividend five percent retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)(1)–(2)",
+        "finding": "Resident individual 125B versus corporate 126 references retained; no nominal corporate rate substituted into the statute.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "f3ff7337971a9b4853f71c9469fb8d23e543387cd5ad7b788ec42344c18d1b9d",
+    "snapshotHtmlSha256": "0d00abcd71f65c5a6d4b4b8b9a7476fe069980ccbd4fc45d97c55b6566e71f0c",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67ז",
+    "id": "סעיף_67ז",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Attribution, intermediate resident exclusion and later distribution relief correspond.",
+    "pdfPages": [
+      70
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "Year-end resident direct/indirect shareholder deemed to receive relative undistributed profits, charged under 67F(b).",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "Indirect ownership through another taxed resident excludes that already-attributed portion.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)",
+        "finding": "Actual direct/indirect dividend not taxed again if recipient or exempt-transfer/inheritance predecessor paid attribution tax; loss offset treated as paid tax.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "1b831d8c465ebe4800caea6d78c76e55e7f2e49748ecc1ee639038d3cda2da82",
+    "snapshotHtmlSha256": "5aa1811d63e54a484d6cd80f96f6239ec42e7c8c2dcba0026cdc29adf99d7c3f",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67ח",
+    "id": "סעיף_67ח",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Pre-residence holding and newcomer benefit branches correspond.",
+    "pdfPages": [
+      70
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Chapeau/(1)",
+        "finding": "Pre-first-residence/long-term-return/return shareholding; 14(a)/(c) benefit period and five-percent actual dividend rate compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(2)",
+        "finding": "No 67G attribution for qualifying foreign-company dividend or share-sale profits acquired before residence, only within direct-receipt exemption periods under 14(a)/(c) or 97(b).",
+        "result": "aligned"
+      }
+    ],
+    "observations": [
+      "This is a conditional income-tax provision, not proof of exemption from reporting for a 2026 arrival."
+    ],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "f2c146ad141ff34f4868d9b8aa238c29e3ece6ff88d0d0db319580e3881a1e47",
+    "snapshotHtmlSha256": "a1182a58034d729d85298c2149ac91507ff13cabf81f541318c200216d1de68c",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67ט",
+    "id": "סעיף_67ט",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Sale credit and distributable-profit limitation correspond.",
+    "pdfPages": [
+      70
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "Seller or exempt-transfer/inheritance predecessor paid 67G attribution tax, profits still undistributed, index from attribution year end to sale and sale-tax ceiling compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "94B excluded for distributable profits already charged under 67G(a).",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "4dec816003dd3d907127418eb1b12e99de369a6a9eb2ce6ae4073a5cac442cad",
+    "snapshotHtmlSha256": "58083dfea2fd260e22e0032f3ff1bb954856a0c317874b366dc0c5b417afe64e",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67י",
+    "id": "סעיף_67י",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Cessation definitions and three consequence branches correspond.",
+    "pdfPages": [
+      70
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "Acquisition-to-final-year fraction over acquisition-to-sale, residual real gain and failure versus voluntary ending-year definitions compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)(1)",
+        "finding": "Later asset sale: qualifying fraction exempt only if earlier 67E(a) exemption would apply; remaining gain taxable.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)(2)",
+        "finding": "Later foreign dividend from holding-period profits or qualifying real gain carries five percent.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)(3)",
+        "finding": "Resident shareholder deemed dividend of qualifying gain at sale year end, 67F(b), 67F/67G interactions retained.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "c1fb0ffa3ebd5bb7ecdb1b340df282c7686bd650e959e3cea7ca1c7d2f6707e3",
+    "snapshotHtmlSha256": "99bd406fb72441deb30a99d36f8a74ca1d1e7dcf9ec26142d2418de16c6f0929",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "67יא",
+    "id": "סעיף_67יא",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "CFC overlap exclusion and residence safeguard correspond.",
+    "pdfPages": [
+      70
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "CFC and unpaid-profit definitions imported from 75B(a).",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "No 75B charge for qualifying held-company unpaid profits to holding company or resident controller; shareholding alone does not confer Israeli residence.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "226c54f291ea4542ff5f9c8579356d6390743e1019c1544d4b202557112ab935",
+    "snapshotHtmlSha256": "58ab656c5de89257fb5cd5f2951f4319f0dac49183ff6b284842307713942806",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "68",
+    "id": "סעיף_68",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Actual printed repealed slot inspected.",
+    "pdfPages": [
+      70
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Entire slot",
+        "finding": "Page 70 ends with heading and section 68 repealed, as in snapshot; no old operative rule inferred.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+    "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "68א",
+    "id": "סעיף_68א",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "All foreign-company benefit restrictions and definitions correspond.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "Israeli controller or Israeli beneficiaries entitled to twenty-five percent or more of foreign entity income/profits prevents status-based relief.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)/(c)",
+        "finding": "Proof power, 88 control/joint holding references and greater-than-twenty-five-percent controller definition compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "224d24d8610ebffa161e9b17352d48a6f776fb4b8f26eac7191e509d6251ed4f",
+    "snapshotHtmlSha256": "1930b9bb5c3c2abf323005d45e0f33629e89abea2c6fdde7ae8df152d9b25672",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "68ב",
+    "id": "סעיף_68ב",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Representative appointment, powers, fallback and rules correspond.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "VAT section 60 trigger; Israeli resident individual or resident entity with Israeli business retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "Reporting, receiving income/profits and paying tax from nonresident assets only retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)/(d)",
+        "finding": "Default VAT representative and Finance Committee-approved implementation/reporting rules retained.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "78792a560a96e932ab6d64d597376a9e9bc5fb00ec6e7cf365a2313ca94020a6",
+    "snapshotHtmlSha256": "8a2292c91b90bd42545ab3d938e71cd3a54e3c386ed4e2e193bd3cca124b38ca",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "69",
+    "id": "סעיף_69",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Nonresident individual rule-making power corresponds; named rule publication is annotation.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(1)–(2)",
+        "finding": "Minister may prescribe available deductions/credits and qualifying individuals/classes, not automatic resident-equivalent relief.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Publication note",
+        "finding": "Snapshot names the 1981 institution-maintenance credit rules, absent from this printed entry. No current subordinate-rule entitlement verified.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "a28662296b23bb90df9ffbd9f6bec7329a7cdeee51b63df9fa960008eb996fef",
+    "snapshotHtmlSha256": "c32d56c62d5e8f9def898d6bfe8701fbb3dfc398942655d389f3ede15a3ea4c3",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "70",
+    "id": "סעיף_70",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Foreign shipper exemption conditions correspond.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Entire paragraph",
+        "finding": "Nonresident owner or charterer, treaty extent or ministerially certified reciprocal treatment, and foreign-shipper definition retained.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "9c4b484231799c508797c111e0173526171cb6f5c1c3d3ef8e86127e39e6f5fe",
+    "snapshotHtmlSha256": "38da7c58195c84266161b557b42d9b3182bc621c479c925102f43f976caf71e3",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "71",
+    "id": "סעיף_71",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Israeli-loaded transport source rule and transshipment exception correspond.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Entire paragraph",
+        "finding": "Subject to 70; full profit from passengers/mail/domestic animals/goods loaded in Israel, excluding goods brought only for transshipment compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "4fccbb82e5a891bfcc64772f27a2f64d86cef9c6de311125fe75b8172ffe0223",
+    "snapshotHtmlSha256": "e5639e6b408e3a659f9e0c055c24ec4b0cdd50f5e8e45f66a1841ed8bd6e308f",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "72",
+    "id": "סעיף_72",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Foreign certificate method and satisfactory assessment basis correspond.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)–(2)",
+        "finding": "Foreign certified profit/loss ratio before depreciation, separate depreciation-to-receipts ratio and Israeli-loaded receipts allocation retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "Assessing officer must accept foreign authority computes total shipping profit on basis not materially different from Ordinance.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "c0fed0439356aee2d9048d37e717b53724ec6c298934d68ed0b3c3912c7e54be",
+    "snapshotHtmlSha256": "b499ae8b9b83238f4d5fc140501ebc2a857c0c298db260940588b649641ae1b0",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "73",
+    "id": "סעיף_73",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Alternative fair percentage and six-year recomputation right correspond.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Entire paragraph",
+        "finding": "72 unavailable satisfactorily at assessment; fair percentage of Israeli-loaded gross receipts; claim under 72 within six years after year end compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "8fa1810a9dd40c8ea351221eae37e3f23582d41e4fa8d2951d012d45733764aa",
+    "snapshotHtmlSha256": "d1ae23b2403a6bdb735ded3b04d50d17316216784e847673369d19512518c9fe",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "74",
+    "id": "סעיף_74",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Casual vessel exemption corresponds.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Entire paragraph",
+        "finding": "Assessing officer concludes casual call and no expected future same/commonly owned vessel visits; 71–73 inapplicable and no tax on that vessel profit.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "bde8abfecf52b2ec9f9970d5527db4a981c7d8ae28196fcc94751574d9e3e167",
+    "snapshotHtmlSha256": "18882644a86f2dec98e83a4ea60b456d192c114749ae98d16f8a5246bac29fad",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75",
+    "id": "סעיף_75",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Nonresident air and cable/wireless transport extension corresponds.",
+    "pdfPages": [
+      71
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Entire paragraph",
+        "finding": "Treat as foreign shipper with necessary adaptations; only sections 70–73 expressly imported, preserving exact cross-reference.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "87936f320aab354dbebba6d26b1b23f7bceead045c1c4342e355c825bc98bf21",
+    "snapshotHtmlSha256": "c22e5272dc001e524bf757ed557579726b408b0118ade014e86da57c0664bace",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75א",
+    "id": "סעיף_75א",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Delegated foreign journalist/athlete provision corresponds; extensive subordinate-rule annotations require separate verification.",
+    "pdfPages": [
+      71,
+      72
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Delegation",
+        "finding": "Finance Committee-approved deductions/credits and rates for foreign journalist work and foreign athlete sport retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Four definitions",
+        "finding": "Foreign residence, foreign-journalist association registration, arrival purpose, foreign payer, article/broadcast assistance, regular competitions/training/preparation in Israeli club/association and coach exclusion compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Subordinate-rule annotations",
+        "finding": "Snapshot adds 1996/1998 rules, lodging/rent and daily meal figures including 360 for 2024–2027. Those figures are not in the printed parent section and have not been independently certified here.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [
+      "Do not feed the annotated meal amounts into a general salary calculator or treat the parent section as the actual deduction regulation."
+    ],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "7139519673038356555e507394feeeaa9c31a7d5ba5feebb49f54cee21157fd9",
+    "snapshotHtmlSha256": "547606c9ff0167206457d1dac374c6a8c6768f969a3918b7603b49c95bf37e29",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ב",
+    "id": "סעיף_75ב",
+    "checked": "2026-11-07",
+    "result": "difference",
+    "summary": "Complete CFC operative framework corresponds; inactive definition label differs.",
+    "pdfPages": [
+      72,
+      73
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)(a)–(d)",
+        "finding": "Unlisted/less-than-thirty-percent public float excluding controllers, passive income/profit majority including business chain, foreign effective passive rate at most fifteen percent, resident greater-than-fifty or greater-than-forty plus relative control, veto and both time tests compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(1)(d)(2)",
+        "finding": "Every intervening link greater than fifty percent uses direct holding, any link at most fifty makes that indirect chain zero.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(2)–(4)",
+        "finding": "88 control rights, resident controller at least ten percent, two time tests and related/permanent contractual cooperative joint holding compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(5)(a)(1)–(5)/(a1)/(b)",
+        "finding": "Interest/linkage, dividend fifteen-percent foreign-tax and five/ten-percent holding exception, royalties, rent, asset sale, business security sale under-one-year proof exception and derived income compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(6)–(8), (7a)",
+        "finding": "Aggregate business-chain income/profit multiplication, business company definition, predecessor and year-end relative unpaid profit multiplication compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(9)",
+        "finding": "Snapshot retains deleted definition names for treaty-state/agreement; print shows only repealed marker. No operative definition reconstructed.",
+        "result": "difference"
+      },
+      {
+        "clause": "(a)(10)–(15)",
+        "finding": "Foreign tax, Israeli relative, unpaid profit dividend exclusion and losses/taxes deductions, 75B1(b)/(c) computation, effective-rate fraction, chain and newcomer ten-year exclusion compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)(1)–(3)/(c)",
+        "finding": "Deemed dividend, acquisition-year time apportionment, intermediate already-taxed controller exclusion and repealed c compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)(1)–(2)",
+        "finding": "Actual dividend reduced by indexed deemed dividend, capped at actual amount and subject to paid tax; offset loss or expense deemed paid.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d1)(1)–(3)",
+        "finding": "Actually paid foreign distribution tax credit first foreign, then Israeli income tax, then year-end residual refund compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d1)(4)–(5)",
+        "finding": "Both credit/refund caps, indexed actually paid attribution tax excluding offsets, 126(c)/(e) and Part J chapter 3 B, residual direct distribution foreign-tax treatment and 203(b)/126(c) exclusions compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(e)(1)–(2)/(f)",
+        "finding": "Sale consideration reduction for paid, undistributed indexed deemed dividends including predecessor and offsets; trust, implementation and reporting rule power compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [
+      "No silent substitution of nominal foreign corporate rate for the effective passive-income tax fraction. Source comparison does not approve actual CFC classification or complete worksheet."
+    ],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "78f59c07b49a49946c343dad5f61617576931013ddca9dd15fafa67c234ebb3f",
+    "snapshotHtmlSha256": "b77cc069623a182d593f52e6e7838403b4cd5e292c112790c8d28cf4e0e8ccc2",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ב1",
+    "id": "סעיף_75ב1",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Complete foreign professional-company framework corresponds, including printed cross-reference anomaly.",
+    "pdfPages": [
+      73,
+      74
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a) definition conditions (1)–(4)",
+        "finding": "76(a) small company, seventy-five-percent resident individual control excluding eligible ten-year newcomers with 75B chain method, fifty-percent working controllers/relatives and majority special-profession income/profit compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a) other definitions",
+        "finding": "Predecessor recipient, year-end relative foreign profession profit, minister/Finance Committee profession order, foreign taxable-profit definition and area-resident extension compared; 2003 order publication note is editorial.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "Treaty-state reported/assessed local law versus Israeli tax law, and currency-conversion power retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)(1)/(2)(a)–(e)",
+        "finding": "Treaty-state computation includes dividend/capital gain except qualifying deferred restructuring, Israeli Part E gain, imputed interest/royalties, unpaid basis step-up depreciation, excess depreciation and prescribed other expenses compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)(1)–(4)",
+        "finding": "Controller deemed dividend at 126(a) rate, 28 profession loss treatment, noncontroller only actual payment and first-residence/long-term-return ten-year benefit retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(e)(1)–(2)",
+        "finding": "Actually paid foreign corporate tax multiplied by profit-right fraction, capped at Israeli tax on this taxable income.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(f)(1)(a)",
+        "finding": "Ordinary resident corporate recipient reduces dividend by paid tax net foreign credit, unless charged to company. Both snapshot and print say subsection c although first-stage charge is d; preserve and disclose ambiguity.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(f)(1)(b)/(2)",
+        "finding": "Later resident-controller distribution foreign tax credit; house/family/trust-asset company or individual reduction, 125B/204, combined 121 plus 121B cap compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [
+      "The c reference in (f)(1)(a) is confirmed in both sources on page 74. It is not an extraction-only mistake and does not authorize silently amending statutory text or automating this route."
+    ],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "fcbaf2c3f2908f8550e9cf7f7a524738e4060e923700378882a4098d6a3554e3",
+    "snapshotHtmlSha256": "ad04e53c149f3f1246744986249dca8a101f3521effe3408e5b52529215db2e2",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ב2",
+    "id": "סעיף_75ב2",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Timing-difference ruling power corresponds.",
+    "pdfPages": [
+      75
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(1)–(2)/condition",
+        "finding": "158C ruling or other instructions for 75B(d)/(e) and 75B1(b), only when recognition timing differences cause 75B(b)/75B1(d) Israeli-taxed profit to exceed actual profit under other Israeli rules, compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "44c6fac1f87dfc9dd567e5b0d9cad0ed174ba8f715dc0e7916eeeccbf275156c",
+    "snapshotHtmlSha256": "26cc3c951fe2a1ce7b5b240803d75c44f1216d5c8324a566267417ccb707f1f7",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ג",
+    "id": "סעיף_75ג",
+    "checked": "2026-11-07",
+    "result": "difference",
+    "summary": "All trust definitions and ten revocability limbs correspond; inactive foreign-resident definition label differs.",
+    "pdfPages": [
+      75,
+      76
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Initial definitions",
+        "finding": "88 imported rights/substantial shareholder/relative/consideration; trustee income, gratuitous settlement, trust-asset company purpose, ninety-day notice branches and wholly owned indirect chain compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Distribution/roles/trust",
+        "finding": "Distribution during or at end, settlor 75D, protector powers, trustee capacity and company/First Schedule A attribution, ministerial power, domestic/foreign arrangement and irrevocable affidavit requirements compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Revocable (1)–(4)",
+        "finding": "Cancellation/return rights, settlor/spouse beneficiary, minor child while settlor/spouse alive, nonpublic entity ten-percent controlled by specified family compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Revocable (5)–(7)",
+        "finding": "Trustee/protector settlor or controlled entity, relative special-justification exception, direct/indirect direction, approval, beneficiary changes, cancellation or trustee replacement powers compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Revocable (8)–(10)",
+        "finding": "Unknown beneficiary or indirect entity owner with proof exception, unauthorized replaced/new beneficiaries and absent approved affidavit compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Remaining definitions",
+        "finding": "75I older foreign-settlor label, 75L testamentary, 75J foreign beneficiary, 75H1 resident beneficiary/relatives, public-purpose body, 75G resident trust, 75E beneficiary, worldwide assets/trustee assets and Israeli area-resident extension compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "Foreign resident slot",
+        "finding": "Snapshot says deleted while print says repealed; no old definition is restored.",
+        "result": "difference"
+      }
+    ],
+    "observations": [
+      "The older foreign-settlor label points to 75I, whose current operative text says foreign-residents trust. Both sources preserve that mismatch; classification follows complete operative conditions."
+    ],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "434048bb70d1a15241018264b2ee99b90dc9c773e3e92c4afa83ab2c1e3b82dd",
+    "snapshotHtmlSha256": "9851e88ebf09a3517b20d8d7adbd09f8d2954b1914241ba2265f87b99cc32009",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ד",
+    "id": "סעיף_75ד",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Settlor definition and all deeming branches correspond.",
+    "pdfPages": [
+      76
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)/(1)–(2)",
+        "finding": "Direct/indirect settlement, substantial corporate owner or any rights holder with beneficiary/relative condition compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(3)",
+        "finding": "Post-last-settlor-death onward settlement or unauthorized beneficiary changes deem beneficiary settlor, with proof of no influence exception.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(a)(4)–(5)",
+        "finding": "Beneficiary direction/control and Israeli-origin related-trust settled property deeming retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "Trustee-to-trustee onward transfer attributed to original settlor; transferring trustee not thereby settlor.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "915bdeaaf2ae191ab74384428f5f951c69afdb79dc99fcd4322b7a7bcb509d1d",
+    "snapshotHtmlSha256": "31e366a769b3f868924f6046b6c8c162ec9996bc64739d58266d3dbcbba4bea9",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ה",
+    "id": "סעיף_75ה",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Complete beneficiary definition corresponds.",
+    "pdfPages": [
+      76
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "Chapeau/(1)",
+        "finding": "Direct/indirect entitlement including condition/future date, excluding rights dependent on death while settlor/other beneficiary alive.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(2)–(4)",
+        "finding": "Unborn beneficiary, chain/other beneficiary and rights holder in nonpublic corporate beneficiary retained.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "163c1c11f21edf07ae5036acd153995d6991ba8e5ea960ab6722e1ddb75c87f7",
+    "snapshotHtmlSha256": "70550eb6fb531fe9db77eba46d622522921ecf390757f49ca1e5f899cd44b9a3",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ו",
+    "id": "סעיף_75ו",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "All eleven trustee taxation paragraphs correspond.",
+    "pdfPages": [
+      76
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)–(c)",
+        "finding": "Earning-year charge, attribution under 75G/75H1/75I/75J/75L and trustee assessment/liability retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)–(f)",
+        "finding": "121 maximum rate subject to special income-type rates, no capped exemption or 11/Part C chapter 3 retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(g)",
+        "finding": "Ordinance governs regardless of foreign trustee residence or foreign trust law.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(h)–(i)",
+        "finding": "Two-way loss and tax separation from settlor/beneficiary unless express chapter exception.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(j)–(k)",
+        "finding": "Original cost, remaining cost, acquisition day and depreciation continuity for untaxed gratuitous property; unborn residence follows parents.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "096da8200ff144fdc8124ba31da9fd1f9fabf2b59c40a2290c6d8a08a4b22c45",
+    "snapshotHtmlSha256": "7303c795d84093daa88d064613e47c4d89ae441d25d323f40f60e68d76b2376b",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ו1",
+    "id": "סעיף_75ו1",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Representative assessment election and all conditions/consequences correspond.",
+    "pdfPages": [
+      77
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)–(2)",
+        "finding": "Resident-trust resident settlor or resident testamentary-trust resident beneficiary; one representative among several retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)(1)–(5)",
+        "finding": "No Israeli trustee, trustee election/information commitment, all settlor or beneficiary elections and prescribed notice with first 131(a)(5B)(4) return compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)(1)–(3)",
+        "finding": "Binding election while representative alive/resident and no resident trustee, 75F except c and tax/reporting/collection/penalty duties compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)(4)–(5)/(d)",
+        "finding": "Final debt recoverable from trustee and settlors including emigrants, 75O(f) definition and 75O(d) substitution; representative capacity specific to trust.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "dcca43693821e49d3ce66d7f7bc4c27aa0e8d8db39795eca3c006f641ca2a664",
+    "snapshotHtmlSha256": "7000dc6d62129a0c95933fec8b6dc801bb589ca0f92295d12b81173658ea80aa",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ז",
+    "id": "סעיף_75ז",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "All resident-trust status, attribution and election branches correspond.",
+    "pdfPages": [
+      77,
+      78
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)–(4)",
+        "finding": "Formation residence and current residence/deceased settlors, residual classification except foreign/foreign-beneficiary/relatives trust, testamentary exclusion and revocable/irrevocable inclusion compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)–(d)",
+        "finding": "Settlor or resident-individual attribution, continuing residence after settlor departure, gratuitous individual settlement no Part E sale compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(e)/(e1)",
+        "finding": "Newcomer/returning-settlor 14/16/97 benefits subject to all-beneficiary tests, and wholly qualifying first-time/long-term-return settlor formation-period branch compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(f)",
+        "finding": "Distribution taxed/exempt as direct settlor transfer, deemed resident settlor even if abroad, any taxable settlor makes distribution taxable.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(g)(1)–(5)",
+        "finding": "Irrevocable resident-beneficiary income attribution: earlier of six months after year end or filing, trustee excludes but reports distributed amount, beneficiary reports same year, joint notice/election and proportional sources unless trust instrument directs beneficiary source compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(h)(1)–(3)",
+        "finding": "Single resident settlor revocable trust election, spouses count one if both resident, formation-year return request, living settlor reporting, trust collection and binding resident-life election retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(i)",
+        "finding": "100A does not apply on settlor departure while trust remains resident trust.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [
+      "Benefits and reporting exemptions are distinct. Selected Amendment 272 scan is a transition locator, not a complete current or historical cohort determination."
+    ],
+    "amendmentChecks": [
+      "Final Amendment 272 pages 2–4 inspected: section 1 alters 14 adaptation-year references; sections 2–3 alter later trust notification provisions outside this forty-entry target. Section 12(a) has the 1 January 2026 newcomer cohort, section 12(b) separately applies amended 131 reporting to 2025 returns onward; section 13 gives existing-trust notification transition. Do not import the 2016 circular reporting exemption unqualified."
+    ],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot",
+      "amendment272"
+    ],
+    "capturedTextSha256": "2038e8a19db8afbf422722945f8eba8e9d1726510e5c5d9cb3cab84fa2d03067",
+    "snapshotHtmlSha256": "d339f36197097fcd3ba6650cb81131e3993ccbe684bf19ca559fdaa908ce4c6e",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ח",
+    "id": "סעיף_75ח",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "All cessation branches correspond.",
+    "pdfPages": [
+      78
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "Status ceases when 75G(a) conditions fail; exact ending date retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)–(d)",
+        "finding": "Foreign-beneficiary deemed sale, foreign-settlor 100A and last resident settlor death/all foreign beneficiaries applying 75L compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "a9c3c285a234123ae49eccc3a45feaa928e07f2e4c23d26bff280995ab59ff9a",
+    "snapshotHtmlSha256": "9514916d0d7109517bdf1b938ed0566f05eaa86cb3de4c8c3a5e8040f0f4b75f",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ח1",
+    "id": "סעיף_75ח1",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "All resident-beneficiary and relatives-trust branches correspond, including printed cross-reference anomaly.",
+    "pdfPages": [
+      78,
+      79
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)/(b)(1)–(2)",
+        "finding": "All foreign settlors since formation, at least one current resident beneficiary excluding public-purpose, specified direct family or 88 wider family with good faith/no consideration proof compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)",
+        "finding": "Nonrelatives resident-beneficiary trust applies resident-trust rules but resident-individual attribution.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)(1)",
+        "finding": "Sixty-day creation/status notification retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)(2)(a)/(b)",
+        "finding": "Foreign income distribution thirty percent; proven direct-transfer-exempt capital exception, profit before capital and proportional capital among recipients retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)(3)",
+        "finding": "Irrevocable twenty-five-percent designated foreign-income earning-year route, sixty-day notice from later formation/status date, designated amount later distribution relief compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)(4)/(e)/(f)",
+        "finding": "Israeli income 75F(a)/(d)/(e), revocable or irrevocable status and settlement as direct settlor-beneficiary Part E transfer compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(g)",
+        "finding": "Qualifying newcomer/return beneficiary shares, 14/16/97 benefits and foreign-created trust for only eligible beneficiaries for remaining periods compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(h)",
+        "finding": "Settlor death converts to resident trust/resident-individual attribution; eligible shares retain benefits, surviving spouse exception conditioned on spouse at an asset settlement retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(i)",
+        "finding": "Pre-cessation profits follow the printed d(1) references and ordering presumption unless proved otherwise. Both copies refer to notification d(1), while distribution charge is d(2).",
+        "result": "aligned"
+      },
+      {
+        "clause": "(j)",
+        "finding": "Director forms and capital allocation calculation power retained.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [
+      "The (i) references to (d)(1) occur in both copies; retain and disclose rather than silently replacing with (d)(2). Existing limited 30-percent distribution and 25-percent designated-income worksheets remain separately scoped and are not an eligibility or final-tax calculator."
+    ],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "56503a158270f96edfdc99b2e801866e94bb5a6b4ff97218663745a3baf71a70",
+    "snapshotHtmlSha256": "5c6a09ca9c17a08f0d5c226216b3de62f98c422c80d8da833c4d2848509f56ce",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75ט",
+    "id": "סעיף_75ט",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Foreign-residents trust conditions and attribution correspond.",
+    "pdfPages": [
+      79
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)/(a1)",
+        "finding": "All foreign settlors and foreign/public-purpose beneficiaries, no resident beneficiary since formation, corresponding deceased-settlor branches and both revocability statuses compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "75G applies except a/c/h, with adaptations; exact references retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)",
+        "finding": "Foreign residence and foreign individual assets/income, multiple settlor states apportioned by settlement-date asset values compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "9b0a05deebaab2c2c76f344828c58981df2d30be4d26253f60cf99b3041ff329",
+    "snapshotHtmlSha256": "c4e0bd70aefe75e7b289a7df52ac03f3c75ec44ff5c1103657e86e5910d6a142",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75י",
+    "id": "סעיף_75י",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Foreign-beneficiary trust conditions, taxation and annual declarations correspond.",
+    "pdfPages": [
+      79
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)(1)–(4)(a)/(b)",
+        "finding": "Excludes 75G(a)(1)/testamentary trust, irrevocability with 75D(a)(3)/(4) exception, identified foreign individual beneficiaries including unborn, resident settlor including resident at death and formation-document/declaration exclusion of future resident beneficiary compared.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)–(c)",
+        "finding": "Beneficiary attribution and foreign residence, state allocation by beneficiary income/asset fraction retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(d)–(e)",
+        "finding": "Settlement taxed as direct transfer to foreign beneficiary and distribution not Part E sale retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(f)",
+        "finding": "Annual 131 distribution notice with names/sums and repeated declaration; if no annual return required, declaration by 30 April of next year retained as literal parent text, not actual deadline advice.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "33b618d65cc9c1de58f36318c0a83225553a4354d6dcc34904ffe6d0910c23c2",
+    "snapshotHtmlSha256": "c179af65818d9625e2fcbd7aa20253043e9639235b74abadc2039a49a7ca208f",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  },
+  {
+    "number": "75יא",
+    "id": "סעיף_75יא",
+    "checked": "2026-11-07",
+    "result": "aligned",
+    "summary": "Status change, missing declaration and retrospective assessment consequences correspond.",
+    "pdfPages": [
+      79
+    ],
+    "comparisonMeaning": "Manual comparison of the complete captured entry, including operative paragraphs, nested conditions, definitions, cross-references and inactive slots, with the identified printed official-hosted consolidation. Aligned means bounded substantive correspondence, not literal byte equality or certification of governing current law.",
+    "checks": [
+      {
+        "clause": "(a)",
+        "finding": "New/long-term-return/return resident beneficiary ends foreign-beneficiary status; 75G and applicable 14/16/97 direct-beneficiary benefits retained.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(b)",
+        "finding": "Missing 75J(f) notice/declaration deems resident beneficiary that year and invokes 75G.",
+        "result": "aligned"
+      },
+      {
+        "clause": "(c)",
+        "finding": "Failed 75J(a)(4)(b) declarations or revocability removes status from inception, 75D(a)(3)/(4) exception, earlier final assessments reopen within two years after discovery-year end compared.",
+        "result": "aligned"
+      }
+    ],
+    "observations": [],
+    "amendmentChecks": [],
+    "pending": [
+      "Complete enactment and amendment chains, commencement, savings, transitions, historical versions and judgments remain pending.",
+      "Applicable regulations, orders, treaties, current forms, factual classifications and interactions with other taxes require separate review.",
+      "No election, eligibility ruling, filing deadline or final liability is determined by this comparison."
+    ],
+    "sources": [
+      "ordinance-official",
+      "structured-snapshot"
+    ],
+    "capturedTextSha256": "8d5cc4191b6f17ddb7289c617e4364369b4b7217df9b33502d3a1fc5b00d0bba",
+    "snapshotHtmlSha256": "4dee1a58909c7a0d41f5852379952e67a4a26037b81b08eed1ee747ee9b8df78",
+    "comprehensiveLegalReview": "pending",
+    "comprehensiveEffectiveDateReview": "pending",
+    "comprehensiveRegulationsReview": "pending"
+  }
+]

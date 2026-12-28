@@ -1,0 +1,63 @@
+{
+  "checked": "2026-11-07",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "review": "PDF10:3(g);145–146:181B/C;148:190A/192. Actual pages rendered and read;32(11)direct captured text read.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "review": "PDF80/printed78 hospitality/gifts/payroll;119/printed117cash offsets/triple penalty. Rendered/read;76/printed74pass-through1227reference also read.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "path": "dist/legal/evidence/excess-form1235.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc1235/he/IncomeTax_itc1235.pdf",
+      "review": "Actual current-service linked form; revision3/2007. Both pages rendered/read. Text extraction has font encoding issues; visual table inspected.",
+      "bytes": 531856,
+      "sha256": "56b2a322bc58614b0d4f006ca718fc16f91f0fe0d9b8424299665ddbdd4f7415"
+    },
+    {
+      "path": "dist/legal/evidence/excess-form1227-2023.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2023-companies/he/Service_Pages_Income_tax_annual-report-2023_1227-2023.pdf",
+      "review": "Actual2023form rendered/read. Legacy through1998separated from1999+indexed balance; not relabelled as2025.",
+      "bytes": 217074,
+      "sha256": "770e3f3f4a40734ffe41c18e0983cd320931e61c95d4b1531622b182a09f252d"
+    },
+    {
+      "path": "dist/legal/evidence/excess-form1214-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2026_1214-2025.pdf",
+      "review": "Actual2025form despite2026in URL. PDF2rendered/read separate012/113/013;PDF1/3text read1227and year-by-year attachment. No automatic field filling claimed.",
+      "bytes": 901154,
+      "sha256": "54e28d14911f3b8ae6d2268ef9746ada1f844f2329a446060476a108cbd6c939"
+    },
+    {
+      "path": "dist/legal/evidence/excess-notice2020.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-differentials-info/he/IncomeTax_Tax_differentials_Excess%20expenses.pdf",
+      "review": "Both actual pages rendered/read. Historical2020discrepancy-letter comparison, reports versus payments and wrong code/year/consolidation/arithmetic reasons; not a universal current assessment process.",
+      "bytes": 151063,
+      "sha256": "bec1bcfabc6424296172d941085e6e46265b799d210343decbc74aa61257dd89"
+    }
+  ],
+  "observations": [
+    {
+      "url": "https://www.gov.il/he/service/itc1235",
+      "review": "Actual current official service text read and its PDF link followed;1235attached to1214for companies and1215for nonprofits."
+    },
+    {
+      "url": "https://www.gov.il/he/service/reporting-and-payment-annual-tax-report-2025-companies",
+      "review": "Main service retrieval403including direct host request. Actual linked2025return PDF separately retrieved/read. No page capture claimed."
+    },
+    {
+      "url": "https://www.cbs.gov.il/he/Pages/מדדי-מחירים-באמצעות-API.aspx",
+      "review": "Official index/calculator API documentation read. No current CPI values retrieved/preset; constructed100/110/120illustration is labelled."
+    }
+  ],
+  "comprehensiveReview": "pending",
+  "limits": "Full expense regulations/monthly dates, origin/history/report units, declining indices, actual assessments/credits and historical/effective-date review remain unfinished."
+}

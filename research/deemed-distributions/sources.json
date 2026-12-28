@@ -1,0 +1,27 @@
+{
+  "checked": "2026-11-08",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "review": "ActualPDF82–83rendered/read: current76–81,10m/6m, loss and transparent-cap definition, chain, same unpaid tax and later charged-profit rule.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "dist/legal/evidence/deemed-circular2018.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-20-2018/he/Policy_IncomeTaxProfessionalInst_hoz-20-2018-acc.pdf",
+      "review": "All8pages retained. PDF2–8textread;PDF4rendered/read. Actual10mprofit/4mdividend example gives1mroom, not50%ofremaining6m. Old5m/3mlimits explicitly superseded by current statute/Act; no historicalratepreset.",
+      "bytes": 326281,
+      "sha256": "980ac6aa7bb8002f063abc6ac34d4b7c5edb3d0ebd030bb69327bd7c6e2db8e4"
+    },
+    {
+      "path": "dist/legal/evidence/deemed-amend277.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_12992539.pdf",
+      "review": "Actual Act277,Book3343,31Dec2024. PDF6/printed158rendered/read changes thresholds5m→10m/3m→6m, adds unoffsetloss and transparent-cap text. PDF11/printed163rendered/read starts Act1Jan2025; distinct new81signapplication not conflated with77.",
+      "bytes": 452043,
+      "sha256": "25837ed4601d4728cfd0d602e8310f49ecce4f11a6b6ab399247c3b72f6ec995"
+    }
+  ],
+  "scope": "Selected2026review arithmetic and actual-record reconciliation only. No director finding/direction, approved profit balance, assessment, liability, distribution, share-sale basis determination or legal deadline. Comprehensive reviews remain pending."
+}

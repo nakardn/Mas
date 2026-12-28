@@ -1,0 +1,30 @@
+{
+  "checked": "2026-11-08",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "review": "Official PDF 144: 174/175/178/179; 145: 180/181; 147–148: 190. Actual pages rendered and read. Retained Hebrew structured text also read.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "review": "Actual PDF 118–120 / printed 116–118 read; PDF 120 rendered/read. 2025 guide expressly describes advance obligations for 2026, including 20%/500,000 thresholds, documentary requests and excessive-reduction exposure.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "observations": [
+    {
+      "url": "https://www.gov.il/en/service/itc-2216a",
+      "review": "Official Tax Authority English service text retrieved through web search: supported reasoned 2216A request, signature and office submission, response, ordinary Jan31 following-year limit. Hebrew direct open returned403; no HTML capture or actual Form2216A PDF retrieval claimed."
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc-reducing-eliminating-advances-by-representative",
+      "review": "Official Hebrew service search result describes representative not connected to SHAAM and Form2216G. English version currently describes2216A taxpayer request. This mismatch is disclosed; actual form, channel and office must be verified."
+    }
+  ],
+  "limits": "No current uplift/adjustment order, actual calendar extension, prescribed181declaration form, mixed190relief finding, tax assessment or taxpayer record was established. Examples are constructed. Comprehensive reviews remain pending."
+}

@@ -1,0 +1,116 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette4864",
+      "title": "1985 special foreign-currency deposit exemption · Gazette 4864",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/wTFPfYClfeAQzjv7Wa~EQXVUFYJl~l1e8yNgtPVNHds=",
+      "path": "research/legal-resolution-deposit-history/mas-gazette4864.pdf",
+      "readScope": "PDF 1–2, publication, enabling authority and regulations 1–4.",
+      "capture": "Official publication. Selected pages inspected visually.",
+      "bytes": 322152,
+      "sha256": "54116355c168dd235626ab13f1c6fcd1c9478963fdeabffb94b96b9a284357ca"
+    },
+    {
+      "id": "gazette6214",
+      "title": "2002 repeal of specified interest and dividend rules · Gazette 6214",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/SJCa7BPhZiMZ9l0U5Xe3n7vDlZAqFcmNW1LZdFh7qw8=",
+      "path": "research/legal-resolution-deposit-history/mas-gazette6214.pdf",
+      "readScope": "PDF 1 and 12, publication, full list of six repealed rules and commencement.",
+      "capture": "Official publication. Selected pages inspected visually.",
+      "bytes": 652256,
+      "sha256": "ef279566e12de6f5624962d4f3d4dba9f237a61d805dd392e2c749b19dc8e109"
+    },
+    {
+      "id": "amendment132",
+      "title": "Original Amendment 132 · Gazette 1863",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf",
+      "path": "dist/legal/evidence/amendment-132.pdf",
+      "readScope": "PDF 32, 40, 52–53 and 57, partial indexation, section 53 rates, section 89 commencement and section 90(יב) transition.",
+      "capture": "Official publication. Selected pages inspected visually.",
+      "bytes": 760785,
+      "sha256": "30319a9527aed0a624d811ed6ea9433957970d8f0dfd8497d1ca9356ca830b72"
+    },
+    {
+      "id": "december2002",
+      "title": "December amendment to Amendment 132 · Gazette 1881",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300606.pdf",
+      "path": "research/savings-plan-authority/amendment-132-december.pdf",
+      "readScope": "PDF 18 and 21–22, section 43 amendments to section 90, including the separate rules for specified funds, insurance savings and government loans, and section 44 commencement.",
+      "capture": "Official publication. Selected pages inspected visually.",
+      "bytes": 720104,
+      "sha256": "84905884fa88e9ca72f4fda0e3053c3be83f7aec1750d8219268fa77f13faf77"
+    },
+    {
+      "id": "guide2025",
+      "title": "Tax Authority’s 2025 annual guide · Deposit and savings interest",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "readScope": "PDF 42, printed 40, annual return fields 21–23 and the accrual-period split for old bank deposits and savings plans.",
+      "capture": "Official publication. Selected pages inspected visually.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "amendment147",
+      "title": "Ordinance Amendment 147 · Gazette 2023",
+      "url": "https://www.gov.il/BlobFolder/reports/multi-annual-tax-plan-committee-report-2005/he/Publications_CommitteesReports_multi-annual-tax-plan-committee-report-2005_taxesplanlow147.pdf",
+      "path": "research/schedules/amendment147-2005.pdf",
+      "readScope": "PDF 37, 55 and 59–60, section 42 rates and section 80 commencement, accrual fraction and contractual transition.",
+      "capture": "Official final Act. Selected pages inspected visually.",
+      "bytes": 361878,
+      "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db"
+    },
+    {
+      "id": "taxburden2011",
+      "title": "Tax Burden Amendment Act, 2011 · Gazette 2324",
+      "url": "https://fs.knesset.gov.il/18/law/18_lsr_301335.pdf",
+      "path": "research/legal-resolution-deposit-history/tax-burden-2011.pdf",
+      "readScope": "PDF 5 and 9–10, clauses 1(12), 9(a) and 10(c). Rate change, general commencement and contract/accrual transition.",
+      "capture": "Official final Act. Selected pages inspected visually.",
+      "bytes": 281410,
+      "sha256": "fdeffa92f617be0ac388c142627431e7b8f51c1e2524c5043ed6876fbf822b82"
+    },
+    {
+      "id": "circular2002",
+      "title": "Tax Authority Circular 20/2002 · 2003 deposit transition",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-20-2002-2/he/Policy_IncomeTaxInst_hoz20-2002.pdf",
+      "path": "research/legal-resolution-deposit-history/circular20-2002.pdf",
+      "readScope": "PDF 5–7, sections 4.1 and 4.2 and examples A–E. Opening cohorts, first qualifying exit, loss of past versus future return, and linear day allocation.",
+      "capture": "Tax Authority circular dated 20 January 2003. Selected pages visually checked.",
+      "bytes": 144116,
+      "sha256": "44b84074ff2f63dfc3160a2bf830ccad6138c136290ccbaa5dddf060abdaffc9"
+    },
+    {
+      "id": "gazette5674",
+      "title": "1995 CPI-linked deposit exemption · Gazette 5674",
+      "url": "https://olaw.org.il/takanot/takanot-5674.pdf",
+      "path": "research/legal-resolution-deposit-history/gazette5674.pdf",
+      "readScope": "PDF 1 and 3–4, printed pages 1355–1356. Product definition, calculation, exclusions, interest cap and application.",
+      "capture": "Original Gazette publication. Relevant pages inspected visually.",
+      "bytes": 278710,
+      "sha256": "33fa6a9614ae0c29e1324ba5220942a359f8f8cf3f03435bc605b1c1aff0cc57"
+    },
+    {
+      "id": "gazette5131",
+      "title": "1988 nonresident loan interest order · Gazette 5131",
+      "url": "https://olaw.org.il/takanot/takanot-5131.pdf",
+      "path": "research/legal-resolution-deposit-history/gazette5131.pdf",
+      "readScope": "PDF 1–2, printed page 1094. Express enabling authority, conditions and transition.",
+      "capture": "Original Gazette publication. Relevant pages inspected visually.",
+      "bytes": 554620,
+      "sha256": "483405552b855995e5452b332f416e0fdf680fd57a287ad5fcebc1d0aec30d81"
+    },
+    {
+      "id": "amendment64",
+      "title": "Final Ordinance Amendment 64 · Gazette 1119",
+      "url": "https://fs.knesset.gov.il/10/law/10_lsr_210226.PDF",
+      "path": "research/legal-resolution-deposit-history/amendment64.pdf",
+      "readScope": "PDF 1, printed page 162. Section 1 changes §15א.",
+      "capture": "Original Gazette publication. Relevant pages inspected visually.",
+      "bytes": 112486,
+      "sha256": "12d60c68b0858e4c13695f1b01299c0cf39e3437604ecb8621073eeda1119ba6"
+    }
+  ],
+  "renderedProofs": []
+}

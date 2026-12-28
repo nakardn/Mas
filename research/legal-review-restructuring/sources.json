@@ -1,0 +1,141 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "capture": "Existing official original reused unchanged and rehashed; no fresh full consolidation download claimed.",
+      "readScope": "All 43P artה2 entries on actual printed PDF 102–115 read against captured full text. Pages 101–115 freshly rendered at 100 dpi and visually inspected; page 101 is boundarycontext, not a claim of new 102 review.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "title": "Unofficial structured reading copy · revision 3080806",
+      "capture": "Existing retained snapshot reused unchanged and rehashed.",
+      "readScope": "Exactly all 43 entries internal part-07 read in full, including all displayed nested conditions, formulas, cross-references, inactive slots and identified annotations. Whole-file hash identifies copy, not review of all 581 entries.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "amendment279",
+      "path": "research/restructuring/gazette3384-amend279.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_6133485.pdf",
+      "title": "Final Amendment 279 · Gazette 3384 selected restructuring changes and transitions",
+      "capture": "Existing 6 November 2026 captured Knesset-hosted original reused and rehashed. Official URL reopened successfully 7 November; no new download/hash equality claimed for remote copy.",
+      "readScope": "Actual retained rendered PDF 7–9 freshly visually inspected for all amending section 7 paragraphs and section 8 commencement/transitions. Other laws in 40 page Gazette not reviewed. Selected re-review confirms explicit 105G(a 7b) tail deletion.",
+      "bytes": 1251894,
+      "sha256": "eba7e1fa570a3ece265d87f379543024da038ee51af3f959d4c74162f5edecfa"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-restructuring/law-101.png",
+      "bytes": 286243,
+      "sha256": "59b0a1f1f6424d0fdb38848daeb88c38e0ad9ed22bb03d855caafe1c1992634f"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-102.png",
+      "bytes": 253600,
+      "sha256": "282c2fc72f240541b56c3830608567f9ea20e464b55c90b8805f00a4e572c134"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-103.png",
+      "bytes": 312932,
+      "sha256": "be126e2307a857c24aafb7fc1146016060ab482415219c1adff408ade0765e84"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-104.png",
+      "bytes": 262823,
+      "sha256": "11be55385ad489eb6405b1416e66a56992f5eef45289b8b926a84ce7aea8a3cd"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-105.png",
+      "bytes": 329601,
+      "sha256": "ccb158e238dc661a246df0d8c8dfae33940edb3066dd9b18d6d50aa388330f36"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-106.png",
+      "bytes": 322727,
+      "sha256": "4b90430821d7740cf1a77ceb254b779857613a9fb67a02dfc75704fe0bac7c4d"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-107.png",
+      "bytes": 277970,
+      "sha256": "32c989d6eb6b7c2d74b13a3418c0c5d0898c9203a0f6a9dd95d55e7aa45fdc20"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-108.png",
+      "bytes": 258478,
+      "sha256": "c67c52a5f23ee986c333cdd068ae99600beb6d76ecf54929e48998e8ae234aae"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-109.png",
+      "bytes": 272885,
+      "sha256": "1eca6d562d539d5cdafa69b2daf9185be72d9df3f985e9d1511e3fca4a09cc3f"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-110.png",
+      "bytes": 277998,
+      "sha256": "b4401977b1c05623923fa7183349ba8e068fbb70e2a8d74382dea26c8f06e283"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-111.png",
+      "bytes": 272412,
+      "sha256": "4d146c5fe70b4114f0b7db54905ced4c234020046e00799339cb03fffe01fc88"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-112.png",
+      "bytes": 288266,
+      "sha256": "96515e8a4117c3c2b8845958159b916621f378d5d8c9df1bcf180e388467365a"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-113.png",
+      "bytes": 301971,
+      "sha256": "1ce625da2a2a478c1fa5ed78ac297cf4459701ed15f984d80113ce46c432bb7b"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-114.png",
+      "bytes": 300281,
+      "sha256": "c47216ec98ce94c4abb7f86dbaf9902a9dae20411b6287ec8ccb78d3e0639996"
+    },
+    {
+      "path": "research/legal-review-restructuring/law-115.png",
+      "bytes": 240243,
+      "sha256": "3e2aa9e1276a6a872b87b75acf876cba9fc284566ecde8c68048072a32882a12"
+    },
+    {
+      "path": "research/restructuring/gazette3384-07.png",
+      "bytes": 333633,
+      "sha256": "698152528f76e75c186737a7b51e8243a017eb282d61a08bcbd5cf5b41db62d4"
+    },
+    {
+      "path": "research/restructuring/gazette3384-08.png",
+      "bytes": 273623,
+      "sha256": "5ec6c9057dfbc4ea9811c233a71e7a6d9bc24144e9e2bbd322ba2c7d41dd0525"
+    },
+    {
+      "path": "research/restructuring/gazette3384-09.png",
+      "bytes": 343862,
+      "sha256": "b27a878bf03865ae97ed9ba92721f75cfff61c44ff041eaf6005ddc9cdbee8a1"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_6133485.pdf",
+      "result": "Official final Gazette reopened successfully,40pages. Selected retained7–9visually read."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-300725/he/IncomeTax_professional-directives-300725.pdf",
+      "result": "Current direct opening returned403; retained2025circular served as prior locator/context only, not newly fully reviewed or substituted for enacted279."
+    }
+  ],
+  "limits": [
+    "Complete original enactment, final amendment, commencement, savings, transitions and later override chains remain pending. A comparison against this retained consolidation is not a certificate of governing law for a taxpayer or date.",
+    "All applicable regulations, rules, orders, judgments, valuations, eligibility facts, approvals and actual filings require separate review. Comprehensive legal, effective-date and regulations reviews remain pending."
+  ]
+}

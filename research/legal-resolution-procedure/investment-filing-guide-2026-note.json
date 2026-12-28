@@ -1,0 +1,11 @@
+{
+  "checked": "2026-11-26",
+  "url": "https://www.gov.il/he/pages/tax-return-application-guide?chapterIndex=1",
+  "sourceUpdated": "2026-04-20",
+  "readScope": "Chapter 1, 2026 thresholds and Form 135 exclusions",
+  "amounts": {
+    "scheduleEInterest": 717000,
+    "scheduleFSecurities": 2810000
+  },
+  "observation": "The Tax Authority states these 2026 amounts and separately lists cases outside Form 135, including required withholding that was not made."
+}

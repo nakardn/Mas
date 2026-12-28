@@ -1,0 +1,159 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "amendment100",
+      "title": "Final Income Tax Amendment100 · Gazette1490,2December1994",
+      "path": "research/legal-resolution-capital/amendment100.pdf",
+      "url": "https://fs.knesset.gov.il/13/law/13_lsr_211078.PDF",
+      "bytes": 402735,
+      "sha256": "52a0a197da3b1b371b15f3938de340b4e78125230eb58a323bcd8be50b0ab6b7",
+      "readScope": "PDF pages 1–9 reviewed for selected provisions. Section 8 inserts the original §§100א–100ה block. The §100ב–100ה text is on PDF pages 3–7 and section 14 application and transition is on pages 8–9. Pages 10–11 are outside this review.",
+      "capture": "Fresh direct official Knesset binary download7November2026. Web-reader open could not fetch the URL, but Invoke-WebRequestsucceeded; binary verified as an11-page Gazette scan. Official URL located through indexed final-Act search, not invented."
+    },
+    {
+      "id": "amendment102",
+      "title": "Final Income Tax Amendment102 · Gazette1508,17March1995",
+      "path": "research/legal-resolution-capital/amendment102.pdf",
+      "url": "https://fs.knesset.gov.il/13/law/13_lsr_216379.pdf",
+      "bytes": 138604,
+      "sha256": "cc3838c8d7f680c29002e0cf81db114d69f4ad952573aa0fb3f07e74ab3a0eed",
+      "readScope": "All three actual PDFpages freshly rendered and visually read for the complete12-section Amendment102body, particularly section5range repeal and11–12transition repeal/commencement. Other Acts sharingPDF1/3are boundary context, not claimed fully reviewed.",
+      "capture": "Fresh direct official Knesset binary download7November2026. Exact file link discovered via the third-party Knesset Tracker locator, then downloaded from the official host. Web-reader click returned cache miss; Invoke-WebRequestsucceeded. Binary verified as three-page Gazette scan."
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial captured reading copy · revision3080806",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "The four target entries retain their repeal markers. Individual hashes bind the exact captured text and HTML.",
+      "capture": "Retained snapshot reused unchanged; no new Wikisource capture."
+    },
+    {
+      "id": "ordinance-official",
+      "title": "Retained official-hosted consolidation · current boundary check",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "ActualPDF99freshly rendered and visually checked for100Bto101boundary and absent100C–Eslots. Other text on page99was context rather than a new full100A1/101review.",
+      "capture": "Retained official original reused unchanged; this selected page check does not certify current-through-date completeness."
+    },
+    {
+      "id": "amendment101",
+      "title": "Final Amendment 101 · Gazette 1497, 28 December 1994",
+      "path": "research/legal-resolution-capital/amendment101.pdf",
+      "url": "https://fs.knesset.gov.il/13/law/13_lsr_211073.PDF",
+      "bytes": 818617,
+      "sha256": "663d534bc29b196469dd99d962e9997d01335d13f404907370d7c677114decf4",
+      "readScope": "PDF 1 and 3, printed 66 and 68. Title, publication and section 9 on §§3א and 48.",
+      "capture": "Official Knesset Gazette scan located through the publication record for bill 156875."
+    },
+    {
+      "id": "amendment101-register",
+      "title": "Knesset National Legislation Database · law 2000690",
+      "path": "research/legal-resolution-capital/amendment101-register.json",
+      "url": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_IsraelLaw(2000690)?$format=json",
+      "bytes": 1191,
+      "sha256": "a047f53439eeebd61f4ec0f256263bd58386e3d0d690520ea178c9fef5c366f8",
+      "readScope": "The general validity date is 28 December 1994. Chapters II, V, VI and XII start on 4 May 1994.",
+      "capture": "Retained official Knesset API response. Gazette 1497 places the Income Tax Ordinance amendment in Chapter III.",
+      "format": "json"
+    },
+    {
+      "id": "amendment132-exit",
+      "title": "Amendment 132 · Gazette 1863",
+      "path": "dist/legal/evidence/amendment-132.pdf",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf",
+      "bytes": 760785,
+      "sha256": "30319a9527aed0a624d811ed6ea9433957970d8f0dfd8497d1ca9356ca830b72",
+      "readScope": "PDF pages 25 and 52, printed pages 554 and 581. Sections 36 and 89(a) cover exit-tax insertion and general commencement.",
+      "capture": "Retained official Knesset Gazette scan."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-resolution-capital/act100-01.png",
+      "bytes": 138058,
+      "sha256": "17f09bfd0f311f1465b598a820d5fed35a4a0393ee7b59e987ace38bf41da725"
+    },
+    {
+      "path": "research/legal-resolution-capital/act100-02.png",
+      "bytes": 103062,
+      "sha256": "2f652187f50a006dbd98708e16160042926187822661a9644ef147d78d798ac9"
+    },
+    {
+      "path": "research/legal-resolution-capital/act100-03.png",
+      "bytes": 142627,
+      "sha256": "ac598cb297e7b9683178bad4d70e474c65ec82b7df828b12a350e1f617e3c56f"
+    },
+    {
+      "path": "research/legal-resolution-capital/act100-04.png",
+      "bytes": 115524,
+      "sha256": "dc7db6fd4526ed4d2834b8ccc39a09af6828811a807501570dd6da3c9586d2c0"
+    },
+    {
+      "path": "research/legal-resolution-capital/act100-05.png",
+      "bytes": 111531,
+      "sha256": "6094ed7eb903fc5148f33fe2bd38794f870e81fb9818b5bbf46674a4af488fad"
+    },
+    {
+      "path": "research/legal-resolution-capital/act100-06.png",
+      "bytes": 119502,
+      "sha256": "b16c30407a1e359d15400501af4cca45c4beb6870b8f40dea0dffc9818dd4f64"
+    },
+    {
+      "path": "research/legal-resolution-capital/act100-07.png",
+      "bytes": 119061,
+      "sha256": "6041aab1185a9cd4890283e7b7e16842b969a2c1d5337eeb665c1c7e9e33faa6"
+    },
+    {
+      "path": "research/legal-resolution-capital/act100-08.png",
+      "bytes": 124084,
+      "sha256": "53c176231810b303f20db54e4f0ce9eceb1346cfc96d4e1bfdd8800f8b022cab"
+    },
+    {
+      "path": "research/legal-resolution-capital/act100-09.png",
+      "bytes": 120808,
+      "sha256": "3141fe77fe9fb83ab3545917e9ca7da40c19a483b1492b7c7c210a040dcd4780"
+    },
+    {
+      "path": "research/legal-resolution-capital/act102-1.png",
+      "bytes": 118347,
+      "sha256": "884eae016f1e8945bb7c83a57a3e7406a9856438bd89e9e46c52275279694dcf"
+    },
+    {
+      "path": "research/legal-resolution-capital/act102-2.png",
+      "bytes": 118167,
+      "sha256": "5c5c669652ffbb8ee16875cbb29b399304642c801b301c366e21b3328886e83a"
+    },
+    {
+      "path": "research/legal-resolution-capital/act102-3.png",
+      "bytes": 86736,
+      "sha256": "53cf100f1e1746e9f18d5facc5f1b3785568f45d338768f4d8bb51c3b6872a2e"
+    },
+    {
+      "path": "research/legal-resolution-capital/current-099.png",
+      "bytes": 363607,
+      "sha256": "08629ded841b79b31e8075a5af2ec21bf374fc64543c43192bbcda3c6dffafe6"
+    },
+    {
+      "path": "research/legal-resolution-capital/amendment101-01.png",
+      "bytes": 90707,
+      "sha256": "beafda7364e329e641d5f273f5e2d509d7545244efeba0b89ca1c0dacd63cd03"
+    },
+    {
+      "path": "research/legal-resolution-capital/amendment101-03.png",
+      "bytes": 118995,
+      "sha256": "fc80563b87673b7271558d7ab6f1baa189dce07968bd5a4b04e4d82e8ea4418f"
+    }
+  ],
+  "locatorOnly": [
+    {
+      "url": "https://knesset-tracker.co.il/knesset/statute/2000944",
+      "use": "Final102official-file locator only; its reconstructed law text and amendment summaries were not used as primary proof."
+    }
+  ]
+}

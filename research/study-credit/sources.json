@@ -1,0 +1,94 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "lawReference": {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      44,
+      45
+    ],
+    "visualReadPages": [
+      44,
+      45
+    ],
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "readScope": "All40C/40D/40E captured structured text individually read, compared against full relevant official-hosted PDF44–45. Historicalcohort annotations in structured source and supplementaryofficial forms/booklet reviewed; no exhaustive enactment chain."
+  },
+  "documents": [
+    {
+      "file": "research/study-credit/form119-service-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc119/he/Service_Pages_Income_tax_annual-report-2024_itc119-2024.pdf",
+      "pageCount": 2,
+      "printedVersion": "Form119 revised11.2024; source service label2024",
+      "readPages": [
+        1,
+        2
+      ],
+      "visualReadPages": [
+        1,
+        2
+      ],
+      "readScope": "Both complete pages individually read in extracted text and rendered/visually inspected. The 2008-use footnote is present. Degree/cohort rules, direct-doctorate split, professional recognition, internship timing and claim/evidence declarations checked.",
+      "bytes": 346435,
+      "sha256": "93f61db652e074df4d738008f09630b3b8892eb87c6ce354e1f6e60ffa9d6bce"
+    },
+    {
+      "file": "research/study-credit/form119-annex-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc119n.pdf",
+      "pageCount": 2,
+      "printedVersion": "Form119 revised11.2024; captured in actual2025 annual return attachments despite2026 filename",
+      "readPages": [
+        1,
+        2
+      ],
+      "visualReadPages": [],
+      "readScope": "Both complete pages read in extracted text and compared with service Form119. Same printed revision11.2024, not a newly verified2026 form. The service version has an extra 2008-use footnote; central explanatory relief rules match.",
+      "bytes": 346700,
+      "sha256": "f4cd303b3c9e6be49ad88d0fbd5c2b541960baf571cf5cd63821c928dddd6c7f"
+    },
+    {
+      "file": "research/foreign-credit/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "pageCount": 152,
+      "printedVersion": "Taxyear2025 annual guide",
+      "readPages": [
+        69,
+        70
+      ],
+      "visualReadPages": [
+        69,
+        70
+      ],
+      "readScope": "Reused unchanged official capture. Full relevant study-credit section72 on PDF69–70/printed67–68 read in extracted text and visually inspected. Adjacent immigrant/released-soldier/pension material not part of completed study-credit review.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "file": "research/study-credit/payroll-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2024.pdf",
+      "pageCount": 38,
+      "printedVersion": "Monthly payroll assistance January2024 onward",
+      "readPages": [
+        1,
+        4,
+        5
+      ],
+      "visualReadPages": [
+        4,
+        5
+      ],
+      "readScope": "Cover and study-credit transition section3 read completely in text. Pages4–5 rendered; study section only visually reviewed. Adjacent retirement-age table and other booklet pages not audited. Explicit2022completion/deferred2024claim calendar example captured.",
+      "bytes": 428268,
+      "sha256": "b7359a865ec08bf77a14f8b1e76d141efe9bbf2e34b4c84abb4ec67380237fe8"
+    },
+    {
+      "file": "research/study-credit/service-observed.json",
+      "url": "https://www.gov.il/en/service/itc119",
+      "printedVersion": "Live official service observed6November2026",
+      "readScope": "Complete web-tool English rendered service text read and preserved as tool-observed response, not original HTML. Hebrew direct requests returned403. Broad direct-doctorate/medicine summary conflicts with the statutory separate direct-doctorate stages; actual forms and law control. Current-year and annual-per-claim workflow checked.",
+      "bytes": 5322,
+      "sha256": "6bbf2a3397bbebd3a9edf84e0a889f87fbc8736fe77732deb5b4d03f8385e4a8"
+    }
+  ]
+}

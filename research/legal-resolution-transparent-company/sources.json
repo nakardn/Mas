@@ -1,0 +1,46 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "amendment132",
+      "title": "Amendment 132 · Gazette 1863",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf",
+      "path": "dist/legal/evidence/amendment-132.pdf",
+      "readScope": "PDF 52–54, §§89(c) and 90(d), conditional commencement and transition.",
+      "capture": "Knesset scan of the enacted law. Selected pages visually checked.",
+      "bytes": 760785,
+      "sha256": "30319a9527aed0a624d811ed6ea9433957970d8f0dfd8497d1ca9356ca830b72"
+    },
+    {
+      "id": "judgment",
+      "title": "Supreme Court judgment · HCJ 8193/17, 24 December 2018",
+      "url": "https://www.capitax.co.il/Attachments/8193-17.pdf",
+      "path": "research/legal-resolution-transparent-company/judgment.pdf",
+      "readScope": "PDF 1–2, paragraphs 2–5, regulations and disposition.",
+      "capture": "Court judgment retained from a public mirror. Both pages visually checked.",
+      "bytes": 134375,
+      "sha256": "3d66373fd0bf44e11980c4b9fd64314cf10638af27f1a446d2c731e5a890908c"
+    },
+    {
+      "id": "bill2021",
+      "title": "2021 Government Bill 1443 · proposed repeal",
+      "url": "https://fs.knesset.gov.il/24/law/24_ls1_606661.pdf#page=530",
+      "path": "research/legal-resolution-transparent-company/bill2021.pdf",
+      "readScope": "Retained PDF 1, original PDF 530, printed 1368, Chapter H paragraph (8) and explanatory notes.",
+      "capture": "One-page extract from the official government bill. Original page visually checked.",
+      "bytes": 37610,
+      "sha256": "6a9fdc68d3caee2a118c54c3d0f9695aadb40efe305a1fb0a5a8a4923b29593c"
+    },
+    {
+      "id": "split2021",
+      "title": "Knesset Bill 1443/A · Chapter H split record",
+      "url": "https://fs.knesset.gov.il/24/law/24_ls2_610210.pdf#page=1",
+      "path": "research/legal-resolution-transparent-company/split2021.pdf",
+      "readScope": "Retained PDF 1, original PDF 1, paragraph D and submission date.",
+      "capture": "One-page extract from the Knesset second and third reading document. Original page visually checked.",
+      "bytes": 163731,
+      "sha256": "79c6b5f55589bbc152030aa64bf1759f05957868e3c11efcd06e33b2672a6fec"
+    }
+  ],
+  "renderedProofs": []
+}

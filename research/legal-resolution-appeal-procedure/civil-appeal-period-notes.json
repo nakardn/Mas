@@ -1,0 +1,13 @@
+{
+  "checked": "2026-11-19",
+  "title": "Civil Procedure Regulation 137 · ordinary appeal period",
+  "enactment": "https://olaw.org.il/takanot/takanot-8085.pdf",
+  "amendment": "https://olaw.org.il/takanot/takanot-8669.pdf#page=8",
+  "officialExplanation": "https://www.gov.il/BlobFolder/news/16122020/he/16.12-explanatory.pdf",
+  "officialResearch": "https://www.gov.il/BlobFolder/reports/civ13_res/he/civil1205reserach.pdf",
+  "notes": [
+    "Gazette 8085 sets the start at service in regulation 137(a) and specifies distinct events in 137(b) and (c). Gazette 8669 §45 substitutes sixty days in 137(a) and (b).",
+    "Regulation 179 sets a hearing-date trigger for a decision given in the parties’ presence and excludes court recess unless the court directs otherwise. The Ministry of Justice explanation discusses both rules.",
+    "The Judiciary Research Division, section 3.4.2.1, independently confirms the ordinary 60-day service rule. The worksheet computes a baseline after the user verifies the ordinary route and its service trigger."
+  ]
+}

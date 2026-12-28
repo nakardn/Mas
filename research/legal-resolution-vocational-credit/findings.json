@@ -1,0 +1,93 @@
+{
+  "checked": "2026-11-12",
+  "scope": "The enacted point amount and the Form 119 distinction between the modern and temporary completion cohorts.",
+  "findings": [
+    {
+      "id": "סעיף_40ד",
+      "number": "40ד",
+      "capturedTextSha256": "60de8521a26703c89c0fb627e25a69cafc800908befbf71fe0a83848462d577e",
+      "snapshotHtmlSha256": "04ba6513752165f75e49fca2ef7fdb83892d5146dfc5f315f659fd40b52b56c6",
+      "question": "Does the missing word meaning one change the credit amount in section 40ד?",
+      "result": "supported",
+      "conclusion": "Gazette 2592 §87(1) deletes the word meaning half throughout section 40ד. Section 87(2) makes the corresponding change in section 40ה. The enacted deletion explains why the retained reading copy can say a credit point while the consolidation says one credit point. Both support one point under the ordinary rule. Section 90 separately prescribed three quarters for the stated 2017 period. Form 119 confirms one point per qualifying year for professional studies completed from 2023, for the number of qualifying study years up to three.",
+      "basis": [
+        {
+          "sourceId": "gazette2592",
+          "pdfPages": [
+            58,
+            59
+          ],
+          "reference": "§§87(1)–(2), 89 and 90(1)–(2)",
+          "finding": "Enacts the ordinary wording and the distinct temporary 2017 amount."
+        },
+        {
+          "sourceId": "form119",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Professional studies and completion cohorts",
+          "finding": "Confirms the modern amount and duration. The form also describes an earlier one-year route using broad cohort shorthand."
+        }
+      ],
+      "temporalLimits": [
+        "Publication was on 29 December 2016. The Act separately gives a temporary reading through 31 December 2017. Form 119 applies the modern calendar to completion from 2023."
+      ],
+      "remaining": [
+        "Verify older statutory cohort and prior-claim details independently. The comparison does not certify a course, eligibility, unused points or a refund."
+      ],
+      "sources": [
+        "gazette2592",
+        "form119"
+      ]
+    },
+    {
+      "id": "סעיף_9",
+      "number": "9",
+      "checked": "2026-11-24",
+      "capturedTextSha256": "6217085e7d9b18cbcaad666a69e3b8999acbb9b77f227aeb13d70d2deb636dbd",
+      "snapshotHtmlSha256": "892128a1d344ce949638a8a3c38d70fb615f8ec96cb3b62eed617716c59a3c27",
+      "question": "Why does the older consolidation still print the former §9(18ב) exemption?",
+      "result": "supported",
+      "conclusion": "Gazette 2592 §150 inserted §9(18ב) as Amendment 237 in the multiple-home tax chapter. The Act set general commencement on 1 January 2017. On 6 August 2017, the Supreme Court in Quintinsky invalidated that chapter because of a serious defect in the legislative procedure. Paragraph 20 of the later Shatul decision expressly identifies §9(18ב) and the associated provident-fund amendment among the provisions invalidated. The older printed conditions document the historical scheme.",
+      "scope": "Historical enactment and invalidation of §9(18ב), with the effect on ordinary present-day reading of that clause.",
+      "basis": [
+        {
+          "sourceId": "gazette2592",
+          "pdfPages": [
+            99,
+            100
+          ],
+          "reference": "Gazette 2592 §§149–150, printed pages 313–314",
+          "finding": "The Act tied the higher qualifying deposits to the multiple-home tax scheme and inserted an exemption for gains on those deposits subject to age, a five-year waiting period and property conditions."
+        },
+        {
+          "sourceId": "gazette2592",
+          "pdfPages": [
+            101,
+            104
+          ],
+          "reference": "Gazette 2592 §§150 and 164, printed pages 315 and 318",
+          "finding": "The exemption continues with a family-unit rule. The Act states general commencement on 1 January 2017 unless otherwise provided."
+        },
+        {
+          "sourceId": "multi-home-shatul-2020",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Shatul decision, paragraphs 19–20",
+          "finding": "The tribunal identifies the Supreme Court judgment by date and case number and expressly includes §9(18ב) among the provisions invalidated."
+        }
+      ],
+      "temporalLimits": [
+        "Gazette publication was on 29 December 2016. The judicial decision was issued on 6 August 2017."
+      ],
+      "remaining": [
+        "Check any historical claim separately, including reliance, assessment and the terms of any individual decision. The reviewed court source describes the Supreme Court ruling."
+      ],
+      "sources": [
+        "gazette2592",
+        "multi-home-shatul-2020"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Selected prize-income integration · 7 November 2026
+
+Scope: selected 2025/2026 section2א awards,9(28) exemption and124ב35% component. The complete legal unit is tested before documented ownership shares. The ledger supports separate units, cash/noncash/foreign values established independently, recorded withholding, and a separately verified17(11) expense. Withholding is evidence, not an automatic credit or refund.
+
+Optional annual121ב comparison uses disjoint independently verified total/capital baselines and reviewed classifications. It adds only incremental3%/2% amounts. Mixed classifications require a conserving verified expense allocation. Qualification, valuations, ownership, foreign-credit/filing/final-assessment decisions remain outside this calculation.
+
+Evidence: research/prizes/sources.json retains source URLs, byte lengths, SHA256 and selected reading scope. Read primary structured statute and rendered PDF119; rendered Authority2025 guide PDF44–45,2026 booklet PDF14, instruction5/2025 PDF1–2, official-hosted order PDF1 and original Gazette8004 PDF3. The order PDF retains stale50000; current Authority tables specify33840. The2018 amendment is an explicitly identified third-party mirror of the original Gazette, not an official host. At exactly33840, calculation follows the Authority guide's inclusive instruction and discloses the order's less-than wording. Full amendment/applicability history remains pending.
+
+Official guide example:50000 gross,17680 exempt,32320 taxable. Derived35% component11312 is not presented as an official final tax bill. Constructed shared90000/one-third yields30000 taxable and10500 base. Constructed million nonpersonal prize with300000 total/0 capital baseline yields350000 base plus17353.2 general and5568.8 capital additions, selected372922.
+
+Verification:815 automated tests pass. Browser: official/shared/annual examples, annual unreviewed-classification refusal, stale-result clearing, keyboard chart changes without ledger mutation, actual CSV download and numeric/source metadata,320px result without horizontal overflow, reset/add/remove; salary baseline18000 still shows13404. Chart and ledger are explicitly independent. The numeric tests also cover both boundaries, owner conservation, separate units, expenses, mixed allocation, residency/source refusal, annual baseline subtraction and CSV formula neutralization. Comprehensive all-parts legal review is not achieved.
+
+Inventory:581 scoped entries;73 limited calculations,325 workflows,183 reading-only;50 reading-only calculation-needed.38 reading paths,107 form/service cards,136 tool destinations (45 calculation,86 preparation,5 finders). Statuses describe engineering scope, not legal completeness. Raw Hebrew statute remains unchanged.

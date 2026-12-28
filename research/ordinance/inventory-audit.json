@@ -1,0 +1,4078 @@
+{
+  "checked": "2026-11-06",
+  "canonicalSourceCount": 577,
+  "canonicalImportedCount": 577,
+  "parts": 20,
+  "schedules": 4,
+  "missing": [],
+  "unexpected": [],
+  "entries": [
+    {
+      "id": "סעיף_1",
+      "number": "1",
+      "titleHe": "הגדרות",
+      "partId": "part-01",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_2",
+      "number": "2",
+      "titleHe": "מקורות הכנסה",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_2א",
+      "number": "2א",
+      "titleHe": "השתכרות או רווח מהימורים מהגרלות או מפרסים",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_3",
+      "number": "3",
+      "titleHe": "הכנסות אחרות",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_3א",
+      "number": "3א",
+      "titleHe": "הכנסה מאזור",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_4",
+      "number": "4",
+      "titleHe": "מקום ההכנסה במכירה לחוץ לארץ",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_4א",
+      "number": "4א",
+      "titleHe": "מקום הפקת ההכנסה",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_5",
+      "number": "5",
+      "titleHe": "הוראות מיוחדות לעניין חכירת כלי שיט או כלי טיס",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_6",
+      "number": "6",
+      "titleHe": "שנת מס",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_7",
+      "number": "7",
+      "titleHe": "תקופת שומה מיוחדת",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_8",
+      "number": "8",
+      "titleHe": "חלוקת הכנסה ליותר משנה אחת",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_8א",
+      "number": "8א",
+      "titleHe": "חלוקת הכנסה מעבודות שמשך ביצוען עולה על שנה",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_8ב",
+      "number": "8ב",
+      "titleHe": "דינן של הכנסות לפי סעיף 2(6) או (7)",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_8ג",
+      "number": "8ג",
+      "titleHe": "מועד החיוב של הכנסה מהפרשי שער",
+      "partId": "part-02",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_9",
+      "number": "9",
+      "titleHe": "הכנסות פטורות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_9א",
+      "number": "9א",
+      "titleHe": "פטור לקיצבה המשתלמת מאת מעביד או קופת גמל ולקיצבה המשתלמת על פי ביטוח מפני אבדן כושר עבודה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_9ב",
+      "number": "9ב",
+      "titleHe": "פטור לקיצבה אחרת",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_9ג",
+      "number": "9ג",
+      "titleHe": "הנחה לקצבה של תושב ישראל לראשונה ושל תושב חוזר ותיק",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_9ד",
+      "number": "9ד",
+      "titleHe": "פטור להכנסה מדמי שכירות מסוימים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_10",
+      "number": "10",
+      "titleHe": "הנחה ממס על הענקה בעד פריון עבודה ושכר עבודה בעד עבודה במשמרות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_11",
+      "number": "11",
+      "titleHe": "הטבות מס ביישובים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_11א",
+      "number": "11א",
+      "titleHe": "סעיף 11א",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_11ב",
+      "number": "11ב",
+      "titleHe": "סעיף 11ב",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_11ג",
+      "number": "11ג",
+      "titleHe": "הגבלה על הנחה או הטבה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_12",
+      "number": "12",
+      "titleHe": "סעיף 12",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_13",
+      "number": "13",
+      "titleHe": "סעיף 13",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_13א",
+      "number": "13א",
+      "titleHe": "דיבידנד מהכנסה מועדפת",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_14",
+      "number": "14",
+      "titleHe": "תושב ישראל לראשונה ותושב חוזר",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_14א",
+      "number": "14א",
+      "titleHe": "הכנסות חברה שהשליטה על עסקיה היא מחוץ לישראל",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_14ב",
+      "number": "14ב",
+      "titleHe": "סמכות לפטור",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_15",
+      "number": "15",
+      "titleHe": "מילווה המדינה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_15א",
+      "number": "15א",
+      "titleHe": "סמכות לפטור הפרשי הצמדה וריבית על פיקדון, תכנית חיסכון ואיגרות חוב",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_15ב",
+      "number": "15ב",
+      "titleHe": "חישוב הריבית הריאלית",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_16",
+      "number": "16",
+      "titleHe": "פטור על ריבית מסויימת",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_16א",
+      "number": "16א",
+      "titleHe": "סמכות להחזיר מס לתושב חוץ",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_16ב",
+      "number": "16ב",
+      "titleHe": "הפרשי הצמדה מסויימים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_16ג",
+      "number": "16ג",
+      "titleHe": "הכנסה ממכירת מים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_16ד",
+      "number": "16ד",
+      "titleHe": "סעיף 16ד",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_16ה",
+      "number": "16ה",
+      "titleHe": "סעיף 16ה",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_17",
+      "number": "17",
+      "titleHe": "הניכויים המותרים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_18",
+      "number": "18",
+      "titleHe": "סייגים לניכוי הוצאות מסויימות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_19",
+      "number": "19",
+      "titleHe": "סעיף 19",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "titleHe": "סמכות לקבוע כללים בדבר ניכויים מסויימים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_20א",
+      "number": "20א",
+      "titleHe": "ניכויים לחקירות מדעיות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_20א1",
+      "number": "20א1",
+      "titleHe": "תקרה כוללת לניכוי בשל מחקר ופיתוח",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_20א2",
+      "number": "20א2",
+      "titleHe": "ניכוי בשל מחקר ופיתוח – תוספת לבסיס המקדמות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_20א3",
+      "number": "20א3",
+      "titleHe": "סעיף 20א3",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_20ב",
+      "number": "20ב",
+      "titleHe": "ניכוי בשל מזונות לתושב חוץ",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_21",
+      "number": "21",
+      "titleHe": "פחת נכסים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_22",
+      "number": "22",
+      "titleHe": "זקיפת פחת משנה לשנה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_23",
+      "number": "23",
+      "titleHe": "סייג לניכויי פחת",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_24",
+      "number": "24",
+      "titleHe": "פחת בהעברת נכס שאין עמה העברת שליטה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_25",
+      "number": "25",
+      "titleHe": "שליטה מהי",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_26",
+      "number": "26",
+      "titleHe": "בעל השליטה מיהו",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_26א",
+      "number": "26א",
+      "titleHe": "המועד הקובע מהו",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_27",
+      "number": "27",
+      "titleHe": "ניכוי בעד חילוף מכונות וציוד",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_27א",
+      "number": "27א",
+      "titleHe": "ניכוי בעד פחת בחילוף מקרקעין ובפינוי ובינוי",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_28",
+      "number": "28",
+      "titleHe": "קיזוז הפסד",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_29",
+      "number": "29",
+      "titleHe": "הפסד שהיה בחוץ לארץ",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_30",
+      "number": "30",
+      "titleHe": "סייג לניכויים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_31",
+      "number": "31",
+      "titleHe": "תקנות בדבר ניכוי הוצאות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_32",
+      "number": "32",
+      "titleHe": "ניכויים שאין להתירם",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_32א",
+      "number": "32א",
+      "titleHe": "סייג להתרת ניכויים והקטנת מקדמות בשל דיווח לקוי",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_33",
+      "number": "33",
+      "titleHe": "הגבלת ניכויים, זיכויים וקיזוזים בשל פנקסים בלתי קבילים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_33א",
+      "number": "33א",
+      "titleHe": "הגדרות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_34",
+      "number": "34",
+      "titleHe": "זיכוי לתושב ישראל",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_35",
+      "number": "35",
+      "titleHe": "זיכוי לעולה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_35א",
+      "number": "35א",
+      "titleHe": "סעיף 35א",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_36",
+      "number": "36",
+      "titleHe": "זיכוי בעד נסיעה למקום ההשתכרות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_36א",
+      "number": "36א",
+      "titleHe": "זיכוי לאשה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_37",
+      "number": "37",
+      "titleHe": "זיכוי בעד בן־זוג",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_38",
+      "number": "38",
+      "titleHe": "זיכוי בעד בן זוג עובד",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_39",
+      "number": "39",
+      "titleHe": "זיכוי בעד בן־זוג עוזר",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_39א",
+      "number": "39א",
+      "titleHe": "זיכוי לחייל משוחרר",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_39ב",
+      "number": "39ב",
+      "titleHe": "זיכוי בעד שירות מילואים כלוחם",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_40",
+      "number": "40",
+      "titleHe": "נקודות קיצבה וזיכוי בעד ילדים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_40א",
+      "number": "40א",
+      "titleHe": "נקודת זיכוי לגרוש שנשא אשה אחרת",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_40ב",
+      "number": "40ב",
+      "titleHe": "נקודת זיכוי לנער",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_40ג",
+      "number": "40ג",
+      "titleHe": "נקודות זיכוי ליחיד שסיים לימודים לתואר אקדמי",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_40ד",
+      "number": "40ד",
+      "titleHe": "נקודת זיכוי ליחיד שסיים לימודי מקצוע",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_40ה",
+      "number": "40ה",
+      "titleHe": "מניעת כפל",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_40ו",
+      "number": "40ו",
+      "titleHe": "סעיף 40ו",
+      "partId": "part-03",
+      "legalStatus": "expired"
+    },
+    {
+      "id": "סעיף_41",
+      "number": "41",
+      "titleHe": "בן זוג שהיה נשוי חלק מהשנה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_41א",
+      "number": "41א",
+      "titleHe": "דיווח לכנסת",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_42",
+      "number": "42",
+      "titleHe": "סעיף 42",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_43",
+      "number": "43",
+      "titleHe": "סעיף 43",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_44",
+      "number": "44",
+      "titleHe": "זיכוי בעד הוצאות החזקת קרוב במוסד",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_45",
+      "number": "45",
+      "titleHe": "זיכוי בעד נטולי יכולת",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_45א",
+      "number": "45א",
+      "titleHe": "זיכוי בעד דמי ביטוח ותגמולים",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_45ב",
+      "number": "45ב",
+      "titleHe": "סעיף 45ב",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_46",
+      "number": "46",
+      "titleHe": "תרומה למוסד ציבורי",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_46א",
+      "number": "46א",
+      "titleHe": "תקרה כוללת להטבות מס לתרומות ולמו״פ",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_46ב",
+      "number": "46ב",
+      "titleHe": "זיכוי בשל תרומה – תוספת לבסיס המקדמות",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_46ג",
+      "number": "46ג",
+      "titleHe": "סעיף 46ג",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_47",
+      "number": "47",
+      "titleHe": "ניכוי תשלומים בעד תגמולים או קצבה",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_47א",
+      "number": "47א",
+      "titleHe": "ניכוי בשל תשלומי ביטוח לאומי ומס מקביל",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_47ב",
+      "number": "47ב",
+      "titleHe": "סעיף 47ב",
+      "partId": "part-03",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_47ג",
+      "number": "47ג",
+      "titleHe": "שכר והחזר הוצאות ששולמו ליועץ פנסיוני כתשלומים לקופת גמל",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_48",
+      "number": "48",
+      "titleHe": "זיכויים לתושבי האזור",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_48א",
+      "number": "48א",
+      "titleHe": "זיכויים לעובד זר",
+      "partId": "part-03",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_49",
+      "number": "49",
+      "titleHe": "חברת ביטוח כללי",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_50",
+      "number": "50",
+      "titleHe": "חברת ביטוח חיים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_51",
+      "number": "51",
+      "titleHe": "הוצאותיה של חברת ביטוח חיים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_52",
+      "number": "52",
+      "titleHe": "חברת ביטוח חיים המקבלת פרמיות מחוץ לארץ",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_53",
+      "number": "53",
+      "titleHe": "מבטח־חוץ שקיבל פרמיות מביטוח בישראל",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_53א",
+      "number": "53א",
+      "titleHe": "הארכת תקופה לעניין הפקדות לקרן השתלמות ולקופת גמל לקצבה לעצמאי המשרת בשירות מילואים ולבן זוגו",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_54",
+      "number": "54",
+      "titleHe": "הגדרות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_55",
+      "number": "55",
+      "titleHe": "שומת קיבוץ שיתופי וחבריו",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_56",
+      "number": "56",
+      "titleHe": "ההכנסה החייבת",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_57",
+      "number": "57",
+      "titleHe": "המס בקיבוץ שיתופי",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_58",
+      "number": "58",
+      "titleHe": "נקודות זיכוי בעד ילדים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_58א",
+      "number": "58א",
+      "titleHe": "קרן השתלמות לחבר קיבוץ שיתופי",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_59",
+      "number": "59",
+      "titleHe": "סעיף 59",
+      "partId": "part-04",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_60",
+      "number": "60",
+      "titleHe": "סעיף 60",
+      "partId": "part-04",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_60א",
+      "number": "60א",
+      "titleHe": "המס בקיבוץ מתחדש",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_60ב",
+      "number": "60ב",
+      "titleHe": "שומת קיבוץ מתחדש ושומת חבריו לפי החלטת הקיבוץ",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_61",
+      "number": "61",
+      "titleHe": "מושבים שיתופיים וכד׳",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_62",
+      "number": "62",
+      "titleHe": "אגודה שיתופית חקלאית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_62א",
+      "number": "62א",
+      "titleHe": "בעל שליטה בחברת מעטים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_63",
+      "number": "63",
+      "titleHe": "שותפויות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64",
+      "number": "64",
+      "titleHe": "חברת בית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א",
+      "number": "64א",
+      "titleHe": "חברות משפחתיות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א1",
+      "number": "64א1",
+      "titleHe": "חברה שקופה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א2",
+      "number": "64א2",
+      "titleHe": "הגדרות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א3",
+      "number": "64א3",
+      "titleHe": "קרן להשקעות במקרקעין",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א4",
+      "number": "64א4",
+      "titleHe": "ההכנסה מקרן להשקעות במקרקעין",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א5",
+      "number": "64א5",
+      "titleHe": "ניכוי המס",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א6",
+      "number": "64א6",
+      "titleHe": "שומה, השגה, ערר, ערעור וגביה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א7",
+      "number": "64א7",
+      "titleHe": "מס רווחי הון על העברת מקרקעין ומס רכישה מופחת לקרן בייסוד",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א7א",
+      "number": "64א7א",
+      "titleHe": "מס רכישה מופחת על מקרקעין לצורכי דיור להשכרה או על מקרקעין מניבים לצורכי דיור להשכרה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א7ב",
+      "number": "64א7ב",
+      "titleHe": "העברת נכסים תמורת מניות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א7ג",
+      "number": "64א7ג",
+      "titleHe": "החזקה באיגוד מקרקעין",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א8",
+      "number": "64א8",
+      "titleHe": "קיזוז הפסד שהיה לבעל מניות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א9",
+      "number": "64א9",
+      "titleHe": "העברת הכנסה חייבת לבעלי המניות וחלוקת רווחים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א10",
+      "number": "64א10",
+      "titleHe": "הוראות לענין חברה שחדלה להיות קרן להשקעות במקרקעין",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א10א",
+      "number": "64א10א",
+      "titleHe": "מס רכישה במכירה למשכיר",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64א11",
+      "number": "64א11",
+      "titleHe": "סמכות שר האוצר",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_64ב",
+      "number": "64ב",
+      "titleHe": "בן זוג רשום",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_65",
+      "number": "65",
+      "titleHe": "חישוב מאוחד",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_65א",
+      "number": "65א",
+      "titleHe": "תיק על שם בני זוג",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_66",
+      "number": "66",
+      "titleHe": "חישוב נפרד",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_66א",
+      "number": "66א",
+      "titleHe": "הוראות כלליות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_66ב",
+      "number": "66ב",
+      "titleHe": "סעיף 66ב",
+      "partId": "part-04",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_67",
+      "number": "67",
+      "titleHe": "הכנסת איש ואשה במשק חקלאי",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67א",
+      "number": "67א",
+      "titleHe": "תושב ישראל השוהה בחו״ל",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67ב",
+      "number": "67ב",
+      "titleHe": "הגדרות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67ג",
+      "number": "67ג",
+      "titleHe": "חברת החזקות ישראלית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67ד",
+      "number": "67ד",
+      "titleHe": "חברה מוחזקת",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67ה",
+      "number": "67ה",
+      "titleHe": "פטור להכנסתה של חברת החזקות ישראלית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67ו",
+      "number": "67ו",
+      "titleHe": "דיבידנד שחילקה חברת החזקות ישראלית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67ז",
+      "number": "67ז",
+      "titleHe": "דיבידנד רעיוני",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67ח",
+      "number": "67ח",
+      "titleHe": "הוראות מיוחדות לענין מי שהיה לתושב ישראל",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67ט",
+      "number": "67ט",
+      "titleHe": "מכירת מניה בחברת החזקות ישראלית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67י",
+      "number": "67י",
+      "titleHe": "חברה שחדלה להיות חברת החזקות ישראלית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_67יא",
+      "number": "67יא",
+      "titleHe": "סייג לתחולת סעיף 75ב",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_68",
+      "number": "68",
+      "titleHe": "סעיף 68",
+      "partId": "part-04",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_68א",
+      "number": "68א",
+      "titleHe": "תנאים למתן הקלות לתושב חוץ",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_68ב",
+      "number": "68ב",
+      "titleHe": "מינוי נציג",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_69",
+      "number": "69",
+      "titleHe": "שאינם תושבים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_70",
+      "number": "70",
+      "titleHe": "פטור ספן־חוץ",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_71",
+      "number": "71",
+      "titleHe": "רווחי ספן־חוץ ממטען ישראלי",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_72",
+      "number": "72",
+      "titleHe": "חישוב רווחיו של ספן־חוץ שבידו תעודה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_73",
+      "number": "73",
+      "titleHe": "חישוב רווחי ספן־חוץ במקרים אחרים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_74",
+      "number": "74",
+      "titleHe": "אניה שבאה באקראי",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75",
+      "number": "75",
+      "titleHe": "מפעלי תובלה אווירית ומפעלי אלחוט",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75א",
+      "number": "75א",
+      "titleHe": "עיתונאי חוץ וספורטאי חוץ",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ב",
+      "number": "75ב",
+      "titleHe": "בעלי שליטה ישראלים בחברה נשלטת זרה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ב1",
+      "number": "75ב1",
+      "titleHe": "בעלי מניות ישראלים בחברת משלח יד זרה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ב2",
+      "number": "75ב2",
+      "titleHe": "הוראות לעניין חישוב ההכנסה וההכנסה החייבת",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ג",
+      "number": "75ג",
+      "titleHe": "הגדרות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ד",
+      "number": "75ד",
+      "titleHe": "יוצר הנאמנות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ה",
+      "number": "75ה",
+      "titleHe": "נהנה בנאמנות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ו",
+      "number": "75ו",
+      "titleHe": "חיובה של הכנסת הנאמן במס",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ו1",
+      "number": "75ו1",
+      "titleHe": "חיובה של הכנסת הנאמן בידי היוצר או הנהנה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ז",
+      "number": "75ז",
+      "titleHe": "נאמנות תושבי ישראל",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ח",
+      "number": "75ח",
+      "titleHe": "נאמנות שחדלה להיות נאמנות תושבי ישראל",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ח1",
+      "number": "75ח1",
+      "titleHe": "נאמנות נהנה תושב ישראל ונאמנות קרובים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75ט",
+      "number": "75ט",
+      "titleHe": "נאמנות תושב חוץ",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75י",
+      "number": "75י",
+      "titleHe": "נאמנות נהנה תושב חוץ",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75יא",
+      "number": "75יא",
+      "titleHe": "נאמנות שחדלה להיות נאמנות נהנה תושב חוץ",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75יב",
+      "number": "75יב",
+      "titleHe": "נאמנות לפי צוואה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75יג",
+      "number": "75יג",
+      "titleHe": "הקניה מאת חבר־בני־אדם",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75יד",
+      "number": "75יד",
+      "titleHe": "חלוקה לנהנים לאחר סיום הנאמנות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75טו",
+      "number": "75טו",
+      "titleHe": "הוראות לענין תשלום המס, גביה, דיווח ועונשין",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75טז",
+      "number": "75טז",
+      "titleHe": "הוראות כלליות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75טז1",
+      "number": "75טז1",
+      "titleHe": "חובת הגשת הודעה בידי יוצר",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75טז2",
+      "number": "75טז2",
+      "titleHe": "חובת הגשת הודעה בידי נאמן",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75טז3",
+      "number": "75טז3",
+      "titleHe": "סעיף 75טז3",
+      "partId": "part-04",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_75יז",
+      "number": "75יז",
+      "titleHe": "סייג לתחולה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_75יח",
+      "number": "75יח",
+      "titleHe": "סמכות שר האוצר",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_76",
+      "number": "76",
+      "titleHe": "תחולה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_77",
+      "number": "77",
+      "titleHe": "רווחים לא מחולקים שרואים אותם כמחולקים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_78",
+      "number": "78",
+      "titleHe": "דיבידנד להלכה לחברות מעטים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_79",
+      "number": "79",
+      "titleHe": "מס שלא שולם יהיה חוב החברה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_80",
+      "number": "80",
+      "titleHe": "ריווח בלתי מחולק שחזרו וחילקוהו",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_81",
+      "number": "81",
+      "titleHe": "ועדה מייעצת",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_81א",
+      "number": "81א",
+      "titleHe": "הגדרות – סימן ג׳",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_81ב",
+      "number": "81ב",
+      "titleHe": "תוספת למס על רווחי חברת מעטים שלא חולקו",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_81ג",
+      "number": "81ג",
+      "titleHe": "חישוב הרווחים העודפים של חברת מעטים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_81ד",
+      "number": "81ד",
+      "titleHe": "תוספת למס אינה מותרת בניכוי",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_81ה",
+      "number": "81ה",
+      "titleHe": "דיווח על תוספת למס",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_81ו",
+      "number": "81ו",
+      "titleHe": "דין התוספת למס",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_82",
+      "number": "82",
+      "titleHe": "פרשנות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_83",
+      "number": "83",
+      "titleHe": "הסבה לטובת צעירים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_84",
+      "number": "84",
+      "titleHe": "הסבה הניתנת לביטול",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_85",
+      "number": "85",
+      "titleHe": "הערכת מלאי עסקי במקרים מסויימים",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_85א",
+      "number": "85א",
+      "titleHe": "מחירי העברה בעסקה בין־לאומית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_85ב",
+      "number": "85ב",
+      "titleHe": "חובות תיעוד לעניין קבוצה רב־לאומית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_85ג",
+      "number": "85ג",
+      "titleHe": "דיווח ישות־אם בקבוצה רב־לאומית",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_86",
+      "number": "86",
+      "titleHe": "סמכות להתעלם מעסקאות מסויימות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_87",
+      "number": "87",
+      "titleHe": "הפרשות לקרן שלא אושרה ותשלומים שלא כדין",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_87א",
+      "number": "87א",
+      "titleHe": "אי־תחולת תקן חשבונאות מס׳ 29 – הוראת שעה",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_87ב",
+      "number": "87ב",
+      "titleHe": "הגדרות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_87ג",
+      "number": "87ג",
+      "titleHe": "רישום כבעל עסק זעיר",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_87ד",
+      "number": "87ד",
+      "titleHe": "חישוב ההכנסה לבעל עסק זעיר",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_87ה",
+      "number": "87ה",
+      "titleHe": "תנאים לניכוי",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_87ו",
+      "number": "87ו",
+      "titleHe": "פטור ממקדמות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_87ז",
+      "number": "87ז",
+      "titleHe": "תקנות",
+      "partId": "part-04",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_88",
+      "number": "88",
+      "titleHe": "הגדרות",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_88א",
+      "number": "88א",
+      "titleHe": "קרן נאמנות חייבת שהפכה לקרן נאמנות פטורה",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_89",
+      "number": "89",
+      "titleHe": "דין תמורה ודין ריווח הון",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_90",
+      "number": "90",
+      "titleHe": "סעיף 90",
+      "partId": "part-05",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_91",
+      "number": "91",
+      "titleHe": "המס על ריווח הון",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_92",
+      "number": "92",
+      "titleHe": "קיזוז הפסד הון",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_92א",
+      "number": "92א",
+      "titleHe": "הכרה בהפסד הון בשל השקעה בחברת מחקר ופיתוח – הוראת שעה",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_93",
+      "number": "93",
+      "titleHe": "ריווח הון בחבר בני אדם שנתפרק",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_93א",
+      "number": "93א",
+      "titleHe": "הוראות מיוחדות לענין פירוק בשנת המס 2003",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_94",
+      "number": "94",
+      "titleHe": "מניות הטבה וכתבי אופציה",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_94א",
+      "number": "94א",
+      "titleHe": "מכירת הלוואה עם מניות",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_94ב",
+      "number": "94ב",
+      "titleHe": "רווחים ראויים לחלוקה",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_94ג",
+      "number": "94ג",
+      "titleHe": "הפחתת הדיבידנד",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_94ד",
+      "number": "94ד",
+      "titleHe": "פדיון מניה באגודה שיתופית",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_95",
+      "number": "95",
+      "titleHe": "ריווח הון ממכירה תמורת מניות בחברה",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_96",
+      "number": "96",
+      "titleHe": "ריווח הון מנכס שנקבע לו פחת",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_97",
+      "number": "97",
+      "titleHe": "פטור ממס",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_98",
+      "number": "98",
+      "titleHe": "שיטת חישוב ריווח הון",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_98א",
+      "number": "98א",
+      "titleHe": "סעיף 98א",
+      "partId": "part-05",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_99",
+      "number": "99",
+      "titleHe": "דרישת ידיעות",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_100",
+      "number": "100",
+      "titleHe": "העברת נכס למלאי עסקי",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_100א",
+      "number": "100א",
+      "titleHe": "אדם שחדל להיות תושב ישראל",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_100א1",
+      "number": "100א1",
+      "titleHe": "חלוקה מרווחי שערוך",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_100ב",
+      "number": "100ב",
+      "titleHe": "סעיף 100ב",
+      "partId": "part-05",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_100ג",
+      "number": "100ג",
+      "titleHe": "סעיף 100ג",
+      "partId": "part-05",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_100ד",
+      "number": "100ד",
+      "titleHe": "סעיף 100ד",
+      "partId": "part-05",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_100ה",
+      "number": "100ה",
+      "titleHe": "סעיף 100ה",
+      "partId": "part-05",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_101",
+      "number": "101",
+      "titleHe": "הפיכת מניות פרטיות למניות הנסחרות בבורסה",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_101א",
+      "number": "101א",
+      "titleHe": "סמכות שר האוצר",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_101ב",
+      "number": "101ב",
+      "titleHe": "סמכות המנהל",
+      "partId": "part-05",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_102",
+      "number": "102",
+      "titleHe": "הקצאת מניות לעובדים",
+      "partId": "part-06",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103",
+      "number": "103",
+      "titleHe": "הגדרות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103א",
+      "number": "103א",
+      "titleHe": "תחולה על שותפויות רשומות, אגודות שיתופיות, קרנות נאמנות, עמותות, חברות ממשלתיות, חברות בת ממשלתיות וחברות עתירות מחקר ופיתוח",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103א1",
+      "number": "103א1",
+      "titleHe": "סמכות לשינוי תנאים",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103ב",
+      "number": "103ב",
+      "titleHe": "פטור ממסים",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103ג",
+      "number": "103ג",
+      "titleHe": "תנאים לזכאות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103ד",
+      "number": "103ד",
+      "titleHe": "סייג לענין קבלת תמורה במזומנים",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103ה",
+      "number": "103ה",
+      "titleHe": "דין נכס שהועבר במיזוג",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103ו",
+      "number": "103ו",
+      "titleHe": "ריווח הון ממכירת מניות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103ז",
+      "number": "103ז",
+      "titleHe": "תיאומים לענין חברות קשורות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103ח",
+      "number": "103ח",
+      "titleHe": "קיזוז הפסדים של חברה מעבירה וחברה קולטת",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103ט",
+      "number": "103ט",
+      "titleHe": "אישור מראש מאת המנהל לתכנית מיזוג",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103י",
+      "number": "103י",
+      "titleHe": "מתן ההטבות ושלילתן",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103יא",
+      "number": "103יא",
+      "titleHe": "הפעלת חוק תיאומים בשל אינפלציה",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103יב",
+      "number": "103יב",
+      "titleHe": "שינוי הייעוד של נכס",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103יג",
+      "number": "103יג",
+      "titleHe": "סעיף 103יג",
+      "partId": "part-07",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_103יד",
+      "number": "103יד",
+      "titleHe": "מקדמות של חברה קולטת",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103טו",
+      "number": "103טו",
+      "titleHe": "דין נכסים שהועברו במיזוג",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103טז",
+      "number": "103טז",
+      "titleHe": "דין עובד שעבר לחברה קולטת",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103יז",
+      "number": "103יז",
+      "titleHe": "סמכות לשלול הטבות בנסיבות מסויימות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103יח",
+      "number": "103יח",
+      "titleHe": "תקנות לענין פרטים מסויימים",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103יט",
+      "number": "103יט",
+      "titleHe": "דו״חות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_103כ",
+      "number": "103כ",
+      "titleHe": "מיזוג על דרך של החלפת מניות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104",
+      "number": "104",
+      "titleHe": "הגדרות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104א",
+      "number": "104א",
+      "titleHe": "העברת מלוא הזכויות בנכס",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104ב",
+      "number": "104ב",
+      "titleHe": "העברת נכס על ידי מספר בני אדם",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104ג",
+      "number": "104ג",
+      "titleHe": "העברת מניות לחברת אם",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104ד",
+      "number": "104ד",
+      "titleHe": "מכירת זכויות ונכסים",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104ה",
+      "number": "104ה",
+      "titleHe": "דרכי חישוב בעת מכירת הנכס",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104ו",
+      "number": "104ו",
+      "titleHe": "מכירת המניות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104ז",
+      "number": "104ז",
+      "titleHe": "הוראות שונות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_104ח",
+      "number": "104ח",
+      "titleHe": "החלפת מניות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105",
+      "number": "105",
+      "titleHe": "הגדרות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105א",
+      "number": "105א",
+      "titleHe": "דרכי הפיצול",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105ב",
+      "number": "105ב",
+      "titleHe": "פטור ממסים",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105ג",
+      "number": "105ג",
+      "titleHe": "תנאים לזכאות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105ד",
+      "number": "105ד",
+      "titleHe": "חלוקת חבויות ורווחים",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105ה",
+      "number": "105ה",
+      "titleHe": "סעיף 105ה",
+      "partId": "part-07",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105ו",
+      "number": "105ו",
+      "titleHe": "דין נכס שהועבר בפיצול",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105ז",
+      "number": "105ז",
+      "titleHe": "ריווח ממכירת מניות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105ח",
+      "number": "105ח",
+      "titleHe": "הוראות שונות",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105ט",
+      "number": "105ט",
+      "titleHe": "פיצול לחברה קיימת",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105י",
+      "number": "105י",
+      "titleHe": "הסמכה בענין שינויי מבנה באיגודי מקרקעין",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105י1",
+      "number": "105י1",
+      "titleHe": "שינוי מבנה נוסף",
+      "partId": "part-07",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_105יא",
+      "number": "105יא",
+      "titleHe": "סעיף 105יא",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105יב",
+      "number": "105יב",
+      "titleHe": "סעיף 105יב",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105יג",
+      "number": "105יג",
+      "titleHe": "סעיף 105יג",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105יד",
+      "number": "105יד",
+      "titleHe": "סעיף 105יד",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105טו",
+      "number": "105טו",
+      "titleHe": "סעיף 105טו",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105טז",
+      "number": "105טז",
+      "titleHe": "סעיף 105טז",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105יז",
+      "number": "105יז",
+      "titleHe": "סעיף 105יז",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105יח",
+      "number": "105יח",
+      "titleHe": "סעיף 105יח",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105יט",
+      "number": "105יט",
+      "titleHe": "סעיף 105יט",
+      "partId": "part-08",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_105יט1",
+      "number": "105יט1",
+      "titleHe": "סעיף 105יט1",
+      "partId": "part-08",
+      "legalStatus": "expired"
+    },
+    {
+      "id": "סעיף_105יט2",
+      "number": "105יט2",
+      "titleHe": "סעיף 105יט2",
+      "partId": "part-08",
+      "legalStatus": "expired"
+    },
+    {
+      "id": "סעיף_106",
+      "number": "106",
+      "titleHe": "נאמנים וכו׳ של פסולי־דין",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_107",
+      "number": "107",
+      "titleHe": "סעיף 107",
+      "partId": "part-09",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_108",
+      "number": "108",
+      "titleHe": "תושב־חוץ שמורשהו בארץ",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_109",
+      "number": "109",
+      "titleHe": "הכנסת תושב־חוץ מיפוי־כוח וכו׳",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_110",
+      "number": "110",
+      "titleHe": "רב־חובל",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_111",
+      "number": "111",
+      "titleHe": "עסקים עם תושב־חוץ",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_112",
+      "number": "112",
+      "titleHe": "הנוהג במקום שאין לברר סכום הכנסתו של תושב־חוץ",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_113",
+      "number": "113",
+      "titleHe": "עסקאות בין תושבי־חוץ",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_114",
+      "number": "114",
+      "titleHe": "שומת הכנסתו של תושב־חוץ ממכירת תוצרת־חוץ",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_115",
+      "number": "115",
+      "titleHe": "תושב־חוץ לא יישום על שם סוכן שאיננו מורשהו",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_116",
+      "number": "116",
+      "titleHe": "פעולות שהן חובה על נאמנים וכו׳",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_117",
+      "number": "117",
+      "titleHe": "מנהלו של חבר בני־אדם",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_118",
+      "number": "118",
+      "titleHe": "רשימות שנציג או סוכן חייבים בהכנתן",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_119",
+      "number": "119",
+      "titleHe": "שיפוי לנציג",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_119א",
+      "number": "119א",
+      "titleHe": "גביית מס בנסיבות מיוחדות",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_120",
+      "number": "120",
+      "titleHe": "שומת הכנסתו של נפטר",
+      "partId": "part-09",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_120א",
+      "number": "120א",
+      "titleHe": "הגדרות",
+      "partId": "part-10",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_120ב",
+      "number": "120ב",
+      "titleHe": "הצמדה",
+      "partId": "part-10",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_121",
+      "number": "121",
+      "titleHe": "שיעור המס ליחיד",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_121א",
+      "number": "121א",
+      "titleHe": "סעיף 121א",
+      "partId": "part-11",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_121ב",
+      "number": "121ב",
+      "titleHe": "מס נוסף על הכנסות גבוהות",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_122",
+      "number": "122",
+      "titleHe": "השכרת דירת מגורים",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_122א",
+      "number": "122א",
+      "titleHe": "הכנסה מדמי שכירות מחוץ לישראל",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_123",
+      "number": "123",
+      "titleHe": "סעיף 123",
+      "partId": "part-11",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_124",
+      "number": "124",
+      "titleHe": "שיעור המס על דמי מפתח ופרמיה",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_124א",
+      "number": "124א",
+      "titleHe": "שיעור המס על מכירת זכויות שחוק הגנת הדייר חל עליהן",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_124ב",
+      "number": "124ב",
+      "titleHe": "שיעור המס על הכנסה מהימורים, מהגרלות או מפרסים",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_124ג",
+      "number": "124ג",
+      "titleHe": "שיעור המס על העברה לבן זוג לשעבר של עמית",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_125",
+      "number": "125",
+      "titleHe": "שיעור המס על מכירת פטנט וכו׳",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_125א",
+      "number": "125א",
+      "titleHe": "המס על הכנסה לאחר פטירה",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_125ב",
+      "number": "125ב",
+      "titleHe": "שיעור המס על דיבידנד",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_125ב1",
+      "number": "125ב1",
+      "titleHe": "שיעור המס ופטור ממס על רווחים של יחיד מקרן נאמנות",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_125ג",
+      "number": "125ג",
+      "titleHe": "שיעור המס על הכנסה מריבית ומדמי ניכיון",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_125ד",
+      "number": "125ד",
+      "titleHe": "ניכוי מריבית",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_125ה",
+      "number": "125ה",
+      "titleHe": "ריבית מוטבת",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_125ו",
+      "number": "125ו",
+      "titleHe": "סייג",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_126",
+      "number": "126",
+      "titleHe": "מס חברות",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_126א",
+      "number": "126א",
+      "titleHe": "הטבה במס על הכנסה מדיבידנד שמקורה מחוץ לישראל – הוראת שעה לשנת המס 2009",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_127",
+      "number": "127",
+      "titleHe": "סעיף 127",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_128",
+      "number": "128",
+      "titleHe": "סעיף 128",
+      "partId": "part-11",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_129",
+      "number": "129",
+      "titleHe": "פטור אגודות שיתופיות מסויימות ממס חברות",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_129א",
+      "number": "129א",
+      "titleHe": "סעיף 129א",
+      "partId": "part-11",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_129ב",
+      "number": "129ב",
+      "titleHe": "הכנסה ממקרקעין ומניירות ערך זרים בידי קופת גמל",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_129ג",
+      "number": "129ג",
+      "titleHe": "הכנסה של קרן נאמנות",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_129ד",
+      "number": "129ד",
+      "titleHe": "הוראה מיוחדת לענין קיזוז הפסדים בקרן נאמנות חייבת",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_129ה",
+      "number": "129ה",
+      "titleHe": "סמכות שר האוצר לענין מיסוי תכניות חסכון",
+      "partId": "part-11",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_130",
+      "number": "130",
+      "titleHe": "סמכות לחייב בניהול פנקסים",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_130א",
+      "number": "130א",
+      "titleHe": "ניהול פנקסים במטבע חוץ וקביעת ההכנסה בהתאם לכך",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_131",
+      "number": "131",
+      "titleHe": "מי חייב בדו״ח",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_131א",
+      "number": "131א",
+      "titleHe": "דו״חות נוספים",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_131ב",
+      "number": "131ב",
+      "titleHe": "דו״ח מרואה חשבון ופקיד ברית פיקוח",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_131ג",
+      "number": "131ג",
+      "titleHe": "הגשה באופן מקוון",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_131ד",
+      "number": "131ד",
+      "titleHe": "דיווח בגין חוות דעת",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_131ה",
+      "number": "131ה",
+      "titleHe": "נקיטת עמדה חייבת בדיווח",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_132",
+      "number": "132",
+      "titleHe": "המועד להגשה",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_132א",
+      "number": "132א",
+      "titleHe": "סעיף 132א",
+      "partId": "part-12",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_133",
+      "number": "133",
+      "titleHe": "דחיית המועד",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_134",
+      "number": "134",
+      "titleHe": "הודעה על התחלת התעסקות או שינויה",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_134א",
+      "number": "134א",
+      "titleHe": "סמכות לפטור מהגשת דו״ח",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_134ב",
+      "number": "134ב",
+      "titleHe": "פטור מדיווח",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135",
+      "number": "135",
+      "titleHe": "סמכות לדרוש דו״חות, ידיעות פנקסים וכו׳",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135א",
+      "number": "135א",
+      "titleHe": "סמכות לדרוש ידיעות על ספקים ולקוחות",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135א1",
+      "number": "135א1",
+      "titleHe": "חובת הגשת דוח על ידי חבר בני אדם שהשליטה על עסקיו וניהולם מופעלים בידי תושב חוזר ותיק או תושב ישראל לראשונה",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135ב",
+      "number": "135ב",
+      "titleHe": "הגדרות לעניין סעיפים 135ג עד 135ז",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135ג",
+      "number": "135ג",
+      "titleHe": "זיהוי בעל חשבון ומסירת פרטים",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135ד",
+      "number": "135ד",
+      "titleHe": "הודעה ללקוח בדבר העברת מידע למנהל וממנו לרשות מס זרה",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135ה",
+      "number": "135ה",
+      "titleHe": "הוראות ליישום הסכם פטקא",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135ה1",
+      "number": "135ה1",
+      "titleHe": "הוראות ליישום הסכמים – הוראת שעה",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135ו",
+      "number": "135ו",
+      "titleHe": "הגבלת שימוש במידע",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135ז",
+      "number": "135ז",
+      "titleHe": "סמכות יישום הסכמים",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_135ח",
+      "number": "135ח",
+      "titleHe": "דיווח לכנסת – הוראת שעה",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_136",
+      "number": "136",
+      "titleHe": "סמכות לדרוש ממעביד דו״ח על עובדיו",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_137",
+      "number": "137",
+      "titleHe": "סמכות לדרוש דו״ח על הכנסה המתקבלת או המשתלמת לאחר",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_138",
+      "number": "138",
+      "titleHe": "סמכות לדרוש דו״ח מתופס בית",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_139",
+      "number": "139",
+      "titleHe": "סמכות לדרוש דו״ח על מתגוררים ודיירים",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_140",
+      "number": "140",
+      "titleHe": "סמכות לדרוש ידיעות רשמיות",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_140א",
+      "number": "140א",
+      "titleHe": "קבלת מידע מהמוסד לביטוח לאומי",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_141",
+      "number": "141",
+      "titleHe": "חובת הודעה על הסכם לתשלום נטו",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_141א",
+      "number": "141א",
+      "titleHe": "חובת דיווח של חלפני כספים",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_141ב",
+      "number": "141ב",
+      "titleHe": "חובת דיווח על נושא משרה בכירה או עובד בתאגיד פיננסי שעלות השכר שלו עולה על התקרה לתשלום",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_142",
+      "number": "142",
+      "titleHe": "פקיד שומה רשאי לדרוש מילואים או הוספות",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_143",
+      "number": "143",
+      "titleHe": "עריכת דו״ח על ידי אחר",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_144",
+      "number": "144",
+      "titleHe": "יש לראות דו״ח כאילו ניתן בהרשאה כהלכה",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_144א",
+      "number": "144א",
+      "titleHe": "המצאת העתק של תובענה לפקיד השומה",
+      "partId": "part-12",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_145",
+      "number": "145",
+      "titleHe": "סמכות לשום",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_145א",
+      "number": "145א",
+      "titleHe": "סמכות לשום במקרים מיוחדים",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_145א1",
+      "number": "145א1",
+      "titleHe": "סעיף 145א1",
+      "partId": "part-13",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_145א2",
+      "number": "145א2",
+      "titleHe": "שומה חלקית",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_145ב",
+      "number": "145ב",
+      "titleHe": "פסילת ספרים בשל אי רישום תקבולים או אי ניהול קופה רושמת",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_146",
+      "number": "146",
+      "titleHe": "ועדות לקבילות פנקסים",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_147",
+      "number": "147",
+      "titleHe": "סמכות המנהל לעיין ולתקן",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_148",
+      "number": "148",
+      "titleHe": "רשימות נישומים והודעות שומה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_149",
+      "number": "149",
+      "titleHe": "הודעת שומה לנישום",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_150",
+      "number": "150",
+      "titleHe": "זכות השגה לפני פקיד השומה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_150א",
+      "number": "150א",
+      "titleHe": "הדיון בהשגה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_151",
+      "number": "151",
+      "titleHe": "סמכות פקיד השומה בהשגה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_152",
+      "number": "152",
+      "titleHe": "הסכם או החלטה בהשגה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_153",
+      "number": "153",
+      "titleHe": "זכות ערעור",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_154",
+      "number": "154",
+      "titleHe": "בית המשפט שֶלַערעור",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_155",
+      "number": "155",
+      "titleHe": "חובת הראיה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_156",
+      "number": "156",
+      "titleHe": "סמכות בית המשפט שֶלַערעור",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_157",
+      "number": "157",
+      "titleHe": "ערעור לפני בית המשפט העליון",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_158",
+      "number": "158",
+      "titleHe": "תקנות לסדרי דין בערעור",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_158א",
+      "number": "158א",
+      "titleHe": "שמיעת טענות ומתן נימוקים",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_158ב",
+      "number": "158ב",
+      "titleHe": "הגדרות",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_158ג",
+      "number": "158ג",
+      "titleHe": "סמכויות לענין החלטת מיסוי",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_158ד",
+      "number": "158ד",
+      "titleHe": "בקשה להחלטת מיסוי",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_158ה",
+      "number": "158ה",
+      "titleHe": "אגרת בקשה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_158ו",
+      "number": "158ו",
+      "titleHe": "הוראות נוספות",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_159",
+      "number": "159",
+      "titleHe": "פגמים וטעויות שאינם פוסלים",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_159א",
+      "number": "159א",
+      "titleHe": "החזר מס יתר בעקבות דו״ח",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_160",
+      "number": "160",
+      "titleHe": "החזר מס יתר בעקבות שומה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_160א",
+      "number": "160א",
+      "titleHe": "עיכוב החזר מס בהליך שומה",
+      "partId": "part-13",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_161",
+      "number": "161",
+      "titleHe": "סעיף 161",
+      "partId": "part-14",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_162",
+      "number": "162",
+      "titleHe": "קיזוז המס על ריבית ודיבידנד",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_163",
+      "number": "163",
+      "titleHe": "הקלה ממס על דיבידנד של חברות־חוץ מהכנסה ישראלית",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_164",
+      "number": "164",
+      "titleHe": "חובת ניכוי במקור",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_165",
+      "number": "165",
+      "titleHe": "קיזוז הניכוי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_166",
+      "number": "166",
+      "titleHe": "חובת המנכה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_167",
+      "number": "167",
+      "titleHe": "פקיד השומה רשאי לשום ניכויים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_168",
+      "number": "168",
+      "titleHe": "זכות השגה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_169",
+      "number": "169",
+      "titleHe": "סעיף 169",
+      "partId": "part-14",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_170",
+      "number": "170",
+      "titleHe": "חובת המשלם לתושב־חוץ",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_171",
+      "number": "171",
+      "titleHe": "חובת המנכה מתושב־חוץ",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_172",
+      "number": "172",
+      "titleHe": "קיזוז הניכוי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_173",
+      "number": "173",
+      "titleHe": "פקיד השומה רשאי לשום את הניכוי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_173א",
+      "number": "173א",
+      "titleHe": "סמכות להיכנס לחצרים, לבדוק ולחקור",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_173ב",
+      "number": "173ב",
+      "titleHe": "דחיית מועדים בשל חג או חול המועד",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_174",
+      "number": "174",
+      "titleHe": "הגדרות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_174א",
+      "number": "174א",
+      "titleHe": "חזקה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_175",
+      "number": "175",
+      "titleHe": "מקדמות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_176",
+      "number": "176",
+      "titleHe": "סעיף 176",
+      "partId": "part-14",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_177",
+      "number": "177",
+      "titleHe": "זקיפת תשלומים על חשבון מקדמות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_178",
+      "number": "178",
+      "titleHe": "ספק לגבי מס השנה הקובעת",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_179",
+      "number": "179",
+      "titleHe": "שר האוצר רשאי לשנות שיעורים ומועדים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_180",
+      "number": "180",
+      "titleHe": "פקיד השומה רשאי לפטור או להגדיל",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_181",
+      "number": "181",
+      "titleHe": "דין מי שעדיין לא נישום",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_181א",
+      "number": "181א",
+      "titleHe": "סמכות למתן הנחה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_181ב",
+      "number": "181ב",
+      "titleHe": "מקדמה בשל הוצאות עודפות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_181ג",
+      "number": "181ג",
+      "titleHe": "קיזוז כנגד מס בעתיד",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_182",
+      "number": "182",
+      "titleHe": "תשלום עם הגשת הדו״ח",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_183",
+      "number": "183",
+      "titleHe": "תשלום לאחר הודעת שומה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_184",
+      "number": "184",
+      "titleHe": "תשלום לאחר השגה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_185",
+      "number": "185",
+      "titleHe": "תיאום התשלום לאחר פסק־דין",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_186",
+      "number": "186",
+      "titleHe": "ריבית על דחיית מועדי תשלומים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_187",
+      "number": "187",
+      "titleHe": "תשלום ריבית והפרשי הצמדה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_187א",
+      "number": "187א",
+      "titleHe": "תמריץ להקדמת הגשת דו״ח ותשלום",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_188",
+      "number": "188",
+      "titleHe": "קנס על אי־הגשת דו״ח",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_189",
+      "number": "189",
+      "titleHe": "האחריות הפלילית שמורה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_190",
+      "number": "190",
+      "titleHe": "קנס על פיגור בתשלום",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_190א",
+      "number": "190א",
+      "titleHe": "קנס על קיזוז ניכוי במקור שלא כדין",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_191",
+      "number": "191",
+      "titleHe": "קנס על גרעון",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_191א",
+      "number": "191א",
+      "titleHe": "קנס על אי ניכוי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_191ב",
+      "number": "191ב",
+      "titleHe": "הגדלת שיעורי המס בשל אי ניהול פנקסים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_191ג",
+      "number": "191ג",
+      "titleHe": "קנס על רישום כוזב",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_192",
+      "number": "192",
+      "titleHe": "סמכות למנהל להקטין ריבית או קנס",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_192א",
+      "number": "192א",
+      "titleHe": "המועד לתשלום ריבית, הפרשי הצמדה או קנס",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_193",
+      "number": "193",
+      "titleHe": "פקיד השומה רשאי לאכוף תשלום",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_193א",
+      "number": "193א",
+      "titleHe": "ערב לתשלום חוב מס",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_194",
+      "number": "194",
+      "titleHe": "גביית מס במקרים מיוחדים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_194א",
+      "number": "194א",
+      "titleHe": "בקשה לרשם לענייני המרכז להטלת הגבלות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195",
+      "number": "195",
+      "titleHe": "תביעה על ידי פקיד השומה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195א",
+      "number": "195א",
+      "titleHe": "זקיפת תשלומים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195ב",
+      "number": "195ב",
+      "titleHe": "עיצום כספי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195ג",
+      "number": "195ג",
+      "titleHe": "דרישת עיצום כספי ותשלומו",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195ד",
+      "number": "195ד",
+      "titleHe": "כתב טענות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195ה",
+      "number": "195ה",
+      "titleHe": "עדכון סכום העיצום הכספי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195ו",
+      "number": "195ו",
+      "titleHe": "סעיף 195ו",
+      "partId": "part-14",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_195ז",
+      "number": "195ז",
+      "titleHe": "גביה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195ח",
+      "number": "195ח",
+      "titleHe": "שמירת אחריות פלילית",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195ט",
+      "number": "195ט",
+      "titleHe": "עתירה לבית משפט לעניינים מינהליים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195י",
+      "number": "195י",
+      "titleHe": "עיצום כספי בשל אי־זיהוי פרטים או בשל פגם בהעברתם",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195יא",
+      "number": "195יא",
+      "titleHe": "הודעה על כוונת חיוב",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195יב",
+      "number": "195יב",
+      "titleHe": "זכות טיעון",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195יג",
+      "number": "195יג",
+      "titleHe": "החלטת המנהל ודרישת תשלום",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195יד",
+      "number": "195יד",
+      "titleHe": "הפרה חוזרת",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195טו",
+      "number": "195טו",
+      "titleHe": "סכומים מופחתים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195טז",
+      "number": "195טז",
+      "titleHe": "סכום מעודכן של העיצום הכספי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195יז",
+      "number": "195יז",
+      "titleHe": "המועד לתשלום העיצום הכספי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195יח",
+      "number": "195יח",
+      "titleHe": "הפרשי הצמדה וריבית",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195יט",
+      "number": "195יט",
+      "titleHe": "גבייה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195כ",
+      "number": "195כ",
+      "titleHe": "עיצום כספי בשל הפרה לפי חוק זה ולפי חוק אחר",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195כא",
+      "number": "195כא",
+      "titleHe": "ערעור",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195כב",
+      "number": "195כב",
+      "titleHe": "פרסום",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195כג",
+      "number": "195כג",
+      "titleHe": "שמירת אחריות פלילית",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_195כד",
+      "number": "195כד",
+      "titleHe": "הוראת שעה לעניין סימן ז׳",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_196",
+      "number": "196",
+      "titleHe": "צו הנותן תוקף להסכם",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_197",
+      "number": "197",
+      "titleHe": "חובת הסודיות כשיש הסכם",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_198",
+      "number": "198",
+      "titleHe": "סמכות להתקין תקנות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_199",
+      "number": "199",
+      "titleHe": "הגדרות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_200",
+      "number": "200",
+      "titleHe": "הוראות לזיכוי מסי־כפל",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_201",
+      "number": "201",
+      "titleHe": "הפחתת מסי חוץ",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_202",
+      "number": "202",
+      "titleHe": "זיכוי מס חברות קודם לזיכוי מס הכנסה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_203",
+      "number": "203",
+      "titleHe": "סכום הזיכוי ממס חברות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_204",
+      "number": "204",
+      "titleHe": "סכום הזיכוי ממס הכנסה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_205",
+      "number": "205",
+      "titleHe": "סעיף 205",
+      "partId": "part-14",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_205א",
+      "number": "205א",
+      "titleHe": "עודף זיכוי בשנת מס",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_206",
+      "number": "206",
+      "titleHe": "כללים בחישוב ההכנסה לענין זיכוי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_207",
+      "number": "207",
+      "titleHe": "זיכוי לחשבון מס דיבידנד במקרים מיוחדים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_207א",
+      "number": "207א",
+      "titleHe": "זיכוי בשל דיבידנד",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_207ב",
+      "number": "207ב",
+      "titleHe": "זיכוי בשל מסי חוץ",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_207ג",
+      "number": "207ג",
+      "titleHe": "זיכוי בשל מסי חוץ – עובד של מעביד מסוים",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_207ד",
+      "number": "207ד",
+      "titleHe": "סייג לזיכוי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_208",
+      "number": "208",
+      "titleHe": "ויתור על זיכוי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_209",
+      "number": "209",
+      "titleHe": "סעיף 209",
+      "partId": "part-14",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_210",
+      "number": "210",
+      "titleHe": "טעות בחישוב הזיכוי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_211",
+      "number": "211",
+      "titleHe": "הגדרות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_212",
+      "number": "212",
+      "titleHe": "השפעת הקלה על קיזוז ועל החזרה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_213",
+      "number": "213",
+      "titleHe": "מקומו של דיבידנד בסולם ההכנסה",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_214",
+      "number": "214",
+      "titleHe": "הקלת מסי כפל על הכנסת־חוץ של תושב",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_214א",
+      "number": "214א",
+      "titleHe": "הגדרות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_214ב",
+      "number": "214ב",
+      "titleHe": "העברת מידע על פי הסכם בין־לאומי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_214ג",
+      "number": "214ג",
+      "titleHe": "איסוף מידע לצורך הסכם בין־לאומי",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_214ד",
+      "number": "214ד",
+      "titleHe": "פרסום ברשומות",
+      "partId": "part-14",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_215",
+      "number": "215",
+      "titleHe": "עבירות שאין עליהן עונש מפורש",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_215א",
+      "number": "215א",
+      "titleHe": "אי הודעה על התחלת התעסקות או על שינוי בה",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_215ב",
+      "number": "215ב",
+      "titleHe": "אי־הודעה על תכנון מדף",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_216",
+      "number": "216",
+      "titleHe": "אי־קיום דרישות מסויימות וכו׳",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_216א",
+      "number": "216א",
+      "titleHe": "תקיפה או הפרעה בשעת מילוי תפקיד",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_216ב",
+      "number": "216ב",
+      "titleHe": "העברת נכסים בכוונה למנוע גביית מס",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_216ג",
+      "number": "216ג",
+      "titleHe": "ייצוג שלא כדין",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_217",
+      "number": "217",
+      "titleHe": "דו״ח וידיעות לא נכונים",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_218",
+      "number": "218",
+      "titleHe": "אי־ניכוי מס",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_219",
+      "number": "219",
+      "titleHe": "אי העברת מס שנוכה",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_220",
+      "number": "220",
+      "titleHe": "מרמה וכו׳",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_220א",
+      "number": "220א",
+      "titleHe": "הצמדת הסכום שעליו מוטל קנס",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_220ב",
+      "number": "220ב",
+      "titleHe": "תשלום קנס או כופר שהוטל על הזולת",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_221",
+      "number": "221",
+      "titleHe": "כופר כסף",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_222",
+      "number": "222",
+      "titleHe": "חובת הראיה",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_223",
+      "number": "223",
+      "titleHe": "חזקת אשמה",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_224",
+      "number": "224",
+      "titleHe": "אחריות המסייע לעריכת דו״ח",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_224א",
+      "number": "224א",
+      "titleHe": "אחריות מנהל וכו׳",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_225",
+      "number": "225",
+      "titleHe": "התיישנות",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_226",
+      "number": "226",
+      "titleHe": "הליכים לענישה אינם פוטרים מתשלום מס",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_227",
+      "number": "227",
+      "titleHe": "חקירות וחיפושים",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_228",
+      "number": "228",
+      "titleHe": "חוקים אחרים שמורים",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_228א",
+      "number": "228א",
+      "titleHe": "פרסום רשימת עבריינים",
+      "partId": "part-15",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_229",
+      "number": "229",
+      "titleHe": "מינוי רשות מבצעת",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_230",
+      "number": "230",
+      "titleHe": "סמכויות המנהל",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_230א",
+      "number": "230א",
+      "titleHe": "צו התייצבות",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_231",
+      "number": "231",
+      "titleHe": "חובת סודיות",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_232",
+      "number": "232",
+      "titleHe": "עובד מס הכנסה לא יידרש לגלות סוד",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_233",
+      "number": "233",
+      "titleHe": "פרסום רשימת נישומים",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_234",
+      "number": "234",
+      "titleHe": "עונש על גילוי סוד הכנסה",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_235",
+      "number": "235",
+      "titleHe": "סייג לחובת מסירת ידיעות",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_235א",
+      "number": "235א",
+      "titleHe": "פרשנות",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_235ב",
+      "number": "235ב",
+      "titleHe": "סמכות לדרוש מסמכים מעורך דין",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_235ג",
+      "number": "235ג",
+      "titleHe": "טענת חסיון",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_235ד",
+      "number": "235ד",
+      "titleHe": "החלטת בית המשפט",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_236",
+      "number": "236",
+      "titleHe": "רשות לייצג נישומים",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_236א",
+      "number": "236א",
+      "titleHe": "סעיף 236א",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ב",
+      "number": "236ב",
+      "titleHe": "סעיף 236ב",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ב1",
+      "number": "236ב1",
+      "titleHe": "סעיף 236ב1",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ג",
+      "number": "236ג",
+      "titleHe": "סעיף 236ג",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ד",
+      "number": "236ד",
+      "titleHe": "סעיף 236ד",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ה",
+      "number": "236ה",
+      "titleHe": "סעיף 236ה",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ו",
+      "number": "236ו",
+      "titleHe": "סעיף 236ו",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ז",
+      "number": "236ז",
+      "titleHe": "סעיף 236ז",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ח",
+      "number": "236ח",
+      "titleHe": "סעיף 236ח",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_236ט",
+      "number": "236ט",
+      "titleHe": "סעיף 236ט",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_237",
+      "number": "237",
+      "titleHe": "החתימה על הודעות",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_238",
+      "number": "238",
+      "titleHe": "המצאת הודעות",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_239",
+      "number": "239",
+      "titleHe": "סעיף 239",
+      "partId": "part-16",
+      "legalStatus": "repealed"
+    },
+    {
+      "id": "סעיף_240",
+      "number": "240",
+      "titleHe": "עיגול סכומים",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_240א",
+      "number": "240א",
+      "titleHe": "כללי המרת הכנסה והפסדי חוץ",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_240ב",
+      "number": "240ב",
+      "titleHe": "טפסים, מידע ודיווח",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_241",
+      "number": "241",
+      "titleHe": "ציון תקופת שומה מיוחדת",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_242",
+      "number": "242",
+      "titleHe": "השפעת דיני המסחר עם האויב או עם נפקדים",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_243",
+      "number": "243",
+      "titleHe": "סמכות להתקין תקנות",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_244",
+      "number": "244",
+      "titleHe": "סמכות לשנות ניכויים וזיכויים",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_244א",
+      "number": "244א",
+      "titleHe": "סמכות מיוחדת",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_245",
+      "number": "245",
+      "titleHe": "איסור מתן הנחות והקלות",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_246",
+      "number": "246",
+      "titleHe": "סכום ההשתתפות שיש לשלמו לפקיד השומה לפי חוק הקפאה והפחתה של דמי הבראה בשנת 2024 לשם תקצוב הטבות לחיילי מילואים – הוראת שעה",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "סעיף_247",
+      "number": "247",
+      "titleHe": "סכום ההשתתפות שיש לשלמו לפקיד השומה לפי חוק הקפאה והפחתה של דמי הבראה בשנת 2025 – הוראת שעה",
+      "partId": "part-16",
+      "legalStatus": "text"
+    },
+    {
+      "id": "תוספת_1",
+      "number": "",
+      "titleHe": "תוספת ראשונה (אינה חלה)",
+      "partId": "part-17",
+      "legalStatus": "historical"
+    },
+    {
+      "id": "תוספת_1א",
+      "number": "",
+      "titleHe": "תוספת ראשונה א׳",
+      "partId": "part-18",
+      "legalStatus": "text"
+    },
+    {
+      "id": "תוספת_1א1",
+      "number": "",
+      "titleHe": "תוספת ראשונה א׳1",
+      "partId": "part-19",
+      "legalStatus": "text"
+    },
+    {
+      "id": "תוספת_2",
+      "number": "",
+      "titleHe": "תוספת שניה",
+      "partId": "part-20",
+      "legalStatus": "text"
+    }
+  ]
+}

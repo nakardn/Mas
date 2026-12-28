@@ -1,0 +1,95 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {determiningAdvanceBasis,advanceRevisionComparison,newTaxpayerAdvanceEstimate,reducedAdvanceExposure,advanceBasisCSV,historicalAdvanceRefundDates,spouseAdvanceReconciliation} from '../dist/advance-basis.mjs';
+import {SECTION_GUIDES} from '../dist/ordinance-content.mjs';
+import {TOOLS,filterTools} from '../dist/tool-directory.mjs';
+const base={year:2026,mode:'scenario',label:'Constructed case',scopeVerified:true,figuresVerified:true};
+test('historical advance refunds distinguish the enacted application deadline from the decision period', () => {
+ const filedOn = '2020-09-29';
+ assert.deepEqual(historicalAdvanceRefundDates({filedOn}), {status:'reference', decisionReference:'2020-11-28', comparison:null});
+ assert.equal(historicalAdvanceRefundDates({filedOn, decisionOn:'2020-11-28'}).comparison,'on');
+ assert.equal(historicalAdvanceRefundDates({filedOn, decisionOn:'2020-11-29'}).comparison,'after');
+ assert.equal(historicalAdvanceRefundDates({filedOn, decisionOn:'2020-09-28'}).status,'invalid-decision');
+ assert.equal(historicalAdvanceRefundDates({filedOn:'2020-09-30'}).status,'after-cutoff');
+ assert.equal(historicalAdvanceRefundDates({filedOn:'2020-02-30'}).status,'invalid-filing');
+ assert.equal(historicalAdvanceRefundDates({filedOn:'2020-07-28'}).status,'before-publication');
+ assert.equal(historicalAdvanceRefundDates({filedOn:'2020-07-29'}).status,'reference');
+});
+test('Section 174A shared-file reconciliation counts each posted transaction once',()=>{
+ const records=[{alias:'Payment A',kind:'cash',amount:1000.1},{alias:'payment a ',kind:'cash',amount:1000.1},
+  {alias:'Credit A',kind:'posted-credit',amount:100.25}];
+ const p={demand:1500,records,sameFileVerified:true},r=spouseAdvanceReconciliation(p);
+ assert.deepEqual(r,{demand:1500,uniqueRecords:2,duplicates:1,conflicts:[],cashPaid:1000.1,postedCredits:100.25,remaining:399.65,excess:0});
+ assert.equal(spouseAdvanceReconciliation({...p,demand:1100}).excess,.35);
+ const conflict=spouseAdvanceReconciliation({...p,records:[...records,{alias:'Payment A',kind:'posted-credit',amount:1000.1}]});
+ assert.deepEqual(conflict.conflicts,['payment a']);
+ assert.equal(conflict.remaining,null);
+ assert.throws(()=>spouseAdvanceReconciliation({...p,sameFileVerified:false}),/same advance file/);
+});
+const determining=p=>determiningAdvanceBasis({...base,finalityVerified:true,cutoffVerified:true,assessedTax:100000,disputedTax:40000,lastFinalTax:75000,...p});
+const revise=p=>advanceRevisionComparison({...base,branchVerified:true,currentAdvances:100000,branch:'forecast-increase',reasonableGroundsVerified:true,forecastTax:120000,...p});
+const first=p=>newTaxpayerAdvanceEstimate({...base,entryConditionsVerified:true,estimateVerified:true,scheduleVerified:true,estimatedTax:48000,periods:Array.from({length:10},(_,i)=>({id:'Share '+(i+1),percentage:10})),...p});
+const exposure=p=>reducedAdvanceExposure({...base,reductionVerified:true,reliefVerified:true,paymentsVerified:true,originalAdvances:100000,reducedAdvances:60000,returnTax:85000,specifiedReliefTax:0,reductionReason:'other',paidOnAdvances:70000,...p});
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-6,`${a} != ${b}`);
+test('178: a final-tax floor can retain part of the disputed amount in the base',()=>{const r=determining();assert.equal(r.undisputedTax,60000);assert.equal(r.selectedBase,75000);assert.equal(r.selectedFrom,'latest-final');assert.equal(r.grossReductionFromAssessed,25000);});
+test('178: undisputed tax wins when it exceeds the latest final amount',()=>{const r=determining({lastFinalTax:50000});assert.equal(r.selectedBase,60000);assert.equal(r.selectedFrom,'undisputed');});
+test('178: equal comparators are kept as a tie',()=>{const r=determining({lastFinalTax:60000});assert.equal(r.selectedBase,60000);assert.equal(r.selectedFrom,'equal-comparators');});
+test('178: no dispute does not activate the special maximum',()=>{const r=determining({disputedTax:0,lastFinalTax:undefined,finalityVerified:false});assert.equal(r.specialRule,false);assert.equal(r.selectedBase,100000);assert.equal(r.lastFinalTax,null);});
+test('178: determining tax equal to or below final tax does not activate the special rule',()=>{for(const lastFinalTax of [100000,120000]){const r=determining({lastFinalTax});assert.equal(r.specialRule,false);assert.equal(r.selectedBase,100000);}});
+test('178: a fully disputed amount retains the established final comparator',()=>{assert.equal(determining({disputedTax:100000,lastFinalTax:50000}).selectedBase,50000);assert.equal(determining({assessedTax:0,disputedTax:0,lastFinalTax:0}).selectedBase,0);});
+test('178: impossible disputed amounts and missing finality/cutoff are rejected',()=>{assert.throws(()=>determining({disputedTax:100001}),/cannot exceed/);for(const k of ['finalityVerified','cutoffVerified'])assert.throws(()=>determining({[k]:false}),/Confirm/);});
+test('180(b)(2): exact 20 percent threshold qualifies; just below does not',()=>{let r=revise();assert.equal(r.threshold,20000);assert.equal(r.comparisonMet,true);assert.equal(r.increaseReference,20000);r=revise({forecastTax:119999.99});assert.equal(r.comparisonMet,false);assert.equal(r.increaseReference,0);});
+test('180(b)(2): the smaller 500000 threshold controls large advances',()=>{const r=revise({currentAdvances:3000000,forecastTax:3500000});assert.equal(r.percentageThreshold,600000);assert.equal(r.threshold,500000);assert.equal(r.increaseReference,500000);assert.equal(r.discretionary,true);});
+test('180(b)(2): a zero base still needs a positive forecast increase',()=>{assert.equal(revise({currentAdvances:0,forecastTax:0}).comparisonMet,false);assert.equal(revise({currentAdvances:0,forecastTax:1}).comparisonMet,true);});
+test('180(b)(2): negative difference is preserved without a fictitious increase',()=>{const r=revise({forecastTax:90000});assert.equal(r.signedDifference,-10000);assert.equal(r.referenceTarget,100000);assert.equal(r.increaseReference,0);});
+test('180(a): current-demand gap is distinct from determining-year comparison',()=>{const r=revise({branch:'reduction',forecastTax:60000,determiningTax:50000,booksRequired:true,booksKept:true});assert.equal(r.requestGap,40000);assert.equal(r.comparisonMet,false);assert.equal(r.reviewCandidate,false);assert.equal(r.approvedChange,null);});
+test('180(a): failure to keep required books bars the selected request candidate',()=>{let r=revise({branch:'reduction',forecastTax:60000,determiningTax:100000,booksRequired:true,booksKept:false});assert.equal(r.booksBar,true);assert.equal(r.reviewCandidate,false);r=revise({branch:'reduction',forecastTax:60000,determiningTax:100000,booksRequired:false,booksKept:false});assert.equal(r.reviewCandidate,true);});
+test('180(a): a supported lower forecast remains a request rather than an automatic reduction',()=>{const r=revise({branch:'reduction',forecastTax:60000,determiningTax:100000,booksRequired:true,booksKept:true});assert.equal(r.reviewCandidate,true);assert.equal(r.requestGap,40000);assert.equal(r.automaticReduction,false);});
+test('180(b)(1): an independently established uplift is applied only to filed return tax',()=>{const r=revise({branch:'filed-return',filedDuringYearVerified:true,upliftVerified:true,filedReturnTax:90000,upliftFactor:1.2});assert.equal(r.comparisonTax,108000);assert.equal(r.increaseReference,8000);assert.equal(r.referenceTarget,108000);});
+test('180(b)(1): a lower filed-return result is not an automatic reduction',()=>{const r=revise({branch:'filed-return',filedDuringYearVerified:true,upliftVerified:true,filedReturnTax:90000,upliftFactor:1});assert.equal(r.increaseReference,0);assert.equal(r.referenceTarget,100000);assert.equal(r.comparisonMet,false);});
+test('180(b)(1): no unauthorized uplift or unverified filing is silently assumed',()=>{for(const upliftFactor of [0,.9,11,NaN,'1'])assert.throws(()=>revise({branch:'filed-return',filedDuringYearVerified:true,upliftVerified:true,filedReturnTax:90000,upliftFactor}));assert.throws(()=>revise({branch:'filed-return',filedReturnTax:90000,upliftFactor:1}),/Confirm/);});
+const transition={branch:'books-transition',individual:true,currentBooksKept:true,priorBooksKept:true,baseBooksKept:false,baseBooksRequired:false,priorReturnVerified:true,priorReturnTax:65000};
+test('180(c): all actual bookkeeping transition conditions yield the prior-return target',()=>{const r=revise(transition);assert.equal(r.conditionsMet,true);assert.equal(r.reductionReference,35000);assert.equal(r.referenceTarget,65000);assert.equal(r.statutoryReductionBranch,true);});
+test('180(c): each missing status/bookkeeping condition independently prevents the selected reduction',()=>{for(const k of ['individual','currentBooksKept','priorBooksKept','baseBooksKept','baseBooksRequired']){const r=revise({...transition,[k]:!transition[k]});assert.equal(r.conditionsMet,false,k);assert.equal(r.reductionReference,0);assert.equal(r.referenceTarget,100000);}});
+test('180(c): equal/higher prior return tax does not become a reduction',()=>{for(const priorReturnTax of [100000,120000])assert.equal(revise({...transition,priorReturnTax}).conditionsMet,false);});
+test('181: ten constructed 10 percent shares allocate the estimated tax, not turnover',()=>{const r=first();assert.equal(r.allocatedAdvance,48000);assert.equal(r.rows[0].grossAdvance,4800);assert.equal(r.totalPercentage,100);assert.equal(r.unallocatedEstimate,0);assert.equal(r.taxFromIncome,null);assert.equal(r.actualCashDue,null);});
+test('181: partial and zero shares preserve unallocated estimate with no invented balance due',()=>{let r=first({periods:[{id:'A',percentage:15},{id:'B',percentage:10}]});assert.equal(r.allocatedAdvance,12000);assert.equal(r.unallocatedEstimate,36000);r=first({periods:[{id:'Zero',percentage:0}]});assert.equal(r.allocatedAdvance,0);assert.equal(r.unallocatedEstimate,48000);});
+test('181: declarations are tied to the first payment and six months after its submission',()=>{const r=first();assert.match(r.firstDeclaration,/first payment/);assert.match(r.secondDeclaration,/six months after submission of the first/);assert.equal(r.deadline,null);});
+test('181: duplicate aliases, excessive shares and malformed period arrays are rejected',()=>{for(const periods of [[],null,[null],[{id:'A',percentage:60},{id:'A',percentage:30}],[{id:'A',percentage:60},{id:'B',percentage:50}],Array.from({length:13},(_,i)=>({id:String(i),percentage:1}))])assert.throws(()=>first({periods}));});
+test('181: schedule and estimate evidence cannot be replaced by a new-business label',()=>{for(const k of ['entryConditionsVerified','estimateVerified','scheduleVerified'])assert.throws(()=>first({[k]:false}),/Confirm/);});
+test('190(a)(2): reduction caps the original exposure and payments go to the reduced remainder first',()=>{const r=exposure();assert.equal(r.reduction,40000);assert.equal(r.exposureBase,25000);assert.equal(r.paidToRemainder,60000);assert.equal(r.paidToExposure,10000);assert.equal(r.unpaidExposurePrincipal,15000);assert.equal(r.priorAccrualErased,false);});
+test('190(a)(2): tax above original advances cannot enlarge the exposure beyond the reduction',()=>{const r=exposure({returnTax:150000,paidOnAdvances:0});assert.equal(r.exposureBase,40000);assert.equal(r.unpaidRemainder,60000);});
+test('190(a)(2): no positive excess or no reduction gives zero exposure',()=>{for(const p of [{returnTax:60000},{returnTax:50000},{originalAdvances:60000,reducedAdvances:60000}])assert.equal(exposure(p).exposureBase,0);});
+test('190(a)(3): only actual specified tax saved is added back on other reduction grounds',()=>{const r=exposure({specifiedReliefTax:12000});assert.equal(r.addback,12000);assert.equal(r.comparisonTax,97000);assert.equal(r.exposureBase,37000);assert.equal(r.unpaidExposurePrincipal,27000);});
+test('190(a)(3): a reduction for the specified relief does not apply that addback',()=>{const r=exposure({specifiedReliefTax:12000,reductionReason:'specified-relief'});assert.equal(r.addback,0);assert.equal(r.comparisonTax,85000);assert.equal(r.exposureBase,25000);});
+test('190: payment conservation and exposure caps hold across many reconciled cases',()=>{for(let i=0;i<40;i++){const p={returnTax:i*5000,paidOnAdvances:i*4000},r=exposure(p);near(r.paidOnAdvances,r.paidToRemainder+r.paidToExposure+r.unassignedPayment);near(r.exposureBase,r.paidToExposure+r.unpaidExposurePrincipal);assert.ok(r.exposureBase<=r.reduction&&r.exposureBase>=0);assert.equal(r.interest,null);assert.equal(r.actualInterestDue,null);assert.equal(r.refund,null);assert.equal(r.datesApplied,false);}});
+test('190: payments beyond selected principal remain unassigned rather than becoming a refund',()=>{const r=exposure({paidOnAdvances:110000});assert.equal(r.unassignedPayment,25000);assert.equal(r.refund,null);assert.equal(r.unpaidExposurePrincipal,0);});
+test('All selected tools reject wrong year, unconfirmed scope, missing alias and nonfinite money',()=>{for(const calc of [determining,revise,first,exposure]){for(const year of [2025,2027,'2026'])assert.throws(()=>calc({year}),/2026/);for(const k of ['scopeVerified','figuresVerified'])assert.throws(()=>calc({[k]:false}),/Confirm/);assert.throws(()=>calc({label:''}));assert.throws(()=>calc({mode:'approved'}));}for(const n of [-1,NaN,Infinity,'100',1e12+1]){assert.throws(()=>determining({assessedTax:n}));assert.throws(()=>revise({forecastTax:n}));assert.throws(()=>first({estimatedTax:n}));assert.throws(()=>exposure({returnTax:n}));}assert.throws(()=>exposure({reducedAdvances:100001}),/cannot exceed/);});
+test('Inputs and inactive revision branches are preserved without mutating facts or activating them',()=>{const p={...base,entryConditionsVerified:true,estimateVerified:true,scheduleVerified:true,estimatedTax:48000,periods:[{id:'A',percentage:10}]},before=JSON.stringify(p);const r=newTaxpayerAdvanceEstimate(p);assert.equal(JSON.stringify(p),before);p.periods[0].percentage=50;assert.equal(r.inputs.periods[0].percentage,10);assert.equal(revise({filedReturnTax:999999,upliftFactor:5}).increaseReference,20000);});
+test('CSV retains sources, full precision and formula-safe text while preserving signed numbers',()=>{const a=advanceBasisCSV(revise({label:'=HYPERLINK("x")',forecastTax:90000}));assert.match(a,/'=HYPERLINK/);assert.match(a,/-10000/);assert.match(a,/gov.il/);assert.match(a,/Not determined/);const b=advanceBasisCSV(first({estimatedTax:1234.56789,periods:[{id:'@alias',percentage:12.3456}]}));assert.match(b,/'@alias/);assert.match(b,/1234.56789/);});
+test('All four new routes are provision-linked limited tools with discoverable scoped labels',()=>{for(const [n,route]of [['178','determining'],['180','revision'],['181','new-taxpayer'],['190','exposure']]){assert.equal(SECTION_GUIDES[n].status,'partial');assert.ok(TOOLS.some(t=>t.route==='year-end/advance-basis/'+route&&t.sections.includes(n)&&t.type==='calculation'));assert.ok(filterTools({query:n}).some(t=>t.route==='year-end/advance-basis/'+route));}});
+test('Actual source PDF bytes match the recorded official evidence',async()=>{const s=JSON.parse(await readFile(new URL('../research/advance-basis/sources.json',import.meta.url),'utf8'));for(const x of s.files){const b=await readFile(new URL('../'+x.path,import.meta.url));assert.equal(b.subarray(0,5).toString(),'%PDF-');assert.equal(b.length,x.bytes);assert.equal(createHash('sha256').update(b).digest('hex'),x.sha256);}});
+
+test('A procedural sibling link does not inherit the new arithmetic component capability',()=>{assert.equal(TOOLS.find(t=>t.route==='year-end/collection/advances').type,'preparation');assert.equal(TOOLS.find(t=>t.route==='year-end/advance-basis/exposure').type,'calculation');});
+
+test('Section 174 selects the latest assessed tax year by the inclusive 2026 cutoff',async()=>{
+ const {determiningAssessmentYear}=await import('../dist/advance-basis.mjs');
+ const prior={taxYear:2023,assessmentDate:'2026-01-01'};
+ const later={taxYear:2025,assessmentDate:'2026-01-02'};
+ const higher={taxYear:2024,assessmentDate:'2025-12-31'};
+ assert.deepEqual(determiningAssessmentYear([prior,later,higher]),{valid:true,year:2024});
+ assert.deepEqual(determiningAssessmentYear([prior,later]),{valid:true,year:2023});
+ assert.deepEqual(determiningAssessmentYear([later]),{valid:true,year:null});
+ assert.deepEqual(determiningAssessmentYear([{...prior,assessmentDate:'2025-02-29'}]),{valid:false,year:null});
+});
+
+test('A disputed assessment with an explicitly unresolved comparator shows only established amounts',()=>{
+ const r=determining({finalComparatorPending:true,lastFinalTax:undefined,finalityVerified:false});
+ assert.equal(r.undisputedTax,60000);
+ for(const key of ['lastFinalTax','specialRule','selectedBase','grossReductionFromAssessed'])assert.equal(r[key],null);
+ assert.equal(r.selectedFrom,'pending-final-determination');
+ assert.match(advanceBasisCSV(r),/result.selectedBase","Not determined/);
+ assert.equal(determining({disputedTax:0,finalComparatorPending:true}).selectedBase,100000);
+});

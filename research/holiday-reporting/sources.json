@@ -1,0 +1,22 @@
+{
+ "checked":"2026-11-09",
+ "scope":"Selected173B/175(f) Jewish-calendar2025/2026 statutory illustrations and the actual income-tax columns/footnotes of the published2027 Authority schedule. All comprehensive reviews remain pending.",
+ "files":[
+  {"path":"dist/legal/income-tax-ordinance-btl.pdf","url":"https://www.btl.gov.il/Laws1/00_0103_000000.pdf","bytes":2823399,"sha256":"6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815","review":"Actual PDF144 rendered/read:173B reports under this chapter;175(f) payments under this section; five preceding calendar days, at least three rest days, fourth weekday after consecutive rest days;18A(a)rest plus Chol Hamoed. Actual original-date regulations and cross-law/religious-calendar instruments remain incompletely reviewed."},
+  {"path":"dist/legal/evidence/holiday-calendar2025.pdf","url":"https://www.gov.il/BlobFolder/policy/calendar_2025/he/calendar_2025.pdf","bytes":522994,"sha256":"af07acce4c5994ec8b721ceed0d3ac5ef729b30d6ae0a71c1b0c274633798616","review":"Actual PDF2–3 rendered/read for Jewish festival and Chol Hamoed dates only. Retained7-page file displays23June2025 on its header, despite the page’s different publication/update metadata. Civil-service employment leave, optional days and closures are not tax rest-day classifications."},
+  {"path":"dist/legal/evidence/holiday-calendar2026.pdf","url":"https://www.gov.il/BlobFolder/policy/calendar_2026/he/calendar_2026.pdf","bytes":534369,"sha256":"d2d23c59bf6b61eb289e007124a5821d3c4e5cb9395d0fef891f64a51cb3f181","review":"Actual PDF2–3 rendered/read for Jewish festival and Chol Hamoed dates only. Retained9-page file displays11November2025 on its header. Page metadata says updated8June2026; no assumption that every textual amendment has been reconciled. Employment leave is not imported as extra tax rest days."}
+ ],
+ "indexedOfficialSources":[
+  {"url":"https://www.gov.il/he/pages/pa131026-1","published":"2026-10-13","review":"Official Hebrew indexed text returned the complete12-month table and paragraphs1–7. Reproduced factual income-tax advance/withholding cells and footnote numbers only. Direct page requests via web and ordinary HTTP returned403; no retained original HTML or claim of direct byte verification."},
+  {"url":"https://www.gov.il/en/pages/pa131026-1","published":"2026-10-13","review":"Official English indexed text independently returned the same income-tax table and distinguishes statutory holiday considerations, business-day counts, professional-bureau comments and weekly-rest/Monday direction. It is a translation of the same notice, not an independent legal authority."},
+  {"url":"https://fs.knesset.gov.il/20/Committees/20_cs_bg_391957.pdf","review":"Official Knesset committee-background indexed text reproduces18A(a)’s Shabbat/eight Jewish festival list and the rights of non-Jews to their weekly rest/holidays. Used as cross-reference context only; not a comprehensive current consolidation or review of all non-Jewish holiday instruments."}
+ ],
+ "reconciliation":[
+  "173B is chapter-one reporting;175(f) separately addresses175payments. An illustration does not establish the underlying obligation or original date.",
+  "The base date is excluded from the five-day lookback. A Shabbat/festival overlap counts once. Chol Hamoed remains a rest day for these clauses even when people work shortened hours.",
+  "Friday is not universally excluded by the Jewish18A(a)calendar; the separate Authority weekly-rest/Monday direction must not be inserted into the statutory-only day count.",
+  "The2027published schedule includes multiple independent postponement reasons. Its dates are looked up, not inferred from the narrow calendar illustration. Reporting month differs from due month; December2027 falls due inJanuary2028.",
+  "The retained calendar data establishes Jewish festival dates only. Non-Jewish governing holidays, IndependenceDay/other-law effects, original reporting regulations, electronic arrangements, later emergency/personal extensions and historical legal reconstruction remain pending."
+ ],
+ "comprehensiveReviews":{"legal":"pending","regulations":"pending","effectiveDate":"pending"}
+}

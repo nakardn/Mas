@@ -1,0 +1,254 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Selected original deposit exemption, express repeal and interest transition evidence.",
+  "findings": [
+    {
+      "id": "סעיף_15א",
+      "number": "15א",
+      "capturedTextSha256": "6d8c768287c30237fad081f28f1134d9661fc3cd2e1dbebbca2f2db33f3e2708",
+      "snapshotHtmlSha256": "2cf69c1e428571235842e8e7801e124320b179fa53ba3db5cbfd0a2d2c4b1b71",
+      "question": "What did the 1985 special foreign-currency deposit exemption cover, and when was it repealed?",
+      "result": "supported",
+      "conclusion": "The regulations under section 15א exempted interest on the named special resident deposit under the 1978 currency permit if it was placed for a fixed term and actually held for at least one year. They applied from 1 October 1985 to deposits placed from that date and to interest accruing from that date on specified emergency-regulation deposits. Gazette 6214 repealed them with effect from 1 January 2003.",
+      "basis": [
+        {
+          "sourceId": "gazette4864",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Publication and regulations 1–4, printed 66",
+          "finding": "Defines the product through the currency permit, provides the one-year interest condition, excludes preferred-loan status and states the application date."
+        },
+        {
+          "sourceId": "gazette6214",
+          "pdfPages": [
+            1,
+            12
+          ],
+          "reference": "Regulations 1(3) and 2, printed 296",
+          "finding": "Names the 1985 instrument in the repeal list and sets commencement at 1 January 2003."
+        }
+      ],
+      "temporalLimits": [
+        "The 1985 application date predates publication on 16 October 1985. The repeal date is separate from the transition rules for accrued interest."
+      ],
+      "remaining": [
+        "Verify historical product status and all applicable transitions, and locate any other surviving instruments under section 15א."
+      ],
+      "sources": [
+        "gazette4864",
+        "gazette6214"
+      ]
+    },
+    {
+      "id": "סעיף_16ב",
+      "number": "16ב",
+      "capturedTextSha256": "f197e41a13bf9bbff730539f91db3a9e6f435301a8730fc32d33439e3393f729",
+      "snapshotHtmlSha256": "b452653351424c6ae0ea4b72294e4d020380793d7869fc81a3b54a1a2dbd0ff1",
+      "question": "What happened to the 1995 regulation for CPI-linked deposits?",
+      "result": "supported",
+      "conclusion": "Gazette 6214 names the 1995 regulation exempting indexation differences on CPI-linked deposits and repeals it from 1 January 2003. The preamble includes section 16ב among the repeal authorities. The named repeal has a defined list of instruments.",
+      "basis": [
+        {
+          "sourceId": "gazette6214",
+          "pdfPages": [
+            1,
+            12
+          ],
+          "reference": "Preamble and regulations 1(4) and 2, printed 296",
+          "finding": "Identifies the revoked instrument, cites the original publication at printed page 1355 of the 1995 regulation series and gives the repeal date."
+        }
+      ],
+      "temporalLimits": [
+        "1 January 2003 is the repeal instrument’s commencement. Case-specific transition rules and the applicable accrual period require review."
+      ],
+      "remaining": [
+        "The 1995 original is retained alongside the repeal. Verify case-specific accrual transitions and other applicable instruments."
+      ],
+      "sources": [
+        "gazette6214"
+      ]
+    },
+    {
+      "id": "סעיף_125ג",
+      "number": "125ג",
+      "capturedTextSha256": "d575dbfdba74368a6011991705bc3e7d4bf8dbe2101fe4b314891317acc56b49",
+      "snapshotHtmlSha256": "66599abc9063e28e056d773d25d367fddb080523109ec14bc952ef9e055cf732",
+      "question": "Why can an old deposit’s interest require several date checks?",
+      "result": "supported",
+      "conclusion": "Amendment 132 starts generally on 1 January 2003. Section 90(יב)(2) distinguishes interest earned or accrued from commencement by product, including a cutoff of 8 May 2000 for the stated deposit and savings-plan rules. For plans or deposits approved and opened before the cutoff, the text refers to interest earned or accrued after the first withdrawal date available without worsening the agreed savings terms. The 2025 annual guide separately explains accrual-period splits at 1 January 2006 and 1 January 2012 for older deposits and plans. The 2005 and 2011 final Acts establish the new rates, the accrual fractions and exceptions for deposits or savings plans approved and opened before each Act’s publication.",
+      "basis": [
+        {
+          "sourceId": "amendment132",
+          "pdfPages": [
+            32,
+            40,
+            52,
+            53,
+            57
+          ],
+          "reference": "Sections 53, 89(a) and 90(יב)(2), printed 569, 581–582 and 586",
+          "finding": "Original 15% and 10% deposit rates and the partial-indexation definition, general commencement, the 8 May 2000 cutoff and contractual withdrawal condition."
+        },
+        {
+          "sourceId": "december2002",
+          "pdfPages": [
+            18,
+            21,
+            22
+          ],
+          "reference": "Sections 43(8) and 44, printed 143 and 146–147",
+          "finding": "Provides amendments for specified fund, insurance and government-loan routes. The selected deposit and savings-plan subparagraph (2)(b) is distinct."
+        },
+        {
+          "sourceId": "amendment147",
+          "pdfPages": [
+            37,
+            55,
+            59,
+            60
+          ],
+          "reference": "Sections 42 and 80(a), (יד)(1), (3)–(5), printed 801, 819 and 823–824",
+          "finding": "The Act was published on 10 August 2005. For deposits and plans both approved and opened before that day, the new rules also depend on the contractual withdrawal condition. The 20% indexed ceiling, 15% unindexed rule and accrual fraction appear in the Act."
+        },
+        {
+          "sourceId": "taxburden2011",
+          "pdfPages": [
+            5,
+            9,
+            10
+          ],
+          "reference": "Sections 1(12), 9(a) and 10(c), printed 45 and 49–50",
+          "finding": "The Act was published on 6 December 2011. It raises the ceiling to 25% and provides a separate withdrawal condition for deposits and plans both approved and opened before publication. It preserves Amendment 147 section 80(יד)."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            42
+          ],
+          "reference": "2025 annual return guidance, printed 40",
+          "finding": "Explains time apportionment for the old 10%, 15% and 20% bands and the rates for the period from 2012, depending on indexation. The guide describes checking bank form 867 for taxable interest and withholding."
+        },
+        {
+          "sourceId": "circular2002",
+          "pdfPages": [
+            5,
+            6,
+            7
+          ],
+          "reference": "Sections 4.1 and 4.2 and examples A–E, printed 5–7",
+          "finding": "For the verified pre-exempt cohort, the first withdrawal without a reduction to already accrued interest, indexation or other return controls the earlier route. Losing a future bonus does not by itself delay that boundary. The later opening cohort uses 1 January 2003 and the circular describes linear allocation by day."
+        }
+      ],
+      "temporalLimits": [
+        "The date rules address the stated reform and annual guidance. They require the actual contract, product and accrual period."
+      ],
+      "remaining": [
+        "The worksheet uses verified first accrual dates and checks both publication gates. Confirm the contract and bank accrual record, including whether elapsed-day apportionment fits the payment. Coinciding or overlapping exceptions, multiple accrual bases, historical exemption eligibility and full assessment remain open."
+      ],
+      "sources": [
+        "amendment132",
+        "december2002",
+        "amendment147",
+        "taxburden2011",
+        "guide2025",
+        "circular2002"
+      ]
+    },
+    {
+      "id": "סעיף_15א",
+      "number": "15א",
+      "capturedTextSha256": "6d8c768287c30237fad081f28f1134d9661fc3cd2e1dbebbca2f2db33f3e2708",
+      "snapshotHtmlSha256": "2cf69c1e428571235842e8e7801e124320b179fa53ba3db5cbfd0a2d2c4b1b71",
+      "question": "How did the 1995 regulations calculate the indexed addition?",
+      "result": "supported",
+      "conclusion": "The regulations cite §§15א and 16ב. The defined addition is principal times the preceding index at term end divided by the index on the deposit date, minus principal. The individual and mutual-fund exemption, individual business exclusions and the 35% interest-rate ceiling are separate provisions.",
+      "basis": [
+        {
+          "sourceId": "gazette5674",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "reference": "Regulations 1–4",
+          "finding": "Requires an approved Israeli-currency CPI-linked bank deposit of at least 31 days. Defines the addition, exemption and exclusions, interest-rate ceiling, and application to deposits placed from 1 March 1995."
+        },
+        {
+          "sourceId": "gazette6214",
+          "pdfPages": [
+            12
+          ],
+          "reference": "Repeal regulations 1(4) and 2",
+          "finding": "Names the 1995 regulations among the repealed instruments and commences on 1 January 2003."
+        }
+      ],
+      "temporalLimits": [
+        "The calculator covers the verified original application window and pre-repeal payments."
+      ],
+      "remaining": [
+        "Confirm the approved product, applicable indices, fund or individual status, later payment transitions, actual accrual and the interest or withholding treatment."
+      ],
+      "sources": [
+        "gazette5674",
+        "gazette6214"
+      ]
+    },
+    {
+      "id": "סעיף_15א",
+      "number": "15א",
+      "capturedTextSha256": "6d8c768287c30237fad081f28f1134d9661fc3cd2e1dbebbca2f2db33f3e2708",
+      "snapshotHtmlSha256": "2cf69c1e428571235842e8e7801e124320b179fa53ba3db5cbfd0a2d2c4b1b71",
+      "question": "Does the 1988 foreign-loan order cite §15א as its authority?",
+      "result": "supported",
+      "conclusion": "The published order expressly cites §16(4). It concerns interest paid by an Israeli resident entity on specified approved foreign-currency loans from nonresidents, subject to the order’s own conditions and transition.",
+      "basis": [
+        {
+          "sourceId": "gazette5131",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Preamble and sections 1–3",
+          "finding": "Cites §16(4), requires approval and specified investment, permit and lender conditions, and sets the application and early-loan transition."
+        }
+      ],
+      "temporalLimits": [
+        "The order specifies application from the later of 1 July 1988 and the date of approval, with a distinct transition for certain early loans."
+      ],
+      "remaining": [
+        "Verify surviving approvals and later legislation, treaty and withholding treatment for the actual loan."
+      ],
+      "sources": [
+        "gazette5131"
+      ]
+    },
+    {
+      "id": "סעיף_15א",
+      "number": "15א",
+      "capturedTextSha256": "6d8c768287c30237fad081f28f1134d9661fc3cd2e1dbebbca2f2db33f3e2708",
+      "snapshotHtmlSha256": "2cf69c1e428571235842e8e7801e124320b179fa53ba3db5cbfd0a2d2c4b1b71",
+      "question": "What did the 1984 amendment change in the deposit power?",
+      "result": "supported",
+      "conclusion": "Amendment 64 replaced the Israeli-currency wording with specified deposit and taxpayer categories and added the stated preferred-loan classification power.",
+      "basis": [
+        {
+          "sourceId": "amendment64",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Amendment §1, printed 162",
+          "finding": "Changes the heading and operative wording of §15א and allows the stated exclusion from preferred-loan classification."
+        }
+      ],
+      "temporalLimits": [
+        "This records the 1984 enactment text."
+      ],
+      "remaining": [
+        "Verify the subsequent amendment chain and the actual instrument for the tax year."
+      ],
+      "sources": [
+        "amendment64"
+      ]
+    }
+  ]
+}

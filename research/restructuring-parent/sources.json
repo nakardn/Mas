@@ -1,0 +1,52 @@
+{
+  "checked": "2026-11-06",
+  "source": {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "readPages": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "method": "Complete structured section comparison plus extracted text and visually inspected1550px render"
+  },
+  "additionalParentVisualReview": [
+    {
+      "file": "research/restructuring/gazette3384-amend279.pdf",
+      "readPages": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "file": "research/restructuring/circular05-2026.pdf",
+      "readPages": [
+        28,
+        29
+      ]
+    },
+    {
+      "file": "research/restructuring/circular06-2025.pdf",
+      "readPages": [
+        13
+      ]
+    }
+  ],
+  "newRestructuringGuides": 43,
+  "newFormerMarketGuides": 11,
+  "scope": "Scoped orientation and two limited arithmetic components; comprehensive review pending. Exact additional source hashes/other delegated read scope:../restructuring/sources.json"
+}

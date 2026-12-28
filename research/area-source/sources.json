@@ -1,0 +1,23 @@
+{
+  "checked": "2026-11-08",
+  "scope": "Selected 2025 and 2026 statutory area-source, member attribution, matched tax-credit and same-profit dividend components, plus 2026 section 4 production-export components and 2025 individual filing guidance. Comprehensive review remains pending.",
+  "files": [
+    {"path":"dist/legal/income-tax-ordinance-btl.pdf","url":"https://www.btl.gov.il/Laws1/00_0103_000000.pdf","bytes":2823399,"sha256":"6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815","readScope":"Actual PDF13 rendered and visually read:3A(a)definitions,(b)area-source treatment,(b1)outside BOTH Israel and area,(c)member rights/source/later same-profit dividends,(e)area-tax credit and exclusion from199,(f)adaptations,(g)investment-encouragement context. Section4(1)foreign wholesale/delivery profit and qualifying foreign-act exception excluding six named acts;4(2)best-conditions hypothetical wholesale-profit rule. No complete historical/treaty/economic-arrangement/other-law review."},
+    {"path":"dist/legal/evidence/deposit-annual2025.pdf","url":"https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf","bytes":4991233,"sha256":"5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0","readScope":"Actual PDF17 / printed15 rendered and visually read. Area-income passage starts lower right and continues upper left: defined citizen categories, credit no greater than Israeli tax on the same income, entity profit-right attribution, later dividend after tax paid, proportionate entity tax and same-income cap. Guide distinguishes an area company that is not itself a statutory citizen from a controlled statutory-citizen company taxed directly. Only this passage supports the selected area-income application; general foreign-income text is context, not export-specific guidance."}
+  ],
+  "filingGuidance2025": {
+    "checked": "2026-11-14",
+    "form1301": "Tax Authority 2025 Form 1301, Part ט, row 40, field 290 lists total foreign income and directs the filer to Annex D and the relevant income-category entries.",
+    "form1324": "Tax Authority 2025 Form 1324, page 1, states the scope of the foreign-income annex and its tax column.",
+    "areaCredit": "Section 3א(e) excludes the separate Area tax from section 199 foreign taxes. A dedicated digital or paper filing field for the separate credit was not verified.",
+    "contact": "The Tax Authority personal-area service at https://www.gov.il/he/service/personal_area_taxes supports enquiries. The worksheet supplies a Hebrew question about the field and attachments."
+  },
+  "sourceReconciliation": [
+    "Use3A(b1)outside BOTH locations and3A(c)(2)actual source distinctions from the operative law. The guide's shortened outside-Israel/or-area phrasing and general Israeli-source member description do not replace these distinctions.",
+    "Company/member applicability is an established prerequisite. The guide's directly taxed controlled-company distinction prevents automatic second attribution of the same undistributed profit.",
+    "The law3A(e)states actual paid/proportionate area tax; the Tax Authority guide explicitly states the same-income Israeli-tax ceiling. No199foreign-credit basket, automatic carry-forward or refund is inferred.",
+    "No current Tax Authority export-specific worked example or valuation method was established. Section4arithmetic relies on the actual law and separately supplied profit, causal uplift/officer findings or hypothetical valuation."
+  ],
+  "retrievalLimits": ["Direct web reopening of the2025guide returned403 in this increment. The previously retained exact PDF bytes were read locally and hash-tested; no new successful HTTP capture is claimed."],
+  "comprehensiveReviews":{"legal":"pending","regulations":"pending","effectiveDate":"pending"}
+}

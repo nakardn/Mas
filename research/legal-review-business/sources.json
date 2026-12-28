@@ -1,0 +1,113 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "capture": "Existing unchanged official original reused and rehashed; no fresh PDF download claimed.",
+      "readScope": "All target paragraphs 75יב–87ז on PDF pages 79–88 read against all 38 structured entries. All ten target pages freshly rendered and visually inspected. Earlier page-sharing trust text is not claimed reviewed in this batch.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "title": "Unofficial structured reading copy · revision 3080806",
+      "capture": "Existing retained snapshot reused and rehashed.",
+      "readScope": "Exactly the last 38 internal part-04 entries, including all historical alternatives, cohort notes, references and expressly repealed slots, read in full. Whole-file hash identifies the snapshot, not a claim to have reviewed all 581 entries.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "amendment272",
+      "path": "research/legal-review-exemptions/amendment272.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law272/he/LegalInformation_kesher_%D7%A1%D7%A4%D7%A8%20%D7%94%D7%97%D7%95%D7%A7%D7%99%D7%9D-3205.pdf",
+      "title": "Final Amendment 272 · selected trust-reporting changes and cohort/initial-notice transitions",
+      "capture": "Retained official government-hosted Gazette 3205 original reused and rehashed; previously captured 6 November 2026.",
+      "readScope": "Existing rendered pages 2–4 visually inspected. Section 2 on PDF 2 repeals/deletes 75טז1 clauses; section 3 on PDF 2 deletes 75טז2(a)(2) suffix and adds (c); section 12(a) on PDF 4 confirms 1 January 2026 newcomer cohort; section 13 on PDF 4 sets 120-day initial notice from 1 January 2026 for pre-publication trusts. Other changes were incidentally visible, not comprehensively audited.",
+      "bytes": 216567,
+      "sha256": "66380f3fa933a6e726a0bc9400a3db7dafe28e01bc988ab8053c0e6d7967d80a"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-business/law-079.png",
+      "bytes": 439984,
+      "sha256": "183fd96be17fed06663468ae1ea5b7a541951587899cab61bbc76df451309f09"
+    },
+    {
+      "path": "research/legal-review-business/law-080.png",
+      "bytes": 391214,
+      "sha256": "576a9e3c1d8b00ae90934d8376290c6906b16dcb851041452ff02c1d084b19ea"
+    },
+    {
+      "path": "research/legal-review-business/law-081.png",
+      "bytes": 366114,
+      "sha256": "6af279d8d9d5692fcc53905786c20d39547ed3682d495432ffe90659767d7a5c"
+    },
+    {
+      "path": "research/legal-review-business/law-082.png",
+      "bytes": 383590,
+      "sha256": "ce1a88e1e8687dc1f3802913669df1850d71ccfce25b4fb1adf9e32bdd276b7d"
+    },
+    {
+      "path": "research/legal-review-business/law-083.png",
+      "bytes": 398213,
+      "sha256": "450e8bd74be0f0abdfdc5aefe6b6eb2aaa5658dd8419c16c7a127fa35a4c20a8"
+    },
+    {
+      "path": "research/legal-review-business/law-084.png",
+      "bytes": 392375,
+      "sha256": "e37061dce85dc6b4c244d0952bbed846faadeffb97aea4de6a2a84d8aad42d33"
+    },
+    {
+      "path": "research/legal-review-business/law-085.png",
+      "bytes": 411537,
+      "sha256": "c56d1b8f82bf79584bab74c45ed016ebad3e9bf2a5092697d341e4ab7053970c"
+    },
+    {
+      "path": "research/legal-review-business/law-086.png",
+      "bytes": 429828,
+      "sha256": "cb3193ac0f1e2c9077d68b7dff6570720e6a1c34fa3a7509c5778b2004e31bb2"
+    },
+    {
+      "path": "research/legal-review-business/law-087.png",
+      "bytes": 395179,
+      "sha256": "ebd4c9f813c12b21dd61cd850af0808aa5782ab43ab05f0c5a0f179812ea5e37"
+    },
+    {
+      "path": "research/legal-review-business/law-088.png",
+      "bytes": 357693,
+      "sha256": "5ac34bc6c71ec8c71ddb1fdc6e6ba1793b1fd62691fee84f18537f4290cd95e7"
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-2.png",
+      "bytes": 152979,
+      "sha256": "d65220e85c2633cebd56c2147574c0e6b6b53a7047e6bead10328b5a4e96d490"
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-3.png",
+      "bytes": 167234,
+      "sha256": "ebdd72e4fda4aa72ece61ab6c9d8156ad172bd929fec492b75a0a58e952fcbde"
+    },
+    {
+      "path": "research/legal-review-exemptions/amend272-4.png",
+      "bytes": 106536,
+      "sha256": "05bb129fb3043bcf49422d46568ee85c11048b0eb373fee814eff1d3d25a6ac9"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/he/pages/undistributed-profits-131026",
+      "result": "Fresh official indexed result identified the October 2026 retained-profits hub; direct open returned HTTP 403. Not used as evidence replacing the retained official statute, and no hub circular contents or complete regulation chain claimed re-read."
+    }
+  ],
+  "limits": [
+    "All comprehensive legal, effective-date and regulations review flags remain pending.",
+    "Statutory body, retained historical cohorts, editorial regulation references, numeric thresholds and actual tool limitations are distinguished.",
+    "No app, calculation, test, Git or deployment changes in this research-only batch."
+  ]
+}

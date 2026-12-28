@@ -1,0 +1,234 @@
+{
+  "checked": "2026-11-21",
+  "scope": "Selected 2013–2026 prize-income calculations, 2013 and 2017–2026 single-payment withholding comparisons, 2013–2025 resident Form 1301 preparation, and 2016–2025 Appendix D field guidance",
+  "historicalCeilingChecks": [
+    {"year": 2013, "ceiling": 60720, "baseRate": 0.25, "additionalTaxThreshold": 811560, "additionalTaxRate": 0.02, "sources": ["https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_daz2013.pdf", "https://www.gov.il/BlobFolder/policy/income-tax-inst-07-2014/he/Policy_IncomeTaxInst_hor0714.pdf"]},
+    {"year": 2014, "ceiling": 50000, "baseRate": 0.30, "additionalTaxThreshold": 811560, "additionalTaxRate": 0.02, "sources": ["https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_2014.pdf"]},
+    {"year": 2015, "ceiling": 49920, "baseRate": 0.30, "additionalTaxThreshold": 810720, "additionalTaxRate": 0.02, "sources": ["https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da_2015.pdf"]},
+    {"year": 2016, "ceiling": 49560, "baseRate": 0.30, "additionalTaxThreshold": 803520, "additionalTaxRate": 0.02, "sources": ["https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da_2016.pdf"]},
+    {"year": 2017, "ceiling": 49320, "additionalTaxThreshold": 640000, "sources": ["https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_IncomeTaxAnnualDeductions-booklet_luah_nikuim_shnati_2017_ACC.pdf"]},
+    {"year": 2018, "ceiling": 49560, "additionalTaxThreshold": 641880, "sources": ["https://www.gov.il/BlobFolder/service/itc135/he/Service_Pages_Income_tax_itc135_18.pdf", "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_luah_azer_hodshi_2018_acc.pdf", "https://www.gov.il/files/taxes/KnowYourRights2018/files/basic-html/page157.html"], "difference": "The annual guide’s exemption table on page 150 lists 49,590. The worksheet uses the matching 49,560 in Form 135 and the payroll booklet."},
+    {"year": 2019, "ceiling": 30500, "additionalTaxThreshold": 649560, "sources": ["https://olaw.org.il/takanot/takanot-8004.pdf#page=3", "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/luah_nikuim_shnati_2019_acc.pdf"]}
+  ],
+  "earlierFormChecks": [
+    {
+      "year": 2013,
+      "guide": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_daz2013.pdf",
+      "annexArchive": "https://www.gov.il/he/pages/previous-annual-tax-report?chapterIndex=6",
+      "scope": "Chapter D confirms Form 1301 item 24 field 227 and withholding item 77 field 040. Appendix D and any additional spouse-specific field codes in the original return remain unverified."
+    },
+    {
+      "year": 2014,
+      "return": "https://abcdocz.com/doc/2667933/%D7%93%D7%95%D7%97-%D7%A9%D7%A0%D7%AA%D7%99-%D7%9C%D7%9E%D7%A1-%D7%94%D7%9B%D7%A0%D7%A1%D7%94-2014",
+      "annexArchive": "https://www.gov.il/en/pages/previous-annual-tax-report?chapterIndex=5",
+      "scope": "The Tax Authority guide confirms item 26, fields 227/286/346 and withholding item 80. The return transcription confirms field 040. The dated annex fields are unverified."
+    },
+    {
+      "year": 2015,
+      "return": "https://www.gov.il/BlobFolder/guide/previous-annual-tax-report/he/Service_Pages_Income_tax_itc1301_2015.pdf",
+      "annexArchive": "https://www.gov.il/he/pages/previous-annual-tax-report?chapterIndex=4",
+      "scope": "Official return and annual guide confirm item 26, fields 227/286/346 and withholding item 81, field 040. The dated annex fields are unverified."
+    },
+    {
+      "year": 2016,
+      "return": "https://www.gov.il/BlobFolder/guide/previous-annual-tax-report/en/Service_Pages_Income_tax_itc1301-2016.pdf",
+      "annex": "https://www.haimasher.com/Media/Uploads/itc1324%20-%202016.pdf",
+      "scope": "Official return item 26, fields 227/286/346, and withholding item 82, field 040. The mirrored Tax Authority annex has prize income in 427, recorded foreign tax in 416, and a transfer to 290."
+    },
+    {
+      "year": 2017,
+      "return": "https://www.smartax.co.il/_files/ugd/f22022_52e5a73b687d442bb1ab748d9f74fd45.pdf",
+      "annex": "https://haimasher.com/Media/Uploads/itc1324_2017.pdf",
+      "scope": "Third-party mirrors of the Tax Authority forms. Return item 27 fields 227/286/346, foreign summary 290 and item 83 field 040. Annex fields 427 and 416 and transfer to 290. Field 040 also checked against the Relotax mirror."
+    },
+    {
+      "year": 2018,
+      "return": "https://www.gov.il/BlobFolder/service/annual-tax-report/he/Service_Pages_Income_tax_itc1301_18.pdf",
+      "annex": "https://www.gov.il/BlobFolder/service/annual-tax-report/he/Service_Pages_Income_tax_itc1324_18.pdf",
+      "scope": "Official PDFs. Printed 2018 controls despite the annex search title. Return item 26 fields 227/286/346 and item 82 field 040. Annex fields 427 and 416 and transfer to 290."
+    },
+    {
+      "year": 2019,
+      "return": "https://claltax.com/wp-content/uploads/2021/11/Service_Pages_Income_tax_itc1301-2019.pdf",
+      "annex": "https://www.gov.il/BlobFolder/service/annual-tax-report-2019/he/Service_Pages_Income_tax_itc1324-2019.pdf",
+      "scope": "Third-party mirror of the Tax Authority return, and official annex PDF. Return item 26 fields 227/286/346 and item 81 field 040. Annex fields 427 and 416 and transfer to 290."
+    },
+    {
+      "year": 2020,
+      "return": "https://www.gov.il/BlobFolder/service/annual-tax-report-2020/he/Service_Pages_Income_tax_annual-report-2020_1301-2020.pdf",
+      "annex": "https://www.gov.il/blobFolder/service/annual-tax-report-2020/he/Service_Pages_Income_tax_annual-report-2020_1324-2020%20.pdf",
+      "scope": "Return PDF 2–4, item 27 fields 227/286/346, foreign summary 290 and item 83 field 040. Annex PDF 1–2, prize income 427, recorded foreign tax 416 and return summary 290. Official PDF text checked."
+    },
+    {
+      "year": 2021,
+      "return": "https://www.gov.il/BlobFolder/service/annual-tax-report-2021/he/Service_Pages_Income_tax_annual-report-2021_1301-2021.pdf",
+      "annex": "https://www.gov.il/blobFolder/service/annual-tax-report-2021/he/Service_Pages_Income_tax_annual-report-2021_1324-2021.pdf",
+      "scope": "Return PDF 2–4, item 27 fields 227/286/346, foreign summary 290 and item 83 field 040. Annex PDF 1–2, prize income 427, recorded foreign tax 416 and return summary 290. Official PDF text checked."
+    },
+    {
+      "year": 2022,
+      "return": "https://www.gov.il/blobFolder/service/reporting-and-payment-2022-annual-tax-report-for-individuals/he/1301-2022.pdf",
+      "annex": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2022-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2022_annual-singular-report-2022_1324-2022.pdf",
+      "scope": "Return PDF 2–4, item 27 fields 227/286/346, foreign summary 290 and item 82 field 040. Annex PDF 1–2, prize income 427, recorded foreign tax 416 and return summary 290. The main return establishes its three field numbers. Official PDF text checked."
+    }
+  ],
+  "sources": [
+    {
+      "id": "statute",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "provenance": "Official-hosted consolidated statute; retained baseline",
+      "readScope": "2א;9(28);17(11);121ב;124ב; selected structured text and PDF119",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "order",
+      "path": "dist/legal/prize-exemption-order-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/03_0103_000002.pdf",
+      "provenance": "Official-hosted order; stale nominal amount 50000; not a current numerical table",
+      "readScope": "PDF1 grouping, taper, indexation and commencement",
+      "bytes": 30135,
+      "sha256": "629b88c655113ba72e984f19896df7587f485572d4bc091494af3a0c1444576b"
+    },
+    {
+      "id": "amendment2018",
+      "path": "dist/legal/prize-order-amendment-2018.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-8004.pdf",
+      "provenance": "Third-party mirror of original Gazette8004,22May2018",
+      "readScope": "PDF3/printed1977:30500 effective1January2019",
+      "bytes": 134981,
+      "sha256": "a6b356344c354a2a51c65312e4a620a42fa5f2841e193c604c0d33005bb3f8b8"
+    },
+    {
+      "id": "guide2025",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "provenance": "Tax Authority official annual guide",
+      "readScope": "PDF44–45:33840;67680;50000/17680/32320 example; shared whole-unit allocation",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "booklet2026",
+      "path": "dist/legal/evidence/deposit-payroll2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "provenance": "Tax Authority official payroll booklet",
+      "readScope": "PDF14:33840 prize ceiling",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "id": "additionalTax",
+      "path": "dist/legal/additional-tax-instruction-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "provenance": "Tax Authority instruction5/2025",
+      "readScope": "PDF1–2:2א in total base; capital-source exclusions;3% and2%",
+      "bytes": 236702,
+      "sha256": "f31aa82bcf2983ba0706cb8a007a77c24a30c8dea0e94040569c9af0f6d73e31"
+    }
+  ],
+  "reportingSources": [
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2023-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2023_1301-2023.pdf",
+      "readScope": "2023 Form 1301, PDF 2 item 26 fields 227/286/346 and PDF 4 item 82 field 040. Cross-checked item 82 wording against the Authority's additional served copy of the same form."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2024-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2024_1301-2024.pdf",
+      "readScope": "2024 Form 1301, PDF 2 item 26 fields 227/286/346 and PDF 4 item 83 field 040. The form controls the item number."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "path": "dist/legal/evidence/followup-donations-form1301-2025-print.pdf",
+      "readScope": "PDF 2, item 26 fields 227/286/346. PDF 4, item 87 field 040 with certificate and exclusion of advances and foreign tax."
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc806",
+      "readScope": "Combined Form 0806/0857 and issuer instructions, including that a payer subject to applicable withholding regulations can issue the certificate even if no tax was withheld."
+    },
+    {
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100254.pdf",
+      "readScope": "Rules 6–7 for the requested certificate and inclusion on the recipient's return. The PDF's rate is historical and is excluded from the current withholding presentation."
+    }
+  ],
+  "foreignPrizeSources": [
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2023-annual-tax-report-for-individuals/ar/Service_Pages_Income_tax_annual-report-2023_1324-2023.pdf",
+      "readScope": "2023 Form 1324, 35% foreign prize row, fields 427 for taxable income and 416 for tax paid abroad. The alternate served copy preserves the field order more clearly than the tabular extraction."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2024-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2024_itc1324-2024.pdf",
+      "readScope": "2024 Form 1324, page 1 fields 427 and 416 and matching Form 1301 fields 227/286/346; page 2 foreign-income summary excluding capital gains, field 290."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1324-2025.pdf",
+      "path": "research/foreign-credit/form1324-2025.pdf",
+      "sha256": "741a1ea645b6bf39392f3464e2966a27ce23e2abcc46c9b2665c87634fce9b93",
+      "readScope": "2025 Form 1324, revision January 2026. Visually checked both retained page renders. Page 1 fields 427 and 416 and Form 1301 cross-reference; page 2 source country, supporting certificates and field 290 total."
+    },
+    {
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf#page=119",
+      "readScope": "Section 124ב's express bar on credits and exceptions in sections 9(28) and 17(11). Recording foreign tax on the annex does not apply a credit to the selected prize calculation."
+    }
+  ],
+  "payerWithholdingSources": [
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_luah_ezer_2013.pdf",
+      "readScope": "The 2013 payroll booklet's table for payments other than salary lists 25% prize withholding, in agreement with the earlier regulation 2 wording. The booklet separately identifies 2% annual tax on taxable income over ₪811,560."
+    },
+    {
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100254.pdf",
+      "readScope": "Earlier consolidated text through the 2004 amendment. Regulation 2 states 25%. The footnote identifies Gazette 6249, p. 836, and the 2004 amendment in Gazette 6333, p. 897."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/en/generalInformation_IncomeTaxAnnualDeductions-booklet_%D7%9C%D7%95%D7%97%20%D7%A9%D7%A0%D7%AA%D7%99.pdf#page=15",
+      "readScope": "The cover identifies tax year 2015. Chapter G, printed p. 15, lists 30% under withholding from payments other than salary. This differs from the earlier wording of regulation 2 and the 2017 notice's account of the earlier rate."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law57600-04-18/he/LegalInformation_kesher_57600-04-18.pdf",
+      "readScope": "Jerusalem District Court, case 57600-04-18, paras. 1–2 and 14. The decision records that 30% was withheld on a 2015 Toto prize paid to a nonresident. The 2% additional-tax charge came after review and a revised assessment. This establishes the sequence in that case."
+    },
+    {
+      "url": "https://olaw.org.il/takanot/takanot-7756.pdf#page=2",
+      "readScope": "Original Gazette 7756, printed page 482. The amendment to regulation 2 replaces the old fixed withholding rate with the §124ב rate and additional tax under §121ב."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employer_info_22017-02-09/he/IncomeTax_maasikim140217_acc.pdf",
+      "readScope": "Tax Authority notice, effective 1 January 2017. 35% withholding and 3% on the part of the defined payment over the §121ב threshold."
+    },
+    {
+      "url": "https://www.pais.co.il/info/tax.aspx",
+      "readScope": "The payer's published 2026 single-form examples. One million shekels yields ₪350,000 base withholding, ₪13,922 additional withholding and ₪363,922 in total."
+    }
+  ],
+  "priorYearCalculationSources": [
+    {
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2023-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2023_135-2023.pdf",
+      "readScope": "2023 Form 135 instructions, field 227: inclusive ₪32,760 ceiling and published ₪50,000 example with ₪15,520 exempt and ₪34,480 taxable."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2023.pdf",
+      "path": "dist/legal/evidence/followup-historical-payroll2023-limits.pdf",
+      "readScope": "2023 Tax Authority annual booklet: ₪32,760 exemption and 3% additional tax above ₪698,280."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2024.pdf",
+      "readScope": "2024 Tax Authority guide: printed p85, ₪33,840 exemption; Chapter G, 3% additional tax above ₪721,560."
+    }
+  ],
+  "decisions": [
+    "Use the Authority's published ₪32,760 ceiling for 2023 and ₪33,840 for 2024–2026. The retained order's nominal figure is historical.",
+    "Follow the Authority's inclusive instruction at the exact ceiling and disclose the order's less-than wording.",
+    "Apply exemption to whole legal unit before ownership fractions.",
+    "Annual capital classification and17(11) expense eligibility require independent verification.",
+    "For the 2023–2025 resident preview, show the item 26 taxable prize component and the separate recorded amount for field 040 certificate reconciliation. Where foreign units exist, show that subset for Appendix D and expose the recorded tax on those units for certificate reconciliation. Hold the income-field figures if an expense under 17(11) needs placement or allocation review.",
+    "The 2023 and 2024 annual comparison requires only the general taxable base. The 2% capital-source layer applies from 2025.",
+    "Compare the ordinary payer withholding only for one verified Israeli cash prize paid in full to one resident winner. Starting in 2025 the user confirms capital-source qualification. Use the supported §121ב threshold for the payment year. Return expenses, recorded withholding and other annual income stay separate."
+  ],
+  "open": [
+    "Comprehensive amendment and regulatory history",
+    "Award qualification, source, valuation and ownership proof",
+    "Foreign-credit and final assessment/filing obligations",
+    "Expense eligibility and annual cross-basket allocation"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "capture": "Existing unchanged original reused and rehashed. No fresh PDF download claimed.",
+      "readScope": "All31 target entries88–102 were read against printed PDF89–101. All thirteen pages were freshly rendered and visually inspected. Missing100C–100E slots were not treated as repeal confirmation.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "capture": "Retained snapshot reused, not freshly downloaded.",
+      "readScope": "All thirty entries in internal part-05 and the one entry in part-06 were read in full. The whole-file hash identifies the retained copy, not a review of the other550 entries.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "amendment150",
+      "path": "research/legal-review-capital/gazette2054.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/lawamedment/he/law_%D7%A1%D7%A4%D7%A8%20%D7%94%D7%97%D7%95%D7%A7%D7%99%D7%9D_%D7%AA%D7%99%D7%A7%D7%95%D7%9F%209.pdf",
+      "title": "Final Amendment150 · Financial Assets Agreements Act2006 selected insertion",
+      "capture": "Fresh official government-hosted download on7November2026. The filename refers to Amendment9 of another Act; the printed section6 tax amendment150 controls this description.",
+      "readScope": "Financial Assets Agreements Act body on PDF24–27, printed286–289, visually read. Section6 explicitly inserts101A(a)(13). Other Acts in the twenty-eight-page Gazette were not reviewed. No complete later amendment chain is claimed.",
+      "bytes": 822431,
+      "sha256": "3ab9b3a8c911fc29bbeca4e889df4fd3d1267179c9b060aafcca0acd5bf7f1cb"
+    },
+    {
+      "id": "instruction03-2017",
+      "path": "research/legal-review-capital/instruction03-2017.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-inst-03-2017-2/he/Policy_IncomeTaxInst_hor03-2017.pdf",
+      "title": "Historical Tax Authority Instruction03/2017 · selected92Acommencement corroboration",
+      "capture": "Fresh official gov.il download7November2026;historicalguidance,nottodaylaw.",
+      "readScope": "Only PDF17 section4.6 read and visually inspected for its1July2016 Amendment220 description. This is not a full instruction or final220 enactment audit.",
+      "bytes": 890402,
+      "sha256": "6928f20a92a327140d06a2be86605d0c4364c25ae4b699fb36a989ce773b5a8c"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-capital/final150-24.png",
+      "bytes": 59255,
+      "sha256": "780220307035006e64e7f50a3e476a8e523ec007189333ee5ad03833531fb473"
+    },
+    {
+      "path": "research/legal-review-capital/final150-25.png",
+      "bytes": 65211,
+      "sha256": "97aeb109281819b457c857d5cf88422148288d2faedc70c2414d062695688094"
+    },
+    {
+      "path": "research/legal-review-capital/final150-26.png",
+      "bytes": 65116,
+      "sha256": "b49a9c5a7f9b35b45cbda366bd92b1a173114d5427e98303b758cfaec7ec42da"
+    },
+    {
+      "path": "research/legal-review-capital/final150-27.png",
+      "bytes": 51300,
+      "sha256": "326229f51a37c32867b4c270e6dd1589af4bf38d04b358517c978ce0c89bddd6"
+    },
+    {
+      "path": "research/legal-review-capital/instruction03-17.png",
+      "bytes": 203631,
+      "sha256": "6d422961e77aca54b01bc44d237a6400ae040c327bcc1a2f3c5aade02c0cb9ea"
+    },
+    {
+      "path": "research/legal-review-capital/law-089.png",
+      "bytes": 442906,
+      "sha256": "a70e253a8b4eb263b164a16ac2cbaac142a4132eaa88a3ed01e23ae4b9048333"
+    },
+    {
+      "path": "research/legal-review-capital/law-090.png",
+      "bytes": 451509,
+      "sha256": "f11317f7bbf16b6e2c259a9c6f9f0cb2747e41d0bf12cdcb04f97a5dae928956"
+    },
+    {
+      "path": "research/legal-review-capital/law-091.png",
+      "bytes": 477950,
+      "sha256": "01b3bd275f5c9b0a7f76b4ca00c31f86f708c6ba83c8fc7e04091af9164e0e05"
+    },
+    {
+      "path": "research/legal-review-capital/law-092.png",
+      "bytes": 547836,
+      "sha256": "94dcdfc703a206d72c2dbca7ca7ad73f699e6055a88528f94b094806e1f5a38c"
+    },
+    {
+      "path": "research/legal-review-capital/law-093.png",
+      "bytes": 467366,
+      "sha256": "4a6d329b20e2ffe127d75b30e4d0b99b63ce63c855d7aa8b5aefa495ad1b5585"
+    },
+    {
+      "path": "research/legal-review-capital/law-094.png",
+      "bytes": 509901,
+      "sha256": "a6e829ccff16a580d39b23c41986b80fcdfb8e12e97eb4ecf41d152b3df42116"
+    },
+    {
+      "path": "research/legal-review-capital/law-095.png",
+      "bytes": 481750,
+      "sha256": "217d7a864bc4795a573b58f3139ebb519f7042db3fe9cb3d5b2cebcb326f7eb7"
+    },
+    {
+      "path": "research/legal-review-capital/law-096.png",
+      "bytes": 482265,
+      "sha256": "cd0cb91edaecb54ae6667af3953c97e1bd1747dfd609ef0e1f72e60f2f35de13"
+    },
+    {
+      "path": "research/legal-review-capital/law-097.png",
+      "bytes": 494903,
+      "sha256": "0da676b872e6c4fa538bb1613ce0ed8781c71d0947cc9d654e257eb9456ed012"
+    },
+    {
+      "path": "research/legal-review-capital/law-098.png",
+      "bytes": 393206,
+      "sha256": "477c6fd2891478244a4b598263592d7f42ab31e3b561e8f95981f5e2472e1178"
+    },
+    {
+      "path": "research/legal-review-capital/law-099.png",
+      "bytes": 523477,
+      "sha256": "8a928cf0acae35362110de725df9ae987846ac7fa49eef822281aa04371df2cb"
+    },
+    {
+      "path": "research/legal-review-capital/law-100.png",
+      "bytes": 437794,
+      "sha256": "4ff5d0e24e507a7aed6913fe465ced3a0ebcfae2ead2233e625e9b95bed07391"
+    },
+    {
+      "path": "research/legal-review-capital/law-101.png",
+      "bytes": 463574,
+      "sha256": "da6531786d4ec3e53d9621f48ded7f327b014244fe97cc17fcea87242f37b63a"
+    }
+  ],
+  "limits": [
+    "Every comprehensive legal,effective-dateandregulationsflagremainspending.",
+    "Originalcaptureandnewcomparisondateareseparate;retainedreferenceisnotcertifiedcurrentthrough7November.",
+    "Noapp,calculation,test,Gitordeploymenteditsperformed."
+  ]
+}

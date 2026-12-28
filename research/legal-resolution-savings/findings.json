@@ -1,0 +1,90 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Selected enactment and withholding classification checks for section 129ה.",
+  "findings": [
+    {
+      "id": "סעיף_129ה",
+      "number": "129ה",
+      "capturedTextSha256": "c0a45b89bae66052bf63882917139a25dec05043e51a8c78009e5c5c3006099d",
+      "snapshotHtmlSha256": "5cfb212db90ae2dc414b6feefad37b4cd9c822ecc2ee30f735abde1b3cdcd719",
+      "question": "When was section 129ה enacted, and what is the scope of its rate ceiling?",
+      "result": "supported",
+      "conclusion": "Section 26(2) of the December 2002 final Act adds section 129ה. It sets a ceiling based on the rate that would apply if the same income were received by an individual as nonbusiness income, less 15 percentage points. The rate itself requires ministerial action and Finance Committee approval. The institutional tax is deducted from saver-attributed plan income, with no deduction, credit or offset for the institution and no refund or credit to the saver for that tax.",
+      "basis": [
+        {
+          "sourceId": "december2002",
+          "pdfPages": [
+            13,
+            14
+          ],
+          "reference": "Section 26(2) and inserted section 129ה, printed 138–139",
+          "finding": "Express insertion and full rate ceiling, deduction and credit/refund clauses."
+        },
+        {
+          "sourceId": "december2002",
+          "pdfPages": [
+            22
+          ],
+          "reference": "Section 44(a)–(c), printed 147",
+          "finding": "General commencement refers to the August Amendment 132 commencement. The exceptions address other identified measures."
+        },
+        {
+          "sourceId": "august2002",
+          "pdfPages": [
+            52
+          ],
+          "reference": "Section 89(a), printed 581",
+          "finding": "Sets 1 January 2003 as the general commencement, with income from tax year 2003 onward subject to express exceptions."
+        }
+      ],
+      "temporalLimits": [
+        "This establishes selected enabling-law dates, separate from commencement and scope of a rate-setting instrument."
+      ],
+      "remaining": [
+        "Verify later amendments, the actual instrument, income attribution and restrictions, and the case-specific tax treatment."
+      ],
+      "sources": [
+        "december2002",
+        "august2002"
+      ]
+    },
+    {
+      "id": "סעיף_129ה",
+      "number": "129ה",
+      "capturedTextSha256": "c0a45b89bae66052bf63882917139a25dec05043e51a8c78009e5c5c3006099d",
+      "snapshotHtmlSha256": "5cfb212db90ae2dc414b6feefad37b4cd9c822ecc2ee30f735abde1b3cdcd719",
+      "question": "Do the retained 2005 interest withholding regulations establish an operative section 129ה institutional rate?",
+      "result": "not-established",
+      "conclusion": "The cited regulations are made under sections 164 and 243. Their rules for withholding from bank-paid interest and other interest are distinct from a bank or insurer paying institutional tax under section 129ה. The retained material does not establish an applicable rate-setting instrument under section 129ה.",
+      "basis": [
+        {
+          "sourceId": "withholding2005",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Preamble and regulations 4–5",
+          "finding": "The preamble cites sections 164 and 243 and rules 4–5 concern withholding from interest paid to the recipient."
+        },
+        {
+          "sourceId": "december2002",
+          "pdfPages": [
+            14
+          ],
+          "reference": "Inserted section 129ה(a)–(c), printed 139",
+          "finding": "Requires a separately prescribed institutional rate with Finance Committee approval. The saver refund/credit restriction is for tax paid under this section."
+        }
+      ],
+      "temporalLimits": [
+        "The government withholding consolidation is a dated reference. Its numerical rates are not used in the new worksheet."
+      ],
+      "remaining": [
+        "Locate a qualifying instrument and establish its effective date, eligible income and plan, applicable rate and case facts before calculating an institutional liability."
+      ],
+      "sources": [
+        "withholding2005",
+        "december2002"
+      ]
+    }
+  ]
+}

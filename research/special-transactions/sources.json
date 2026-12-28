@@ -1,0 +1,138 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Bounded primary-document research for sections85A–85C. No comprehensive amendment/regulation/effective-date review claimed.",
+  "documents": [
+    {
+      "file": "circular01-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-110225/he/IncomeTax_professional-directives-110225.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "11 February 2025",
+      "pages": 8,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reviewScope": "All eight extracted pages read.",
+      "bytes": 169849,
+      "sha256": "a08627b24441aeac2e7310b97ac1595a51486a1bcb32036f5f3c28751f810784"
+    },
+    {
+      "file": "circular08-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-021125-1/he/IncomeTax_professional-directives-021125-1.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "2 November 2025",
+      "pages": 9,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "reviewScope": "All nine extracted pages read, including annex.",
+      "bytes": 203366,
+      "sha256": "d8ba64461c7b292de1b105fb26fdba3c915b9fa34a71f7ce73d0bc091ed987c2"
+    },
+    {
+      "file": "market-regulations-amendment-2022.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law10339/he/LegalInformation_kesher_%D7%AA%D7%A7%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%20%D7%94%D7%9B%D7%A0%D7%A1%D7%94%20%28%D7%A7%D7%91%D7%99%D7%A2%D7%AA%20%D7%AA%D7%A0%D7%90%D7%99%20%D7%A9%D7%95%D7%A7%29%20%D7%94%D7%AA%D7%A9%D7%A4%D7%91-2022.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "22 September 2022",
+      "pages": 4,
+      "readPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "reviewScope": "All four extracted Gazette pages read; last page rendered and inspected. This is the amendment, not the complete original regulations.",
+      "bytes": 34930,
+      "sha256": "dcf685684e4d971024767614757c210cfc336b05409b9b58f6213ea0696dd554"
+    },
+    {
+      "file": "form1385-service.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc-1385/en/Service_Pages_Income_tax_itc1385.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "Revision December 2022",
+      "pages": 1,
+      "readPages": [
+        1
+      ],
+      "reviewScope": "Complete one-page extracted form read; Hebrew form at English service attachment.",
+      "bytes": 181376,
+      "sha256": "e78f4cca42ba59a96d653732ed197b73541f1233d163bd241a9d04a6b4475ea9"
+    },
+    {
+      "file": "form1485-2018.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2023-annual-tax-report-for-individuals/ar/Service_Pages_Income_tax_annual-report-2022_annual-singular-report-2022_1485-2022.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "Revision August 2018",
+      "pages": 1,
+      "readPages": [
+        1
+      ],
+      "reviewScope": "Complete one-page extracted form read. Hebrew form despite Arabic-labelled path and annual-report-2022 path.",
+      "bytes": 189291,
+      "sha256": "25a0d0d0fc962e3317b158fd9d2f22ec50be5dde01ae18118914d3e2b9c4c196"
+    },
+    {
+      "file": "form1585-2022.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2022-companies/he/Service_Pages_Income_tax_annual-report-2022_1585-2022.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "Revision December 2022",
+      "pages": 1,
+      "readPages": [
+        1
+      ],
+      "reviewScope": "Complete extracted form read and page rendered/inspected.",
+      "bytes": 189543,
+      "sha256": "6d341d1e39e08eeddceea445ed12f724ec4147cda71e891b3a7ef286ef696100"
+    },
+    {
+      "file": "form1685.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/crs/en/Service_Pages_Income_tax_Form-1685.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "Revision June 2023",
+      "pages": 1,
+      "readPages": [
+        1
+      ],
+      "reviewScope": "Complete one-page extracted form read; Hebrew template at English AEOI service attachment.",
+      "bytes": 201241,
+      "sha256": "e3f2204565cb3fc6817052ad13c4c9ddccbbc990a7ac8b831ac7206ef1b62c8d"
+    }
+  ],
+  "services": [
+    {
+      "url": "https://www.gov.il/en/service/itc-1385",
+      "reviewScope": "Full service text via web; annual-report appendix, parties/type/price/declaration."
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc1485_2018",
+      "reviewScope": "Indexed official service text via web; loan conditions and85A(f) annual annex."
+    },
+    {
+      "url": "https://www.gov.il/en/service/crs",
+      "reviewScope": "Full service text via web; AEOI portal, transmitter approval227, XML/feedback,1685 link."
+    },
+    {
+      "url": "https://www.gov.il/he/service/reporting-and-payment-annual-tax-report-2023-companies",
+      "reviewScope": "Indexed attachment list only; erroneous1585 international-transactions label noted, actualPDF governs."
+    }
+  ],
+  "remaining": [
+    "Complete original2006 regulations and all later amendments/Director rules not captured or comprehensively reconciled.",
+    "Current exchange agreements/jurisdictions, filing-system technical schema and actual entity decisions not verified.",
+    "No eligibility, deadline, pricing-method choice, market valuation, tax, ruling, filing or authorization supplied."
+  ]
+}

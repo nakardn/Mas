@@ -1,0 +1,272 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Bounded recent-amendment source-currency audit, not a complete historical/current-law or subsection commencement certification.",
+  "officialIndex": {
+    "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/pages/lawprimary.aspx?lawitemid=2000944",
+    "observedFile": "research/currency-audit/knesset-index-observed.json",
+    "access": "Indexed official source returned by web search; direct old page had no readable lines and new app URL redirected to geographic unavailability.",
+    "lastAmendmentShown": 292,
+    "lastAmendmentDateShown": "2026-06-08",
+    "visibleRecentRows": "283–292, ten rows; 280–282 separately verified from actual Gazette3384. This is not proof that the index is exhaustive/current through every instant of6November2026."
+  },
+  "amendments": [
+    {
+      "number": 280,
+      "type": "indirect",
+      "titleHe": "חוק להשגת יעדי התקציב וליישום המדיניות הכלכלית לשנת התקציב 2025 (תיקוני חקיקה), התשפ״ה–2025",
+      "publicationDate": "2025-03-27",
+      "book": 3384,
+      "printedPage": 394,
+      "source": "research/restructuring/gazette3384-amend279.pdf",
+      "readPages": [
+        1,
+        10,
+        11
+      ],
+      "affected": [
+        "32(16א)",
+        "32(18)",
+        "32א"
+      ],
+      "application": "General relevant amendments begin1Jan2026 for payments/expenses then paid;32(18) specialstart1Aug2025. Full other-law/definition/implementation chain not certified."
+    },
+    {
+      "number": 281,
+      "type": "indirect-temporary",
+      "titleHe": "חוק להשגת יעדי התקציב וליישום המדיניות הכלכלית לשנת התקציב 2025 (תיקוני חקיקה), התשפ״ה–2025",
+      "embeddedLawHe": "חוק הקפאה והפחתה של דמי הבראה בשנת 2025, התשפ״ה–2025",
+      "publicationDate": "2025-03-27",
+      "book": 3384,
+      "printedPage": 408,
+      "source": "research/restructuring/gazette3384-amend279.pdf",
+      "readPages": [
+        1,
+        24
+      ],
+      "affected": [
+        "247"
+      ],
+      "application": "Actual2025 payroll/payment event; temporary statutory treatment through31Dec2030. Not recurring2026 salary reduction."
+    },
+    {
+      "number": 282,
+      "type": "indirect-temporary",
+      "titleHe": "חוק להשגת יעדי התקציב וליישום המדיניות הכלכלית לשנת התקציב 2025 (תיקוני חקיקה), התשפ״ה–2025",
+      "embeddedLawHe": "חוק להשתתפותם של העובדים ובעלי תפקיד בשירות הציבורי, בצעדים לייצוב המצב הפיסקלי במדינה במהלך השנים 2025 ו־2026 (הוראת שעה), התשפ״ה–2025",
+      "publicationDate": "2025-03-27",
+      "book": 3384,
+      "printedPage": 423,
+      "source": "research/restructuring/gazette3384-amend279.pdf",
+      "readPages": [
+        1,
+        39,
+        40
+      ],
+      "affected": [
+        "235(ג4)",
+        "235(ד)(4)"
+      ],
+      "application": "1Apr2025–30Jun2027; privacy-definition interim wording separately applies before referencedprivacyamendment commencement."
+    },
+    {
+      "number": 283,
+      "type": "direct",
+      "titleHe": "חוק לתיקון פקודת מס הכנסה (מס׳ 283), התשפ״ו–2025",
+      "publicationDate": "2025-11-23",
+      "book": 3461,
+      "printedPage": 26,
+      "source": "research/currency-audit/amend283.pdf",
+      "readScope": "PDF 1–2, cover and printed page 26, clauses 1–4. Operative page visually checked.",
+      "affected": [
+        "39ב"
+      ],
+      "application": "2026–2027 temporary table differs from ordinary20dayformula; existing2026module andguides retain distinction.",
+      "readPages": [
+        1,
+        2
+      ]
+    },
+    {
+      "number": 284,
+      "type": "indirect",
+      "titleHe": "חוק מס חברות מזערי בקבוצה רב־לאומית, התשפ״ו–2025",
+      "publicationDate": "2025-12-31",
+      "book": 3476,
+      "printedPage": 79,
+      "source": "research/currency-audit/amend284.pdf",
+      "readPages": [
+        1,
+        9
+      ],
+      "affected": [
+        "32(7)"
+      ],
+      "application": "Original clause24 adds localtopuptax deduction exclusion; clause26 starts1Jan2026 and relevant entitytaxyears. Remaining120pageGloBElaw/appendices NOT audited."
+    },
+    {
+      "number": 285,
+      "type": "direct",
+      "titleHe": "חוק לתיקון פקודת מס הכנסה (מס׳ 285), התשפ״ו–2026",
+      "publicationDate": "2026-03-31",
+      "book": 3509,
+      "printedPage": 346,
+      "source": "research/currency-audit/amend285.pdf",
+      "readPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "affected": [
+        "64א2",
+        "64א3",
+        "64א7א"
+      ],
+      "application": "Actual enacted REIT amendment, not pending digitalassetbillwithsameproposalnumber. Clause4 has precommencementpurchases/saveddefinitionconditions."
+    },
+    {
+      "number": 286,
+      "type": "indirect",
+      "titleHe": "חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנת התקציב 2026), התשפ״ו–2026",
+      "publicationDate": "2026-03-31",
+      "book": 3511,
+      "printedPage": 415,
+      "source": "research/currency-audit/amend286-288.pdf",
+      "readPages": [
+        1,
+        3
+      ],
+      "affected": [
+        "141א",
+        "195ב(ג)"
+      ],
+      "application": "Q3reportingdateof2026onwards; noactivityquarterlyreportbranch and7yearrecordretentionwording."
+    },
+    {
+      "number": 287,
+      "type": "indirect",
+      "titleHe": "חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנת התקציב 2026), התשפ״ו–2026",
+      "publicationDate": "2026-03-31",
+      "book": 3511,
+      "printedPage": 415,
+      "source": "research/currency-audit/amend286-288.pdf",
+      "readPages": [
+        1,
+        3
+      ],
+      "affected": [
+        "9(2)(ב)"
+      ],
+      "application": "Control/materialholdingdefinitionschanged; fullunderlyingpensioninvestmentrulesnotaudited."
+    },
+    {
+      "number": 288,
+      "type": "indirect",
+      "titleHe": "חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנת התקציב 2026), התשפ״ו–2026",
+      "publicationDate": "2026-03-31",
+      "book": 3511,
+      "printedPage": 416,
+      "source": "research/currency-audit/amend286-288.pdf",
+      "readPages": [
+        1,
+        4
+      ],
+      "affected": [
+        "121"
+      ],
+      "application": "Clause6:1Jan2026incomeonwards. Clause7:indexationbasecoordinationasif1Jan2024amounts. 228000/301200bracketboundariespresentincapturedtext."
+    },
+    {
+      "number": 289,
+      "type": "indirect",
+      "titleHe": "חוק הטבות מס ליישובים (תיקוני חקיקה), התשפ״ו–2026",
+      "publicationDate": "2026-03-31",
+      "book": 3514,
+      "printedPage": 466,
+      "source": "research/currency-audit/amend289-290.pdf",
+      "readPages": [
+        1,
+        2
+      ],
+      "affected": [
+        "11(א)"
+      ],
+      "application": "Populationdefinition85000→100000; enactedclause4starts1Jan2026."
+    },
+    {
+      "number": 290,
+      "type": "indirect-temporary-through-another-law",
+      "titleHe": "חוק הטבות מס ליישובים (תיקוני חקיקה), התשפ״ו–2026",
+      "amendedIntermediaryLawHe": "חוק שיקום נרחב לחבל התקומה כאזור מיקוד לאומי וסיוע ליישובים הסמוכים אליו, התשפ״ה–2025",
+      "publicationDate": "2026-03-31",
+      "book": 3514,
+      "printedPage": 466,
+      "source": "research/currency-audit/amend289-290.pdf",
+      "readPages": [
+        1,
+        2
+      ],
+      "affected": [
+        "11(ב2)"
+      ],
+      "application": "2026–2029 temporaryinsertion19Ain2025law; actual2026Gazetteclause2insertsOrdinancebranch. Officialindexedrowinsteadassociates290with2025lawGazette3393/2Apr2025; preservebothmetadataandactualenactmentchain."
+    },
+    {
+      "number": 291,
+      "type": "indirect-temporary",
+      "titleHe": "חוק עידוד יישוב עירוני מעורב (הוראת שעה), התשפ״ו–2026",
+      "publicationDate": "2026-03-31",
+      "book": 3515,
+      "printedPage": 468,
+      "source": "research/currency-audit/amend291.pdf",
+      "readPages": [
+        1,
+        2
+      ],
+      "affected": [
+        "11(ב3)"
+      ],
+      "application": "2026–2029;226560ceiling; alternativecreditchoice. Laterapprovedextensionsneedactualorders."
+    },
+    {
+      "number": 292,
+      "type": "indirect-temporary",
+      "titleHe": "חוק הטבות מס ליישוב אזור קו עימות מזרחי (הוראת שעה), התשפ״ו–2026",
+      "publicationDate": "2026-06-08",
+      "book": 3531,
+      "printedPage": 606,
+      "source": "dist/legal/amendment-292.pdf",
+      "readPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "affected": [
+        "11(ב4)"
+      ],
+      "application": "1Jan2026–31Dec2027; approvedorderscanextendinperiodsuptotwoyears. Statusconditions,mapandactualdefencepublicationsnotautomaticallyestablishedbythisaudit."
+    }
+  ],
+  "comparison": {
+    "structuredRevision": 3080806,
+    "structuredRevisionDate": "2026-09-06",
+    "retrieved": "2026-11-06",
+    "officialReferenceIncludes": 292,
+    "affectedProvisionsPresent": true,
+    "scope": "Bounded content matching, not full line-by-line reconciliation of every amendment/subclause or external requirement."
+  },
+  "pendingBills": [
+    {
+      "titleHe": "הצעת חוק לתיקון פקודת מס הכנסה (מס׳ 285) (נכס דיגיטלי), התשפ״ו–2026",
+      "statusObserved": "Placed for firstreading19Jan2026",
+      "note": "Not the enactedREITamendment285;proposalnumbercannotselectenactedtext."
+    }
+  ],
+  "gaps": [
+    "Directofficialindexaccessunavailable;indexedresponsecanlagandonlytenrowsvisible.",
+    "Allpre280amendments,allsubsectioncurrentness,completecommencement/ordersandregulationsremainpending.",
+    "Standalone2026newcomeremploymentlawisinthe2026BudgetGazettepp4–6butnotacanonicalOrdinanceamendment;existingsection14guideflagsseparateframework.",
+    "OfficialPDFandstructuredsnapshotcontainrecordedversion/annotationconflicts;latestamendmentmatchdoesnotresolvethem."
+  ]
+}

@@ -1,0 +1,1826 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Dedicated manual source comparisons for the first25exemption/rulemaking entries in statutoryPartC, including all59top-level section9clauses and displayed nested conditions; comprehensive reviews remain pending.",
+  "reviews": [
+    {
+      "number": "9",
+      "id": "סעיף_9",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "All59 top-level clauses and their displayed nested conditions were compared. The old18Bbody remains in the reference while the reading copy marks it repealed; several inactive-marker and layout differences are separately recorded.",
+      "pdfPages": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "9(1)",
+          "finding": "Treasury official-duty payments, services and benefits for president/former president/survivors; salary and pension excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(1א)",
+          "finding": "Corresponding prime-minister/former-prime-minister/survivor official-duty benefit rule; salary and pension excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)",
+          "finding": "Public bodies/funds/institutions, business and controlled-payer exclusions, water-corporation temporary branch, definitions, control/holding tests and three delegated-rule/debt-restructuring paragraphs compared in full.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2א)",
+          "finding": "Professional organization exemption and business/control exclusions; retained-surplus test, indexed expense carry and all four organizational conditions compared.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(3)",
+          "finding": "Member-only or insignificant/incidental nonmember cooperative dealings; proof and domestic/private rather than business use condition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(4)",
+          "finding": "Regular foreign diplomatic/consular official remuneration with reciprocity.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(5)",
+          "finding": "Both disability/blindness categories, approved laws, medical determination power, duration/ceiling branches, nonpersonal/injury-funded interest and day/two-year apportionment compared.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(5א)",
+          "finding": "Foster-care payments and specified expense reimbursements under the three named Children FosterCareAct provisions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6)",
+          "finding": "War/hostile-action and dependent pensions, specified family/abduction enactments, live war-wound/hostile-injury definitions and inactive border-injury slot.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6א)",
+          "finding": "Statutory vehicle-maintenance sums for leg disability.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6ב)",
+          "finding": "State pensions for Mandatory Palestine government work.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6ג)",
+          "finding": "The complete NI chapter/schedule references for disability, old-age, survivors and dependants benefits.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6ד)",
+          "finding": "Statutory Prisoners of Zion and family social benefits/compensation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6ה)",
+          "finding": "Disability pension paid under a foreign state’s law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6ו)",
+          "finding": "Exempt-payment survivor pension versus other survivor pension up to qualifying ceiling; budgetary-pension definition and all three survivor categories.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6ז)",
+          "finding": "Benefit under the Righteous Among the Nations Act.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6ח)",
+          "finding": "Benefit for an orphan under the family-violence compensation enactment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7)",
+          "finding": "Capital lump-sum compensation for death or bodily injury, rather than a blanket recurring-income exemption.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7א)",
+          "finding": "Retirement/death grant limits, continuation/election/retraction branches, already-taxed deposits, employer withdrawals, reporting, deemed receipt, default pension continuation and former-spouse allocation compared across three pages.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7ב)",
+          "finding": "Specified self-employed unemployment-component withdrawal: lesser-of rule, prior tax-free grant reduction, reporting power and complete work-year definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(8)",
+          "finding": "Nonresident shipowner profit subject to section70.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(9)",
+          "finding": "State concession income exempt only to concession extent; distributed dividends, interest, indexation, benefits and remuneration not automatically exempt.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(10)",
+          "finding": "Interest to foreign state or officially recognized agent with Finance Committee approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(11)",
+          "finding": "Inactive slot: reading copy says deleted; reference prints repealed. No operative exemption is reconstructed.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(12)",
+          "finding": "Inactive slot: reading copy says deleted; reference prints repealed. No operative exemption is reconstructed.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(13)",
+          "finding": "Full linkage differences, no related expense claim and no business/book-record income: all three cumulative conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(13א)",
+          "finding": "Indexation on expropriation of a noninventory asset, retaining85 definition reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(13ב)",
+          "finding": "Inactive slot: deleted versus repealed wording differs between copies.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(14)",
+          "finding": "Inactive slot: deleted versus repealed wording differs between copies.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(14א)",
+          "finding": "Inactive slot: repealed versus deleted wording differs between copies.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(14ב)",
+          "finding": "Foreign-currency share-subscription deposit, unused funds and all three majority foreign-ownership/right requirements.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(15)",
+          "finding": "Nonresident-loan exchange differences, excluding its Israeli permanent establishment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(15א)",
+          "finding": "Specified exchange-rate loan insurance, lawful original funds/conversion, lira repayment without linkage and exchange-difference cap.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(15ב)",
+          "finding": "Inactive slot: deleted versus repealed wording differs between copies.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(15ג)",
+          "finding": "Interest on a bond issued under an express exemption, paid to nonresident who was nonresident at acquisition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(15ד)",
+          "finding": "Israeli listed corporate bond interest/discount/linkage, no Israeli permanent establishment, receipt-date status and all three related-party/service exclusions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16)",
+          "finding": "The deleted slot is retained as such in both versions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16א)",
+          "finding": "Employee study-fund withdrawal periods, death, closure exception, first-payment definition, eligible deposit limbs and account-rule power.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16ב)",
+          "finding": "Self-employed study-fund withdrawal periods/death, authorized study rules, eligible deposit amount and imported account rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16ג)",
+          "finding": "Reading copy says expired; reference says repealed with footnote17 stating10August2020–9February2021. Both retain inactive historical treatment.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(17)",
+          "finding": "Specified employer-funded employee principal, disability-insurance exclusion,87 exclusion,1964 onward cap and already-taxed3(e3) amounts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(17א)",
+          "finding": "Former-spouse pension transfer, ceiling subtraction/floor, preservation of exempt payments/gains and proportional component allocation; all referenced definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(17ב)",
+          "finding": "Small-balance withdrawal under actual23(b)(1A) reference; reading copy has isolated extra קופות גמל words before the sentence.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(18)",
+          "finding": "Returns on qualifying provident-fund deposits, excluding charges under3(d)/87.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(18א)",
+          "finding": "Repealed slot retained in both sources.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(18ב)",
+          "finding": "Reading copy marks repealed with HCJ10042/16 annotation; reference retains substantive investment-fund/housing conditions onPDF23–24. No current exemption is inferred.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(19)",
+          "finding": "Death-risk life-insurance proceeds, third-person/relative and unallowed other-fund payment exceptions, savings-component exclusion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(20)",
+          "finding": "Approved necessary employer-organized/financed collective commuting; outdated broad heading does not create general gifts exemption.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(21)",
+          "finding": "Late-wage compensation limited to linkage/interest,24-month threshold exception, tax component and indexed threshold definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(22)",
+          "finding": "Maintenance from former/separated spouse, for children from other parent and NI maintenance-guarantee payments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(23)",
+          "finding": "Specified life-estate institutional annuities: age-at-gift50/60/70/80 rates, replacement of9B exemption and no duplicate donation deduction/credit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(24)",
+          "finding": "Tax/VAT/property-tax overpayment interest/linkage, with business-income2(1) exclusion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(25)",
+          "finding": "Rent of former home while resident in qualifying care home, half actual annual care payment cap and30-person/over65/licence definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(26)",
+          "finding": "Permitted primary-election donation under PoliticalPartiesAct chapterB.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(27)",
+          "finding": "Statutory discharged-soldier fund/recipient payments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(28)",
+          "finding": "2A prizes below ministerially set threshold and specified adjustments/conditions; current money appears in annotation, not this delegated paragraph.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(29)",
+          "finding": "Scholarship recipient/institution definitions, no-consideration condition, royalty exclusion, research ceiling and complete student/research duration limits.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(30)",
+          "finding": "Compensation paid under section43 of the EggDonationAct.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(31)",
+          "finding": "Specified payers, first-three placing, named games/adult championships and recognized alternative-championship definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(a)",
+          "finding": "Business/controlled-business income exclusions differ by body/fund; delegated exemption for municipality/lottery/charitable loan fund compared.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(a1)",
+          "finding": "Water-corporation dividend, interest/linkage and2011–2026 benefit-period definitions; full local-authority ownership and actual period accumulation/payment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(b) institution",
+          "finding": "Seven members/majority nonrelatives or qualifying trust, public-only assets/income, annual satisfactory accounts and76(d)relative reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(b) fund definitions",
+          "finding": "Insurance-fund exclusion; retirement-fund income includes defined property gain and tax includes named property-tax charges.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(b) control rights",
+          "finding": "Director appointment, votes, profits and net liquidation assets; general direction/veto test and major-business-decision exception.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(b) control tests",
+          "finding": "Municipality/lottery/institution appointment or25% rights/majority-profit test; deleted2; aggregate greater-than50%; specific pension-fund not-over75% exception.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(b) substantial holding / bank",
+          "finding": "Actual26/39(b) fund-control-law references and2026 commencement reference, permitted ministerial variation and separate bank-management safeguards.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(c)(1)",
+          "finding": "Finance Committee-approved indirect-control/holding calculation power.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(c)(2)",
+          "finding": "Temporary holding grace no more than cumulative three months or shorter prescribed period, with actual end reduction and rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2)(c)(3)",
+          "finding": "Debt-settlement fund holdings, limited-direction/disposal/holding conditions and1August2009 two-year exchange-of-prior-debt definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2A)(b)(1)–(3)",
+          "finding": "Retained income above50% of defined expenses, next-year indexed expense excess and depreciation/property expense definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(2A)(c)(1)–(4)",
+          "finding": "70members or state+10, indirect member count, common professional purpose/assets, no selected-member profit aim and annual reports.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(5)(a)(1)/(2)",
+          "finding": "Qualifying-benefit disability100% or weighted90%,365+ versus185–364 days,684000/81960 reference amounts versus annotated historical nominal amounts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(5)(a) laws / medical power",
+          "finding": "All seven enumerated slots including deleted5, NI chapters and ringworm law; approved addition power and separately determined medical regulation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(5)(a1)",
+          "finding": "Other blind/disabled branch, weighted90% with at least40% one impairment;445200 long-period ceiling and shared short-period reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(5)(b)",
+          "finding": "Combined personal/nonpersonal81960 threshold and body-injury-funded deposit interest337200 or approved greater ceiling.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(5)(c)(1)",
+          "finding": "Long approved disability: both annual income and applicable ceilings use approved-day/365 ratio.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(5)(c)(2)",
+          "finding": "Short approved disability: income apportionment but one combined short-period exemption ceiling over two tax years.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(6ו)(a)/(b) / definitions",
+          "finding": "Exempt-payment versus ordinary survivor pension; spouse/de-facto spouse, under21/incapable child and dependent incapable parent;9Adefinitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(a)(1)–(3)",
+          "finding": "One final-salary month per work year, Director discretion,13750 per-year/fraction cap and cooperative employee-to-member retirement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(a)(4)(a)",
+          "finding": "Reported continuation choice, preserved/immediately redeposited compensation, new contributing employer within year, full four-times-average-pay plus statutory obligation cap.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(a)(4)(b)/(ba)",
+          "finding": "Last employer consolidation of years and accumulated grant returns; death changes branch to death-grant rule.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(a)(4)(c)/(d)",
+          "finding": "Part received charged; two-year retraction, indexed last salary/current cap, omitted later employment years and prior-last-employer early withdrawals taxed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(a)(5)",
+          "finding": "No withholding for qualifying continuation only with actual Director/delegate approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(a1)(1)/(2)",
+          "finding": "Already taxed3(e3)(1A)/(1B) principal distinguished; return charged at125C(c), proportionate returns on partial withdrawal.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(a1)(3)/(4)",
+          "finding": "Employer withdrawal taxed with121 maximum withholding; withheld amount stays in employee component as own deposit and164 withholding.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(b)(1)/(2)/(b1)",
+          "finding": "Death grant two last-salary months/year and27520 cap; separate already-taxed principal/returns death rule.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(c)–(f)",
+          "finding": "Artificial pre-retirement salary increase, prior full-time years,153–158appeal reference and166 grant reporting.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(g)(1)/(2)",
+          "finding": "Deemed receipt exception for pension continuation, notification/retraction, whole fund/returns except17, current cap or prior-grant proportion reduction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(g1)",
+          "finding": "Default compensation continuation compares405900 to annual compensation ceiling times years, taking the greater; actual contrary notification preserved.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7A)(h)",
+          "finding": "Former-spouse6(e)(1) exclusions, consensual contrary notice, residual-fund continuation not automatically retracted and statutory spouse/member definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(7B)(a)–(c)",
+          "finding": "Minimum of actual permitted withdrawal and service-year grant cap less prior9(7A) tax-free use; actual self-employed/year definitions and reporting discretion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(13)(1)–(3)",
+          "finding": "No partial linkage, no claimed financing/linkage deduction, no2(1) business or required books inclusion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(15D)(1)–(3)",
+          "finding": "Substantial holder,88(3)relative and employment/services/products/special-relationship exclusions; good-faith arm’s-length rate exception.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16A)(a)",
+          "finding": "Six-year normal / three-year retirement or actual study periods, and beneficiaries after death.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16A)(b)",
+          "finding": "Closing to new payments on withdrawal; Israeli-study not-more-than-one-third and no similar withdrawal in preceding12months exception.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16A)(c) first payment",
+          "finding": "Earlier of actual payment month-end and attributed month-end, no earlier than beginning actual payment tax year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16A)(c) eligible deposits",
+          "finding": "Employer3(e) ceiling, employee one-third or2.5% or pre12June2002collective agreement and kibbutz20566 current reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16A)(d)/(e)",
+          "finding": "Ministerial account-aggregation/closure power and inactive(e) slot.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(16B)(a)/(b)",
+          "finding": "All periods/death and Director study rules,20566 reference and imported16A(b)–(d) account provisions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(17A)(a)(1)/(2)",
+          "finding": "Whole transfer if aggregate accumulated balance within cap; excess deducted with zero floor if above.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(17A)(b)/(c)",
+          "finding": "Preserve principal/gain ratio, original gain accrual dates and special new-account character; componentwise proportional exemption.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(17A)(d)",
+          "finding": "All spouse/member, total/accumulated balances, exempt payments/investment funds/new accounts and9A ceiling×180 definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(18B) old reference conditions",
+          "finding": "Reference retains fund returns after five years, first-home purchase conditions,120day withdrawal and minor/de-facto-spouse aggregation; reading copy instead marks repealed.",
+          "result": "difference"
+        },
+        {
+          "clause": "9(19)(1)/(2)",
+          "finding": "Third-person death payment exception and88-relative/no allowed premium condition; nonexempt grants/funds and3(d)/87 exceptions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(21)(a)–(c)",
+          "finding": "Linkage/interest wage compensation, any over-ceiling month in preceding24 months, actual tax-component definition and9000 current versus2300 nominal amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(23)(a)(1)–(5)/(b)",
+          "finding": "Under50:50%,50–59:60%,60–69:75%,70–79:80%,80+:90%; replaces9B and excludes donation relief for same gift.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(29) researcher/institution",
+          "finding": "Age18/five-year Torah researcher or recognized first-degree researcher; three qualifying institution categories and all higher-education recognition paths.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(29) scholarship/consideration",
+          "finding": "Living/tuition grant/prize/waiver during studies, no service/function consideration; royalties excluded; study devotion, research use and community activity exceptions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9(29) periods/ceiling",
+          "finding": "Master four tax years, doctorate eight, researcher12years;109000 current researcher reference,120B indexing and actual institution study regulations.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "9(18B): the structured revision marks the clause as repealed and cites HCJ 10042/16, while PDF 23–24 retains the original investment provident-fund conditions. The follow-up below documents the enactment and judicial invalidation.",
+        "Inactive labels differ:9(11)/(12)/(13B)/(14)/(15B) say deleted in the reading copy but repealed in the reference;9(14A) says repealed in the copy but deleted in the reference;9(16C) says expired versus repealed, with PDFfootnote17 giving10August2020–9February2021.",
+        "9(6) retains a deleted border-injury definition marker in the reading copy; the reference prints the live surrounding definitions without that separate inactive slot.",
+        "9(17B) contains an isolated קופות גמל phrase before the operative sentence in the reading copy, absent from the reference. It is preserved as a layout/source artifact, not another eligibility condition.",
+        "Reference money is generally2026-adjusted; reading-copy historical nominal amounts and explicit current-year annotations are distinguished. The long public-purpose/order lists and other marked regulation publications are annotations, not extra operative sentences.",
+        "The old employer-gifts heading over9(20) is broader than its operative organized-transport paragraph; the heading is not a general tax-free gifts rule."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6217085e7d9b18cbcaad666a69e3b8999acbb9b77f227aeb13d70d2deb636dbd",
+      "snapshotHtmlSha256": "892128a1d344ce949638a8a3c38d70fb615f8ec96cb3b62eed617716c59a3c27",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "9א",
+      "id": "סעיף_9א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All pension definitions, grant adjustment, commutation, death/beneficiary and year-substitution branches agree within the compared scope.",
+      "pdfPages": [
+        26,
+        27
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "9A(a) pension / recognized pension",
+          "finding": "Employer/fund/disability pension definition excludes9(6ו) survivor pension; recognized pension derives from exempt payments outside old fund.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(a) exempt payments1(a)–(c)",
+          "finding": "Employer/employee contribution thresholds and already-taxed compensation paragraphs use actual3(e3) and fund-law definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(a) exempt payments2–4",
+          "finding": "New accounts, own payments without45A/47entitlement and investment provident-fund own payments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(a) qualifying pension / ceiling",
+          "finding": "Total less recognized pension and9430 current monthly ceiling versus8190 historical nominal annotation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(a) eligibility / retirement / multiplier",
+          "finding": "Later of retirement and pension start; deleted1, stable75%disability branch and referenced9(5) laws/regulations;180or approved multiplier.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(b)/(b1)",
+          "finding": "Generic67% with actual(g) annual substitution; recognized pension age60or specified disability retirement. Reference presents57.5%for2026.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(c)(1)(a)/(b)",
+          "finding": "Exempt capital less indexed grants times factor;35%ceiling×multiplier divided by maximum per-year grant×32.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(c)(1) exempt grants / exclusions",
+          "finding": "9(7B)/9(7A) grants and maximum32preceding work years; specified disability and three security-service supplementary pension grant exclusions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(c)(2)",
+          "finding": "Grant recipient’s continuing pension exemption capped by updated exempt capital divided by multiplier; both use כשהיא מעודכנת לפי הוראות פסקה (3).",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(c)(3)/(d)",
+          "finding": "Annual1January120B adjustment from eligibility year and repealed(d) slot.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(e)(1)",
+          "finding": "Capitalization limit, grant-adjusted balance and prescribed request no later than90days after first qualifying-pension exemption.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(e)(2)",
+          "finding": "Capitalized tax-free sum divided by multiplier reduces continuing pension exemption.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(e)(3)",
+          "finding": "Nonexempt recognized-pension capitalization taxes only relative gain at15%; positive gain ratio and accumulated-balance definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(e)(4)/(e1)",
+          "finding": "Isolated compensation component deemed continuation retraction under9(7A)(g); transferred new-account recognized pensions instead use3(e4)(3).",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(f)(1)/(2)",
+          "finding": "Death after75 before recognized pension treated as capitalization; beneficiary pension transfer exemption and beneficiary capitalization preserve original death-date exempt payments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(f)(3)",
+          "finding": "Guaranteed remaining payments to beneficiaries as pension/survivor pension; capitalization uses(e)(3), with remaining-fund definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(g)(1)–(6)",
+          "finding": "2012–15:43.5%;2016–19:49%;2020–24:52%;2025:57%;2026:57.5%;2027:62.5%, replacing generic67% wherever specified.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9A(h)",
+          "finding": "Former-spouse new-account sums that were exempt payments retain that status.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reference substitutes57.5% in its2026operative presentation; the reading copy keeps generic67% plus the explicit(g)2026substitution/annotation. The different year-specific display does not create a second2026percentage."
+      ],
+      "amendmentChecks": [
+        {
+          "sourceId": "pension-instruction-2026",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "finding": "Official2February2026instruction describes the275staged schedule57/57.5/62.5/67 and actual payer/evidence routes. This is current administrative corroboration, not independent final275enactment-chain review."
+        }
+      ],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "pension-instruction-2026"
+      ],
+      "capturedTextSha256": "11ca020a83caf1be121158a2587a963ed2074c6d6d2453be999ddb883d6d2dcc",
+      "snapshotHtmlSha256": "fb919772862b9ae0e245f50dd1a3854bbc00525075672402ec807edb663e990f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "9ב",
+      "id": "סעיף_9ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The35%other-pension exemption and tax-free capitalization sentence agree.",
+      "pdfPages": [
+        27
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "9B",
+          "finding": "35%of2(5)income at defined retirement age or survivors, excluding9Apension and9(6ו)exempt pension; capitalization of exempt pension remains exempt.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "00f267247812bc3fa48a178c0c85be245e5f91b272b34ad358e97adbbae515e2",
+      "snapshotHtmlSha256": "5f81c241e322388bb55265ab372cdcc53ee89e01075ad89baf9a738b71d93ea5",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "9ג",
+      "id": "סעיף_9ג",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The foreign former-employment pension tax cap agrees, subject to14(a) and its actual scope.",
+      "pdfPages": [
+        27
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "9C",
+          "finding": "Overrides9A/9B/121as applicable, subject14(a), and caps first-resident/veteran-returner former-work foreign pension tax by hypothetical tax remaining resident in paying country.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f88f8134c335b38f74026c60fa555f3569520279ccb1068c6967f7601f54f60f",
+      "snapshotHtmlSha256": "3f8100fac7bfe2828697cea1a36b52749fe721905c16a3651f131d8bd6907b24",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "9ד",
+      "id": "סעיף_9ד",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All35%former-business-property rental conditions and definitions agree; the inherited ceiling-reference wording is preserved.",
+      "pdfPages": [
+        27,
+        28
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "9D(a)(1)/(2)",
+          "finding": "No claimant/spouse pension9A/9B or interest125D/E; no105יאrelative or claimant-controlled corporate payee.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9D(b)",
+          "finding": "Only one spouse receives this exemption.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9D(c) control/rent",
+          "finding": "32(9)control; actual former personally used Israeli business/professional property, taxable2(6)/(7)rent, ceiling×entitlement rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9D(c) eligible individual",
+          "finding": "Actual claimant/spouse retirement and Israeli residence plus age55at88determining date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "9D(c) rate/ceiling",
+          "finding": "2%per actual qualifying property-use tax year capped70%; both copies refer to קצבה מזכה in9A times12, not silently repaired to a different definition.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The qualifying-income ceiling reference is preserved as printed in both copies; complete interpretive/enactment reconciliation is pending. Ordinary rental comparison does not automatically apply this special former-business relief."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "89c92e9f67197a3d491f8214a4c0c913c8b3552df5df29c3f051d2485c9fed83",
+      "snapshotHtmlSha256": "f0f15a59d72d82bc3e8c60f30e849e0cee925849838c0e5d367a72bbe05d9999",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "10",
+      "id": "סעיף_10",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All definitions, industrial-shift/productivity delegation, employer-income ceiling and four regulatory powers agree.",
+      "pdfPages": [
+        28
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "10(a) tax benefit",
+          "finding": "Credit, deduction or reduced121rates definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "10(a) productivity grant",
+          "finding": "Approved measured productivity above normal, approved employment contract, extra over ordinary wage and productivity-institute/delegate tests.",
+          "result": "aligned"
+        },
+        {
+          "clause": "10(a) shifts",
+          "finding": "Ministerial definition after labour-minister consultation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "10(b)",
+          "finding": "Finance Committee-approved industrial manufacturing branch, Ministerial consultation and specified plants/industry scope.",
+          "result": "aligned"
+        },
+        {
+          "clause": "10(c)",
+          "finding": "143040current employer-total ceiling; relevant earnings highest slice;120Aindex reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "10(d)(1)–(4)",
+          "finding": "All/part income, differential industries/professions/persons, conditions and excluded worker classes.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy additionally cites the1986shift-credit regulations and15%/12540current credit amount. Those marked references are not extra operative clauses of10; full instrument chain and qualification remain separate."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3d32e06200a5ffb4b8a378cfca28148e4f7210db7bc34301aa29c6989c47405c",
+      "snapshotHtmlSha256": "36dd7bd0adeac59e8758d594e1408acf7e97186d0d842690c3b66c06e51008b6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "11",
+      "id": "סעיף_11",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "All locality definitions, three score tables, rates/additions, temporary branches and delegated conditions were compared. The southern ceiling and an extension annotation differ between sources.",
+      "pdfPages": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "11(a) dwelling/soldier",
+          "finding": "Actual property-tax9(g)definition and complete career-army/police/border-police/prison/security-services combat-array condition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) favored locality1–5",
+          "finding": "Boundary coordinates, Eilat exclusion, under100000population, socio-economic8or lower except boundary, lawful creation and at least25points.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) border/local urban definitions",
+          "finding": "7kmJordan/Syria/Egypt/Gaza fence or9kmLebanon; municipal/regional distinction and southern district.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) northern definitions",
+          "finding": "Northern urban socio-economic6or lower within9km, excludes contiguous2kmbranch; contiguous Syria/Lebanon and urban contiguous definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) statistical metrics",
+          "finding": "Actual locality/regional authority lower-of publication clusters, latest31December data and2017 separate-locality publication requirement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) special wage / activity",
+          "finding": "LevelAcombat development-area addition paid for at least three consecutive months and Director approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) scoring / rounding",
+          "finding": "35%socio-economic+25%border+40%peripherality, nearest whole point.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) socio-economic table",
+          "finding": "Clusters1/2/3/4/5/6/7+:100/90/80/60/30/15/0.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) border table",
+          "finding": "Border locality100, other0 before25%weight.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) periphery table",
+          "finding": "Clusters1–2/3/4/5/6/7+:100/80/55/30/10/0 before40%weight.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(a) development area / resident",
+          "finding": "Judea/Samaria/Gaza, north270, south070includingDeadSea; actual center-of-life resident.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b)(1)–(3)",
+          "finding": "Full-year resident25–49points7%146640;50–59points10%180000;60+points12%213240 current reference values versus nominal annotated sums.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b)(3A)(a)",
+          "finding": "Urban Negev6%addition and30000/42000nominal ceiling increments by socio-economic3or lower.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b)(3A)(a1)/(b)",
+          "finding": "Northern near-conflict urban2%42000and northern contiguous2%6000nominal increments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b)(3A)(c)",
+          "finding": "Northern contiguous urban6%36000nominal addition without derogating from(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b)(3A)(d)",
+          "finding": "Dual lower clusters,5%36000increment,12%/168000nominal overall limit, alternative-route choice, original2020–2022window and delegated extensions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b)(4)/(4A)",
+          "finding": "Part-year proportion only with12continuous months; two-year discontinued-status protection with full-year residence and no ordinary prorating, excluding restored-favored next year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b)(5)/(6)",
+          "finding": "Credit capped by tax on relevant income and120Badjustment from2020.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b1)",
+          "finding": "Southern20%branch, statutory alternative choice and namedregion definition; current ceiling differs between retained copies.",
+          "result": "difference"
+        },
+        {
+          "clause": "11(b2)",
+          "finding": "2026–2029nearTkuma branch7%or extra7%/36000,14%180000cap and alternative choice, actual2026commencement-date locality definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b3)",
+          "finding": "2026–2029eligiblemixed-city12%226560branch, actual statutory definition and alternative choice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(b4)",
+          "finding": "2026–2027eastern-locality7%base/ceiling, statutory definition and alternative choice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(c)",
+          "finding": "5%special wage up to178320current reference, alternative choice with other11credit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(d)/(e)",
+          "finding": "Committee-approved development-asset additional deduction and center-of-life evidentiary-rule powers.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(f)",
+          "finding": "Director locality/score and discontinued-list publication inGazette/site by15January using actual publishedstatistics.",
+          "result": "aligned"
+        },
+        {
+          "clause": "11(g)(1)–(3)",
+          "finding": "Three-year BankIsrael research/report requirement from2016and welfare/education, population breakdown and socioeconomic changes.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "11(b1): PDF30prints259920 with a note describing2026adjustment; structured snapshot’s current2024–2026annotation gives267840. Actual April2026payroll PDF18includes both20%ceilings for different rows, and PDF31 specifically prints Sderot267840. The worksheet uses the actual selected published locality row, not the conflicting generic reference amount.",
+        "11(b)(3A)(d): reading-copy annotation says extension through2025 (ק״תתשפ״ו774); PDF30footnote24 says2023–2027 and lists different publication references includingתשפ״ו776. The complete extension-order chain is unresolved; no automatic eligibility period is chosen.",
+        "Nominal/indexed presentation and temporary branch lifespan notes are separated from operative eligibility. Current corrected locality lists and relocation/evacuation evidence require independent classification; no coordinate-only eligibility or calculated legal residence decision is made."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "payroll-2026"
+      ],
+      "capturedTextSha256": "e57525c574259a4e701224cda1d9e434d217a7e94bf46566002ee8f00e43fead",
+      "snapshotHtmlSha256": "1902bcb027ad945f3e21fa5d0efaaae24976d1918071d72b168e6909dafad21a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "11א",
+      "id": "סעיף_11א",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot corresponds to the reference’s explicit grouped repeal.",
+      "pdfPages": [
+        31
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "11א",
+          "finding": "Reference prints11A–11Brepealed together; reading copy keeps this entry separately. Same inactive status, different grouping.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "The reference explicitly groups11A–11B; the reading copy separates the two canonical entries. No operative relief or missing historical text is reconstructed."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "11ב",
+      "id": "סעיף_11ב",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The individual repealed slot corresponds to the reference’s explicit grouped repeal.",
+      "pdfPages": [
+        31
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "11ב",
+          "finding": "Reference prints11A–11Brepealed together; reading copy keeps this entry separately. Same inactive status, different grouping.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "The reference explicitly groups11A–11B; the reading copy separates the two canonical entries. No operative relief or missing historical text is reconstructed."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "11ג",
+      "id": "סעיף_11ג",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The anti-stacking sentence and its rate boundary agree.",
+      "pdfPages": [
+        31
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "11C",
+          "finding": "No11/11A/11Bbenefit for specified formerPartH3income or125Cinterest taxed at no more than15%; retained cross-references are not silently modernized.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d5ba5fe1568c7255c8e476d86c8511175b3f81f0fa0c888223e1e8af4c571ce2",
+      "snapshotHtmlSha256": "b4b4c809ee09c62d992a337be7c0366c75ceeb0700fb81975b01a27c18deba60",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "12",
+      "id": "סעיף_12",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The separately printed repeal marker agrees.",
+      "pdfPages": [
+        31
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "12",
+          "finding": "Both retain the repealed section slot, without reconstructing earlier conditions.",
+          "result": "historical-marker-aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "13",
+      "id": "סעיף_13",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The separately printed repeal marker agrees.",
+      "pdfPages": [
+        31
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "13",
+          "finding": "Both retain the repealed section slot, without reconstructing earlier conditions.",
+          "result": "historical-marker-aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "13א",
+      "id": "סעיף_13א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both preferred-dividend delegation paragraphs agree.",
+      "pdfPages": [
+        31
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "13A(a)",
+          "finding": "Committee-approved order for specified company dividends from preferred interest/dividend income under other law.",
+          "result": "aligned"
+        },
+        {
+          "clause": "13A(b)",
+          "finding": "Preferred dividend share follows preferred/total income ratio in the year underlying distribution arose.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "25b8e0dcc5228d1dc384cdbb85ff482ef0c4baf8c7f13d6531949a0dd64f869f",
+      "snapshotHtmlSha256": "87d0b0527f8f88fd1613f9bebaa77da4da425e1ea8c721d031aa1c51d0f54969",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "14",
+      "id": "סעיף_14",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The ten-year foreign-income and five-year returning-resident routes, adaptation election, reinvestment definitions and extension powers were compared; inactive/cohort annotation presentation is separately recorded.",
+      "pdfPages": [
+        31,
+        32
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "14(a)",
+          "finding": "First Israeli resident/veteran-returner10years,2/2A/3foreign-source/asset scope, actual contrary request;97(a)(5)gift-asset exclusion from1January2007.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(a) veteran definition",
+          "finding": "At least10consecutive nonresident years; marked2007–2009 five-year cohort exception distinct from ordinary current definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(b)(1)",
+          "finding": "One-year adaptation option,90day arrival notification and prescribed form; actual residence exception not decided from a calculation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(b)(2)(a)–(d)",
+          "finding": "Adaptation counts toward14(a), residence-definition period, foreign-professional-company ownership/deemed-income periods and CFCresident definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(b)(2)(e)/(g)/(h)",
+          "finding": "Reading copy embeds cohort-specific deletion explanations; PDFshows repeal markers with32/33footnotes referring to final272’s2026cohort commencement.",
+          "result": "difference"
+        },
+        {
+          "clause": "14(b)(2)(f)",
+          "finding": "Capital-gain97(b)(1)period remains included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(c)(1)/(2)",
+          "finding": "Five-year nonbusiness foreign pension/royalty/rent/interest/dividend property acquired while nonresident, plus qualifying-security interest/dividends.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(c) securities/account definitions",
+          "finding": "Foreign exchange/regulated market, actual banking account and only permitted interest/dividend/disposal reinvestment after return; six-year nonresidence ordinary returner.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(c1)",
+          "finding": "Reading copy says expired; reference says deleted, with footnote34explaining2003–2006limited term.",
+          "result": "difference"
+        },
+        {
+          "clause": "14(d)(1) opening",
+          "finding": "Committee-approved extension up to10taxyears, significant Israeli national-economic-goal investment within two years of arrival or regulations, later; different types/scale/geography and conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(d)(1)(a)–(d)/(f)",
+          "finding": "All listed income/residence/old foreign-professional-company/CFC/capital-gain periods preserved, including old5(5)cross-reference.",
+          "result": "aligned"
+        },
+        {
+          "clause": "14(d)(1)(e)/(g)/(h)",
+          "finding": "Cohort-specific deleted reporting/trust references correspond to reference footnotes35/36; no blanket deletion for every historical cohort.",
+          "result": "difference"
+        },
+        {
+          "clause": "14(d)(2)",
+          "finding": "Ministerial rules can include pre-arrival/pre-regulations investment; does not itself grant automatic extension.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy puts2026arrival-cohort explanations directly into14(b)(2)(e)/(g)/(h)and(d)(1)(e)/(g)/(h); the PDFprints inactive markers with specific final272commencement footnotes. This is a source annotation/presentation difference, not a repeal of14(a)foreign-income exemption.",
+        "14(c1): expired in reading copy versus deleted in reference, whose footnote limits the scheme to2003–2006. No active2003–2006investment scheme is restored.",
+        "Foreign-income tax exemption, adaptation-year computation and reporting exemptions have separate legal/cohort rules. A separate2026newcomer Israeli-employment temporary law is not imported into14(a)."
+      ],
+      "amendmentChecks": [
+        {
+          "sourceId": "amendment272",
+          "pdfPages": [
+            2
+          ],
+          "finding": "Actual final272§1 changes14(b)(2), deletes identified reporting-related subparagraphs and amends14(d)(1)subparagraphs; printed original read."
+        },
+        {
+          "sourceId": "amendment272",
+          "pdfPages": [
+            4
+          ],
+          "finding": "Actual§12(a)applies specified14/75טז/134B/135changes to a first resident or veteran returner becoming Israeli resident from1January2026. This is a cohort rule, not universal repeal of the ten-year foreign-income exemption."
+        }
+      ],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment272"
+      ],
+      "capturedTextSha256": "f44af065111368e50b0c54eae3d96107059756ea6ccfb46f6dc9b50342a646fd",
+      "snapshotHtmlSha256": "60c9e40adf1a7509091638435748506d8de4b52000ee79bde6227b200465612f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "14א",
+      "id": "סעיף_14א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The foreign-controlled company receipt/discretion paragraph agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "14A",
+          "finding": "Actual overseas control/management and foreign-produced/accrued income received in Israel; on company request minister may cap tax15%or exceptionally exempt.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "05eb85de56401f10993d307bd0dedaad3332633284ca0044874b650d55a25c7f",
+      "snapshotHtmlSha256": "eb5b3163e990c2a1ddef2901b4c42a68538bcbd0eff2e05aa4b5cec765bfb5ab",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "14ב",
+      "id": "סעיף_14ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The foreign-state social-income/compensation delegation agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "14B",
+          "finding": "Committee-approved ministerial relief/exemption for Israeli individual social-character income or compensation from foreign state/welfare authority, with actual prescribed conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy adds marked1976foreign-social-insurance and2001French-compensation order references. Those instruments and their applicable versions are not fully reviewed by comparing the enabling paragraph."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e0787209314904bce3fd6d37dec977c6bf8fc20ff9f967511a33e5f94d30269a",
+      "snapshotHtmlSha256": "9f84403fb72c41805e132c536bd8297d7a59b53b5477335da702e1e6b4a9bda1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "15",
+      "id": "סעיף_15",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The complete state/foreign-state/agency-loan interest delegation agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "15 first branch",
+          "finding": "Committee-approved interest/linkage exemption on state-revenue-secured loan, general or limited to nonresident receipts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "15 second branch",
+          "finding": "Approved foreign-state/recognized-agent guaranteed loan interest and JewishAgency loan interest.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Marked1956/1991/2004declarations/orders/regulations in the reading copy are separate subordinate instruments, not automatically verified current exemptions from the enabling text alone."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "eb783a3cfe2aab96575a89d64f2ae9e766509877b9649847282e16fd6eddf306",
+      "snapshotHtmlSha256": "d3bafe074576ab78f3925810e8ef7875d98e388be2a6bba711b10cef0b2673cc",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "15א",
+      "id": "סעיף_15א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The indexation/interest exemption rulemaking paragraph agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "15A",
+          "finding": "Committee-approved exemption of full/part linkage or interest up to linkage, by deposit/savings/bond and taxpayer classes under prescribed conditions.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The cited1988nonresident-loan order is an annotation, not an additional operative clause of15A."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6d8c768287c30237fad081f28f1134d9661fc3cd2e1dbebbca2f2db33f3e2708",
+      "snapshotHtmlSha256": "2cf69c1e428571235842e8e7801e124320b179fa53ba3db5cbfd0a2d2c4b1b71",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "15ב",
+      "id": "סעיף_15ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The real-interest calculation delegation agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "15B",
+          "finding": "Committee-approved method for interest above inflation, asset/taxpayer classes and holding-period/other criterion with prescribed adjustments.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "6d0f273b1e9f9b4bab82387a7a89da5cc8c5e4fc757defa7799d78cc056a29bf",
+      "snapshotHtmlSha256": "5208b2581401225503a7adfe5233758afbb0a2ecc4787e1d39efc49ea3f80d48",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "16",
+      "id": "סעיף_16",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All four specified interest-relief order powers agree.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "16 opening",
+          "finding": "Ministerial order published inGazette required.",
+          "result": "aligned"
+        },
+        {
+          "clause": "16(1)",
+          "finding": "Nonresident not conducting local business/profession,25%161(a)withholding excess and full/part bond-linkage relief.",
+          "result": "aligned"
+        },
+        {
+          "clause": "16(2)",
+          "finding": "State or approved bank foreign-currency deposit interest; actual currency-controller approval and old bank-law reference preserved.",
+          "result": "aligned"
+        },
+        {
+          "clause": "16(3)",
+          "finding": "Israeli borrower/WorldBank-issued bond interest transferred to nonresident.",
+          "result": "aligned"
+        },
+        {
+          "clause": "16(4)",
+          "finding": "Israeli corporation foreign-currency loan from nonresident without local business/profession, actualInvestmentEncouragementAct1purpose.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy supplies seven marked publication references spanning1963–2003deposit/bond/Hollis/nonresident/newcomer/returner instruments. Their conditions and complete current chains are not established by this enabling-section comparison."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "20ed86c0690b1f92a35c44c84e09d1b2cd595fc1f967b7c517a1c493f285a9f6",
+      "snapshotHtmlSha256": "9b20e795fa848b0081ffabf3990025a2ce0e13523b4e99ce7e6cb3d77af6715f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "16א",
+      "id": "סעיף_16א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The discretionary foreign-credit shortfall refund paragraph agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "16A",
+          "finding": "Minister may return all/part Israeli tax exceeding actual permitted foreign credit, including noncredit caused by foreign loss offsets. This is not automatic ordinary foreign-credit arithmetic.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "9f397e5f30244974fcda87a4338773abad33099b4b55c9b1f15d203ab1eaa744",
+      "snapshotHtmlSha256": "57101193a20516f06fd482ff39026b683df9e6b974b38cfdbf44920c3f1df9d9",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "16ב",
+      "id": "סעיף_16ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both indexation-exemption delegation and capped-interest definition agree.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "16B first sentence",
+          "finding": "Committee-approved all/part linkage exemption on prescribed debt/claim classes.",
+          "result": "aligned"
+        },
+        {
+          "clause": "16B definition",
+          "finding": "Includes interest up to hypothetical CPI159A(a)adjustment for the corresponding period.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Marked1981/1984/1986/1998/2003instrument references in the reading copy are source annotations; complete rule/current-year eligibility review remains pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f197e41a13bf9bbff730539f91db3a9e6f435301a8730fc32d33439e3393f729",
+      "snapshotHtmlSha256": "b452653351424c6ae0ea4b72294e4d020380793d7869fc81a3b54a1a2dbd0ff1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "16ג",
+      "id": "סעיף_16ג",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The water-sale exemption order power agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "16C",
+          "finding": "Committee-approved Gazette order and actual conditions, for person whose entire occupation is supplying water.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The cited1979order is not automatically certified by comparison of the enabling paragraph."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "eb96c9eb1e3c7abcdacce045d29211b7bbfd87c9c8f7477464a5dc3805c03a74",
+      "snapshotHtmlSha256": "f1f311bbcd841039f0bc49006112d573e9a9fd3ed05fbae67dbb64585a384701",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "16ד",
+      "id": "סעיף_16ד",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The individual repeal marker agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "16ד",
+          "finding": "Both retain the separately printed repealed slot.",
+          "result": "historical-marker-aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "16ה",
+      "id": "סעיף_16ה",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The individual repeal marker agrees.",
+      "pdfPages": [
+        33
+      ],
+      "comparisonMeaning": "Manual comparison of all displayed operative clauses, named nested conditions and historical/source annotations against the identified retained official-hosted reference pages. Aligned is not literal byte equality, a current-law certificate or a comprehensive review.",
+      "checks": [
+        {
+          "clause": "16ה",
+          "finding": "Both retain the separately printed repealed slot.",
+          "result": "historical-marker-aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete final enactment/amendment, commencement, saving/transition, historical and judgment reconciliation remains pending.",
+        "All applicable subordinate instruments, orders, treaties, actual classifications, eligibility and full tax/claim interactions require separate review.",
+        "This comparison does not grant an exemption, determine an actual legal deadline, make an election, file a return or calculate final tax."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

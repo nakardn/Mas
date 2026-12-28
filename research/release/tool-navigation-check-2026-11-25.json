@@ -1,0 +1,2627 @@
+{
+  "checked": "2026-11-25",
+  "scope": "Local Chrome navigation, selected form and investment screens, focus and requested scroll targets for all ordinance tool-directory routes. Representative real clicks additionally verify on-screen focus. This audit covers navigation.",
+  "routes": 369,
+  "specificDestinations": 366,
+  "viewports": [
+    {
+      "viewport": {
+        "width": 500,
+        "height": 805
+      },
+      "salaryVisible": true,
+      "salaryPreserved": true,
+      "hash": "#salary",
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 1424,
+        "height": 865
+      },
+      "salaryVisible": true,
+      "salaryPreserved": true,
+      "hash": "#salary",
+      "errors": []
+    }
+  ],
+  "groups": {
+    "salary": 11,
+    "year-end": 308,
+    "investments": 37,
+    "forms": 11,
+    "learn": 2
+  },
+  "errors": [],
+  "verifiedFinderClicks": [
+    "investments/rent/foreign",
+    "investments/capital/exit",
+    "investments/reit/fund",
+    "forms/notices"
+  ],
+  "destinations": [
+    {
+      "route": "salary",
+      "title": "Your monthly payslip",
+      "focus": "salaryTitle",
+      "target": "panel-salary",
+      "hasSpecific": false
+    },
+    {
+      "route": "year-end",
+      "title": "Your year-end checklist",
+      "focus": "yearTitle",
+      "target": "panel-year-end",
+      "hasSpecific": false
+    },
+    {
+      "route": "year-end/reconcile",
+      "title": "Bring annual evidence together",
+      "focus": "reconcileTitle",
+      "target": "reconcileWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/points",
+      "title": "Build your credit points",
+      "focus": "pointsTitle",
+      "target": "pointsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/pension",
+      "title": "Pension deposits: deductions &amp; credits",
+      "focus": "pensionTitle",
+      "target": "pensionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/arrears",
+      "title": "Back pay, pension arrears and unused vacation",
+      "focus": "arrearsTitle",
+      "target": "arrearsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/severance",
+      "title": "Leaving a job: severance &amp; allocation",
+      "focus": "severanceTitle",
+      "target": "severanceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/retirement",
+      "title": "Retirement pension exemption",
+      "focus": "retirementTitle",
+      "target": "retirementWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/disability",
+      "title": "An approved disability exemption period",
+      "focus": "disabilityTitle",
+      "target": "disabilityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/care",
+      "title": "Institutional care &amp; child disability relief",
+      "focus": "careTitle",
+      "target": "careWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/locality",
+      "title": "Locality residence credit",
+      "focus": "workReliefTitle",
+      "target": "workReliefWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/interest",
+      "title": "Bank interest relief",
+      "focus": "depositTitle",
+      "target": "invest-interest",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/donations",
+      "title": "Annual salary estimate &amp; donations",
+      "focus": "donationWorksheet",
+      "target": "donationWorksheet",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/youth",
+      "title": "Income tax and insurance for working teens",
+      "focus": "youthSalaryTitle",
+      "target": "youthSalaryWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/youth/filing",
+      "title": "Annual filing threshold for a minor",
+      "focus": "youthFilingTitle",
+      "target": "youthFilingTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/election-pay",
+      "title": "Tax on temporary election work",
+      "focus": "electionPayTitle",
+      "target": "electionPayWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/coordination",
+      "title": "Tax coordination and payroll withholding",
+      "focus": "salaryCoordinationTitle",
+      "target": "salaryCoordinationWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/request",
+      "title": "Capital-statement deadlines and Form 1219 totals",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/bonus",
+      "title": "Bonus pay: follow the irregular-salary comparison",
+      "focus": "bonusPayTitle",
+      "target": "bonusPayWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/refund",
+      "title": "Refund and salary filing checks",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-worker/credit",
+      "title": "Foreign-worker credits: points, months and remaining tax",
+      "focus": "foreignWorkerCreditTitle",
+      "target": "foreignWorkerCreditWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-stay",
+      "title": "Lodging and meals for foreign experts and visiting lecturers",
+      "focus": "foreignStayTitle",
+      "target": "foreignStayWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-stay/specialists",
+      "title": "The 25% income-tax component for foreign athletes and journalists",
+      "focus": "specialistStayTitle",
+      "target": "specialistStayWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/seafarer",
+      "title": "Seafarer deduction for voyage days",
+      "focus": "seafarerTitle",
+      "target": "seafarerWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/resource-levy",
+      "title": "Natural-resource levy payments and refunds",
+      "focus": "resourceLevyTitle",
+      "target": "resourceLevyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/advance-order/rates",
+      "title": "The 2026 fixed-amount advance order",
+      "focus": "advanceOrderTitle",
+      "target": "advanceOrderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/early-payment/relief",
+      "title": "Earlier payment: selected interest/indexation relief",
+      "focus": "earlyReliefTitle",
+      "target": "earlyReliefWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/advance-discount-history",
+      "title": "Historical early advance-payment discount",
+      "focus": "advanceDiscountHistoryTitle",
+      "target": "advanceDiscountHistory",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/charter-exemption",
+      "title": "Aircraft and vessel charter exemption",
+      "focus": "charterExemptionTitle",
+      "target": "charterExemptionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/debt-indexation",
+      "title": "Debt indexation and shareholder ceiling",
+      "focus": "debtIndexationTitle",
+      "target": "debtIndexationWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/court/file",
+      "title": "Tax appeal: actual court file, hearing and access directions",
+      "focus": "courtRulingTitle",
+      "target": "courtRulingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure",
+      "title": "Tax appeal dates and District Court fee",
+      "focus": "appealProcedureTitle",
+      "target": "appealProcedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure/payment",
+      "title": "Tax payment after an assessment or judgment",
+      "focus": "assessmentPaymentTitle",
+      "target": "assessmentPaymentTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure/judgment-refund",
+      "title": "Refund awarded in a tax judgment",
+      "focus": "judgmentRefundTitle",
+      "target": "judgmentRefundTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure/return-payment",
+      "title": "Tax payment with an annual return",
+      "focus": "returnPaymentTitle",
+      "target": "returnPaymentTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure/interest",
+      "title": "Interest and indexation periods after an appeal or payment deferral",
+      "focus": "assessmentInterestTitle",
+      "target": "assessmentInterestTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure/excess",
+      "title": "Interest on a late excess-expense advance",
+      "focus": "excessExpenseInterestTitle",
+      "target": "excessExpenseInterestTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure/late-advance",
+      "title": "Late advance payment calendar",
+      "focus": "lateAdvanceTitle",
+      "target": "lateAdvanceTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure/business-start-charge",
+      "title": "Advance charges after a missing business notice",
+      "focus": "unreportedBusinessAdvanceTitle",
+      "target": "unreportedBusinessAdvanceTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/appeal-procedure/charge-notice",
+      "title": "Charge notice payment calendar",
+      "focus": "chargeNoticeTitle",
+      "target": "chargeNoticeTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/ruling-fee",
+      "title": "Advance tax ruling: fee rules and vouchers",
+      "focus": "rulingFeeTitle",
+      "target": "rulingFeeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/court/evidence",
+      "title": "Tax appeal: books, issues and three evidence questions",
+      "focus": "courtRulingTitle",
+      "target": "courtRulingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/court/decision",
+      "title": "Tax judgment: actual disposition, notice and further appeal",
+      "focus": "courtRulingTitle",
+      "target": "courtRulingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/court/reliance",
+      "title": "Issued ruling: conditions, performance and changed facts",
+      "focus": "courtRulingTitle",
+      "target": "courtRulingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/notices/signature",
+      "title": "Notice signature, actual issuer and appearance demands",
+      "focus": "noticeServiceTitle",
+      "target": "noticeServiceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/notices/delivery",
+      "title": "Registered-post dates and delivery evidence",
+      "focus": "noticeServiceTitle",
+      "target": "noticeServiceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/notices/defects",
+      "title": "Document errors: substance and service conditions",
+      "focus": "noticeServiceTitle",
+      "target": "noticeServiceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/notices",
+      "title": "Official address-update and representation services",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/special-period",
+      "title": "Special-period application and annual-return services",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special-period/application",
+      "title": "Special tax period: prepare the actual Form2604 request",
+      "focus": "specialPeriodTitle",
+      "target": "specialPeriodWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special-period/decision",
+      "title": "Special tax period: actual decision and conditions",
+      "focus": "specialPeriodTitle",
+      "target": "specialPeriodWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special-period/changes",
+      "title": "Special tax period: changes and cancellation evidence",
+      "focus": "specialPeriodTitle",
+      "target": "specialPeriodWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital-character/character",
+      "title": "Before capital gains: character and ordinary-income priority",
+      "focus": "capitalCharacterTitle",
+      "target": "capitalCharacterWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital-character/source",
+      "title": "Capital gains: residence and Israeli-source connections",
+      "focus": "capitalCharacterTitle",
+      "target": "capitalCharacterWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital-character/policy",
+      "title": "Life policy: selected receipt-minus-premiums reference",
+      "focus": "capitalCharacterTitle",
+      "target": "capitalCharacterWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/micro-rules/conditions",
+      "title": "Micro-business:deduction conditions and current/related-employer income",
+      "focus": "microEligibilityTitle",
+      "target": "microEligibilityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/micro-rules/history",
+      "title": "Micro-business:actual deduction history and re-entry restriction",
+      "focus": "microEligibilityTitle",
+      "target": "microEligibilityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/micro-rules/advances",
+      "title": "Micro-business:actual advance exemption,demand and paid records",
+      "focus": "microEligibilityTitle",
+      "target": "microEligibilityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/closely-held/control",
+      "title": "Closely held company: counted-group control and option snapshots",
+      "focus": "closelyTitle",
+      "target": "closelyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/closely-held/exclusions",
+      "title": "Closely held company:80%subsidiary and public-interest components",
+      "focus": "closelyTitle",
+      "target": "closelyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/newcomer-reporting/cohort",
+      "title": "New residents: foreign income and asset reporting across the2026cohort",
+      "focus": "newcomerTitle",
+      "target": "newcomerWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/newcomer-earned-income",
+      "title": "New residents: temporary exemption for income earned in Israel",
+      "focus": "newcomerEarnedWorkspace",
+      "target": "newcomerEarnedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/newcomer-reporting/company",
+      "title": "Newcomer-managed foreign company: actual131/135demand preparation",
+      "focus": "newcomerTitle",
+      "target": "newcomerWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/filing-duties/business",
+      "title": "Business start or change notice dates",
+      "focus": "filingDutiesTitle",
+      "target": "filingDutiesWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/business-omission",
+      "title": "Business notice and first annual return dates",
+      "focus": "rightsBusinessOmissionTitle",
+      "target": "rightsBusinessOmissionTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/attendance-order",
+      "title": "Tax office attendance demands",
+      "focus": "rightsAttendanceOrderTitle",
+      "target": "rightsAttendanceOrderTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/income-fine-indexation",
+      "title": "Inflation adjustment for an income-based fine",
+      "focus": "rightsIncomeFineTitle",
+      "target": "rightsIncomeFineTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/compounding-amount",
+      "title": "Compounding and third-party payment amounts",
+      "focus": "rightsCompoundingTitle",
+      "target": "rightsCompoundingTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/income-evidence",
+      "title": "Spending and wealth comparisons",
+      "focus": "rightsIncomeEvidenceTitle",
+      "target": "rightsIncomeEvidenceTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/prosecution-time",
+      "title": "Prosecution time references",
+      "focus": "rightsProsecutionTimeTitle",
+      "target": "rightsProsecutionTimeTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/bookkeeping-restrictions",
+      "title": "Deductions and losses after a bookkeeping finding",
+      "focus": "rightsBookkeepingTitle",
+      "target": "rightsBookkeepingTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/tax-rounding",
+      "title": "Round a final income-tax debt or refund",
+      "focus": "rightsTaxRoundingTitle",
+      "target": "rightsTaxRoundingTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/tax-bail",
+      "title": "Tax investigation bail dates",
+      "focus": "rightsTaxBailTitle",
+      "target": "rightsTaxBailTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/administrative-fine",
+      "title": "Administrative income tax fine amounts and dates",
+      "focus": "rightsAdministrativeFineTitle",
+      "target": "rightsAdministrativeFineTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/filing-duties/preparer",
+      "title": "Paid assistance: the helper’s declaration on the document",
+      "focus": "filingDutiesTitle",
+      "target": "filingDutiesWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/filing-duties/signing",
+      "title": "Signing: contents, actual authority and registered spouse",
+      "focus": "filingDutiesTitle",
+      "target": "filingDutiesWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/real-estate-replacement/exchange",
+      "title": "Property replacement: historical27A carryover and additional-right basis",
+      "focus": "replacementTitle",
+      "target": "replacementWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/real-estate-replacement/redevelopment",
+      "title": "Redevelopment other unit: covered27A depreciation basis",
+      "focus": "replacementTitle",
+      "target": "replacementWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/locality-restriction",
+      "title": "Locality relief: separate earned income, passive interest and11C",
+      "focus": "localityRestrictionTitle",
+      "target": "localityRestrictionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/holiday-reporting/statutory",
+      "title": "Holiday reporting: follow the statutory day count",
+      "focus": "holidayTitle",
+      "target": "holidayWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/holiday-reporting/published",
+      "title": "Reporting dates: 2026 and 2027 Tax Authority schedules",
+      "focus": "holidayTitle",
+      "target": "holidayWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/mutual-fund/expenses",
+      "title": "Mutual fund expenses: reproduce the official allocation example",
+      "focus": "mutualTitle",
+      "target": "mutualWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/mutual-fund/tax",
+      "title": "Mutual fund income: selected fund-level tax components",
+      "focus": "mutualTitle",
+      "target": "mutualWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/mutual-fund/advance",
+      "title": "Mutual fund monthly advance: tax less certified withholding",
+      "focus": "mutualTitle",
+      "target": "mutualWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/mutual-fund/foreign",
+      "title": "Foreign-holder mutual fund: actual exemption categories",
+      "focus": "mutualTitle",
+      "target": "mutualWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cooperative-rebate",
+      "title": "A cooperative’s annual member-rebate deduction",
+      "focus": "cooperativeRebateTitle",
+      "target": "cooperativeRebateWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/tax-procedure-expenses",
+      "title": "Tax return, assessment and appeal expenses",
+      "focus": "taxProcedureExpenseTitle",
+      "target": "taxProcedureExpenseWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/business-bad-debt",
+      "title": "Business bad debts and later collections",
+      "focus": "businessBadDebtTitle",
+      "target": "businessBadDebtWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/business-rent",
+      "title": "Business rent and withholding",
+      "focus": "businessRentTitle",
+      "target": "businessRentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/financing-refund",
+      "title": "Loan interest and tax refund interest",
+      "focus": "financingRefundTitle",
+      "target": "financingRefundWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/fund-entity/cooperative",
+      "title": "Cooperative tax: membership, eligible income and turnover cap",
+      "focus": "fundEntityTitle",
+      "target": "fundEntityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/fund-entity/restoration",
+      "title": "Cooperative distribution: restore the original tax reduction",
+      "focus": "fundEntityTitle",
+      "target": "fundEntityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/fund-entity/rental",
+      "title": "Provident-fund buildings: selected rental-business tax",
+      "focus": "fundEntityTitle",
+      "target": "fundEntityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/area-source/direct",
+      "title": "Direct area income: source and matched tax credit",
+      "focus": "areaSourceTitle",
+      "target": "areaSourceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/area-source/member",
+      "title": "Area entity: profit-right attribution and tax share",
+      "focus": "areaSourceTitle",
+      "target": "areaSourceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/area-source/dividend",
+      "title": "Area entity: later dividends from already-taxed profits",
+      "focus": "areaSourceTitle",
+      "target": "areaSourceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/area-source/export",
+      "title": "Export production: sale, foreign act and profit source",
+      "focus": "areaSourceTitle",
+      "target": "areaSourceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/insurer/general",
+      "title": "General insurance: receipts, reserves and actual claims",
+      "focus": "insurerTitle",
+      "target": "insurerWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/insurer/life",
+      "title": "Life insurance: actuarial reserves and profit",
+      "focus": "insurerTitle",
+      "target": "insurerWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/insurer/acquisition",
+      "title": "Life-policy acquisition: book-to-tax timing",
+      "focus": "insurerTitle",
+      "target": "insurerWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/insurer/foreign-life",
+      "title": "Life insurance abroad: compare investment-income bases",
+      "focus": "insurerTitle",
+      "target": "insurerWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/insurer/nonresident",
+      "title": "Nonresident insurer: premiums to deemed profit",
+      "focus": "insurerTitle",
+      "target": "insurerWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/indexation/scope",
+      "title": "Which amounts does the tax freeze cover?",
+      "focus": "indexationTitle",
+      "target": "indexationWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/indexation/rounding",
+      "title": "Rounding rules: compare exact half-way boundaries",
+      "focus": "indexationTitle",
+      "target": "indexationWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/indexation/ordinary",
+      "title": "Ordinary indexation: preserve the unrounded base",
+      "focus": "indexationTitle",
+      "target": "indexationWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/indexation/freeze",
+      "title": "Freeze and hypothetical2028restart: trace each year",
+      "focus": "indexationTitle",
+      "target": "indexationWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/indexation/allowance",
+      "title": "Allowance-point agreement: selected2026freeze",
+      "focus": "indexationTitle",
+      "target": "indexationWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/investment-relief/withholding",
+      "title": "Interest/dividend withholding: actual certificate ledger",
+      "focus": "investmentReliefTitle",
+      "target": "investmentReliefWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/investment-relief/dividend",
+      "title": "Foreign-company dividend relief: proportion, rate and income trace",
+      "focus": "investmentReliefTitle",
+      "target": "investmentReliefWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/investment-relief/refund",
+      "title": "Nonresident refund power: paid-tax and foreign-allowance comparison",
+      "focus": "investmentReliefTitle",
+      "target": "investmentReliefWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/nonresident/payment",
+      "title": "Nonresident payment: withholding and gross-up",
+      "focus": "nonresidentTitle",
+      "target": "nonresidentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/nonresident/credit",
+      "title": "Nonresident recipient: reconcile actual withholding credit",
+      "focus": "nonresidentTitle",
+      "target": "nonresidentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/nonresident/remittance",
+      "title": "Nonresident withholding: remittance, reports and certificate",
+      "focus": "nonresidentTitle",
+      "target": "nonresidentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/nonresident/assessment",
+      "title": "Nonresident withholding: assessment and objection dates",
+      "focus": "nonresidentTitle",
+      "target": "nonresidentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/nonresident/inspection",
+      "title": "Withholding inspection and inquiry evidence",
+      "focus": "nonresidentTitle",
+      "target": "nonresidentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/company-income-direction",
+      "title": "Foreign-managed company income decision",
+      "focus": "companyIncomeDirectionTitle",
+      "target": "companyIncomeDirection",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deemed/snapshot",
+      "title": "Deemed dividends: statutory accumulated-profit snapshot",
+      "focus": "deemedTitle",
+      "target": "deemedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deemed/envelope",
+      "title": "Deemed distribution: numerical limits and cohorts",
+      "focus": "deemedTitle",
+      "target": "deemedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deemed/committee",
+      "title": "Deemed dividends: consultation and hearing",
+      "focus": "deemedTitle",
+      "target": "deemedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deemed/chain",
+      "title": "Trace a directed deemed dividend through owners",
+      "focus": "deemedTitle",
+      "target": "deemedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deemed/debt",
+      "title": "Unpaid deemed-dividend tax and the original company",
+      "focus": "deemedTitle",
+      "target": "deemedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deemed/later",
+      "title": "Later distributions of already taxed profit cohorts",
+      "focus": "deemedTitle",
+      "target": "deemedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deemed/assessment",
+      "title": "Deemed-dividend assessment dates",
+      "focus": "deemedTitle",
+      "target": "deemedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deemed/sale",
+      "title": "Share sales before distribution of deemed dividends",
+      "focus": "deemedTitle",
+      "target": "deemedWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/corporate/ordinary",
+      "title": "Ordinary company tax: reconcile accounting profit",
+      "focus": "corporateComponentTitle",
+      "target": "corporateComponentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/corporate/foreign-dividends",
+      "title": "Corporate foreign dividends: direct baskets and indirect gross-up",
+      "focus": "corporateComponentTitle",
+      "target": "corporateComponentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/corporate/domestic-foreign-profit",
+      "title": "Dividends from Israeli-taxed foreign profits",
+      "focus": "corporateComponentTitle",
+      "target": "corporateComponentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/corporate/foreign-source",
+      "title": "Corporate foreign-source tax credit ceiling",
+      "focus": "corporateComponentTitle",
+      "target": "corporateComponentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-maintenance",
+      "title": "Maintenance under a foreign judgment: monthly deduction",
+      "focus": "maintenanceTitle",
+      "target": "maintenanceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/advance-basis/determining",
+      "title": "Disputed determining-year tax: which basis?",
+      "focus": "basisTitle",
+      "target": "basisWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/advance-basis/revision",
+      "title": "Change advances: four distinct section 180 branches",
+      "focus": "basisTitle",
+      "target": "basisWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/advance-basis/new-taxpayer",
+      "title": "First estimated-tax advances and declarations",
+      "focus": "basisTitle",
+      "target": "basisWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/advance-basis/exposure",
+      "title": "Excessive advance reduction: exposed principal",
+      "focus": "basisTitle",
+      "target": "basisWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/excess/expense",
+      "title": "Excess expenses, advances and actual reports",
+      "focus": "excessTitle",
+      "target": "excessWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/excess/cohorts",
+      "title": "Paid excess advances: principal and indexed credits",
+      "focus": "excessTitle",
+      "target": "excessWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/excess/penalty",
+      "title": "Improper advance offset: triple-penalty reference",
+      "focus": "excessTitle",
+      "target": "excessWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/excess-expenses",
+      "title": "Excess-expense forms and payment records",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/guardian",
+      "title": "Property managed for another person",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/agency",
+      "title": "Income through a nonresident’s representative",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/shipping",
+      "title": "Shipmaster and nonresident shipping",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/control",
+      "title": "Controlled resident with reduced normal profit",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/estimate",
+      "title": "Officer-determined turnover percentage",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/limits",
+      "title": "Foreign-to-foreign transactions and broker limits",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/retail",
+      "title": "Foreign-produced goods: retail-profit request",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/officer",
+      "title": "Manager or principal officer of an incorporated body",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/receipts",
+      "title": "Income received for another person",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/representative/funds",
+      "title": "Funds for another person’s tax and payment evidence",
+      "focus": "repTitle",
+      "target": "repWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/projects/contract",
+      "title": "Long customer projects: progress and estimated result",
+      "focus": "projectTitle",
+      "target": "projectWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/projects/building",
+      "title": "Owner-built sale building: readiness and area costs",
+      "focus": "projectTitle",
+      "target": "projectWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/projects/allocation",
+      "title": "Construction: head-office and interest allocation",
+      "focus": "projectTitle",
+      "target": "projectWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/business",
+      "title": "Business asset and loss schedules",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/interest/indexation",
+      "title": "Interest and CPI linkage",
+      "focus": "depositIndexationTitle",
+      "target": "depositIndexation",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/interest/legacy-exemption",
+      "title": "Historical CPI-linked deposit exemption",
+      "focus": "legacyDepositTitle",
+      "target": "legacyDepositExemption",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/interest/residency",
+      "title": "Foreign-currency deposits and residency",
+      "focus": "depositResidencyTitle",
+      "target": "depositResidency",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/state-loans",
+      "title": "State-loan interest exemptions",
+      "focus": "invest-state-loans",
+      "target": "invest-state-loans",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/water-sales",
+      "title": "Water-sale income exemption",
+      "focus": "waterSalesTitle",
+      "target": "waterSalesWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/replanting",
+      "title": "Replanting expenses and agricultural income",
+      "focus": "replantingTitle",
+      "target": "replantingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/equipment",
+      "title": "Tax registry connections and equipment hire-purchase",
+      "focus": "section20EquipmentTitle",
+      "target": "section20EquipmentWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/initial-device",
+      "title": "Initial deduction for registers, terminals and ticket machines",
+      "focus": "initialDeviceTitle",
+      "target": "initialDeviceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/area-worker-credit",
+      "title": "Area-resident payroll credit checks",
+      "focus": "areaWorkerCreditTitle",
+      "target": "areaWorkerCreditWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/savings-plan-authority",
+      "title": "Savings-plan tax and the institutional rate ceiling",
+      "focus": "savingsPlanAuthorityTitle",
+      "target": "savingsPlanAuthorityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/leasehold/protected",
+      "title": "Protected premises: evacuation payments and infrastructure costs",
+      "focus": "protectedTenancyTitle",
+      "target": "protectedTenancyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/leasehold/payments",
+      "title": "Lease payments and investments: the return-of-value agreement",
+      "focus": "leasePaymentsTitle",
+      "target": "leasePaymentsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/leasehold/adaptation",
+      "title": "Adapting leased premises: annual deduction and tenant exit",
+      "focus": "leaseholdAdaptationTitle",
+      "target": "leaseholdAdaptationWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/depreciation/annual",
+      "title": "Depreciation: asset cost and unused allowance",
+      "focus": "depTitle",
+      "target": "depWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/depreciation/replacement",
+      "title": "Replacement machinery and capital-loss coordination",
+      "focus": "depTitle",
+      "target": "depWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/depreciation/continuity",
+      "title": "Depreciation across ownership changes",
+      "focus": "depTitle",
+      "target": "depWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/research/timing",
+      "title": "Approved research cost timing",
+      "focus": "researchTitle",
+      "target": "researchWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/research/combined",
+      "title": "Research deductions, donations and advances",
+      "focus": "researchTitle",
+      "target": "researchWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/research-funding",
+      "title": "Research approval and funding evidence",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/pension-transfer",
+      "title": "Pension savings after separation",
+      "focus": "pensionTransferTitle",
+      "target": "pensionTransferWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/pension-transfer/severance",
+      "title": "Severance election after separation",
+      "focus": "pensionSeveranceTitle",
+      "target": "pensionSeveranceElection",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/pension-transfer",
+      "title": "Pension-transfer forms and evidence",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special-rates/key",
+      "title": "Key money: conditional maximum rate",
+      "focus": "specialRateTitle",
+      "target": "specialRateWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special-rates/creator",
+      "title": "Inventor / creator income ceiling",
+      "focus": "specialRateTitle",
+      "target": "specialRateWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special-rates/death",
+      "title": "Income received after death",
+      "focus": "specialRateTitle",
+      "target": "specialRateWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/timing/rent",
+      "title": "Advance rent and later-expense timing",
+      "focus": "incomeTimingTitle",
+      "target": "incomeTimingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/timing/fx",
+      "title": "Exchange income: accrual before cash",
+      "focus": "incomeTimingTitle",
+      "target": "incomeTimingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-credit/restriction",
+      "title": "Controlled-loss foreign-credit reconciliation",
+      "focus": "creditRestrictionTitle",
+      "target": "creditRestrictionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-losses",
+      "title": "Foreign passive &amp; business loss ledger",
+      "focus": "foreignLossTitle",
+      "target": "foreignLossWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/retired-income/other",
+      "title": "Other pension and annuity exemption",
+      "focus": "retiredIncomeTitle",
+      "target": "retiredIncomeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-social",
+      "title": "Foreign social insurance and compensation",
+      "focus": "foreignSocialTitle",
+      "target": "foreignSocialWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/retired-income/foreign",
+      "title": "Foreign-pension tax ceiling",
+      "focus": "retiredIncomeTitle",
+      "target": "retiredIncomeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/retired-income/rent",
+      "title": "Former-business rent exemption",
+      "focus": "retiredIncomeTitle",
+      "target": "retiredIncomeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/prizes",
+      "title": "Prize income &amp; the exemption taper",
+      "focus": "prizeTitle",
+      "target": "prizeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/employer-deposits",
+      "title": "Employer deposits &amp; income protection",
+      "focus": "contribTitle",
+      "target": "contribWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/study-fund-withdrawal",
+      "title": "Study-fund withdrawals and withholding",
+      "focus": "studyFundTitle",
+      "target": "studyFundWithdrawal",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/loans",
+      "title": "Employer-loan noncash benefit",
+      "focus": "loanTitle",
+      "target": "loanWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/basis",
+      "title": "Restructuring: share-basis adjustment",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/loss",
+      "title": "Merger: old-loss annual limits",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/withholding-credit",
+      "title": "Credit for tax already withheld",
+      "focus": "withholdingCreditTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/demand",
+      "title": "Information requests: dates and residence period",
+      "focus": "informationDemandTitle",
+      "target": "informationDemandCalendar",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/annual-withholding",
+      "title": "Annual withholding reports 126 and 856",
+      "focus": "annualWithholdingTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/pension/form-158",
+      "title": "Form 158: pension payments for an adult child",
+      "focus": "pensionForm158Title",
+      "target": "pensionForm158",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/pension-advice",
+      "title": "Pension adviser fees and contribution records",
+      "focus": "pensionAdviceTitle",
+      "target": "pensionAdviceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/donations/us",
+      "title": "Israeli tax credit for U.S. donations",
+      "focus": "donationTreatyWorkspace",
+      "target": "donationTreatyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/donations/carry",
+      "title": "Donation carry-forward",
+      "focus": "donationCarryWorkspace",
+      "target": "donationCarryWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/donations/claim",
+      "title": "Claim the donation tax credit",
+      "focus": "donationClaimGuide",
+      "target": "donationClaimGuide",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/family",
+      "title": "Family credits &amp; assessment records",
+      "focus": "familyTitle",
+      "target": "familyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/family/child-income",
+      "title": "Child investment and assigned income",
+      "focus": "familyChildIncomeTitle",
+      "target": "familyChildIncomeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/benefits",
+      "title": "Noncash payslip benefits",
+      "focus": "benefitSettings",
+      "target": "benefitSettings",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/income-types",
+      "title": "Salary and ordinary rent by age",
+      "focus": "salaryIncomeTypesTitle",
+      "target": "salaryIncomeTypes",
+      "hasSpecific": true
+    },
+    {
+      "route": "salary/periods",
+      "title": "Immigrant &amp; service credit periods",
+      "focus": "periodTitle",
+      "target": "periodWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/evacuation",
+      "title": "Locality credit after evacuation",
+      "focus": "localityEvacuationGuide",
+      "target": "localityEvacuationGuide",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/certificate",
+      "title": "Locality residence certificate",
+      "focus": "localityCertificateGuide",
+      "target": "localityCertificateGuide",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/score",
+      "title": "How locality scoring works",
+      "focus": "localityScorePanel",
+      "target": "localityScorePanel",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/tekuma",
+      "title": "Tekuma and ordinary locality credits",
+      "focus": "tekumaCreditPanel",
+      "target": "tekumaCreditPanel",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/mixed-city",
+      "title": "Mixed-city locality credit",
+      "focus": "mixedCityCreditPanel",
+      "target": "mixedCityCreditPanel",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/special-salary",
+      "title": "Special salary credit for security personnel",
+      "focus": "specialSalaryCreditPanel",
+      "target": "specialSalaryCreditPanel",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/eilat",
+      "title": "Eilat resident income-tax credit",
+      "focus": "eilatCreditPanel",
+      "target": "eilatCreditPanel",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/meitar",
+      "title": "Meitar court arrangement",
+      "focus": "meitarCreditPanel",
+      "target": "meitarCreditPanel",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/2003-transition",
+      "title": "2003 locality-credit transition",
+      "focus": "historicLocalityCreditPanel",
+      "target": "historicLocalityCreditPanel",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/work-relief/shift",
+      "title": "Verified shift-work credit",
+      "focus": "workReliefTitle",
+      "target": "workReliefWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/dividends/holding-period",
+      "title": "Check the ordinary dividend rate",
+      "focus": "dividendHoldingTitle",
+      "target": "dividendHoldingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/dividends",
+      "title": "Dividends &amp; mutual-fund distributions",
+      "focus": "dividendTitle",
+      "target": "invest-dividends",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/dividends/preferred-history",
+      "title": "Historical preferred-income dividends",
+      "focus": "preferredDividendTitle",
+      "target": "preferredDividendWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/losses",
+      "title": "Capital-loss allocation ledger",
+      "focus": "capitalLossTitle",
+      "target": "invest-losses",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/equity",
+      "title": "Employee shares &amp; options",
+      "focus": "equityTitle",
+      "target": "invest-equity",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/equity/spreading",
+      "title": "Spreading employee share and option income",
+      "focus": "equitySpreading",
+      "target": "equitySpreading",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/fx",
+      "title": "Security gain versus currency effect",
+      "focus": "invest-fx",
+      "target": "invest-fx",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/surcharge",
+      "title": "Additional tax layers",
+      "focus": "invest-surcharge",
+      "target": "invest-surcharge",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/rent/compare",
+      "title": "Compare domestic rental plans",
+      "focus": "rental-compare",
+      "target": "rental-compare",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/rent/domestic",
+      "title": "Domestic rental: 10% component",
+      "focus": "rentalDomesticForm",
+      "target": "rental-domestic",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/rent/exemption",
+      "title": "Residential rent: monthly exemption",
+      "focus": "rentalExemptionForm",
+      "target": "rental-exemption",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/rent/foreign",
+      "title": "Foreign rent: 15% or ordinary tax",
+      "focus": "rentalForeignForm",
+      "target": "rental-foreign",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/reit/share-loss",
+      "title": "REIT share-sale loss",
+      "focus": "reitTopic",
+      "target": "reitTopic",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/reit/investor",
+      "title": "REIT investor distributions",
+      "focus": "reitTopic",
+      "target": "reitTopic",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/reit/fund",
+      "title": "REIT fund conditions",
+      "focus": "reitTopic",
+      "target": "reitTopic",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/reit/transfer",
+      "title": "REIT property transfers and purchase tax",
+      "focus": "reitTopic",
+      "target": "reitTopic",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deductions/records",
+      "title": "How long to keep business books",
+      "focus": "bookkeepingRetentionTitle",
+      "target": "bookkeepingRetention",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deductions/payroll-timing",
+      "title": "Employer payroll expenses and payment year",
+      "focus": "payrollCostTimingTitle",
+      "target": "payrollCostTiming",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deductions/ni",
+      "title": "National Insurance payments and refunds",
+      "focus": "niDeductionTitle",
+      "target": "niDeductionDetails",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/deductions",
+      "title": "Business &amp; personal deductions",
+      "focus": "deductionsTitle",
+      "target": "deductionsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/small-business/ordinary",
+      "title": "Small-business income component",
+      "focus": "smallBusinessTitle",
+      "target": "smallBusinessWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/small-business/report-timing",
+      "title": "Micro-business filing and payment dates",
+      "focus": "microReportTiming",
+      "target": "microReportTiming",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/small-business/asset-sale",
+      "title": "Microbusiness asset sale adjustment",
+      "focus": "microAssetSale",
+      "target": "microAssetSale",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/small-business/compensation-overflow",
+      "title": "Small-business compensation &amp; direct benefits",
+      "focus": "smallBusinessTitle",
+      "target": "smallBusinessWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/company/retained",
+      "title": "Closely held company: retained profits",
+      "focus": "companyTitle",
+      "target": "companyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/company/retained/dividend-withholding",
+      "title": "Intercompany dividend withholding",
+      "focus": "companyIntercompanyDividend",
+      "target": "companyIntercompanyDividend",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/company/retained/dividend-onward",
+      "title": "Alternative onward dividend distributions",
+      "focus": "companyAlternativeDividend",
+      "target": "companyAlternativeDividend",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/company/retained/return-reconciliation",
+      "title": "Retained-profits addition and company return",
+      "focus": "companyReturnReconciliation",
+      "target": "companyReturnReconciliation",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/company/attribution",
+      "title": "Active-owner income attribution",
+      "focus": "companyTitle",
+      "target": "companyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/company/pass-through",
+      "title": "Special company frameworks",
+      "focus": "companyTitle",
+      "target": "companyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/transparent-company",
+      "title": "Transparent-company commencement and records",
+      "focus": "transparentCompanyTitle",
+      "target": "transparentCompanyWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-credit",
+      "title": "Foreign-income tax credit",
+      "focus": "foreignCreditTitle",
+      "target": "foreignCreditWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-credit/payment-date",
+      "title": "Foreign tax payment timing",
+      "focus": "foreignCreditTimingTitle",
+      "target": "foreignCreditTiming",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-credit/special-rate",
+      "title": "Special-rate and exempt foreign income",
+      "focus": "foreignCreditSpecialTitle",
+      "target": "foreignCreditSpecial",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-credit/correction",
+      "title": "Revised foreign-tax credit",
+      "focus": "foreignCreditCorrectionTitle",
+      "target": "foreignCreditCorrection",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-credit/dividend-relief",
+      "title": "Dividend adjustment for double-tax relief",
+      "focus": "foreignCreditDividendTitle",
+      "target": "foreignCreditDividend",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/foreign-credit/conversion",
+      "title": "Foreign-tax conversion to shekels",
+      "focus": "foreignTaxConversionTitle",
+      "target": "foreignTaxConversion",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/recreation",
+      "title": "2024 and 2025 recreation-pay reductions",
+      "focus": "rightsRecreationPayTitle",
+      "target": "rightsRecreationPayTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/representation",
+      "title": "Tax representatives and refund authorisation",
+      "focus": "rightsRefundRepresentationTitle",
+      "target": "rightsRefundRepresentationTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/territory",
+      "title": "Israel–Taiwan employment agreement",
+      "focus": "rightsTaiwanEmploymentTitle",
+      "target": "rightsTaiwanEmploymentTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/estate",
+      "title": "Estate income &amp; heirs",
+      "focus": "estateTitle",
+      "target": "estateWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/advances",
+      "title": "Advances &amp; verified offsets",
+      "focus": "advanceTitle",
+      "target": "advanceWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/family-return",
+      "title": "Filing after a change in marital status",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/adjusted",
+      "title": "File an objection to an income-tax assessment",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/assessment-periods",
+      "title": "Assessment and objection periods",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/reopening",
+      "title": "Reopening an assessment under §147",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/prepare",
+      "title": "Annual return due dates",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure",
+      "title": "Understand a tax document",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/receipt-review",
+      "title": "Review an unrecorded-receipt decision",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/receipt-repeat",
+      "title": "Review a repeat unrecorded-receipt decision",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/receipt-register",
+      "title": "Check a required cash-register tape",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/receipt-institution",
+      "title": "Review an institution’s unrecorded receipts",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/receipt-forfeiture",
+      "title": "Check the amount in a seizure or forfeiture decision",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/assessment",
+      "title": "Review an assessment notice",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/ruling",
+      "title": "Prepare a statutory tax-ruling request",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/withholding",
+      "title": "Withholding assessment and response dates",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/procedure/collection",
+      "title": "A third-party collection notice",
+      "focus": "procedureTitle",
+      "target": "procedureWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "learn/losses/building",
+      "title": "Carry a rental loss forward for one building",
+      "focus": "rentalLossTitle",
+      "target": "rentalLossWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "learn/losses",
+      "title": "Choose a loss-offset route",
+      "focus": "lossTitle",
+      "target": "lossWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms",
+      "title": "Find official forms &amp; services",
+      "focus": "formsTitle",
+      "target": "panel-forms",
+      "hasSpecific": false
+    },
+    {
+      "route": "forms/representation",
+      "title": "Professional representation services",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/residency",
+      "title": "Residency &amp; newcomer services",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/small-business",
+      "title": "Small-business registration services",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "forms/withholding",
+      "title": "Withholding certificates &amp; services",
+      "focus": "formGoal",
+      "target": "panel-forms",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/conversion",
+      "title": "A capital asset becomes business inventory",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/deficiency",
+      "title": "A deficiency, books or withholding penalty",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/revaluation",
+      "title": "A dividend from revaluation reserves",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/institution",
+      "title": "A financial institution’s information penalty",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/newcomer",
+      "title": "A foreign company managed by a qualifying newcomer",
+      "focus": "reportingTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/further",
+      "title": "A further restructuring or merger chain",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/horizontal",
+      "title": "A horizontal demerger",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/advances",
+      "title": "A late or reduced advance payment",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/late",
+      "title": "A late return or missing certificate",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/privilege",
+      "title": "A lawyer-held document and privilege claim",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/provider",
+      "title": "A licensed provider’s activity or no-activity report",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/listed",
+      "title": "A listed-share exchange with deferral",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/swap",
+      "title": "A merger by exchanging shares",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/cash",
+      "title": "A merger with a cash component",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/net",
+      "title": "A minimum net-pay agreement",
+      "focus": "netPayNoticeTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/records",
+      "title": "A missing report, book or receipt",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/fund",
+      "title": "A mutual fund changes tax status",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/allocation",
+      "title": "A partial payment towards tax debt",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/extension",
+      "title": "A payment extension or instalment request",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/position",
+      "title": "A position contrary to published guidance",
+      "focus": "reportingTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/rd",
+      "title": "A qualifying R&amp;D subscription",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/relief",
+      "title": "A regulation, order or claimed tax relief",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/waiver",
+      "title": "A request to reduce interest or a charge",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/merger",
+      "title": "A statutory merger",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/vertical",
+      "title": "A subsidiary demerger",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/opinion",
+      "title": "A written tax opinion",
+      "focus": "reportingTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special/substance",
+      "title": "Actual substance and disputed assessments",
+      "focus": "specialTitle",
+      "target": "specialWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/entity/agricultural",
+      "title": "Agricultural cooperative claiming partnership treatment",
+      "focus": "entityTitle",
+      "target": "entityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/compounding",
+      "title": "An actual compounding request or decision",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/notice",
+      "title": "An assessment or payment notice",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/asset",
+      "title": "An asset transferred for company shares",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/electronic",
+      "title": "An electronic-report administrative charge",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/liquidation",
+      "title": "An entity is liquidating",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/responsibility",
+      "title": "An entity, preparer or representative",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/correction",
+      "title": "An inaccurate report or proposed correction",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/investigation",
+      "title": "An investigation, search or release order",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/historical",
+      "title": "An older asset or listing election",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/ruling-fee/share-exchange",
+      "title": "Check the separate share-exchange amount",
+      "focus": "rulingFeeTitle",
+      "target": "rulingFeeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/ruling-fee/demerger",
+      "title": "Check whether the demerger form asks for a voucher",
+      "focus": "rulingFeeTitle",
+      "target": "rulingFeeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/enforcement",
+      "title": "Collection, attachment, security or restrictions",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/attribution/cfc",
+      "title": "Controlled foreign company · חנ״ז",
+      "focus": "attributionTitle",
+      "target": "attributionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/entity/cooperative",
+      "title": "Cooperative kibbutz",
+      "focus": "entityTitle",
+      "target": "entityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/collection/early",
+      "title": "Early payment and interest relief",
+      "focus": "collectionTitle",
+      "target": "collectionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/entity/renewing-60b",
+      "title": "Elected renewing kibbutz · §60B",
+      "focus": "entityTitle",
+      "target": "entityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/employees",
+      "title": "Employees moving with the business",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/ruling-fee/notice",
+      "title": "File the transfer notice with the assessing officer",
+      "focus": "rulingFeeTitle",
+      "target": "rulingFeeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/accounts",
+      "title": "Financial-account identity and information exchange",
+      "focus": "reportingTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/remuneration",
+      "title": "Financial-institution compensation reporting",
+      "focus": "reportingTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/locality",
+      "title": "First Schedule · former locality list",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/trustform",
+      "title": "First Schedule A · foreign legal forms",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/attribution/professional",
+      "title": "Foreign professional company · חמי״ז",
+      "focus": "attributionTitle",
+      "target": "attributionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/currency",
+      "title": "Foreign-currency income, expenses or tax",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/attribution/foreign",
+      "title": "Foreign-resident or foreign-beneficiary trust",
+      "focus": "attributionTitle",
+      "target": "attributionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/gifts",
+      "title": "Gift, inheritance or an exemption",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special/historical",
+      "title": "Historical accounting-standard provision",
+      "focus": "specialTitle",
+      "target": "specialWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/specialists",
+      "title": "I am a foreign journalist or athlete",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/shipping",
+      "title": "I deal with foreign transport income",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/mutual-agreement",
+      "title": "I need help preparing a tax treaty dispute",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/company-residence",
+      "title": "I need to check a company’s Israeli tax residence",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/holding",
+      "title": "I own holding-company shares",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/nonresident",
+      "title": "I pay or represent a nonresident",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/residence",
+      "title": "I want to check my Israeli tax-residency days",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/overseas",
+      "title": "I work abroad",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/cross-border/source",
+      "title": "I work across borders or for a foreign employer",
+      "focus": "crossBorderTitle",
+      "target": "crossBorderWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special/assignment",
+      "title": "Income assigned to someone else",
+      "focus": "specialTitle",
+      "target": "specialWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special/inventory",
+      "title": "Inventory leaves the business",
+      "focus": "specialTitle",
+      "target": "specialWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/attribution/resident",
+      "title": "Israeli-resident trust and attribution choices",
+      "focus": "attributionTitle",
+      "target": "attributionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/joint",
+      "title": "Joint owners, partners or a sister-company transfer",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/exit",
+      "title": "Leave or return to Israeli residence",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special/group",
+      "title": "Multinational files and CbCr",
+      "focus": "specialTitle",
+      "target": "specialWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/sale",
+      "title": "One ordinary disposal",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/entity/partnership",
+      "title": "Ordinary business partnership",
+      "focus": "entityTitle",
+      "target": "entityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/privacy",
+      "title": "Own, spouse or other tax information",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/forms",
+      "title": "Prescribed forms and financial annex 6111",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special/withdrawal",
+      "title": "Provident-fund withdrawal",
+      "focus": "specialTitle",
+      "target": "specialWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/reporting/books",
+      "title": "Records, partial assessments and objections",
+      "focus": "reportingTitle",
+      "target": "reportingWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/special/pricing",
+      "title": "Related international transactions",
+      "focus": "specialTitle",
+      "target": "specialWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/attribution/relatives",
+      "title": "Relatives trust · נאמנות קרובים",
+      "focus": "attributionTitle",
+      "target": "attributionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/entity/renewing-60a",
+      "title": "Renewing kibbutz · §60A",
+      "focus": "entityTitle",
+      "target": "entityWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/replacement",
+      "title": "Replace a depreciable asset",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/reporting",
+      "title": "Report the disposal and reconcile payments",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/blocked",
+      "title": "Second Schedule · statutory blocked income",
+      "focus": "rightsBlockedIncomeTitle",
+      "target": "rightsBlockedIncomeTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/repo",
+      "title": "Securities repurchase and exposure transfers",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "investments/capital/shares",
+      "title": "Share actions, loans and profit history",
+      "focus": "capitalTopicTitle",
+      "target": "capitalTopicTitle",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/restructuring/upstream",
+      "title": "Shares transferred up to corporate parents",
+      "focus": "restructureTitle",
+      "target": "restructuringWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/withholding",
+      "title": "Tax not deducted or not remitted",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/attribution/will",
+      "title": "Testamentary trust and termination",
+      "focus": "attributionTitle",
+      "target": "attributionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/limitation",
+      "title": "Timing, other proceedings or publication",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/attribution/reporting",
+      "title": "Trust notices, reporting and 2026 cohorts",
+      "focus": "attributionTitle",
+      "target": "attributionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/attribution/basics",
+      "title": "Trust parties and the three events",
+      "focus": "attributionTitle",
+      "target": "attributionWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/ruling-fee/merger",
+      "title": "Use the merger fee rules",
+      "focus": "rulingFeeTitle",
+      "target": "rulingFeeWorkspace",
+      "hasSpecific": true
+    },
+    {
+      "route": "year-end/rights/authority",
+      "title": "Who issued the demand or attendance order?",
+      "focus": "rightsTitle",
+      "target": "rightsWorkspace",
+      "hasSpecific": true
+    }
+  ]
+}

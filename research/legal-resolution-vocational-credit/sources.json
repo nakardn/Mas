@@ -1,0 +1,57 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette2592",
+      "title": "Enacted 2017–2018 budget legislation · Gazette 2592",
+      "path": "research/legal-resolution-vocational-credit/gazette2592.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_366872.pdf",
+      "readScope": "PDF 58–59, printed 272–273, §§87(1)–(2), 89 and 90(1)–(2). PDF 68–73, printed 282–287, §98 on kibbutz taxation, and PDF 104, printed 318, §164 on commencement. PDF 99–101, printed 313–315, §§149–150 on the multiple-home deposit and exemption.",
+      "capture": "Final enacted law from the Knesset. Selected pages visually checked.",
+      "bytes": 1266589,
+      "sha256": "ee05e594217595e70d2771871bb1a28ea8511d0272235d5a2f79b56251a0bcc4"
+    },
+    {
+      "id": "form119",
+      "title": "Tax Authority Form 119 · November 2024 revision",
+      "path": "research/study-credit/form119-service-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc119/he/Service_Pages_Income_tax_annual-report-2024_itc119-2024.pdf",
+      "readScope": "PDF 2, explanations for professional studies and completion-year cohorts.",
+      "capture": "Official service copy retained in the study-credit research.",
+      "bytes": 346435,
+      "sha256": "93f61db652e074df4d738008f09630b3b8892eb87c6ce354e1f6e60ffa9d6bce"
+    },
+    {
+      "id": "multi-home-shatul-2020",
+      "title": "Shatul v Jerusalem Real Estate Tax Director · appeal 28563-05-19",
+      "path": "research/legal-resolution-procedure/multi-home-shatul-2020.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/decision28563-05-19/he/28563-05-19.pdf",
+      "readScope": "PDF 4, paragraphs 19–20 on the Supreme Court decision and invalidation of §9(18ב).",
+      "capture": "Official government-hosted decision dated 31 December 2020. PDF page 4 visually checked.",
+      "bytes": 474168,
+      "sha256": "51f6284935edc17681ac615dc715cdcaa534e2b63f3a050bf956e56eef84089d"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-resolution-procedure/multi-home-gazette-100.png",
+      "bytes": 129117,
+      "sha256": "5b5f1377d52177f77659987e789fe7fea6ed108a8c1a9f22d07aa7423a5324a0"
+    },
+    {
+      "path": "research/legal-resolution-procedure/multi-home-gazette-101.png",
+      "bytes": 122807,
+      "sha256": "4a8e18b8515227cc5961e27a37a18eb2b5edce4f34e560ec340ba0aded641d9a"
+    },
+    {
+      "path": "research/legal-resolution-procedure/multi-home-gazette-104.png",
+      "bytes": 123808,
+      "sha256": "92c1e26080d2bc019c52005f8df333a98e89f54008114f32f6727514a2f60bfa"
+    },
+    {
+      "path": "research/legal-resolution-procedure/multi-home-shatul-04.png",
+      "bytes": 182190,
+      "sha256": "19349a6ff597f2bbe8a04cbf4b9f2380f1a76e975392a6b97d037613d8552b36"
+    }
+  ]
+}

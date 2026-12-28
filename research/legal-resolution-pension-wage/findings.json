@@ -1,0 +1,365 @@
+{
+  "checked": "2026-11-13",
+  "scope": "Selected enactment history for the §47 average-wage cross-reference and Tax Authority published pension contribution thresholds for 2025 and 2026. Also compares the 2025 Form 158 age declaration with §§45A(b1) and 47(b1), and checks §47(c) for the payment split.",
+  "findings": [
+    {
+      "id": "סעיף_47",
+      "number": "47",
+      "capturedTextSha256": "19231c2ba8e1d9d955c2367ff05a0fc393746179209b6e24b9e40f97be8786d3",
+      "snapshotHtmlSha256": "cbe8685a6fdee0489d50314be6538f02f4e6f80c7732e451d14c20a27d403228",
+      "result": "supported",
+      "question": "Which average-wage definition and published annual contribution threshold apply to the preferred pension member reference?",
+      "conclusion": "Amendment 153 enacted §47(a)(8) with a reference to §3(ה3)(2), matching the structured copy and the 2025 Tax Authority booklet. The retained consolidation prints §3(ה3)(3) in §47(a)(8) and places the definition itself in paragraph (2). The later enacted §47 edits reviewed here concern other clauses. The Tax Authority used ₪12,536 a month for the 2025 preferred-member threshold of ₪24,069 and assigned ₪13,316 to specified other rules. Its 2026 table gives ₪13,769 a month and a threshold of ₪26,436. The 2025 return guide explicitly includes ₪24,069 and its mixed-income example subtracts that amount from ₪25,000, leaving ₪931 for the second pool. The published thresholds are ₪0.12 and ₪0.48 below the literal 16% calculations for 2025 and 2026 respectively.",
+      "basis": [
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            10,
+            47
+          ],
+          "reference": "§3(ה3)(2) and §47(a)(7)–(8)",
+          "finding": "The average-wage definition appears under paragraph (2), while the §47 reference in the retained consolidation prints paragraph (3)."
+        },
+        {
+          "sourceId": "amendment153",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "reference": "§4(1), §6 and §7 · Gazette pp. 46–47",
+          "finding": "Enacts the reference to §3(ה3)(2) and the 16% rule. Gives the act a 1 January 2007 commencement and prescribes temporary wage-base percentages for 2007 and 2008."
+        },
+        {
+          "sourceId": "amendment173",
+          "pdfPages": [
+            1,
+            2,
+            3
+          ],
+          "reference": "§2, §5 and §6 · Gazette pp. 294–296",
+          "finding": "Changes the ceiling definition in §3(ה3)(2) and other clauses of §47. The listed §47 edits leave §47(a)(8) intact. The relevant §3 and §47 edits commence on 1 January 2008 and 1 January 2009, respectively."
+        },
+        {
+          "sourceId": "economic-law-2015",
+          "pdfPages": [
+            22
+          ],
+          "reference": "§§13–14 · Gazette p. 238",
+          "finding": "Changes the ceiling multiplier in §3(ה3)(2) and two separate §47 limits from four to two and a half, effective 1 January 2016. The §47(a)(8) cross-reference is outside the listed changes."
+        },
+        {
+          "sourceId": "payroll2025",
+          "pdfPages": [
+            4,
+            5,
+            10
+          ],
+          "reference": "Average-wage explanation and pension table",
+          "finding": "Distinguishes insurance contributions and benefits and states which figure applies to the preferred-member reference."
+        },
+        {
+          "sourceId": "payroll2026",
+          "pdfPages": [
+            12
+          ],
+          "reference": "Pension and training-fund table",
+          "finding": "Publishes the 2026 average wage and preferred-member annual reference."
+        },
+        {
+          "sourceId": "annual-guide2025",
+          "pdfPages": [
+            63,
+            64
+          ],
+          "reference": "Form 1301 guide · deduction route B and mixed-income example C",
+          "finding": "The guide uses an inclusive ₪24,069 threshold for 2025 and subtracts exactly ₪24,069 in its mixed-income example. This establishes the published 2025 guidance at equality."
+        }
+      ],
+      "temporalLimits": [
+        "The special wage-base percentages in Amendment 153 are 90% for 2007 and 95% for 2008. The 2025 and 2026 figures come from their own annual publications.",
+        "The 2025 split is documented for that tax year. The separately published 2026 table supplies its own amounts."
+      ],
+      "remaining": [
+        "A binding exact-amount rounding rule and how actual assessments treat amounts between the published threshold and the literal 16% calculation remain open. An exhaustive later-correction search and individual contribution eligibility remain open."
+      ],
+      "sources": [
+        "ordinance",
+        "amendment153",
+        "amendment173",
+        "economic-law-2015",
+        "payroll2025",
+        "payroll2026",
+        "annual-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_45א",
+      "number": "45א",
+      "capturedTextSha256": "c3e09cdfdd44c715ae8ca0a8371493b92e0ccf61928aa64103000c349c549e1c",
+      "snapshotHtmlSha256": "049ce94973405ac56a3a9c2473417760fd30b34e041aed10078eab090a7a4e27",
+      "result": "conflicting",
+      "scope": "2025 parent claim for payments made for an adult child under §45A(b1) or §47(b1).",
+      "question": "What own-contribution minimum does the parent have to declare on 2025 Form 158?",
+      "conclusion": "Both printable and accessible versions of 2025 Form 158 print an inclusive ₪25,567 minimum for contributions paid for the parent, excluding payments for children. The 2025 return guide expressly gives ₪24,069 or more for preferred-member status, and the payroll booklet identifies the lower wage base for §47(a)(7). The printed form amount is consistent with rounding 16% of twelve months at the separate ₪13,316 wage to whole shekels. The form supplies no calculation of that amount. Instruction 08/2026 for processing 2025 returns confirms the general ₪24,069 figure in Annex A. It provides no separate Form 158 correction. The form and the general guidance disagree for own contributions from ₪24,069 up to but below ₪25,567.",
+      "basis": [
+        {
+          "sourceId": "form158-2025",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Parent and child declarations",
+          "finding": "The parent declares the own threshold and lists payments made for the child. The child requests the transfer to a named parent and declares that neither the child nor their spouse used any of the listed amounts. Original annual certificates must be attached."
+        },
+        {
+          "sourceId": "form158-print-2025",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Printable parent and child declarations",
+          "finding": "The printable form also shows ₪25,567 in both the introduction and the signed parent declaration. The child’s declaration and original certificate requirement appear on the same page."
+        },
+        {
+          "sourceId": "annual-guide2025",
+          "pdfPages": [
+            63,
+            64
+          ],
+          "reference": "Annual return guide · Route B",
+          "finding": "Gives the general inclusive ₪24,069 minimum, describes the adult-child declaration and uses ₪24,069 in the second deduction pool."
+        },
+        {
+          "sourceId": "assessment-2025",
+          "pdfPages": [
+            1,
+            77,
+            78
+          ],
+          "reference": "Instruction 08/2026 · Annex A, item 6(b)",
+          "finding": "The 2025 assessment instructions give ₪24,069 as the inclusive minimum for preferred-member pension deductions. The references to 158/172 elsewhere in the instruction are annual return fields."
+        },
+        {
+          "sourceId": "payroll2025",
+          "pdfPages": [
+            5,
+            10
+          ],
+          "reference": "2025 wage-base explanation and table",
+          "finding": "Assigns ₪12,536 a month to §47(a)(7) and publishes the ₪24,069 annual minimum."
+        },
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            46,
+            47,
+            48
+          ],
+          "reference": "§45A(b1) and §47(a)(7), (b1)",
+          "finding": "Both provisions condition the adult-child branch on preferred membership and an age of 18 or more in the tax year. They distinguish credit from the pension deduction."
+        }
+      ],
+      "temporalLimits": [
+        "Both forms checked are for tax year 2025 and marked December 2025."
+      ],
+      "remaining": [
+        "Confirm how the Tax Authority accepts or corrects the conflicting declaration in the disputed range. Coordinated deduction, credit and payment allocation require further verification."
+      ],
+      "sources": [
+        "form158-2025",
+        "form158-print-2025",
+        "annual-guide2025",
+        "assessment-2025",
+        "payroll2025",
+        "ordinance"
+      ],
+      "checked": "2026-11-14"
+    },
+    {
+      "id": "סעיף_47",
+      "number": "47",
+      "capturedTextSha256": "19231c2ba8e1d9d955c2367ff05a0fc393746179209b6e24b9e40f97be8786d3",
+      "snapshotHtmlSha256": "cbe8685a6fdee0489d50314be6538f02f4e6f80c7732e451d14c20a27d403228",
+      "result": "conflicting",
+      "scope": "2025 parent claim for payments made for an adult child under §45A(b1) or §47(b1).",
+      "question": "What own-contribution minimum does the parent have to declare on 2025 Form 158?",
+      "conclusion": "Both printable and accessible versions of 2025 Form 158 print an inclusive ₪25,567 minimum for contributions paid for the parent, excluding payments for children. The 2025 return guide expressly gives ₪24,069 or more for preferred-member status, and the payroll booklet identifies the lower wage base for §47(a)(7). The printed form amount is consistent with rounding 16% of twelve months at the separate ₪13,316 wage to whole shekels. The form supplies no calculation of that amount. Instruction 08/2026 for processing 2025 returns confirms the general ₪24,069 figure in Annex A. It provides no separate Form 158 correction. The form and the general guidance disagree for own contributions from ₪24,069 up to but below ₪25,567.",
+      "basis": [
+        {
+          "sourceId": "form158-2025",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Parent and child declarations",
+          "finding": "The parent declares the own threshold and lists payments made for the child. The child requests the transfer to a named parent and declares that neither the child nor their spouse used any of the listed amounts. Original annual certificates must be attached."
+        },
+        {
+          "sourceId": "form158-print-2025",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Printable parent and child declarations",
+          "finding": "The printable form also shows ₪25,567 in both the introduction and the signed parent declaration. The child’s declaration and original certificate requirement appear on the same page."
+        },
+        {
+          "sourceId": "annual-guide2025",
+          "pdfPages": [
+            63,
+            64
+          ],
+          "reference": "Annual return guide · Route B",
+          "finding": "Gives the general inclusive ₪24,069 minimum, describes the adult-child declaration and uses ₪24,069 in the second deduction pool."
+        },
+        {
+          "sourceId": "assessment-2025",
+          "pdfPages": [
+            1,
+            77,
+            78
+          ],
+          "reference": "Instruction 08/2026 · Annex A, item 6(b)",
+          "finding": "The 2025 assessment instructions give ₪24,069 as the inclusive minimum for preferred-member pension deductions. The references to 158/172 elsewhere in the instruction are annual return fields."
+        },
+        {
+          "sourceId": "payroll2025",
+          "pdfPages": [
+            5,
+            10
+          ],
+          "reference": "2025 wage-base explanation and table",
+          "finding": "Assigns ₪12,536 a month to §47(a)(7) and publishes the ₪24,069 annual minimum."
+        },
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            46,
+            47,
+            48
+          ],
+          "reference": "§45A(b1) and §47(a)(7), (b1)",
+          "finding": "Both provisions condition the adult-child branch on preferred membership and an age of 18 or more in the tax year. They distinguish credit from the pension deduction."
+        }
+      ],
+      "temporalLimits": [
+        "Both forms checked are for tax year 2025 and marked December 2025."
+      ],
+      "remaining": [
+        "Confirm how the Tax Authority accepts or corrects the conflicting declaration in the disputed range. Coordinated deduction, credit and payment allocation require further verification."
+      ],
+      "sources": [
+        "form158-2025",
+        "form158-print-2025",
+        "annual-guide2025",
+        "assessment-2025",
+        "payroll2025",
+        "ordinance"
+      ],
+      "checked": "2026-11-14"
+    },
+    {
+      "id": "סעיף_45א",
+      "number": "45א",
+      "checked": "2026-11-25",
+      "capturedTextSha256": "c3e09cdfdd44c715ae8ca0a8371493b92e0ccf61928aa64103000c349c549e1c",
+      "snapshotHtmlSha256": "049ce94973405ac56a3a9c2473417760fd30b34e041aed10078eab090a7a4e27",
+      "result": "supported",
+      "scope": "Child age in the relevant tax year and separation of the parent’s and child’s claims on 2025 Form 158.",
+      "question": "Does the year the child turns 18 satisfy the statutory age requirement for the parent credit?",
+      "conclusion": "Both the Ordinance and printable 2025 Form 158 include the year the child turns 18. The 2025 annual guide uses “over 18” wording. Use the statutory 18-or-older condition for the age check. Form 158 separately requires the child and spouse to have left every listed amount unclaimed.",
+      "basis": [
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            46
+          ],
+          "reference": "§45A(b1)",
+          "finding": "The age condition for the child is 18 years or older during the tax year. The conditions of the relevant credit subsection still apply."
+        },
+        {
+          "sourceId": "form158-print-2025",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Parent item 2 and child items 1–2",
+          "finding": "The parent and child declarations use age 18 or older in the tax year. The child confirms that neither the child nor their spouse claimed tax relief for all or any of the listed amounts."
+        },
+        {
+          "sourceId": "annual-guide2025",
+          "pdfPages": [
+            70
+          ],
+          "reference": "2025 Form 1301 guide · adult-child payment explanation",
+          "finding": "The text describes the child as over age 18 and refers taxpayers to Form 158."
+        }
+      ],
+      "temporalLimits": [
+        "The wording comparison refers to the 2025 annual guide and Form 158."
+      ],
+      "remaining": [
+        "The own-contribution threshold discrepancy for 2025 and verification of each payment and remaining relief ceiling are separate matters."
+      ],
+      "sources": [
+        "ordinance",
+        "form158-print-2025",
+        "annual-guide2025"
+      ]
+    },
+    {
+      "id": "סעיף_47",
+      "number": "47",
+      "checked": "2026-11-25",
+      "capturedTextSha256": "19231c2ba8e1d9d955c2367ff05a0fc393746179209b6e24b9e40f97be8786d3",
+      "snapshotHtmlSha256": "cbe8685a6fdee0489d50314be6538f02f4e6f80c7732e451d14c20a27d403228",
+      "result": "supported",
+      "scope": "Child age in the relevant tax year and separation of the parent’s and child’s claims on 2025 Form 158.",
+      "question": "Does the year the child turns 18 qualify on age, and can the pension deduction also be used for a credit?",
+      "conclusion": "Both the Ordinance and printable 2025 Form 158 include the year the child turns 18. The 2025 annual guide uses “over 18” wording. Use the statutory 18-or-older condition for the age check. Section 47(c) excludes the amount used for the deduction from the §45A credit base. Form 158 separately requires the child and spouse to have left every listed amount unclaimed.",
+      "basis": [
+        {
+          "sourceId": "ordinance",
+          "pdfPages": [
+            48
+          ],
+          "reference": "§47(b1) and (c)",
+          "finding": "The preferred-member deduction includes the year the child turns 18. Subsection (c) takes amounts deducted under (b) or (b1) out of the §45A credit base."
+        },
+        {
+          "sourceId": "form158-print-2025",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Parent item 2 and child items 1–2",
+          "finding": "The parent and child declarations use age 18 or older in the tax year. The child confirms that neither the child nor their spouse claimed tax relief for all or any of the listed amounts."
+        },
+        {
+          "sourceId": "annual-guide2025",
+          "pdfPages": [
+            63
+          ],
+          "reference": "2025 Form 1301 guide · adult-child payment explanation",
+          "finding": "The text describes the child as over age 18 and refers taxpayers to Form 158."
+        },
+        {
+          "sourceId": "amendment153",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Amendment 153 §4(3)–(4) · Gazette p. 46",
+          "finding": "The enacted deduction uses age 18 or older during the tax year. It extends the existing rule separating deducted amounts from credit bases to the preferred-member route."
+        }
+      ],
+      "temporalLimits": [
+        "The wording comparison refers to the 2025 annual guide and Form 158."
+      ],
+      "remaining": [
+        "The own-contribution threshold discrepancy for 2025 and verification of each payment and remaining relief ceiling are separate matters."
+      ],
+      "sources": [
+        "ordinance",
+        "form158-print-2025",
+        "annual-guide2025",
+        "amendment153"
+      ]
+    }
+  ]
+}

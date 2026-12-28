@@ -1,0 +1,58 @@
+{
+  "checked": "2026-11-10",
+  "scope": "Selected actual regulations and dated2025administrative corroboration only; not comprehensive legal applicability.",
+  "findings": [
+    {
+      "id": "סעיף_20",
+      "number": "20",
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "question": "What actual implementing rules govern selected tenant and landlord adaptation costs, and does every improvement qualify?",
+      "result": "supported",
+      "conclusion": "The official-hosted1998regulations prescribe a10%tenant annual component with a cost/use-year start, a separate tenant balance at lease termination and vacation less reimbursement, and a10%landlord-own-cost component with rental-income use. The2025Tax Authorityguide corroborates selected tenant/landlord treatment. Circular5/2011section2.5 says its broader improvements concept is not equivalent to adaptation under the regulations; construction of a new building is its explicit counterexample.",
+      "basis": [
+        {
+          "sourceId": "regulations",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Regulations1–6; official-hosted consolidated page",
+          "finding": "Completed-building/tenant/adaptation definitions; <=25year right and relative/control restrictions; tenant10%annual/cost-use start; termination plus vacation and reimbursement; landlord10%rental-use condition;1977lease-payment exclusion; proof/reporting;1998cost commencement and pre2008inflation annotation."
+        },
+        {
+          "sourceId": "guide2025",
+          "pdfPages": [
+            82,
+            83
+          ],
+          "reference": "2025annualguide PDF82/printed80 and PDF83/printed81",
+          "finding": "Tenant annual10%and remaining cost less refunds; landlord own adaptation10%under applicable restrictions. Guide is dated2025corroboration, not proof of every later amendment."
+        },
+        {
+          "sourceId": "circular2011",
+          "pdfPages": [
+            4,
+            5
+          ],
+          "reference": "Circular5/2011sections2.5and3",
+          "finding": "Adaptation regulations unchanged by circular; broader improvements can include new-building construction that is not adaptation. Circular own timing/exclusions and section8Bposition remain separate."
+        }
+      ],
+      "temporalLimits": [
+        "Selected calculator supports2025and post2007costs only, with independently established actual full-annual applicability and cost/history.",
+        "1998start and2008annotation read from consolidated copy; actual original Gazette pages and complete later/current chain not newly established.",
+        "Circular dated8May2011; full income-in-kind timing/valuation and current changes not implemented."
+      ],
+      "remaining": [
+        "Complete amendment/Gazette/current-law review, actual classification, period adjustments, evidence acceptance and interactions remain pending.",
+        "Other section20implementing instruments for protected tenancy, lease payments, replanting, computer connections, hire purchase and film investment remain unfinished.",
+        "No approved deduction, excess-recovery income, rent-in-kind valuation, historical inflation adjustment, tax saved, loss use or refund determined."
+      ],
+      "sources": [
+        "regulations",
+        "guide2025",
+        "circular2011"
+      ]
+    }
+  ]
+}

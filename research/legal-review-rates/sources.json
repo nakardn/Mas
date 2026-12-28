@@ -1,0 +1,169 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "title": "Income Tax Ordinance · official-hosted consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Complete targeted120A–129Edisplayed paragraphs onPDF117–123read and all7pages rendered/visually inspected. The unrelated page124was incidentally rendered/viewed, not substantively reviewed.",
+      "capture": "Existing unchanged official-hosted original reused; not a fresh download."
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "All30target entries120A–129Eread, including operative clauses and marked annotations/historical tables. Hash identifies the whole snapshot, not a whole-file legal review.",
+      "capture": "Existing revision3080806reading copy reused."
+    },
+    {
+      "id": "amendment276",
+      "title": "Final Amendment276 · Gazette3342 freeze and additional tax",
+      "path": "research/legal-review-rates/amendment276.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_5396578.pdf",
+      "bytes": 216782,
+      "sha256": "1f33320a746f4d2b191d94e963224fc4a7efaedbe569ed22f793f44a09f25e70",
+      "readScope": "Actual final Gazette3342PDF2§1(1)/(2)andPDF4§3(a)/(b)read and rendered/visually inspected; other property-tax amendments not comprehensively reviewed.",
+      "capture": "Fresh official download6November2026."
+    },
+    {
+      "id": "payroll-2026",
+      "title": "April2026 payroll booklet · selected introduction and rate table",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "April2026republication explanationPDF3and both annual/monthly ratesPDF10read/rendered/visually inspected. Not a full booklet or all-year legal review.",
+      "capture": "Existing official original reused; fresh direct web fetch403, current official indexed page separately read."
+    },
+    {
+      "id": "surcharge-5-2025",
+      "title": "Instruction5/2025 · additional-tax definition and scope",
+      "path": "research/investments/surcharge-instruction-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "bytes": 236702,
+      "sha256": "f31aa82bcf2983ba0706cb8a007a77c24a30c8dea0e94040569c9af0f6d73e31",
+      "readScope": "PDF1–2read/rendered/visually inspected: scope,2025application, income definition, capital-source definition and inconsistent sale threshold. Worked examples not retested here.",
+      "capture": "Existing official original reused after fresh direct web403."
+    },
+    {
+      "id": "designs-law-2017",
+      "title": "Final Designs Law2017 · selected tax insertion and commencement",
+      "path": "research/legal-review-timing/designs-law-2017.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf",
+      "bytes": 416822,
+      "sha256": "94777297c7d1b0757f826f84ab90a18f8b9822122bda9d8ef575ca30c08bfe4a",
+      "readScope": "Final§115PDF25and§128PDF28with7Aug2017publication footer independently visually inspected from retained proofs; only identified125design insertion/commencement checked.",
+      "capture": "Existing official final act captured in prior timing research reused."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-rates/amendment276-2.png",
+      "bytes": 309569,
+      "sha256": "4c0c4f96741e44f25109cd0dd21e513df12560f57f3f8c96ef5f619f302f0fbb"
+    },
+    {
+      "path": "research/legal-review-rates/amendment276-4.png",
+      "bytes": 193253,
+      "sha256": "2ad99f397d719c12f46beb12bff68d3de1609e80a5ddb02ab7e51079ae3d00cc"
+    },
+    {
+      "path": "research/legal-review-rates/law-117.png",
+      "bytes": 479439,
+      "sha256": "235ad4a032ca28ef33b6d4be84f90a33b3daf47a813df6fd566bfdfacc5e9b03"
+    },
+    {
+      "path": "research/legal-review-rates/law-118.png",
+      "bytes": 394948,
+      "sha256": "2f217e9aea69fdd709863e39b640138509af40070d28d78a7d91949fde4439e5"
+    },
+    {
+      "path": "research/legal-review-rates/law-119.png",
+      "bytes": 439439,
+      "sha256": "dd5e458df8f33f92169b9d6990e6c97b862b425d19c53f2f97e4ebd4f03a4bbd"
+    },
+    {
+      "path": "research/legal-review-rates/law-120.png",
+      "bytes": 396775,
+      "sha256": "48fefe6f815ac02909ee6aa5ea7b8d1c44f40d75f0dd6715e80d9113c697883c"
+    },
+    {
+      "path": "research/legal-review-rates/law-121.png",
+      "bytes": 455950,
+      "sha256": "7fbc478a53ac0d1e8d6b7f049bdb327d42a69680bbe29991e3f72088824f848d"
+    },
+    {
+      "path": "research/legal-review-rates/law-122.png",
+      "bytes": 462306,
+      "sha256": "7e1467e698c965fd3221f84e7e9202a883329a73e9b9c2349f56368493ec6f67"
+    },
+    {
+      "path": "research/legal-review-rates/law-123.png",
+      "bytes": 381051,
+      "sha256": "54735d011e89cd339ed2fced179f8f93f2e590de21c5ca2d121681977503f4a5"
+    },
+    {
+      "path": "research/legal-review-rates/law-124.png",
+      "bytes": 528726,
+      "sha256": "f8d8663c07f1892a15e4d51ecac60f417bc5d716ee1c07ef59f819063f0f0825"
+    },
+    {
+      "path": "research/legal-review-rates/payroll-03.png",
+      "bytes": 128013,
+      "sha256": "0a588eda1f212055828f82e8fda81fb02377a107ab2aba6f72c212876eb1ebf6"
+    },
+    {
+      "path": "research/legal-review-rates/payroll-10.png",
+      "bytes": 149887,
+      "sha256": "def8f987f30de109c56e237183eab4a981502fb8398134c8fb583fbce6e9bc3f"
+    },
+    {
+      "path": "research/legal-review-rates/surcharge-1.png",
+      "bytes": 292765,
+      "sha256": "49a7a8ec38665de55cde134ece1d45ab61c4a9be7461222dbe788cd1befc8c73"
+    },
+    {
+      "path": "research/legal-review-rates/surcharge-2.png",
+      "bytes": 349823,
+      "sha256": "f13c8e6a829a0382df18de0f34b6c354180f39d31aa7a2418da7ad58d12e02d8"
+    },
+    {
+      "path": "research/legal-review-timing/designs-25.png",
+      "bytes": 277495,
+      "sha256": "1c051d18903093bb074ff9fc06f3cbf120fb47ec547f3f9304fac66e4e016b72"
+    },
+    {
+      "path": "research/legal-review-timing/designs-28.png",
+      "bytes": 293051,
+      "sha256": "d95311f2e9e32a90cc96d3ed211db4e83bddefc78bf351d4022542759b2bec07"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "result": "Fresh web open succeeded,165page official-hosted consolidation; retained original used for actual targeted text/render comparison."
+    },
+    {
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_5396578.pdf",
+      "result": "Official final enactment opened by web and freshly downloaded."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "result": "Fresh direct web403; official indexed republication explanation read and actual retained original rendered."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "result": "Fresh direct web403; retained original read/rendered."
+    }
+  ],
+  "limits": [
+    "No full original-to-current amendment, historical, regulations/orders, treaties or judgments review.",
+    "Literal wording, cross-reference and deleted-slot differences are not silently corrected or promoted to substantive legal outcomes."
+  ]
+}

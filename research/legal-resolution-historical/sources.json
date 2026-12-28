@@ -1,0 +1,2106 @@
+{
+  "checked": "2026-11-07",
+  "authority": "Official Gazette publications and official Tax Authority instructions",
+  "sources": [
+    {
+      "id": "a280-expense-deductions",
+      "path": "dist/legal/evidence/gazette-3384.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_6133485.pdf",
+      "title": "2025 Budget Policy Act · Gazette 3384",
+      "bytes": 1251894,
+      "sha256": "eba7e1fa570a3ece265d87f379543024da038ee51af3f959d4c74162f5edecfa",
+      "readScope": "PDF pages 1, 10–11 and 24. Sections 13 and 16 on expense deductions and the embedded recreation-pay law’s section 13.",
+      "capture": "Retained enacted Gazette checked against the Knesset PDF."
+    },
+    {
+      "id": "a284-top-up-tax",
+      "path": "research/currency-audit/amend284.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_10503660.pdf",
+      "title": "Minimum Corporate Tax in a Multinational Group Law · Gazette 3476",
+      "bytes": 1828860,
+      "sha256": "74766a17e991f431f2802a5891c2fc421e04daf354a1e5f1f3ebe30a59d7aca9",
+      "readScope": "PDF pages 1 and 9, sections 24 and 26 on section 32(7) and the relevant tax year.",
+      "capture": "Retained Gazette checked against the Knesset PDF."
+    },
+    {
+      "id": "locality-a289-a290",
+      "path": "dist/legal/evidence/gazette-3514.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_12235831.pdf",
+      "title": "Locality Tax Benefits Law · Gazette 3514",
+      "bytes": 84581,
+      "sha256": "307e96eafd3c7aadde3d709cdebcb6a84b39a04d82761ccf99c375667547964d",
+      "readScope": "PDF pages 1–2. Sections 1–4 establish the population limit, Tekuma insertion, southern extension and start date.",
+      "capture": "Retained Gazette checked against the Knesset PDF."
+    },
+    {
+      "id": "locality-a291",
+      "path": "dist/legal/evidence/gazette-3515.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_12224234.pdf",
+      "title": "Mixed Urban Locality Law · Gazette 3515",
+      "bytes": 79786,
+      "sha256": "c916b44b121cd3a79f2c0ea564454abdd461c0885df61eab8c550b69fad19442",
+      "readScope": "PDF pages 1–2. Sections 1–2 and 4 define the locality, tax years, ceiling, election and extension power.",
+      "capture": "Retained Gazette checked against the Knesset PDF."
+    },
+    {
+      "id": "locality-a292",
+      "path": "dist/legal/amendment-292.pdf",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawPrimary.aspx?lawitemid=2244038",
+      "title": "Eastern Confrontation-Line Locality Law · Gazette 3531",
+      "bytes": 433337,
+      "sha256": "a615076221064f478a62588fa38fdb4bcd26ab14976c894ae8d786721cf65a42",
+      "readScope": "PDF pages 1–3. Sections 1–2 and 4 cover locality conditions, the credit and the original start and end dates.",
+      "capture": "Retained enacted Gazette. Dates cross-checked against the Knesset law record."
+    },
+    {
+      "id": "arrangements1990-care",
+      "path": "research/legal-resolution-historical/arrangements1990-care.pdf",
+      "url": "https://fs.knesset.gov.il/12/law/12_lsr_210812.pdf",
+      "title": "Economic Arrangements Law 1990 · Gazette 1314",
+      "bytes": 359429,
+      "sha256": "fac282d3c00782ec12d688e8a125a0ca0b180b0170f8c2e63cf10c4e4bd6b6d1",
+      "capture": "Official Knesset PDF retrieved 14 November 2026.",
+      "readScope": "PDF 6 and 9, printed pages 134 and 137. Sections 15(5), 18(a) and 19(a) on the replacement of §44, commencement and transitional adjustments."
+    },
+    {
+      "id": "medical-travel-1976",
+      "path": "research/legal-resolution-historical/medical-travel-regulations.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100186.pdf",
+      "title": "Special Medical Expenses Regulations · 1976",
+      "bytes": 27830,
+      "sha256": "3908dc8d9b8feff7cd0effc8fdb9ae8a9f8c1958d0b7edfc9bfbf0e3472c8fdd",
+      "capture": "Official-hosted one-page copy retrieved from Bituach Leumi on 14 November 2026. The footnote identifies Regulations Gazette 3619, p. 367.",
+      "readScope": "Regulation 1 treats specified approved foreign medical travel and stay expenses as medical treatment for purposes of the earlier §44."
+    },
+    {
+      "id": "a19",
+      "path": "research/legal-resolution-historical/amendment19.pdf",
+      "url": "https://fs.knesset.gov.il/7/law/7_lsr_208764.pdf",
+      "title": "חוק לתיקון פקודת מס הכנסה (מס׳ 19), תשל״ג–1973",
+      "published": "1973-08-02",
+      "gazette": "711",
+      "printedPages": [
+        238,
+        239
+      ],
+      "bytes": 107793,
+      "sha256": "9b0f1bf6112bca8e478f312ecf4a1d2cb671bf49432736f4fba43c0ceae2e0fd",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Full two-page act inspected, especially section 2 inserting 35א; no express standalone commencement clause located in this act.",
+      "proofs": [
+        {
+          "pdfPage": 1,
+          "path": "research/legal-resolution-historical/amendment19-1.png",
+          "bytes": 152465,
+          "sha256": "4285bdbeb11e3ec8185a091abfbaeaad5000764ba13462b0a50d3c1864b5064b",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 2,
+          "path": "research/legal-resolution-historical/amendment19-2.png",
+          "bytes": 114996,
+          "sha256": "d8741da36a47f6c5fad6f410d95d229c0478898e32f41e5c0ef8939510f737e3",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a19-c1",
+      "path": "research/legal-resolution-historical/amendment19-correction1.pdf",
+      "url": "https://fs.knesset.gov.il/8/law/8_lsr_ec_317432.pdf",
+      "title": "תיקון טעות דפוס לתיקון 19",
+      "published": "1973-11-22",
+      "gazette": "719",
+      "printedPages": [
+        16
+      ],
+      "bytes": 42754,
+      "sha256": "251c8eacb6d782716ff68091a463a4e69d32dbc184e928a6613e2a3782f7083a",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Correction at bottom of page only: in new 35א(a), replaces יותר לו ניכוי with יותר לו זיכוי. Other law on page is outside scope.",
+      "proofs": [
+        {
+          "pdfPage": 1,
+          "path": "research/legal-resolution-historical/correction1-1.png",
+          "bytes": 77790,
+          "sha256": "e134786754e6c8581d25a032e97c9e987c7040d53b0fbb451997c076077c5608",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a19-c2",
+      "path": "research/legal-resolution-historical/amendment19-correction2.pdf",
+      "url": "https://fs.knesset.gov.il/8/law/8_lsr_ec_317770.pdf",
+      "title": "תיקוני טעויות — תיקון 19",
+      "published": "1974-05-30",
+      "gazette": "733",
+      "printedPages": [
+        78
+      ],
+      "bytes": 157989,
+      "sha256": "6b5a6413bf9ae74aabbe885e60cc14bd6fa8b6fad8a302a241c9927a3433308b",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Only PDF page 1 correction concerning amendment 19: deletes ממס in third line of new 35א(a); accepted 27 March 1974. Remaining pages and unrelated corrections outside scope.",
+      "proofs": [
+        {
+          "pdfPage": 1,
+          "path": "research/legal-resolution-historical/correction2-1.png",
+          "bytes": 132745,
+          "sha256": "77e3546d0683079112516129b314ef9cd9665e69931182d779a43819ed7703da",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a22",
+      "path": "research/legal-resolution-historical/amendment22.pdf",
+      "url": "https://fs.knesset.gov.il/8/law/8_lsr_208771.pdf",
+      "title": "חוק לתיקון פקודת מס הכנסה (מס׳ 22), תשל״ה–1975",
+      "published": "1975-07-20",
+      "gazette": "774",
+      "printedPages": [
+        175,
+        177,
+        190,
+        191,
+        192,
+        193
+      ],
+      "bytes": 1531364,
+      "sha256": "12914ef63b6ddb73d61a6e363339dd57aa18a1ff6734b62f26a50bbc90743d8e",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Section 23 repeals §35א. Section 29 enacts the 1975 version of §44 (PDF 10, printed page 177). Sections 84–88 cover application and transitions. PDF 14 · section 44 inserts §94A.",
+      "proofs": [
+        {
+          "pdfPage": 10,
+          "path": "research/legal-resolution-historical/amendment22-medical-10.png",
+          "bytes": 147334,
+          "sha256": "356c79a0552a6fff9c044d13719b30935299dad4659fcee0017391523e76b7d2",
+          "render": "Rendered from the retained Gazette scan and inspected on 14 November 2026"
+        },
+        {
+          "pdfPage": 8,
+          "path": "research/legal-resolution-historical/amendment22-08.png",
+          "bytes": 159155,
+          "sha256": "0fdc6a812b53acddce196cbb46036d05053b373d76f4fe93754a928f61fab031",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 23,
+          "path": "research/legal-resolution-historical/amendment22-23.png",
+          "bytes": 191278,
+          "sha256": "9ec9a6bf9a23426a9d244b6a626ab04fbbf469bf137b29971d6f1b101f693cb3",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 24,
+          "path": "research/legal-resolution-historical/amendment22-24.png",
+          "bytes": 180753,
+          "sha256": "8111e9c8f8618ab5ea6938b0f65368ea59867be1e2dce51567dd486d73c2e942",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 25,
+          "path": "research/legal-resolution-historical/amendment22-25.png",
+          "bytes": 188908,
+          "sha256": "e908c99a0ffd62ed652bb53fb2511ec87c4144c5f6ff806c2782365d7a77137b",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 26,
+          "path": "research/legal-resolution-historical/amendment22-26.png",
+          "bytes": 146056,
+          "sha256": "e279cadd20bed15486bc8e93dee9d4399360feb7a263b0b3f455ad6f558f4577",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a38",
+      "path": "research/legal-resolution-historical/amendment38.pdf",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_208784.pdf",
+      "title": "חוק לתיקון פקודת מס הכנסה (מס׳ 38), תש״ם–1980",
+      "published": "1980-04-03",
+      "gazette": "967",
+      "printedPages": [
+        101
+      ],
+      "bytes": 56991,
+      "sha256": "c4a5c14f07c9a92e93266ce2b1bcea2f5d7de70a3845866dd0c1ce4f641ecef9",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Full one-page act inspected, especially section 2 inserting 132א; no express standalone commencement clause in this act. Sections 3–5 add the former cutoff, insert §190א and extend §192 to that penalty.",
+      "proofs": [
+        {
+          "pdfPage": 1,
+          "path": "research/legal-resolution-historical/amendment38-1.png",
+          "bytes": 112836,
+          "sha256": "6e1f5bc7d6ca8548fecc0142e9c9bf2709da1497f64cb1658ea1382ded85087c",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a42",
+      "path": "research/legal-resolution-historical/amendment42.pdf",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_208789.pdf",
+      "title": "חוק לתיקון פקודת מס הכנסה (מס׳ 42), תשמ״א–1980",
+      "published": "1980-11-11",
+      "gazette": "988",
+      "printedPages": [
+        18,
+        19
+      ],
+      "bytes": 88136,
+      "sha256": "71d82352e31474bc0d0d0c8186feb773890b8dd6998286d993f05f8c283a79eb",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Operative act pages inspected: section 2 inserts 46א–46ג, section 7 applies sections 1–3 from tax year 1980.",
+      "proofs": [
+        {
+          "pdfPage": 1,
+          "path": "research/legal-resolution-historical/amendment42-1.png",
+          "bytes": 143903,
+          "sha256": "618229584514567a49f2c108e0dff528c42a3ed4433fac4267e3cc09166c2def",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 2,
+          "path": "research/legal-resolution-historical/amendment42-2.png",
+          "bytes": 55807,
+          "sha256": "4da43b333db379c61ecbae197eaec138fddf7b6e8ad2931e11af1bfc54fdc9e0",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a44",
+      "path": "research/legal-resolution-historical/amendment44.pdf",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_211696.pdf",
+      "title": "חוק לתיקון פקודת מס הכנסה (מס׳ 44), תשמ״א–1981",
+      "published": "1981-02-05",
+      "gazette": "1003",
+      "printedPages": [
+        89,
+        90
+      ],
+      "bytes": 180325,
+      "sha256": "2275fe60dc416fc162d0c9de75a66319a6f9dfd8eca2768aa9f0187d06350c27",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Only PDF pages 2–3 visually inspected: sections 6 and 10(c) concerning 132א; first page outside visual scope.",
+      "proofs": [
+        {
+          "pdfPage": 2,
+          "path": "research/legal-resolution-historical/amendment44-2.png",
+          "bytes": 143715,
+          "sha256": "950e0f664cf438179f6416429d4d07e9bbeec8f8dcc53a2ef9ca77a73f1d1c13",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 3,
+          "path": "research/legal-resolution-historical/amendment44-3.png",
+          "bytes": 102940,
+          "sha256": "9818b86255aff2da1bd70ecebb5c5ce3990909aaa91089370f305c376766a3c1",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a46",
+      "path": "research/legal-resolution-historical/amendment46.pdf",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_208790.pdf",
+      "title": "חוק לתיקון פקודת מס הכנסה (מס׳ 46), תשמ״א–1981",
+      "published": "1981-03-31",
+      "gazette": "1014",
+      "printedPages": [
+        155,
+        156
+      ],
+      "bytes": 187466,
+      "sha256": "f759bad28975b947d9d9fbf18bb613ec006cb26e8a601f831b235ac8bdf7737d",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Only PDF pages 2–3 visually inspected: sections 6, 8 and 10(c); unrelated Wage Protection Act lower on final page outside scope.",
+      "proofs": [
+        {
+          "pdfPage": 2,
+          "path": "research/legal-resolution-historical/amendment46-2.png",
+          "bytes": 143194,
+          "sha256": "c3576c9830520983001ada57d3b3745323262138229da81c99d5640a9bb65e91",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 3,
+          "path": "research/legal-resolution-historical/amendment46-3.png",
+          "bytes": 105070,
+          "sha256": "42e00b32407b0ff948280ff7dd8ea903da0210124d936a4df56f583c583947db",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a65",
+      "path": "research/legal-resolution-historical/amendment65.pdf",
+      "url": "https://fs.knesset.gov.il/10/law/10_lsr_210212.pdf",
+      "title": "חוק לתיקון פקודת מס הכנסה (תיקון מס׳ 65), התשמ״ד–1984",
+      "published": "1984-07-11",
+      "gazette": "1121",
+      "printedPages": [
+        186,
+        187
+      ],
+      "bytes": 118543,
+      "sha256": "11fd9686baf15880b410376530aa34a5971b4d3181f109cde0935dbacb973437",
+      "capture": "2026-11-07: Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host. Original retained; exact bytes and SHA256 recorded.",
+      "readScope": "Full two-page final act inspected, especially section 3 replacing 46–46ג and section 8 commencement and savings. Final act number 65, not bill number 62.",
+      "proofs": [
+        {
+          "pdfPage": 1,
+          "path": "research/legal-resolution-historical/amendment65-1.png",
+          "bytes": 155015,
+          "sha256": "0c60526f22369d6418d42a4aaad35fb804c84825eafede4c9472385499d100ec",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        },
+        {
+          "pdfPage": 2,
+          "path": "research/legal-resolution-historical/amendment65-2.png",
+          "bytes": 142938,
+          "sha256": "8c8cffbd7d06778b96a73500e77ff9494ce097abed1c29d39404df92e5dfdbe3",
+          "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+        }
+      ],
+      "captureDetails": {
+        "date": "2026-11-07",
+        "method": "Direct HTTPS binary download via PowerShell Invoke-WebRequest from official Knesset file host",
+        "originalRetained": true
+      }
+    },
+    {
+      "id": "a147",
+      "path": "dist/legal/evidence/court-amendment147.pdf",
+      "url": "https://fs.knesset.gov.il/16/law/16_lsr_299994.pdf",
+      "title": "Income Tax Ordinance Amendment 147 · Gazette 2023",
+      "published": "2005-08-10",
+      "readScope": "PDF 3, 51 and 55 · §§6–7, 72 and 80(a). PDF 36, 55 and 57–59 · §36 repeal, §80(a) commencement and §80(i) transition. PDF 42 and 60 · §§53–55 and §80(יז), repeal and regulatory commencement. PDF 43 · §§59 and 62 rename the territorial schedule and update the §196(c) reference. PDF 31 and 55–56 · §§22 and 80(a),(f), securities offsets and transition. PDF 27–28 · §19, capital-gain definitions and deletion.",
+      "capture": "Gazette publication. Cited pages visually inspected.",
+      "bytes": 361878,
+      "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db"
+    },
+    {
+      "id": "locality2003",
+      "path": "research/legal-resolution-historical/locality-2003.pdf",
+      "url": "https://fs.knesset.gov.il/16/law/16_lsr_299931.pdf",
+      "title": "Economic Recovery Programme Law 2003–2004 · Gazette 1892",
+      "published": "2003-06-01",
+      "readScope": "PDF 30–33, 43–44 · §§32(4)–(5), 37–38 and 40(a), (c).",
+      "capture": "Official Gazette scan. Cited pages visually inspected.",
+      "bytes": 1445616,
+      "sha256": "69595fcc81d620064766a662aa83c52af869ab2428c20f8c57e9b22ee5537b4a"
+    },
+    {
+      "id": "locality-a121",
+      "path": "research/legal-resolution-historical/locality-a121.pdf",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300191.pdf",
+      "title": "Amendment 121 · Gazette 1733, p. 149",
+      "published": "2000-04-04",
+      "readScope": "PDF 1 · §§1–2.",
+      "capture": "Official Gazette. Cited pages visually inspected.",
+      "bytes": 51332,
+      "sha256": "85183551e0e08c9932fcc9bea3be406de593c3386babd5ea99cae9e6b6ef68f0"
+    },
+    {
+      "id": "locality-a125",
+      "path": "research/legal-resolution-historical/locality-a125.pdf",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300624.pdf",
+      "title": "Amendment 125 · Gazette 1776, pp. 142–143",
+      "published": "2001-02-25",
+      "readScope": "PDF 1–2 · original §11ב.",
+      "capture": "Official Gazette. Cited pages visually inspected.",
+      "bytes": 82680,
+      "sha256": "12940ea9c52e2995f5cdf97463fac5b4c11f5d022471792d04b84338bef8d0c5"
+    },
+    {
+      "id": "locality-a126",
+      "path": "research/legal-resolution-historical/locality-a126.pdf",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300364.pdf",
+      "title": "Amendment 126 · Gazette 1786, pp. 240–241",
+      "published": "2001-04-04",
+      "readScope": "PDF 5–6 · §21.",
+      "capture": "Official Gazette. Cited pages visually inspected.",
+      "bytes": 257459,
+      "sha256": "459a97dcca88719766c588530560e86abbf0608f4ef71b2dbeda96305946617e"
+    },
+    {
+      "id": "locality-a129",
+      "path": "research/legal-resolution-historical/locality-a129.pdf",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300554.pdf",
+      "title": "2002 Economic Arrangements Law · Gazette 1831",
+      "published": "2002-02-17",
+      "readScope": "PDF 21, 23–24 · §§27(2), 39.",
+      "capture": "Official Gazette. Cited pages visually inspected.",
+      "bytes": 963582,
+      "sha256": "c3f7829f9704dca271a5ed35cdb719384cee19a14cf9eb3c6602a366bef69b72"
+    },
+    {
+      "id": "emergency2002",
+      "path": "research/legal-resolution-historical/emergency-2002.pdf",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300504.pdf",
+      "title": "Economic Emergency Programme Law · Gazette 1850, pp. 429–430",
+      "published": "2002-06-16",
+      "readScope": "PDF 2–3 · §§3–6, reduced rates, Sderot rule and commencement.",
+      "capture": "Official Gazette. Cited pages visually inspected.",
+      "bytes": 593216,
+      "sha256": "403e1ae71c1b2c87bda2edbe774a29d434b595b17d7715b962e2d1f2299b7954"
+    },
+    {
+      "id": "worksource132",
+      "path": "dist/legal/evidence/amendment-132.pdf",
+      "title": "Ordinance Amendment 132 · Gazette 1863",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf",
+      "readScope": "PDF 4–5 and 52 · §§5 and 89(a). PDF 44 and 52–54 also cover the changes to §175(e) and conditional family-company transition. PDF 22, 52 and 54 cover §§29 and 89(a),(f), including deletion of §92(a)(2) and selected transitions. PDF 3–4 · §4, the Area-income amendment. PDF 20 · §26, selected former capital-gain definitions.",
+      "capture": "Retained official Gazette.",
+      "bytes": 760785,
+      "sha256": "30319a9527aed0a624d811ed6ea9433957970d8f0dfd8497d1ca9356ca830b72"
+    },
+    {
+      "id": "primary-law-commencement",
+      "path": "research/area-source/primary-law-commencement.pdf",
+      "title": "Knesset legal memorandum · statutory commencement on publication",
+      "url": "https://fs.knesset.gov.il/24/Committees/24_cs_bg_625190.pdf",
+      "readScope": "PDF page 4, under the duty to publish legislation. Quotes section 10(a) of the Law and Administration Ordinance and distinguishes the separate rule governing regulations.",
+      "capture": "Official Knesset committee memorandum dated 16 May 2022. The cited page was rendered and read.",
+      "bytes": 857496,
+      "sha256": "cc5343054ddbaea6011c3a9f7bd580878e72d8bb878e7866ae2f2eb252102c8a"
+    },
+    {
+      "id": "area-original-32",
+      "path": "research/area-source/amendment32.pdf",
+      "title": "Ordinance Amendment 32 · Gazette 910",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_208778.pdf",
+      "readScope": "PDF pages 1–2, 13–14, printed pages 216–217 and 228–229. Original insertion of section 3א and the Act's application and publication clauses.",
+      "capture": "Official Knesset Gazette scan. Relevant pages were rendered and read.",
+      "bytes": 769140,
+      "sha256": "b8f0f4503d68ac427d07e96af22696d1b4b8d99808a8c3998272d000add77e58"
+    },
+    {
+      "id": "area-erratum-1979",
+      "path": "research/area-source/amendmenterrata92.pdf",
+      "title": "Correction to Ordinance Amendment 32 · Gazette 933",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_ec_317436.pdf",
+      "readScope": "PDF page 1, printed page 92. First correction, paragraph 1, corrects the singular wording in section 3א(c).",
+      "capture": "Official Knesset Gazette scan. The relevant page was rendered and read.",
+      "bytes": 72944,
+      "sha256": "ee818307181817a16464dd7f3245ad73144c46858973e63b8f1188bc3e163528"
+    },
+    {
+      "id": "area-definitions-81",
+      "path": "research/area-source/amendment81.pdf",
+      "title": "Ordinance Amendment 81 · Gazette 1303",
+      "url": "https://fs.knesset.gov.il/12/law/12_lsr_210778.pdf",
+      "readScope": "PDF pages 1–3, printed pages 52–54. Section 1 amends section 3א. Section 8(a), (c) and (d) gives the staggered tax-year application.",
+      "capture": "Official Knesset Gazette scan. All three pages were rendered and the cited provisions read.",
+      "bytes": 148771,
+      "sha256": "c06ec8d017d30df8120ac579e68dd100484f00f12346fd29f3a1c3b9b61b6372"
+    },
+    {
+      "id": "area-investment-226",
+      "path": "research/area-source/amendment226.pdf",
+      "title": "Ordinance Amendment 226 · Gazette 2560",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_344833.pdf",
+      "readScope": "PDF pages 1–2, printed page 951. Publication date and the full enacted provision adding section 3א(ז).",
+      "capture": "Official Knesset Gazette PDF retained in full.",
+      "bytes": 68377,
+      "sha256": "3ff59bb15c5d0db442cf24801e24f0d37e257cc31f5f2b178b3da160be9f4d16"
+    },
+    {
+      "id": "worksource1324",
+      "path": "research/foreign-credit/form1324-2025.pdf",
+      "title": "Tax Authority 2025 Form 1324 · January 2026 revision",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1324-2025.pdf",
+      "readScope": "PDF 1–2 · salary and personal-services rows, country and foreign tax columns and notes.",
+      "capture": "Retained official form.",
+      "bytes": 421003,
+      "sha256": "741a1ea645b6bf39392f3464e2966a27ce23e2abcc46c9b2665c87634fce9b93"
+    },
+    {
+      "id": "public-employer-law",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "capture": "Retained consolidation. Both relevant pages visually inspected.",
+      "readScope": "PDF 6 and 14 · §1(a)(4) employer list and §4א(b)(1). PDF 6 · day presumptions and center of life; the captured §131(a)(5ה) text was checked separately.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "title": "National Insurance-hosted Income Tax Ordinance consolidation"
+    },
+    {
+      "id": "worksource-eilat",
+      "title": "Be’er Sheva District Court · Income Tax Appeals 55671-01-21 and 55688-01-21",
+      "path": "research/legal-resolution-historical/worksource-eilat.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law55671-01-21/he/LegalInformation_kesher_%D7%A8%D7%95%D7%96%D7%A0%D7%91%D7%A8%D7%92%20%D7%A6%D7%99%D7%A7%D7%9C%D7%90%D7%95%D7%A8%D7%99.pdf",
+      "readScope": "PDF 10 · §4א work-location and allocation discussion in the context of Eilat tax relief.",
+      "capture": "Official published judgment. Page 10 visually inspected.",
+      "bytes": 583691,
+      "sha256": "cf59967521b5b2a763b2487a85e8381371176280d1b882f04a30ec107f129c11"
+    },
+    {
+      "id": "residency1348",
+      "path": "research/legal-resolution-historical/form1348-2025.pdf",
+      "title": "Israeli Tax Authority · Form 1348 for the 2025 individual return",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1348.pdf",
+      "readScope": "PDF 1–2 · presence-day entries, center-of-life evidence, rebuttal, reporting and exceptions.",
+      "capture": "Both pages inspected. Printable form distributed with the 2025 individual return; footer revision April 2021.",
+      "bytes": 289663,
+      "sha256": "55e38f8911e5bd228a6873aad5ca61eb63e79cd38f19bc3403e626752093ca64"
+    },
+    {
+      "id": "indexation2057",
+      "path": "research/legal-resolution-historical/gazette2057.pdf",
+      "url": "https://fs.knesset.gov.il/17/law/17_lsr_300065.pdf",
+      "title": "Gazette 2057 · Amendment 151",
+      "published": "2006-06-15",
+      "gazette": "2057",
+      "printedPages": [
+        308,
+        309
+      ],
+      "capture": "Unchanged PDF downloaded from the Knesset file host.",
+      "readScope": "PDF 4–5, printed 308–309. Clause 5(4)–(6) and commencement clause 8.",
+      "bytes": 334146,
+      "sha256": "d6b3c6a58d381e680c85abef5d81ef7a3a94d8cac951f86a849645f70e8bf51e"
+    },
+    {
+      "id": "indexation2426",
+      "path": "research/legal-resolution-historical/gazette2426.pdf",
+      "url": "https://haimasher.com/Media/Uploads/tikon%20199.pdf",
+      "title": "Gazette 2426 · Amendment 199 (reproduction)",
+      "published": "2013-12-31",
+      "gazette": "2426",
+      "printedPages": [
+        249,
+        250
+      ],
+      "capture": "Unchanged PDF of the enacted Gazette issue from a third-party host. The source is a Gazette reproduction.",
+      "readScope": "PDF 13–14, printed 249–250. Clauses 1(1)(a), 3(2) and 5.",
+      "bytes": 178195,
+      "sha256": "8a59b86fc62f77ed866455e70319ae4d09fa55ce07311cb218f7e86a9c5b62ee"
+    },
+    {
+      "id": "indexation2013",
+      "path": "research/legal-resolution-historical/payroll2013.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_luah_ezer_2013.pdf",
+      "title": "Tax Authority 2013 withholding booklet",
+      "capture": "Unchanged PDF downloaded from the Tax Authority’s government file host.",
+      "readScope": "PDF 11. Published adjusted amounts for 2013, including the separate assessment ceiling.",
+      "bytes": 565921,
+      "sha256": "be8e4476b715973a8b7127bbb6b284485ba5245fe820e58d9a5f799970846b3d"
+    },
+    {
+      "id": "rd2540",
+      "path": "research/legal-resolution-historical/gazette2540.pdf",
+      "url": "https://haimasher.com/Media/Uploads/tikon%20220.pdf",
+      "title": "Gazette 2540 · Amendment 220 (reproduction)",
+      "published": "2016-03-28",
+      "readScope": "Clauses 2 and 4 establish the original operation, subscription period and commencement.",
+      "bytes": 60341,
+      "sha256": "33100c08c056851991c1bd5f30e88c5e4f2a38bc9a2736051fcfdac638187dc6",
+      "capture": "Unchanged Gazette reproduction downloaded from a third-party host."
+    },
+    {
+      "id": "rd3071",
+      "path": "research/legal-resolution-historical/gazette3071.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_3012773.pdf",
+      "title": "Gazette 3071 · 2023 Knowledge-Intensive Industry Temporary Act",
+      "published": "2023-07-31",
+      "readScope": "Section 8, printed pp. 575–576, extends the temporary text, adds a subscription window and changes specified conditions.",
+      "bytes": 251414,
+      "sha256": "d077acb97a4e29e2f84cb24d1d531bc9fe924c13361449549f227896b3bf6cd4",
+      "capture": "Unchanged Gazette PDF downloaded from the Knesset file host."
+    },
+    {
+      "id": "a32",
+      "path": "research/legal-resolution-historical/amendment32.pdf",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_208778.pdf",
+      "published": "1978-08-22",
+      "gazette": "910",
+      "title": "Income Tax Ordinance Amendment 32 · Gazette 910",
+      "readScope": "PDF 9, section 33 adds the accrual-basis payment timing condition.",
+      "bytes": 769140,
+      "sha256": "b8f0f4503d68ac427d07e96af22696d1b4b8d99808a8c3998272d000add77e58",
+      "capture": "Unchanged Gazette PDF downloaded from the Knesset file host."
+    },
+    {
+      "id": "a80",
+      "path": "research/legal-resolution-historical/amendment80.pdf",
+      "url": "https://fs.knesset.gov.il/12/law/12_lsr_210777.pdf",
+      "published": "1990-01-10",
+      "gazette": "1298",
+      "title": "Income Tax Ordinance Amendment 80 · Gazette 1298",
+      "readScope": "PDF 1, section 7 removes the former corporate-tax allocation sentence.",
+      "bytes": 107311,
+      "sha256": "34ca03596aa131c6afb91447882e4c7363893b625c1a570bfaea6b162f57f54b",
+      "capture": "Unchanged Gazette PDF downloaded from the Knesset file host."
+    },
+    {
+      "id": "a37-145b",
+      "path": "research/legal-resolution-procedure/amendment37.pdf",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_208783.pdf",
+      "title": "Income Tax Ordinance Amendment 37 · Gazette 958",
+      "published": "1980-01-31",
+      "gazette": "958",
+      "readScope": "PDF 2, section 9(2)–(3), repeat nonrecording and joint appeal. PDF 4 · §19, employee receipt-recording provision.",
+      "bytes": 325761,
+      "sha256": "1bb8482a3c6748d469911c94fa051d983ed324b2b2fe883b3bd6c634f310a0e9",
+      "capture": "Unchanged Gazette PDF from the Knesset file host."
+    },
+    {
+      "id": "a118",
+      "path": "research/legal-resolution-historical/amendment118.pdf",
+      "url": "https://fs.knesset.gov.il/14/law/14_lsr_211570.pdf",
+      "title": "Income Tax Ordinance Amendment 118 · Gazette 1690",
+      "published": "1998-11-05",
+      "gazette": "1690",
+      "readScope": "PDF 1, printed p. 10, section 1 inserts the §152(b) reference and 60-day appeal alternative. PDF 1–2, printed pp. 10–11. Section 2(2) deletes the former §177 cutoff. Section 8 gives application wording for excess-expense advances from tax year 1999.",
+      "bytes": 107778,
+      "sha256": "a8d00998073e1f7e3cf97b3311030526c8a1a2817d83676824b13aada49f536f",
+      "capture": "Unchanged Gazette PDF from the Knesset file host."
+    },
+    {
+      "id": "a4",
+      "path": "research/legal-resolution-historical/amendment4.pdf",
+      "url": "https://fs.knesset.gov.il/%5C5%5Claw%5C5_lsr_208744.PDF",
+      "title": "חוק לתיקון פקודת מס הכנסה (מס׳ 4), תשכ״ד–1964",
+      "printedPages": [
+        178,
+        179
+      ],
+      "bytes": 124727,
+      "sha256": "797a608dad625044a06bbb86159c0c21302a932b4d3de64fb186b65985b2c5fd",
+      "capture": "Direct HTTPS download from the Knesset’s archive of enacted legislation.",
+      "readScope": "Both pages of the enacted text. Section 1 heading and opening cross-reference, and the last inserted provision on the second page."
+    },
+    {
+      "id": "a143-representation",
+      "path": "research/legal-resolution-historical/amendment143.pdf",
+      "url": "https://fs.knesset.gov.il/16/law/16_lsr_299750.pdf",
+      "title": "חוק הסדרת העיסוק בייצוג על ידי יועצי מס, התשס״ה–2005",
+      "published": "2005-01-27",
+      "gazette": "1978",
+      "printedPages": [
+        114,
+        123,
+        124
+      ],
+      "bytes": 408949,
+      "sha256": "7115ebc31625bb5c635d9819dd96ac4be3dbe45547dbb4c2f21e49885f487c12",
+      "capture": "Direct HTTPS download of the enacted law from the Knesset archive.",
+      "readScope": "Definition of a representing tax adviser, sections 40 and 42 on transitional rules and Ordinance Amendment 143, and the final page of the enactment."
+    },
+    {
+      "id": "securities2003",
+      "path": "research/legal-resolution-historical/securities2003.pdf",
+      "url": "https://fs.knesset.gov.il/16/law/16_lsr_299754.pdf",
+      "title": "חוק מס הכנסה (מכירת נייר ערך או יחידה בקרן נאמנות בשנת המס 2003) (הוראת שעה), התשס״ה–2004",
+      "bytes": 112325,
+      "sha256": "b1e283bea7e5be8c628633ddd2a03d84e561ff7947fc8bbe20058d0f8743dacc",
+      "capture": "Direct HTTPS download from the Knesset archive.",
+      "readScope": "The temporary law and its text for §§105יט1 and 105יט2 across PDF pages 1–3."
+    },
+    {
+      "id": "withholding2005-161",
+      "path": "dist/legal/evidence/followup-savings-withholding2005.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100269.pdf",
+      "title": "תקנות מס הכנסה (ניכוי מריבית, מדיבידנד ומרווחים מסוימים), התשס״ו–2005",
+      "published": "2005-12-29",
+      "gazette": "6449",
+      "bytes": 347847,
+      "sha256": "2d313d18dfed9653d5ab6c09c6e2fbb7b6d1352aeac426d12e58aaf40cf48b18",
+      "capture": "National Insurance Institute consolidation. A fresh download matched the retained PDF byte for byte.",
+      "readScope": "PDF 1, authority and Gazette citation. PDF 5, regulation 20(a) commencement and selected scope."
+    },
+    {
+      "id": "a272-newcomer",
+      "path": "dist/legal/evidence/newcomer-amendment272.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_4303082.pdf",
+      "title": "Income Tax Ordinance Amendment 272 · Gazette 3205",
+      "published": "2024-04-07",
+      "gazette": "3205",
+      "printedPages": [
+        787,
+        788
+      ],
+      "bytes": 137427,
+      "sha256": "f0c98eaf2c9331d6fc080faa5b7f5ae951bd3996099973c65bc80192398ed641",
+      "capture": "Enacted Knesset PDF retained by the newcomer reporting project.",
+      "readScope": "PDF 1–4. Section 1 changes §14 cross-references and removes specified adaptation and extension provisions. Sections 2–13 address trusts, controlling-person reporting, newcomer reporting and information exchange."
+    },
+    {
+      "id": "a276-surcharge",
+      "title": "Final Amendment276 · Gazette3342 freeze and additional tax",
+      "path": "research/legal-review-rates/amendment276.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_5396578.pdf",
+      "bytes": 216782,
+      "sha256": "1f33320a746f4d2b191d94e963224fc4a7efaedbe569ed22f793f44a09f25e70",
+      "readScope": "Actual final Gazette3342PDF2§1(1)/(2)andPDF4§3(a)/(b)read and rendered/visually inspected; other property-tax amendments not comprehensively reviewed.",
+      "capture": "Fresh official download6November2026."
+    },
+    {
+      "id": "home-sale-instruction-2025",
+      "title": "Tax Authority real-estate instruction 1/2025 · home-sale threshold",
+      "path": "research/investments/realestate-inst-01-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-01-2025-3/he/realestate_inst-01-2025-3.pdf",
+      "bytes": 177674,
+      "sha256": "8941b107c0e802fb1f2143c2f56a8d892c3093ade0d9dfc3e97828ca6a5b1bf7",
+      "readScope": "PDF page 5, paragraph י. Distinguishes the 2024 amount from the amount applying from 1 January 2025.",
+      "capture": "Official Tax Authority PDF retained in full."
+    },
+    {
+      "id": "surcharge-instruction-2025",
+      "title": "Instruction5/2025 · additional-tax definition and scope",
+      "path": "dist/legal/additional-tax-instruction-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "bytes": 236702,
+      "sha256": "f31aa82bcf2983ba0706cb8a007a77c24a30c8dea0e94040569c9af0f6d73e31",
+      "readScope": "PDF1–2read/rendered/visually inspected: scope,2025application, income definition, capital-source definition and inconsistent sale threshold. Worked examples not retested here.",
+      "capture": "Existing official original reused after fresh direct web403."
+    },
+    {
+      "id": "a288-brackets",
+      "path": "dist/legal/evidence/gazette-3511.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_12235101.pdf",
+      "title": "Amendment 288 · Gazette 3511",
+      "readScope": "PDF pages 1 and 4, printed page 416. Cover and sections 5–7, including the income application date and the indexation transition.",
+      "bytes": 519764,
+      "sha256": "72244dba261c44d2818f80708fa2dece5d8b99f75e788f48e290942ff4734155",
+      "capture": "Retained official Gazette. The cover and relevant enacted clauses were visually reviewed."
+    },
+    {
+      "id": "a286-provider-reporting",
+      "path": "dist/legal/evidence/gazette-3511.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_12235101.pdf",
+      "title": "Amendment 286 · Gazette 3511",
+      "readScope": "PDF 1 and 3, printed page 415 · §§2–4. Includes provider reporting and the separate §9(2)(b) definitions.",
+      "bytes": 519764,
+      "sha256": "72244dba261c44d2818f80708fa2dece5d8b99f75e788f48e290942ff4734155",
+      "capture": "Retained official PDF. Cited text checked against the publisher’s online copy."
+    },
+    {
+      "id": "payroll2026-penalties",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "title": "Tax Authority April 2026 payroll booklet",
+      "readScope": "PDF 15 · administrative penalty table. PDF 12 · §32(9)(a)(2) and self-employed study-fund rows. PDF 20–32 · published 2026 locality rows. PDF 17 · 2026 monthly mobile-use regulation amount.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "capture": "Retained official PDF. Cited text checked against the publisher’s online copy."
+    },
+    {
+      "id": "gazette12173-penalties",
+      "path": "dist/legal/evidence/gazette-12173.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-12173.pdf",
+      "title": "2026 online and international reporting penalty amounts · Gazette 12173",
+      "published": "2025-12-31",
+      "printedPages": [
+        672
+      ],
+      "bytes": 82190,
+      "sha256": "b5106bfc9085e774c64ace7b7fe8e9e1dd172270a504138718dd693791fb7d30",
+      "capture": "Reproduction of the published Gazette obtained from the Open Law mirror.",
+      "readScope": "PDF 2, printed page 672, notice under §195ה(c) and all five amounts effective 1 January 2026."
+    },
+    {
+      "id": "amendment227-penalties",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_346549.pdf",
+      "title": "Final Amendment 227 · institutional sanctions",
+      "published": "2016-07-14",
+      "gazette": "2561",
+      "printedPages": [
+        964,
+        966
+      ],
+      "capture": "Official Knesset copy of the enacted Gazette.",
+      "readScope": "PDF 12 and 14, printed pp. 964 and 966. §195כד and Amendment 227 §5(a)–(b).",
+      "path": "dist/legal/evidence/amendment-227.pdf",
+      "bytes": 163471,
+      "sha256": "a4bc5ce8db259e1dc46bcef96bf774c3b202dd1c30c2fdfaf05a04505bc6322a"
+    },
+    {
+      "id": "fatca7700",
+      "url": "https://www.gov.il/BlobFolder/guide/information-replacement-agreements/he/information_replacement_agreements_fatca_regulations.pdf",
+      "title": "2016 FATCA implementing regulations",
+      "published": "2016-08-04",
+      "gazette": "7700",
+      "printedPages": [
+        1746,
+        1753
+      ],
+      "capture": "Tax Authority copy of the original Gazette publication.",
+      "readScope": "PDF 1 and 8, printed pp. 1746 and 1753. Publication footer, statutory authority and regulation 6(f).",
+      "path": "dist/legal/evidence/fatca-regulations-2016.pdf",
+      "bytes": 617321,
+      "sha256": "8ee06f999a1f06606d8ad24f5905bae5ea866e24c066e2166150881a169f0aad"
+    },
+    {
+      "id": "fatca7952",
+      "url": "https://www.capitax.co.il/Attachments/14022018.pdf",
+      "title": "2018 FATCA penalty reduction regulations",
+      "published": "2018-02-14",
+      "gazette": "7952",
+      "printedPages": [
+        1002
+      ],
+      "capture": "Reproduction of the published Gazette from the Capitax mirror.",
+      "readScope": "PDF 1, printed p. 1002. Regulations 1–3, signature date and publication footer.",
+      "path": "dist/legal/evidence/fatca-reduction-2018.pdf",
+      "bytes": 28943,
+      "sha256": "65bef348aede0ce6b052135335652d5df84b210cce9f18be7084ea2bad9974ac"
+    },
+    {
+      "id": "gazette2511-annual-fine",
+      "path": "dist/legal/evidence/gazette-2511.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_316719.pdf",
+      "title": "Amendment 210 · annual-return fine and commencement",
+      "published": "2015-11-30",
+      "gazette": "2511",
+      "printedPages": [
+        240
+      ],
+      "capture": "Official Knesset copy of the enacted Gazette.",
+      "readScope": "PDF 24, printed p. 240. Sections 15(7), 16(a) and 17(a). PDF 35 · §§38(2) and 39 repeal the periodic withholding regime and delete its definitions.",
+      "bytes": 434026,
+      "sha256": "6c99d23c7d2521bd8691d5cc7b62c43eca6d76fec27f8ee0d2958dfee9c50797"
+    },
+    {
+      "id": "extensions2022-fines",
+      "path": "dist/legal/evidence/extensions-2022-instruction.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-11-2023/he/IncomeTax_inst-11-2023.pdf",
+      "title": "Tax Authority Instruction 11/2023 · filing extensions for tax year 2022",
+      "published": "2023-06-06",
+      "capture": "Official Tax Authority PDF. The internal heading identifies the tax year and instruction number.",
+      "readScope": "PDF 1, 5 and 6. Filing-cycle scope, post-extension wording and correction of filing classification.",
+      "bytes": 290062,
+      "sha256": "c202b079edc75e13df4893400a73308e78e0a8648c0786ed8d520d95df238833"
+    },
+    {
+      "id": "deficiency-act277",
+      "path": "dist/legal/evidence/amendment-277.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_5396731.pdf",
+      "title": "Final Amendment 277 · deficiency definition and application",
+      "readScope": "PDF 11, printed p. 163. Section 1(7) and section 3(c).",
+      "capture": "Publisher-hosted public PDF.",
+      "bytes": 257583,
+      "sha256": "ed0c6396e5b4a75846b81a219f9c71071aaa3761245eaa6e8362b60765ac4d18"
+    },
+    {
+      "id": "deficiency-guide2025",
+      "path": "research/foreign-credit/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "title": "Tax Authority annual guide for tax year 2025",
+      "readScope": "PDF 12, printed p. 10. Section 13, including its denominator and threshold phrasing. PDF 119, printed p. 117. Chapter H §3(a), (e) and (f), including the prior-month instruction and penalty discussion.",
+      "capture": "Publisher-hosted public PDF.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "deficiency-state-audit",
+      "path": "research/legal-resolution-historical/deficiency-state-audit.pdf",
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2022/2022.11/2022.11-203-Tax.pdf",
+      "title": "State Comptroller · effectiveness of the tax system",
+      "readScope": "PDF 75, printed p. 511. Assessed-tax denominator and ₪45,000 worked illustration.",
+      "capture": "Publisher-hosted public PDF.",
+      "bytes": 2338995,
+      "sha256": "2bcc812ea492ba7ec89a9a287ec89983a09a62dd3bc532671f505ef6fb55bd6a"
+    },
+    {
+      "id": "fund-split-2002",
+      "path": "research/legal-resolution-historical/a134-source.pdf",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300606.pdf",
+      "title": "Final 2002 Act amending Amendment 132",
+      "readScope": "PDF 10 and 22 · insertion of the fund definition and same-type condition, and the general commencement linkage.",
+      "bytes": 720104,
+      "sha256": "84905884fa88e9ca72f4fda0e3053c3be83f7aec1750d8219268fa77f13faf77",
+      "capture": "Official PDF downloaded directly and retained on 2026-11-13. Cited pages checked by text extraction."
+    },
+    {
+      "id": "parent-credit-260",
+      "path": "research/legal-resolution-historical/a260-source.pdf",
+      "url": "https://fs.knesset.gov.il/24/law/24_lsr_624898.pdf",
+      "title": "Gazette 2972 · Amendment 260, temporary parent credits",
+      "readScope": "PDF 2 and 4 · original 2022 parent credit and commencement.",
+      "bytes": 139216,
+      "sha256": "5ccb5e726e03f543cb3af1a442326d29cb2c14bcbc7f669e6865cf30df0b00da",
+      "capture": "Official PDF downloaded directly and retained on 2026-11-13. Cited pages checked by text extraction."
+    },
+    {
+      "id": "parent-credit-extension",
+      "path": "research/legal-resolution-historical/family-extension-source.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_2301411.pdf",
+      "title": "Gazette 3039 · 2023 amendment to the temporary parent credit",
+      "readScope": "PDF 2 · 2023 extension, applicable credit language and budget condition.",
+      "bytes": 105623,
+      "sha256": "6cabc2ba0f27503f53c140182722435b9cd5f6811ef0af40e9dceb454f496b8e",
+      "capture": "Official PDF downloaded directly and retained on 2026-11-13. Cited pages checked by text extraction."
+    },
+    {
+      "id": "parent-credit-267",
+      "path": "research/legal-resolution-historical/a267-source.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_2656507.pdf",
+      "title": "Gazette 3048 · Amendment 267, permanent parent credit changes",
+      "readScope": "PDF 2–3 · amendments to §§40 and 66, and commencement/application.",
+      "bytes": 119571,
+      "sha256": "0438740db2a93edbe174e37ee8b83d142ff3092bd73228ed0eea9ba52b6d1f79",
+      "capture": "Official PDF downloaded directly and retained on 2026-11-13. Cited pages checked by text extraction."
+    },
+    {
+      "id": "parent-credit-2023-guide",
+      "path": "research/legal-resolution-historical/family-2023-guide-source.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2024/he/IncomeTax_inst-05-2024.pdf",
+      "title": "Tax Authority Instruction 05/2024 · processing 2023 returns",
+      "readScope": "PDF 15 · §3.13 and the temporary child credit for 2022 and 2023.",
+      "bytes": 858703,
+      "sha256": "c087d58a3b87394c3f951c6e02f5afd31edef2bb64df8028cdfb198380ff4873",
+      "capture": "Official PDF downloaded directly and retained on 2026-11-13. Cited pages checked by text extraction."
+    },
+    {
+      "id": "office-instalments",
+      "path": "research/legal-resolution-historical/office-instalments-source.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-01-2024/he/IncomeTax_professional-directives-12024.pdf",
+      "title": "Tax Authority Procedure 1/2024 · instalment arrangements",
+      "readScope": "PDF 1–4 · office rules, debt categories, delegation tables, guarantees, accrual and collection.",
+      "bytes": 494254,
+      "sha256": "9ceda2b901b05cf43b10360b166154528ce4f41da92dc4a69f23bb01b46889c5",
+      "capture": "Official PDF downloaded directly and retained on 2026-11-13. Cited pages checked by text extraction."
+    },
+    {
+      "id": "representative-instalments",
+      "path": "research/legal-resolution-historical/representative-instalments-source.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info081224-1/he/IncomeTax_represent-info081224-1.pdf",
+      "title": "Tax Authority · 4 December 2024 representative direct-debit update",
+      "readScope": "PDF 1–2 · categories, cumulative eligibility conditions, balances and instalment limits.",
+      "bytes": 108326,
+      "sha256": "ffe2fc0ceeefb9b787e29defd2d2725ddcd61f6ad2a63a0a12b46b68adaf98cd",
+      "capture": "Official PDF downloaded directly and retained on 2026-11-13. Cited pages checked by text extraction."
+    },
+    {
+      "id": "demerger-279",
+      "path": "dist/legal/evidence/gazette-3384.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_6133485.pdf",
+      "title": "Gazette 3384 · Amendment 279, demerger changes",
+      "readScope": "PDF 8–9 · §§7(9), 8; deletions and timing for restructuring. PDF 7–9 · §§7(2), 8, merger size tests, deleted conditions and commencement. PDF 7 and 9 · §§7(1) and 8(a), share-exchange definition and commencement. PDF 8–9 · §§7(6) and 8, sister-company changes and transition.",
+      "capture": "Previously retained Knesset Gazette, rehashed. Cited provisions reread on the official Knesset file host.",
+      "bytes": 1251894,
+      "sha256": "eba7e1fa570a3ece265d87f379543024da038ee51af3f959d4c74162f5edecfa"
+    },
+    {
+      "id": "partnership-order-2017",
+      "path": "research/legal-resolution-historical/partnership-order-2017.pdf",
+      "url": "https://www.capitax.co.il/Attachments/01012017-3.pdf",
+      "title": "Regulations Gazette 7754 · 2017 partnership classification order",
+      "readScope": "PDF 1, printed 474 · order under §63(d), oil activity and exception.",
+      "capture": "Official Gazette page retained from a public mirror.",
+      "bytes": 30748,
+      "sha256": "d604aa0ce45d6ec937445a489a04882e53e5ce0a8b89930a7fdb28b42395105d"
+    },
+    {
+      "id": "partnership-order-2020",
+      "path": "research/legal-resolution-historical/partnership-order-2020.pdf",
+      "url": "https://www.haimasher.com/Media/Uploads/Types%20of%20partnerships%20as%20a%20company%202020.pdf",
+      "title": "Regulations Gazette 8353 · 2020 partnership classification amendment",
+      "readScope": "PDF 1, printed 638 · addition of qualifying research or development partnerships.",
+      "capture": "Official Gazette page retained from a public mirror.",
+      "bytes": 72133,
+      "sha256": "9847d8b0ea0e209ed695edab29fc28c38f86066d2da23e25ea5d605eedc26136"
+    },
+    {
+      "id": "family-company-guidance",
+      "path": "research/legal-resolution-historical/family-company-guidance.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-07-2025/he/IncomeTax_inst-07-2025.pdf",
+      "title": "Tax Authority Instruction 07/2025 · processing 2024 returns",
+      "readScope": "PDF 47 and 68 · 2024 disability exemptions and ceilings. PDF 51 · §9.20 representative-taxpayer reporting.",
+      "capture": "Official Tax Authority PDF downloaded directly and retained.",
+      "bytes": 928875,
+      "sha256": "8495a5f54cb608bb94db884ef3ea707ec58db0ca648164769f734b69460ea020"
+    },
+    {
+      "id": "company-ordinance-print",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "readScope": "PDF 56–57 and 144 · family and transparent companies, and the advance-payment rule with footnote 83. PDF 145 and 160 cover the temporary advance and information-sharing notes. PDF 40–41, 50–51 and 117–118 cover the selected deductions and indexation provisions. PDF 163 retains the former First Schedule list. PDF 153 and 163 · §196 and First Schedule A1. PDF 58–60 · §64A2 definitions and periods. PDF 93 · §92 capital loss offset. PDF 13 and 103–104 · §§3A and 103C. PDF 157 · §216(7). PDF 102–103 and 142–143 · §§103 and 166. PDF 72–76 · §§75B, 75B1 and 75C. See also §75I in the same consolidation. PDF 95 and 98–99 · §§94A and 100A1 and the foreign-asset footnote. PDF 108–109 · §104B. PDF 7–8, 89–90, 100 and 149 · §§2, 88, 101A and 193.",
+      "capture": "Previously retained consolidation, rehashed.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "gazette-2835",
+      "path": "research/legal-resolution-historical/gazette-2835.pdf",
+      "url": "https://fs.knesset.gov.il/23/law/23_lsr_578653.pdf",
+      "title": "Gazette 2835 · Amendment 254, temporary advance refunds",
+      "readScope": "PDF 1 and 26–27 · publication, temporary insertion of §180(a1), single-application deadline, and decision period.",
+      "capture": "Official Gazette PDF downloaded directly and retained.",
+      "bytes": 526232,
+      "sha256": "5bdfb8eccc4336fd9a66999a6fd5e93b1f8b6b4d0d04fc484130eab2d9e98ab1"
+    },
+    {
+      "id": "advance-refund-authority-2020",
+      "path": "research/legal-resolution-historical/advance-refund-authority-2020.json",
+      "url": "https://t.me/s/taxes_il?before=56#47",
+      "title": "Tax Authority press office · 3 August 2020 refund launch",
+      "format": "web",
+      "readScope": "Official public channel post 47: qualifying advances, one application by 29 September 2020 and 60 days for a decision.",
+      "capture": "Retained source locator and verified findings from the rendered official channel announcement.",
+      "bytes": 619,
+      "sha256": "7e629844b2b045f698108a4bc6f02fc5f6043d963dff7c5c4e6fc7024e5e27b1"
+    },
+    {
+      "id": "gazette-2892",
+      "path": "research/legal-resolution-historical/gazette2892.pdf",
+      "url": "https://fs.knesset.gov.il/23/law/23_lsr_593951.pdf",
+      "title": "Gazette 2892 · final December 2020 COVID-19 legislation",
+      "readScope": "PDF 1–2 · the final Act of 29 December 2020 contains three sections and no amendment to §180.",
+      "capture": "Official Gazette PDF downloaded directly and retained.",
+      "bytes": 109341,
+      "sha256": "14682e5151a6fa63d851388dbcb6edaf9d526b9f3ea5b079c470f31c5ce8c049"
+    },
+    {
+      "id": "advance-refund-draft-2020",
+      "path": "research/legal-resolution-historical/advance-refund-draft-2020.pdf",
+      "url": "https://fs.knesset.gov.il/23/Committees/23_cs_bg_591104.pdf",
+      "title": "Finance Committee working draft · proposed November–December 2020 advance refunds",
+      "readScope": "PDF 1, 4–5 · 1 December 2020 working draft, proposed clause 8 and application deadline.",
+      "capture": "Official Knesset committee document downloaded directly and retained as legislative history.",
+      "bytes": 198080,
+      "sha256": "e332328adc670fb578f527634b79918715513359ffc1a04a68a87cea637e57cf"
+    },
+    {
+      "id": "gazette-2836",
+      "path": "research/legal-resolution-historical/gazette-2836.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law2836-20/he/LegalInformation_kesher_2836-20.pdf",
+      "title": "Gazette 2836 · Amendment 255, temporary grant information sharing",
+      "readScope": "PDF 1 and 6 · publication and §14 temporary insertion of §235(g3).",
+      "capture": "Official Gazette PDF downloaded directly and retained.",
+      "bytes": 188210,
+      "sha256": "08adbfc0468d0cf8918e308eae02c5ac8d1d214a07716c832f6f973a82d6d3a4"
+    },
+    {
+      "id": "payroll2023-limits",
+      "path": "research/legal-resolution-historical/payroll2023-limits.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2023.pdf",
+      "title": "Tax Authority 2023 payroll booklet · adjusted amounts",
+      "readScope": "PDF 8 · adjusted amounts under §32(9)(a)(2), §17(5א), and §9(7א).",
+      "capture": "Official PDF downloaded and cited table checked against retained bytes.",
+      "bytes": 928866,
+      "sha256": "2a94822b49c226d9b4439aed7cfeb0673f5ba8cd01869ed1d56a4108e4f7d943"
+    },
+    {
+      "id": "form150-circular2026",
+      "path": "research/cfc/circular-04-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-180226-1/he/IncomeTax_professional-directives-180226-1.pdf",
+      "title": "Tax Authority Circular 04/2026 · Form 150",
+      "readScope": "PDF 3 · §§2.1–2.1.4, annual-return annex, residence cohorts and ordinary returners.",
+      "capture": "Previously retained official PDF; cited page reread and file rehashed.",
+      "bytes": 1243242,
+      "sha256": "990c91e3270bb60cb8d045aa905889bb6ac6d0ed58585d02e0e86b4518e37e93"
+    },
+    {
+      "id": "locality-a214",
+      "path": "research/legal-resolution-historical/gazette-2513.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_318394.pdf",
+      "title": "Gazette 2513 · Amendment 214 and locality transition",
+      "readScope": "PDF 2–6, printed 270–274 · §11 amendments and Act §3 commencement and transition.",
+      "bytes": 222305,
+      "sha256": "1f86f55dbfd016f1d9796116dd81cf4d2684079b531288007607349ee3a1c562",
+      "capture": "Enacted Gazette downloaded directly from the Knesset and cited pages checked."
+    },
+    {
+      "id": "locality-transition2017",
+      "path": "research/legal-resolution-historical/gazette-2656-locality.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_390363.pdf",
+      "title": "Gazette 2656 · locality transition extension",
+      "readScope": "PDF 2, printed 1109 · Act §§1–3.",
+      "bytes": 66003,
+      "sha256": "79c9460e7d962b78310f61ece09112601ef4ed892a21eaad4226e489ab22b419",
+      "capture": "Enacted Gazette downloaded directly from the Knesset and cited pages checked."
+    },
+    {
+      "id": "locality-transition2019",
+      "path": "research/legal-resolution-historical/gazette-2782-locality.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_528394.pdf",
+      "title": "Gazette 2782 · further locality transition",
+      "readScope": "PDF 38, printed 294 · Act §§107–109.",
+      "bytes": 939269,
+      "sha256": "b7d64c41e6e4eba07ecad10b623f2ceaf089bdc6420a45fb9caf439dc6ad77ae",
+      "capture": "Enacted Gazette downloaded directly from the Knesset and cited pages checked."
+    },
+    {
+      "id": "locality-transition2020",
+      "path": "research/legal-resolution-historical/gazette-2870-locality.pdf",
+      "url": "https://fs.knesset.gov.il/23/law/23_lsr_590495.pdf",
+      "title": "Gazette 2870 · locality transition through 2020",
+      "readScope": "PDF 2, printed 96 · Amendment 256, §2.",
+      "bytes": 167832,
+      "sha256": "9138b98a0e8678f18284cc2bda6de4464a05f1c56553bb9e670ce61c79e0a543",
+      "capture": "Enacted Gazette downloaded directly from the Knesset and cited pages checked."
+    },
+    {
+      "id": "taiwan-a144",
+      "path": "research/legal-resolution-historical/amendment144.pdf",
+      "title": "Economic Policy Act 2005 · enacted Ordinance Amendment 144",
+      "url": "https://fs.knesset.gov.il/16/law/16_lsr_301004.pdf",
+      "readScope": "PDF 1 and 21 · Gazette 1997 dated 11 April 2005 and Act §18(6)–(7), printed page 365.",
+      "capture": "Public government PDF downloaded directly and retained.",
+      "bytes": 506796,
+      "sha256": "4dd43c0ecb16bc25d1d147f9a759d271ed0845161efec23689b488463bd3df95"
+    },
+    {
+      "id": "taiwan-agreement",
+      "path": "research/legal-resolution-historical/taiwan-agreement.pdf",
+      "title": "Israel–Taiwan income tax agreement and annex · official-hosted English text",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/taiwan_dtpa/he/international_agreements_taiwan_dtpa-eng.pdf",
+      "readScope": "PDF 1–4, 13, 16 and 19–22 · effective-date note, Arts. 1–4, 15, 23, 27–29 and annex. Signature fields on this copy are blank.",
+      "capture": "Public government PDF downloaded directly and retained.",
+      "bytes": 479643,
+      "sha256": "a10527aa42bad5e17d4ba85560f280c391ede5f2dcaa2d911396df3bc880928a"
+    },
+    {
+      "id": "taiwan-order-citation",
+      "path": "research/legal-resolution-historical/taiwan-state-revenues.pdf",
+      "title": "State Revenue Administration report · Taiwan implementing order citation",
+      "url": "https://www.gov.il/BlobFolder/reports/state-revenues-report-2009-2010/he/state-revenues-report_2009-2010_Report2009-2010_17.pdf",
+      "readScope": "PDF 55–56 · historical order citation, application date and legislative background.",
+      "capture": "Public government PDF downloaded directly and retained.",
+      "bytes": 903424,
+      "sha256": "ecac1a47ff9dd652cf0c7e165ba4cc7fc43bdc8950f35a36325115e23c0c0ff3"
+    },
+    {
+      "id": "reit-gazette2933",
+      "path": "research/legal-resolution-historical/reit-gazette2933.pdf",
+      "title": "2021 Economic Plan Act · Gazette 2933",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/arrangements_law2933/he/Building_regulations_arrangements_law2933.pdf",
+      "readScope": "PDF 170–172 · Act §§70–71, printed 248–250. The relevant 2033 provisions are on PDF 171.",
+      "capture": "Official-hosted Gazette retained directly.",
+      "bytes": 5845406,
+      "sha256": "fa31dada7f35c83340f62e811f4a51ee38defc694a70b3c6c311ddd4556af979"
+    },
+    {
+      "id": "reit-amendment285",
+      "path": "dist/legal/evidence/gazette-amendment-285.pdf",
+      "title": "Enacted Amendment 285 · Gazette 3509",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_12223928.pdf",
+      "readScope": "PDF 1–3 · publication cover and enacted §§1–4, printed 346–347.",
+      "capture": "Retained Knesset original from the prior amendment audit, rehashed and compared with the research copy.",
+      "bytes": 87821,
+      "sha256": "a35f327232d8e8bdb0f131e892967367c22683be36d11e41eca5260515a59a21"
+    },
+    {
+      "id": "capital-loss-circular",
+      "path": "dist/legal/capital-loss-circular-2025.pdf",
+      "title": "Tax Authority Circular 10/2025 · capital-loss offsets",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-271125-1/he/IncomeTax_professional-directives-271125-1.pdf",
+      "readScope": "PDF 2–7 · recognition, real and inflationary gain, current securities income, foreign-source priority, carry-forward and order.",
+      "capture": "Retained official PDF, rehashed.",
+      "bytes": 261503,
+      "sha256": "9ab261ff65e00be3fdd0d691a4381f5ee9e16f8cfea7dda7de37004e650246ea"
+    },
+    {
+      "id": "merger-circular06-2025",
+      "path": "research/restructuring/circular06-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-300725/he/IncomeTax_professional-directives-300725.pdf",
+      "title": "Tax Authority Circular 06/2025 · Amendment 279",
+      "readScope": "PDF 5 · §§3.1–3.2, merger size and prior approval.",
+      "capture": "Retained official PDF, rehashed.",
+      "bytes": 364174,
+      "sha256": "5621f280d4a2eff420d9984573757e73c5e77bc324ddb7851d53ccc6c7a7f3f8"
+    },
+    {
+      "id": "offences-agent1986",
+      "path": "research/legal-resolution-historical/offences-agent1986.pdf",
+      "url": "https://fs.knesset.gov.il/11/law/11_lsr_210522.pdf",
+      "title": "Ordinance Amendment 71 · 1986",
+      "readScope": "PDF 1 and 3 · title and enacted §17, nonemployee agents.",
+      "capture": "Official Knesset PDF downloaded directly and retained.",
+      "bytes": 419388,
+      "sha256": "653a906e7b7ca90c4bbabe3666639a58da0cc742b43ab5bfaf269de6d8f279f2"
+    },
+    {
+      "id": "withholding-a178",
+      "path": "research/legal-resolution-historical/withholding-a178.pdf",
+      "url": "https://fs.knesset.gov.il/18/law/18_lsr_301078.pdf",
+      "title": "Enacted Amendment 178 · Gazette 2258",
+      "readScope": "PDF 1–3 · §§1–3, periodic withholding reports, definitions, temporary rule and commencement.",
+      "capture": "Official Knesset PDF downloaded directly and retained.",
+      "bytes": 68363,
+      "sha256": "1f6fda61cd2408e2fc85d644df97e0ce469aef4cf26ea20d06938c4a82cc7c5a"
+    },
+    {
+      "id": "trust-a197",
+      "path": "research/legal-resolution-historical/trust-a197.pdf",
+      "url": "https://fs.knesset.gov.il/19/law/19_lsr_301574.pdf",
+      "title": "Enacted Amendment 197 · Gazette 2405",
+      "readScope": "PDF 25, 28 and 31 · §40, trust definitions and §75I wording. PDF 33–35 and 39 · §§40(22), 42(g), and the related land-tax provision. PDF 36 · §40(29)(a), including the enacted §191(c1)(2) reference.",
+      "capture": "Official-hosted PDF retained and rehashed.",
+      "bytes": 655398,
+      "sha256": "1cf34d057c31e634fd9b46887e8b71a94daacd12aadf811519baa32cf66ec929"
+    },
+    {
+      "id": "cfc-a198",
+      "path": "dist/legal/evidence/followup-charter-exemption-amendment198.pdf",
+      "url": "https://fs.knesset.gov.il/19/law/19_lsr_301599.pdf",
+      "title": "Enacted Amendment 198 · Gazette 2422",
+      "readScope": "PDF 1–3 and 6 · §§3–5, selected CFC changes, tax-law cross-reference and commencement.",
+      "capture": "Official-hosted PDF retained and rehashed.",
+      "bytes": 82968,
+      "sha256": "5642b4d0426cf3047052c34b9e5e617311759824a8a418eae7b3374bc8279e85"
+    },
+    {
+      "id": "cfc-circular06-2016",
+      "path": "research/cfc/circular06-2016.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-06-2016/he/Policy_IncomeTaxProfessionalInst_hoz_06_2016_acc.pdf",
+      "title": "Tax Authority Circular 06/2016 · controlled foreign companies",
+      "readScope": "PDF 5 · §2.1.3, final foreign tax and the effective tax fraction.",
+      "capture": "Official-hosted PDF retained and rehashed.",
+      "bytes": 1035932,
+      "sha256": "16f0d13f06c2620734473e5221e74359c1b9accacd399865e829859ec3695c76"
+    },
+    {
+      "id": "revaluation-dnh5388-20",
+      "path": "research/legal-resolution-historical/revaluation-dnh5388-20.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law5388-20/he/LegalInformation_kesher_5388-20.pdf",
+      "title": "Supreme Court · DNH 5388/20, revaluation dividends",
+      "readScope": "PDF 1 and 4 · parties and description of the regulatory dependency in the underlying appeal.",
+      "capture": "Official government-hosted court decision downloaded directly and retained.",
+      "bytes": 341132,
+      "sha256": "96decc3be085f4015ab6e3ac6c380eca7f64d8ed4f689b80dd8cd12f943d0232"
+    },
+    {
+      "id": "sister-company-regulations",
+      "path": "research/legal-resolution-historical/sister-company-regulations.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100103.pdf",
+      "title": "Sister-company transfer regulations · official-hosted consolidation",
+      "readScope": "PDF 1 · regulation 1, approval, transfer conditions and loss restriction.",
+      "capture": "Official-hosted PDF retained and rehashed.",
+      "bytes": 62895,
+      "sha256": "1e4702552366533491db1b70799b40f3aad434236b911ed79d6d10babf9027e4"
+    },
+    {
+      "id": "sister-company-circular",
+      "path": "research/restructuring/circular05-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/1-professional-directives-250326/he/IncomeTax_professional-directives-250326-1.pdf",
+      "title": "Tax Authority Circular 05/2026 · restructuring losses",
+      "readScope": "PDF 17–18 and 35–36 · §§4.11–4.16 and example 6, sister-company transfer.",
+      "capture": "Official-hosted PDF retained and rehashed.",
+      "bytes": 844865,
+      "sha256": "68de407b239e2a49bdb1f9bc00dff9303a43ac50620a8ac298ffea92dd09bab8"
+    },
+    {
+      "id": "original-charge-collection",
+      "title": "פקודת מס הכנסה [נוסח חדש], דיני מדינת ישראל 6, p120 onward",
+      "url": "https://fs.knesset.gov.il//4/law/4_lsr_vn_525693.PDF",
+      "path": "research/legal-resolution-procedure/ordinance1961.pdf",
+      "bytes": 2809287,
+      "sha256": "f2fdd30257c8a8ea76c2535d9fc7c033063c5bf728371c84946325f6ac9900da",
+      "capture": "Downloaded 2026-11-07 from the stated official-hosted URL; retained original bytes.",
+      "readScope": "PDF 2 and 42 · original §§2(10) and 193."
+    },
+    {
+      "id": "financial-assets-2006",
+      "path": "dist/legal/evidence/gazette-2054.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/lawamedment/he/law_%D7%A1%D7%A4%D7%A8%20%D7%94%D7%97%D7%95%D7%A7%D7%99%D7%9D_%D7%AA%D7%99%D7%A7%D7%95%D7%9F%209.pdf",
+      "title": "Final Amendment150 · Financial Assets Agreements Act2006 selected insertion",
+      "capture": "Fresh official government-hosted download on7November2026. The filename refers to Amendment9 of another Act; the printed section6 tax amendment150 controls this description.",
+      "readScope": "Financial Assets Agreements Act body on PDF24–27, printed286–289, visually read. Section6 explicitly inserts101A(a)(13). Other Acts in the twenty-eight-page Gazette were not reviewed. No complete later amendment chain is claimed.",
+      "bytes": 822431,
+      "sha256": "3ab9b3a8c911fc29bbeca4e889df4fd3d1267179c9b060aafcca0acd5bf7f1cb"
+    },
+    {
+      "id": "residential-rent-act",
+      "path": "dist/legal/rental-exemption-law.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100002.pdf",
+      "title": "Residential Rent Income Exemption Act · official-hosted consolidation",
+      "readScope": "PDF 1 · §§1–2, conditions and separate exemption mechanism.",
+      "capture": "Retained public consolidation, rehashed.",
+      "bytes": 48055,
+      "sha256": "8c12f75d1be7cf25365c93be1e99cedda2d239defc19b5c11529987225c8e8fa"
+    },
+    {
+      "id": "florentin-rounding",
+      "path": "research/legal-resolution-historical/florentin-2026.pdf",
+      "url": "https://www.capitax.co.il/Attachments/63608-11-22-1.pdf",
+      "title": "Tel Aviv District Court · Florentin, 19 March 2026",
+      "readScope": "PDF 1, 4–5 and 26–28 · the partial cessation notice, rounded thresholds and disposition.",
+      "capture": "Public mirror of the original court judgment. The linked Tax Authority announcement returned 403 when fetched directly.",
+      "bytes": 825634,
+      "sha256": "9f25ee008acee857cc1964ab59355746c7b8df6c0a9b91611d22a9b13553e9c3"
+    },
+    {
+      "id": "amendment99-fines",
+      "path": "research/legal-resolution-historical/amendment-99-fines.pdf",
+      "url": "https://fs.knesset.gov.il/13/law/13_lsr_211061.PDF",
+      "title": "Gazette 1486 · Amendment 99",
+      "readScope": "PDF 1–2 · original extension clauses in §188(a) and (g), and application provisions.",
+      "capture": "Official Knesset Gazette downloaded and retained.",
+      "bytes": 96767,
+      "sha256": "cc59837a0fa466efe2daf9019981e32347c8e6c86c11a4adcfd2aea3977d8876"
+    },
+    {
+      "id": "extensions2025-notice",
+      "path": "research/legal-resolution-historical/extensions2025-notice.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-280426-1/he/IncomeTax_represent-info-280426-1.pdf",
+      "title": "Tax Authority · 2025 representative extension arrangement",
+      "readScope": "PDF 1–2 · extension schedule and reference to Instruction 11/2023.",
+      "capture": "Official notice retained. Checked the terms of the reference.",
+      "bytes": 194083,
+      "sha256": "58c1446d5946ee27a3e1a2368b8a31e19de557d7a852fe5cd4278eca1c2b0e9c"
+    },
+    {
+      "id": "meitar-judgment",
+      "path": "research/legal-resolution-historical/meitar-judgment.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law1140-23/he/LegalInformation_kesher_1140-23.pdf",
+      "title": "Supreme Court · HCJ 1140/23 and HCJ 1974/23 · Meitar",
+      "bytes": 155680,
+      "sha256": "994e3e132f31a1349ba597a7c31f3a0e7e2bae529138606cc66815200406b570",
+      "readScope": "Nine-page official judgment. Selected paragraphs 3–5, 10, 13 and 20–22, plus concurrence and decision date.",
+      "capture": "Downloaded from the official government legal-information record on 14 November 2026. PDF pagination verified."
+    },
+    {
+      "id": "provider-filing-nov2026",
+      "path": "research/legal-resolution-historical/provider-filing-nov2026.json",
+      "url": "https://www.gov.il/he/service/provides-financial-services",
+      "title": "Tax Authority official financial-service-provider filing service · November 2026 extension",
+      "format": "web",
+      "readScope": "Filing instructions and November 2026 / quarterly reporting notes; Q3 extension through 10 December 2026.",
+      "capture": "Dated paraphrased capture of the cited sections of the official web page.",
+      "bytes": 751,
+      "sha256": "8af35a31cd372ca97257d2b7588683d58bcb48dcea5c1e36d7ae8193b1a8c2da"
+    },
+    {
+      "id": "provider-regulations-8116",
+      "url": "https://www.capitax.co.il/Attachments/03122018.pdf",
+      "title": "Financial-service provider reporting regulations · Gazette 8116",
+      "readScope": "PDF 2–4, printed pp. 1435–1437. Quarter definition; regulations 2–5, including all three aggregation branches, annual CPI updates, reporting of each transaction and the FX date.",
+      "capture": "Unmodified Gazette facsimile obtained via public mirror.",
+      "published": "2018-12-03",
+      "path": "research/legal-resolution-historical/provider-regulations-8116.pdf",
+      "bytes": 74785,
+      "sha256": "3670d8ac6bc22fc8399e4883b98916a8545ca91d218ad9a829c5f597d02c0866"
+    },
+    {
+      "id": "provider-instruction-13-2025",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-13-2025/he/IncomeTax_inst-13-2025.pdf",
+      "title": "Israel Tax Authority Instruction 13/2025 · provider reporting enforcement",
+      "readScope": "PDF 1, §§1.1–1.5. Licensing scope and summary of the 30-day and general quarterly aggregation tests.",
+      "capture": "Unmodified PDF from the Tax Authority.",
+      "published": "2025-11-26",
+      "path": "research/legal-resolution-historical/provider-instruction-13-2025.pdf",
+      "bytes": 166820,
+      "sha256": "ec958d679d03e5274cc056ad49a28197630c07cee2e6b431641dd83ff161b6b6"
+    },
+    {
+      "id": "provider-commencement-8318",
+      "url": "https://olaw.org.il/yalkut/yalkut-8318.pdf",
+      "title": "Gazette 8318 · commencement of provider reporting regulations",
+      "readScope": "PDF 2, printed p. 12348. First commencement moved to 28 November 2019.",
+      "capture": "Unchanged Gazette, downloaded from a public archive.",
+      "path": "research/legal-resolution-historical/provider-commencement-8318.pdf",
+      "bytes": 271513,
+      "sha256": "c67381994f2e62bf3a3a58361563b295af256aee82c84bd8e10176f6899b0009"
+    },
+    {
+      "id": "provider-cpi-cbs-table",
+      "url": "https://www.cbs.gov.il/he/publications/Madad/DocLib/2026/price10a/a5_1_e.pdf",
+      "title": "CBS price statistics · published monthly CPI table 5.1",
+      "readScope": "PDF 1, general CPI series 120010 by original base, including the October 2019–2025 values used for the annual comparison.",
+      "capture": "Official CBS PDF.",
+      "path": "research/legal-resolution-historical/provider-cpi-cbs-table.pdf",
+      "bytes": 216697,
+      "sha256": "afb4b57a81094b72fa0982135af509fa52f57c85712cec806e35f8e4f8a6c756"
+    },
+    {
+      "id": "provider-cpi-2019-2025",
+      "url": "https://api.cbs.gov.il/index/data/price?id=120010&startPeriod=10-2019&endPeriod=10-2025&format=json&download=false&lang=en&coef=true",
+      "title": "CBS CPI series 120010 · October 2019 through October 2025",
+      "readScope": "All seven October observations on average-2018 base, using the supplied chaining coefficients. This feed powers the independent regression check.",
+      "capture": "Unchanged CBS API response.",
+      "format": "json",
+      "path": "research/legal-resolution-historical/provider-cpi-2019-2025.json",
+      "bytes": 104642,
+      "sha256": "a7e35b74065c847a4f2b23a250a57dda143329fccd1656633efbc9421cc6e128"
+    },
+    {
+      "id": "kibbutz-form1228-2025",
+      "path": "research/legal-resolution-historical/kibbutz-form1228-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-annual-tax-report-2025-companies/he/Service_Pages_Income_tax_annual-report-2026_1228-2025.pdf",
+      "title": "Tax Authority · 2025 Form 1228 · kibbutz annual-return attachment",
+      "bytes": 242680,
+      "sha256": "42b549cf698cba267de09d4fe4118514d7670658bc542cc4389c56b81c933256",
+      "readScope": "Complete single-page form including all fifteen rows, declarations and eleven footnotes; rendered and visually inspected. Year 2025 and footer updated 12.2025. No numerical section 58A study-fund ceiling.",
+      "capture": "Official company-return 2025 attachment retained and verified 18 November 2026."
+    },
+    {
+      "id": "salary-withholding-regulations",
+      "path": "research/annual-payroll/salary-withholding-regulations.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100076.pdf",
+      "title": "Salary and wage withholding regulations · selected Schedule A(5) rounding rule",
+      "bytes": 120249,
+      "sha256": "8ee7b0877e636164d5e06fe10f49b095a08b65c34d6ecc6c7fd41eebb2e63d29",
+      "readScope": "PDF page 5 rendered and visually inspected: Schedule A(5) and parallel B(5)/C(5) specify a fraction exceeding 49 agorot rounds up, otherwise discarded. Remaining payroll provisions, historical references, foreign-worker credit rules and complete amendment chain are not validated by this selected review. Additional selected reading on 18 November: PDF page 2 rendered and visually inspected for regulation 4(a) monthly twelve-based comparison, the bankruptcy/liquidation minimum 25% exception, 4(b) daily 300-based comparison and 4(c) assessing-officer variation. Other provisions on that page are outside this finding.",
+      "capture": "Fresh official-hosted BTL PDF retained 18 November 2026; independent web text read at the same publisher URL."
+    },
+    {
+      "id": "residence-certificate-clarification-2026",
+      "path": "research/work-relief/residence-certificate-clarification-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-280426-2/he/IncomeTax_employers-info-280426-2.pdf",
+      "title": "Tax Authority · residence-certificate clarification · 27 April 2026",
+      "bytes": 141676,
+      "sha256": "bb007e6f74560d38eb612565b00d0d9ec40c93543dab317774319456dff27bea",
+      "readScope": "Complete single-page letter 2026-000477, dated 27 April 2026. Visually rendered/read: Form1312 request, municipal verification and complete fields including residence start, registration/municipal tax/active water and conditional school records, single-tax-year certificate, resident declaration and employer delivery. Alternative/mass issuance is referenced but its complete earlier instructions and individual eligibility are not established by this letter.",
+      "capture": "Fresh official PDF download and independent official web text read 19 November 2026."
+    },
+    {
+      "id": "a278-erratum",
+      "path": "research/legal-resolution-historical/a278-erratum-source.json",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_7926200.pdf#page=2",
+      "title": "Gazette 3449 · signed correction to Amendment 278 (printed page 788)",
+      "format": "web",
+      "readScope": "PDF 2, the signed correction and its publication date.",
+      "capture": "Official Knesset PDF read via the web on 19 November 2026. The fingerprint is for the retained paraphrased source record.",
+      "bytes": 663,
+      "sha256": "c1c2e6a5b7eab5d31fa994350730f87294fbd68b3fa86f3212a47d759d0ae62e"
+    },
+    {
+      "id": "deficiency-yeynot-bitan-supreme",
+      "path": "research/legal-resolution-historical/deficiency-grounds-notes.json",
+      "url": "https://www.capitax.co.il/Attachments/3454-21.pdf",
+      "title": "Supreme Court · Yeynot Bitan CA 3454/21",
+      "capture": "Dated research note based on a reproduced judgment. The fingerprint is for the note.",
+      "readScope": "PDF 14–18. Paragraphs 17–21 and 23 on negligence, deliberate evasion and the objection procedure.",
+      "bytes": 835,
+      "sha256": "e625568befd0c093a8870343d870effef07f2c1f11a1d9b240b5c671f84c73d1"
+    },
+    {
+      "id": "advance-cutoff-committee",
+      "path": "research/legal-resolution-historical/advance-cutoff-committee-notes.json",
+      "url": "https://oknesset.org/meetings/2/0/2056956.html",
+      "title": "Finance Committee protocol 300, 4 August 1998 (reproduced)",
+      "readScope": "Discussion of carrying forward excess withholding and deleting the prior-month phrase from section 177.",
+      "capture": "Dated research note based on the reproduced parliamentary transcript. The fingerprint is for the note.",
+      "format": "web",
+      "bytes": 517,
+      "sha256": "6ccfd928248a53e15fea693f8b64597511f23ad566f8e877b741e0c7a394a0ac"
+    },
+    {
+      "id": "withholding-compliance-2026",
+      "path": "research/ordinary-expenses/circular03-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-090226-1/he/IncomeTax_professional-directives-090226-1.pdf",
+      "title": "Tax Authority Circular 03/2026 · withholding compliance",
+      "readScope": "PDF 3–4, section 1.1.3, documenting the section 32א changes and commencement.",
+      "capture": "Existing unchanged original reused and rehashed; not a fresh download.",
+      "bytes": 216832,
+      "sha256": "97c69ffb146053b1f7a4fa720a057e623ab32837494598fd20988cbe7f4c66fc"
+    },
+    {
+      "id": "taiwan-gazette6861",
+      "title": "Gazette 6861 · order giving the Taiwan agreement effect",
+      "url": "https://olaw.org.il/takanot/takanot-6861.pdf",
+      "path": "research/legal-resolution-procedure/taiwan-gazette6861.pdf",
+      "bytes": 513888,
+      "sha256": "2a393cca8c53b82119ab29500425c42e702456c3f4a1871b29107b06ef2099b1",
+      "capture": "Retained mirror of the enacted Gazette. The State Revenue Administration report independently identifies the issue and printed page.",
+      "readScope": "PDF 38, printed page 698. Order under §196(a) gives the agreement effect for Israeli tax years starting 1 January 2010 and onward."
+    },
+    {
+      "id": "parent-credit-271",
+      "path": "research/legal-resolution-historical/a271-parent-source.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_4239836.pdf",
+      "title": "Gazette 3184 · Amendment 271, child credits from birth through age three",
+      "readScope": "PDF pages 1–2 and 6 · publication, §1 amendments to §§40 and 66 and §3 commencement.",
+      "bytes": 259526,
+      "sha256": "6ffd3f51b2b75f89cfb90b68b1c71b1882eb3eaea605bf01b71b94972e9ac969",
+      "capture": "Official PDF retained and checked against the cited pages."
+    },
+    {
+      "id": "parent-credit-271-payroll",
+      "path": "research/legal-resolution-historical/a271-payroll-source.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-260324/he/IncomeTax_employers-info-260324.pdf",
+      "title": "Tax Authority · Amendment 271 payroll instructions of 26 March 2024",
+      "readScope": "PDF pages 1–2 · before and after table, maternal birth-year transfer and January 2024 application.",
+      "bytes": 106995,
+      "sha256": "71cf63a3539ab500df36d9dbaaa2216958178d28bf5faf68c28f0170ecef361a",
+      "capture": "Official PDF retained and checked against the cited pages."
+    },
+    {
+      "id": "parent-credit-2022-payroll",
+      "path": "research/legal-resolution-historical/parent-credit-2022-payroll-source.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-190522/he/IncomeTax_IncomeTaxRepresentInfo_employers-info-180522.pdf",
+      "title": "Tax Authority · Payroll instructions of 18 May 2022",
+      "readScope": "PDF pages 1–2 · ordinary child point tables for both allocation columns in tax year 2022.",
+      "bytes": 516779,
+      "sha256": "1b25d15494d5ddccb6d4fc3897521dcfb6b9f5098f0f8e37c422d7dc1253e989",
+      "capture": "Official PDF retained and checked against the cited pages."
+    },
+    {
+      "id": "disability-amendment257",
+      "path": "research/legal-resolution-historical/disability-amendment257.pdf",
+      "url": "https://fs.knesset.gov.il/24/law/24_lsr_611567.pdf",
+      "title": "Gazette 2932 · Amendment 257 and the 2021 disability exemption transition",
+      "readScope": "PDF pages 1, 55 and 56 · publication, §21 amendments to §§9(5) and 37, and §24(e) commencement and transition.",
+      "bytes": 885120,
+      "sha256": "063900783f7a23ce43732a23b7d6608cdb3a4d12e551973f5bc09fa96e4386d6",
+      "capture": "Official enacted Gazette from the Knesset."
+    },
+    {
+      "id": "disability-guidance2022",
+      "path": "dist/legal/evidence/disability-instruction-2022-02-07.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-070222/he/IncomeTax_%C2%A0represent-info-070222.pdf",
+      "title": "Tax Authority · 7 February 2022 disability exemption instructions",
+      "readScope": "PDF pages 1–2 · categories, complete medical applications, monthly-benefit weighting and transition.",
+      "bytes": 407763,
+      "sha256": "c934a2de34b98f6207a3fbfde271e5c60d1da0feb12398b3d38d7054c2a6179c",
+      "capture": "Retained Tax Authority instruction."
+    },
+    {
+      "id": "care-regulations1996",
+      "path": "research/care-credit/regulations-1996.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100088.pdf",
+      "title": "1996 regulations on relative disability and institutional care credits",
+      "readScope": "PDF page 1 · Regulation 5 tax-year application and publication in footnote 1. Rules 2 and 3 and the appendix require the separate 2017 amendment.",
+      "bytes": 38450,
+      "sha256": "06555a5f37881627b09a9b03b907349f68ebef5665cfaf2969857bb3a572e0c0",
+      "capture": "Retained official-hosted consolidation. It includes the 1996 amendment and predates the 2017 changes."
+    },
+    {
+      "id": "care-regulations2017",
+      "path": "research/care-credit/regulations-amendment-2017-gazette7871.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-7871.pdf",
+      "title": "Gazette 7871 · 2017 amendment to the disability and care credit regulations",
+      "readScope": "PDF pages 1 and 6 · publication, amended regulation 2 and repeal of regulation 3 and the appendix.",
+      "bytes": 126427,
+      "sha256": "62412d6f0705e3add5affb0d1869f689701c8245aa10352e546944eff8e633e7",
+      "capture": "Enacted Gazette reproduction retained from an identified legal archive."
+    },
+    {
+      "id": "care-payroll2020",
+      "path": "research/legal-resolution-historical/care-payroll2020.pdf",
+      "title": "Tax Authority · 2020 payroll booklet",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/luachyanoar.pdf",
+      "readScope": "PDF 6–7 · ₪219 monthly for one point, relative-income ceilings of ₪170,000 and ₪272,000.",
+      "bytes": 1299603,
+      "sha256": "3f1b20ff8fb3f2d401c768b8a4f30d1b15d92283ca64c9dfff1ccd90c28e2b0a",
+      "capture": "Official PDF retained and the cited pages checked."
+    },
+    {
+      "id": "care-payroll2021",
+      "path": "research/legal-resolution-historical/care-payroll2021.pdf",
+      "title": "Tax Authority · 2021 payroll booklet",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/itc_itc_necuyim2021-1.pdf",
+      "readScope": "PDF 7–8 · ₪218 monthly for one point, relative-income ceilings of ₪169,000 and ₪270,000.",
+      "bytes": 1056440,
+      "sha256": "9aa5634c17302c961a922270d39759ea771c68a47b456eda47033fc47d10d94c",
+      "capture": "Official PDF retained and the cited pages checked."
+    },
+    {
+      "id": "care-amendment133",
+      "path": "research/legal-resolution-historical/care-amendment133.pdf",
+      "title": "Gazette 1882 · Amendment 133 to section 45",
+      "url": "https://fs.knesset.gov.il/15/law/15_lsr_300607.pdf",
+      "readScope": "PDF 42 (printed page 191) §39(2) changes §45. PDF 49 (printed page 198) §59 supplies general commencement.",
+      "bytes": 1597839,
+      "sha256": "10ea0b653dfce6406c75acbad40016b56cc229b617b4014943304423e2ee0c7d",
+      "capture": "Official PDF retained and the cited pages checked."
+    },
+    {
+      "id": "care-amendment238",
+      "path": "research/legal-resolution-historical/care-amendment238.pdf",
+      "title": "Gazette 2596 · Amendment 238, terminology in sections 44 and 45",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_366910.pdf",
+      "readScope": "PDF 1–2 · publication and §3 terminology changes.",
+      "bytes": 109457,
+      "sha256": "3935bfca9e331cbfccf224a6017a4cca10291fa767a5933a93635aa60e2dcab7",
+      "capture": "Official PDF retained and the cited pages checked."
+    },
+    {
+      "id": "disability-form135-2024",
+      "path": "research/legal-resolution-historical/disability-form135-2024.pdf",
+      "title": "Tax Authority · Printed Form 135 for tax year 2024",
+      "url": "https://www.gov.il/BlobFolder/service/itc135/en/Service_Pages_Income_tax_annual-report-2024_135-2024.pdf",
+      "readScope": "PDF 4 · field 109/309 instructions show ₪79,320 for ordinary non-earned income.",
+      "bytes": 1247141,
+      "sha256": "ae810bf281d079bae8835a6e644cd44f1d796032cd8e4f0904fc6f3c62c5bb10",
+      "capture": "Official PDF retained and the cited page checked."
+    },
+    {
+      "id": "disability-annual-guide2024",
+      "path": "dist/legal/evidence/followup-costs-registryguide2024.pdf",
+      "title": "Tax Authority · 2024 annual guide, disability exemption",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2024.pdf",
+      "readScope": "PDF 50 and 85 · conflicting references to ₪81,960 and ₪79,320.",
+      "bytes": 8300241,
+      "sha256": "80dea8571f7241a89fe9d6bc59b1716302eb15dfb8c9cd7bb6505228539a93bc",
+      "capture": "Official PDF retained and the cited page checked."
+    },
+    {
+      "id": "disability-payroll2024",
+      "path": "dist/legal/evidence/followup-procedure-report-payroll2024.pdf",
+      "title": "Tax Authority · 2024 payroll amounts for disability exemption",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2024.pdf",
+      "readScope": "PDF 13 · ordinary non-earned ceiling of ₪81,960.",
+      "bytes": 428268,
+      "sha256": "b7359a865ec08bf77a14f8b1e76d141efe9bbf2e34b4c84abb4ec67380237fe8",
+      "capture": "Official PDF retained and the cited page checked."
+    },
+    {
+      "id": "disability-annual-guide2025",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "title": "Tax Authority · 2025 annual guide, disability exemption",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF 43 · qualifying injury-funded interest and its earned-income threshold. PDF 51 · ordinary combined income and replacement ceiling, period calculations and shared short-period ceiling.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "capture": "Official PDF retained and the cited page checked."
+    },
+    {
+      "id": "disability-amendment217",
+      "path": "research/legal-resolution-historical/disability-amendment217.pdf",
+      "title": "Gazette 2523 · Amendment 217, injury-funded interest",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_320104.pdf",
+      "readScope": "PDF 1–2 · publication, ₪300,000 amount, commencement on 1 January 2016.",
+      "bytes": 81978,
+      "sha256": "d62907c00821724319b478f21721b782b3d2ab930b46ffd3ed8be82c08d4aebb",
+      "capture": "Enacted Gazette retained from the Knesset."
+    },
+    {
+      "id": "disability-ordinance",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "title": "Income Tax Ordinance · disability exemption",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "PDF 18 · §9(5)(a), (a1), (b) and (c), including the 2026 consolidated amounts.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "capture": "Official-hosted consolidation retained in the ordinance reader."
+    },
+    {
+      "id": "timing-amendment190",
+      "path": "research/legal-resolution-historical/timing-amendment190.pdf",
+      "url": "https://fs.knesset.gov.il/18/law/18_lsr_301456.pdf",
+      "title": "Income Tax Ordinance Amendment 190 · Gazette 2354",
+      "bytes": 229087,
+      "sha256": "440c0d4998f9a0abed27663371c3255d4fa77e4e8da5ccada5000a7ff3d6b93a",
+      "readScope": "PDF 2 and 7, Amendment §§3 and 12(b) on pension arrears, definition, commencement and payment-date application.",
+      "capture": "Official retained PDF. The cited pages were checked on 25 November 2026."
+    },
+    {
+      "id": "timing-instructions2012",
+      "path": "research/legal-resolution-historical/timing-instructions2012.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-directives-251012/he/251012.pdf",
+      "title": "Tax Authority · 25 October 2012 Amendment 190 instructions",
+      "bytes": 1944399,
+      "sha256": "643b0415a594afb23044bc8a1b242e4a876926fd184e02117a362cc05382124b",
+      "readScope": "PDF 1–2, Part 2(a) on spreading qualifying pension arrears and the 2011 start.",
+      "capture": "Official retained PDF. The cited pages were checked on 25 November 2026."
+    },
+    {
+      "id": "revaluation-ca2515-18",
+      "path": "research/legal-resolution-historical/revaluation-ca2515-18.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law2515-18/he/LegalInformation_kesher_2515-18.pdf",
+      "title": "Supreme Court · CA 2515/18 and joined appeals",
+      "readScope": "PDF 1, 20–25 and 31 on recipient taxation, regulatory dependency and disposition.",
+      "capture": "Official PDF retained and cited pages checked on 25 November 2026.",
+      "bytes": 606258,
+      "sha256": "8eee71bc07cafa5e6b9737125da03b21e3240ccfd7d215807bf7d8d11e909835"
+    },
+    {
+      "id": "revaluation-position2025",
+      "path": "dist/legal/evidence/long-projects-position2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/news/sa301225-3/en/ReportStation_2025_1.pdf",
+      "title": "Tax Authority · Position 01/2016 in the 2025 list",
+      "readScope": "PDF 6, reportable position on receipt of a dividend from untaxed revaluation surplus, the company-law profit test and future regulations.",
+      "capture": "Official PDF retained and cited pages checked on 25 November 2026.",
+      "bytes": 699212,
+      "sha256": "6070295e85f406fb90ad7ea8465451d73afa51a3aa470c5cad5ddd3e1e1800d7"
+    },
+    {
+      "id": "locality-adult-payroll-2026",
+      "path": "research/legal-resolution-historical/locality-adult-payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info-140626-1/he/IncomeTax_employers-info-140626-1.pdf",
+      "title": "Tax Authority · 14 June 2026 employer instructions for adult residents",
+      "readScope": "One page. Letter 2026-000718: Form 1312A categories 1 and 3, travel payments, housing paid by employer and a single center of life.",
+      "capture": "Official Tax Authority PDF downloaded from gov.il and read.",
+      "bytes": 125279,
+      "sha256": "411db13b981d529b107969ddb2acef43cafccfdebecc535ef1df526582dfdbb3"
+    },
+    {
+      "id": "locality-adult-municipal-2026",
+      "path": "research/legal-resolution-historical/locality-adult-municipal-2026.pdf",
+      "url": "https://majdal.muni.gov.il/media/o2unxmjk/arnona.pdf",
+      "title": "Tax Authority · 28 May 2026 municipal instructions for adult residents",
+      "readScope": "One page. Letter 2026-000649: municipal categories 1–3 and records to request from applicants.",
+      "capture": "Tax Authority letter retained from the Majdal Shams municipal website and read.",
+      "bytes": 149605,
+      "sha256": "d88edbda9e4337e08a487560e6ccd31d9e886642963947ec377b4ccc0166584d"
+    },
+    {
+      "id": "kibbutz-study-fund-1996",
+      "title": "Gazette 1554 · original collective-kibbutz study-fund deduction",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/justice2015-21-0284/he/%D7%A1%D7%A4%D7%A8%20%D7%97%D7%95%D7%A7%D7%99%D7%9D%20-%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20108.pdf",
+      "path": "research/legal-resolution-historical/amendment108-study-funds.pdf",
+      "readScope": "PDF pp. 5–7, printed pp. 25–27. Section 8(3), (8), (11) and §9(b)–(c). Compared the two nominal bases, scope of indexation and transitional percentages.",
+      "capture": "Government-hosted scan. Rendered and checked printed pages 25–27, including the ₪156,000 figure in §58א(c).",
+      "bytes": 280326,
+      "sha256": "5e5c9f6a7058b51efa2a01e294bb2da3f4cafd69af22ef44e5feabaa6a5dbb37"
+    },
+    {
+      "id": "kibbutz-study-payroll-2024",
+      "path": "research/study-credit/payroll-2024.pdf",
+      "bytes": 428268,
+      "sha256": "b7359a865ec08bf77a14f8b1e76d141efe9bbf2e34b4c84abb4ec67380237fe8",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2024.pdf",
+      "title": "Tax Authority 2024 payroll booklet, updated 30 April 2025",
+      "readScope": "PDF pages 8 and 11. The dated correction and updated favored-deposit row.",
+      "capture": "Visually checked both pages of the retained official release."
+    },
+    {
+      "id": "kibbutz-study-payroll-2025",
+      "path": "research/training-deduction/annual-deductions-2025.pdf",
+      "bytes": 652237,
+      "sha256": "c86ad63b6ed736bb8429dcc7049f94533325dc27a26267aa8fd58590224e7066",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "title": "Tax Authority annual deductions for 2025",
+      "readScope": "PDF page 12, favored-deposit row.",
+      "capture": "Visually checked the retained official table."
+    },
+    {
+      "id": "kibbutz-study-education-2024",
+      "path": "research/legal-resolution-historical/kibbutz-study-education-2024.pdf",
+      "bytes": 4197715,
+      "sha256": "78b644f3331ea4ab13dcc12a544c612a78866ce7aafeaa1b44cab04c7915fe69",
+      "url": "https://meyda.education.gov.il/sheeloney_bagrut/2025/4/HEB/717931.pdf",
+      "title": "Ministry of Education exam 717931, Appendix A for tax year 2024",
+      "readScope": "PDF page 18, printed appendix page 4, Section E, part A.",
+      "capture": "Visually checked the retained ministry exam. Its tax appendix is teaching material."
+    },
+    {
+      "id": "financial-assets-2026",
+      "path": "research/legal-resolution-historical/financial-assets-2026.pdf",
+      "bytes": 254580,
+      "sha256": "124dd6cbd908b424dcef96a9892d7efa23a01b5e98d41ccc69e5250e7c490f2f",
+      "title": "Gazette 3488 · Financial Assets Agreements Act Amendment 5",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_10981603.pdf",
+      "readScope": "PDF page 19, printed page 253, sections 11 and 14 on the definition amendment and application.",
+      "capture": "Enacted PDF from the Knesset; visually checked page 19 against the text."
+    },
+    {
+      "id": "newcomer-circular7-2026",
+      "title": "Tax Authority Circular 7/2026 · temporary newcomer income exemption",
+      "url": "https://www.capitax.co.il/Attachments/7-2026.pdf",
+      "path": "dist/legal/evidence/followup-newcomer-circular7-2026.pdf",
+      "format": "pdf",
+      "readScope": "PDF 10–11, §§13–14. Foreign-company profit and the separate retrospective limitation.",
+      "capture": "Tax Authority PDF retained from a mirror.",
+      "bytes": 280144,
+      "sha256": "5e4858c86aeee62109c1cde51a1b36189ab7ac093ec9a394b6428ba967841b4f"
+    },
+    {
+      "id": "gazette-3511-newcomer-retention",
+      "path": "dist/legal/evidence/gazette-3511.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_12235101.pdf",
+      "title": "Gazette 3511 · temporary newcomer tax relief",
+      "readScope": "PDF 4–6, printed pp. 416–418. Sections 2–6 on individual and foreign company income, retention and application.",
+      "bytes": 519764,
+      "sha256": "72244dba261c44d2818f80708fa2dece5d8b99f75e788f48e290942ff4734155",
+      "capture": "Retained official Gazette. The cover and relevant enacted clauses were visually reviewed."
+    },
+    {
+      "id": "law-administration-1948",
+      "title": "Law and Administration Ordinance · Official Gazette 2",
+      "url": "https://fs.knesset.gov.il/0/law/0_lsr_312670.PDF",
+      "path": "research/legal-resolution-historical/law-administration-1948.pdf",
+      "bytes": 200656,
+      "sha256": "3d36e5f4babd56943a0705845ea69a06658f38308f908558b5a7cd8016215f14",
+      "capture": "Official PDF retained and compared on 26 November 2026.",
+      "readScope": "PDF page 2. פקודת סדרי השלטון והמשפט, התש״ח–1948, §10(a). Section 10(a) sets the publication date as the default commencement date and permits an express earlier or later date."
+    },
+    {
+      "id": "justice-legislation-drafting",
+      "title": "Ministry of Justice · Legislative drafting guide",
+      "url": "https://www.gov.il/BlobFolder/guide/legislation-documents/he/NisuahHakika0608190921.pdf",
+      "path": "research/legal-resolution-historical/justice-legislation-drafting.pdf",
+      "bytes": 360615,
+      "sha256": "1c4df973a09dbae3e14141b92328d2c1dc4e8190c3763391e7add1753f06c6ae",
+      "capture": "Official PDF retained and compared on 26 November 2026.",
+      "readScope": "PDF page 22. מדריך לניסוח חקיקה, §3.12 (printed p. 15). The Ministry explains that §10(a) applies to primary legislation and a separate commencement clause is unnecessary when a law is to take effect on publication."
+    },
+    {
+      "id": "a48-libi",
+      "path": "research/legal-resolution-historical/amendment48.pdf",
+      "url": "https://fs.knesset.gov.il/9/law/9_lsr_211745.pdf",
+      "title": "Enacted Amendment 48 · Gazette 1026",
+      "bytes": 154477,
+      "sha256": "ad07d9d569cde54d578643db7b1492fa977fc09e03ed26ae7b555b0feb635b78",
+      "readScope": "PDF pages 2–3, §§4 and 7(b). Section 4 adds 1981 to the Libi deduction in Amendment 42 §6.",
+      "capture": "Retained official Knesset Gazette compared on 26 November 2026."
+    },
+    {
+      "id": "a52-libi",
+      "title": "Enacted Amendment 52 · Gazette 1050",
+      "url": "https://fs.knesset.gov.il/10/law/10_lsr_203794.pdf",
+      "path": "research/legal-resolution-appeal-procedure/amendment52.pdf",
+      "readScope": "PDF page 2 (printed page 159), §§6 and 7(a). Section 6 adds 1982 to the Libi deduction in Amendment 42 §6.",
+      "capture": "Official Knesset Gazette compared with the existing retained scan on 26 November 2026.",
+      "bytes": 101185,
+      "sha256": "4f07b63be3f2d89209d2f343f2c8bddf4dcdffac218de7618372779c3da690e9"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-resolution-historical/arrangements1990-care-6.png",
+      "bytes": 100134,
+      "sha256": "826f17f4063fe6e9ccb8d44ac0d5c0c68a08e3c2d73cf05635e27009a66ad456"
+    },
+    {
+      "path": "research/legal-resolution-historical/arrangements1990-care-9.png",
+      "bytes": 113640,
+      "sha256": "f58ccbdf2083364bfcd7d3acef2287d92170e4c2c50a16a4b0f2c76cad20d9ab"
+    },
+    {
+      "sourceId": "a19",
+      "pdfPage": 1,
+      "path": "research/legal-resolution-historical/amendment19-1.png",
+      "bytes": 152465,
+      "sha256": "4285bdbeb11e3ec8185a091abfbaeaad5000764ba13462b0a50d3c1864b5064b",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a19",
+      "pdfPage": 2,
+      "path": "research/legal-resolution-historical/amendment19-2.png",
+      "bytes": 114996,
+      "sha256": "d8741da36a47f6c5fad6f410d95d229c0478898e32f41e5c0ef8939510f737e3",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a19-c1",
+      "pdfPage": 1,
+      "path": "research/legal-resolution-historical/correction1-1.png",
+      "bytes": 77790,
+      "sha256": "e134786754e6c8581d25a032e97c9e987c7040d53b0fbb451997c076077c5608",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a19-c2",
+      "pdfPage": 1,
+      "path": "research/legal-resolution-historical/correction2-1.png",
+      "bytes": 132745,
+      "sha256": "77e3546d0683079112516129b314ef9cd9665e69931182d779a43819ed7703da",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a22",
+      "pdfPage": 8,
+      "path": "research/legal-resolution-historical/amendment22-08.png",
+      "bytes": 159155,
+      "sha256": "0fdc6a812b53acddce196cbb46036d05053b373d76f4fe93754a928f61fab031",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a22",
+      "pdfPage": 23,
+      "path": "research/legal-resolution-historical/amendment22-23.png",
+      "bytes": 191278,
+      "sha256": "9ec9a6bf9a23426a9d244b6a626ab04fbbf469bf137b29971d6f1b101f693cb3",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a22",
+      "pdfPage": 24,
+      "path": "research/legal-resolution-historical/amendment22-24.png",
+      "bytes": 180753,
+      "sha256": "8111e9c8f8618ab5ea6938b0f65368ea59867be1e2dce51567dd486d73c2e942",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a22",
+      "pdfPage": 25,
+      "path": "research/legal-resolution-historical/amendment22-25.png",
+      "bytes": 188908,
+      "sha256": "e908c99a0ffd62ed652bb53fb2511ec87c4144c5f6ff806c2782365d7a77137b",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a22",
+      "pdfPage": 26,
+      "path": "research/legal-resolution-historical/amendment22-26.png",
+      "bytes": 146056,
+      "sha256": "e279cadd20bed15486bc8e93dee9d4399360feb7a263b0b3f455ad6f558f4577",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a38",
+      "pdfPage": 1,
+      "path": "research/legal-resolution-historical/amendment38-1.png",
+      "bytes": 112836,
+      "sha256": "6e1f5bc7d6ca8548fecc0142e9c9bf2709da1497f64cb1658ea1382ded85087c",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a42",
+      "pdfPage": 1,
+      "path": "research/legal-resolution-historical/amendment42-1.png",
+      "bytes": 143903,
+      "sha256": "618229584514567a49f2c108e0dff528c42a3ed4433fac4267e3cc09166c2def",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a42",
+      "pdfPage": 2,
+      "path": "research/legal-resolution-historical/amendment42-2.png",
+      "bytes": 55807,
+      "sha256": "4da43b333db379c61ecbae197eaec138fddf7b6e8ad2931e11af1bfc54fdc9e0",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a44",
+      "pdfPage": 2,
+      "path": "research/legal-resolution-historical/amendment44-2.png",
+      "bytes": 143715,
+      "sha256": "950e0f664cf438179f6416429d4d07e9bbeec8f8dcc53a2ef9ca77a73f1d1c13",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a44",
+      "pdfPage": 3,
+      "path": "research/legal-resolution-historical/amendment44-3.png",
+      "bytes": 102940,
+      "sha256": "9818b86255aff2da1bd70ecebb5c5ce3990909aaa91089370f305c376766a3c1",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a46",
+      "pdfPage": 2,
+      "path": "research/legal-resolution-historical/amendment46-2.png",
+      "bytes": 143194,
+      "sha256": "c3576c9830520983001ada57d3b3745323262138229da81c99d5640a9bb65e91",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a46",
+      "pdfPage": 3,
+      "path": "research/legal-resolution-historical/amendment46-3.png",
+      "bytes": 105070,
+      "sha256": "42e00b32407b0ff948280ff7dd8ea903da0210124d936a4df56f583c583947db",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a65",
+      "pdfPage": 1,
+      "path": "research/legal-resolution-historical/amendment65-1.png",
+      "bytes": 155015,
+      "sha256": "0c60526f22369d6418d42a4aaad35fb804c84825eafede4c9472385499d100ec",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "sourceId": "a65",
+      "pdfPage": 2,
+      "path": "research/legal-resolution-historical/amendment65-2.png",
+      "bytes": 142938,
+      "sha256": "8c8cffbd7d06778b96a73500e77ff9494ce097abed1c29d39404df92e5dfdbe3",
+      "render": "Fresh pdftoppm render of retained PDF; personally visually inspected on 2026-11-07"
+    },
+    {
+      "path": "research/legal-resolution-historical/kibbutz-form1228-2025-proof.png",
+      "bytes": 360394,
+      "sha256": "63ab029bf0df0abf2b0a52ca8097315bfcc0c0512c0f6b00462a8288d504eb97"
+    },
+    {
+      "path": "research/annual-payroll/salary-rounding-proof.png",
+      "bytes": 376538,
+      "sha256": "c00a44a96029da9d6a369b66e6f9dfe3039e76b4b00f6ab2c24b5fb293b11a23"
+    },
+    {
+      "path": "research/annual-payroll/irregular-salary-proof.png",
+      "bytes": 476541,
+      "sha256": "62107ca9a4a64f45f344ff4847f1491c28e50f7c43b29dc383d0988a9e65f04e"
+    },
+    {
+      "path": "research/work-relief/residence-certificate-clarification-2026-proof.png",
+      "bytes": 214149,
+      "sha256": "414fa8923fc4f997618c76f3dea2f966caad9e7561d0fa3843c6c566470e54cd"
+    },
+    {
+      "path": "research/legal-resolution-historical/amendment108-study-funds-page5.png",
+      "bytes": 73051,
+      "sha256": "04da2a551d4e471f1c09d7e9a1eb96b81d79dbe3ce5f501f640488cbcea12c6b"
+    },
+    {
+      "path": "research/legal-resolution-historical/amendment108-study-funds-page6.png",
+      "bytes": 69956,
+      "sha256": "c9efdab344e79510eb74fa21d68f9d0e0d4606cf537f84f8b7d4b7d04c97034a"
+    },
+    {
+      "path": "research/legal-resolution-historical/amendment108-study-funds-page7.png",
+      "bytes": 58165,
+      "sha256": "0ec3dab763a88895c83206d78a215c216e4bba583dff79e7c66357d857bcf39b"
+    },
+    {
+      "path": "research/legal-resolution-historical/kibbutz-favored-2023.png",
+      "bytes": 218292,
+      "sha256": "9bc71893654a7b7bf279bd254821104febe1c8f0e3b1f13e2bbb78c7b5aa1b36"
+    },
+    {
+      "path": "research/legal-resolution-historical/kibbutz-favored-2024.png",
+      "bytes": 147666,
+      "sha256": "6e869e91ce11c0f837781e8e9ae00922646f9afbf174dfd21dd6f498c361164e"
+    },
+    {
+      "path": "research/legal-resolution-historical/kibbutz-favored-2024-update.png",
+      "bytes": 73967,
+      "sha256": "441503d16f319283daeb35aade73488659e45a3423a25e5f50a2692ae46e7cfb"
+    },
+    {
+      "path": "research/legal-resolution-historical/kibbutz-favored-2024-exam.png",
+      "bytes": 262811,
+      "sha256": "823a986eb65cd54372275cc78ccf496685874a503c1647d7f1fbc3196e8f5705"
+    },
+    {
+      "path": "research/legal-resolution-historical/financial-assets-2026-proof.png",
+      "bytes": 155089,
+      "sha256": "e1d74fceb3f8cd159f78b6ad328c23144d826695b87ca8896b30305fc5cddc89"
+    }
+  ]
+}

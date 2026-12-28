@@ -1,0 +1,104 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Bounded official-source research for PartV expansion. Comprehensive current regulations/commencement/legal review remains pending.",
+  "documents": [
+    {
+      "file": "form1399y-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1399y-2025.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "Taxyear2025; printedrevisionJanuary2026",
+      "pages": 2,
+      "readPages": [
+        1,
+        2
+      ],
+      "reviewScope": "Both extracted pages and both rendered pages examined. Stale row-formula/cross-reference numbers recorded.",
+      "bytes": 817147,
+      "sha256": "460d8a24f20c2c48ccbc2c245edea5411234e4a3648089e02d8d31afcb07ac58"
+    },
+    {
+      "file": "annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "Taxyear2025",
+      "pages": 152,
+      "readPages": [
+        40,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "reviewScope": "PDF48–49(print46–47) fully read;48 rendered. Other listed pages read for maximum/fixed rates and reporting/payment context. Whole152-pageguide NOTreviewed.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "file": "instruction06-2007.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-inst-06-2007/he/Policy_IncomeTaxInst_hor6-2007.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "25March2007;explicit2003–2005calculationrules",
+      "pages": 40,
+      "readPages": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "reviewScope": "Listed extracted pages read;page10rendered forhistorical96example. Notcurrent-ratefixture;whole40pagesnotreviewed.",
+      "bytes": 1025115,
+      "sha256": "f94c48f34ac6573e3e1893f6d411bb5ed58525cbdbc804f4897cc2845d313043"
+    },
+    {
+      "file": "circular09-2011.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-9-2011/he/Policy_IncomeTaxInst_hoz9-2011.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "26June2011",
+      "pages": 15,
+      "readPages": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "reviewScope": "Listed extracted pages read:97B/100Ainteractionandpublishedresidenceexamples. Predates2026newcomerreportingchanges;whole15pagesnotreviewed.",
+      "bytes": 151210,
+      "sha256": "010753b46e81d86569b037177e8d4f62c1dc65c01679805a9cf30d14cb5c549c"
+    },
+    {
+      "file": "reportable-positions-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/tax-report-station-2024/he/IncomeTax_ReportStation_IncomeTax_ReportStation_2024_2.pdf",
+      "hosting": "official-gov.il",
+      "documentDate": "Compiledtaxyear2024list",
+      "pages": 50,
+      "readPages": [
+        1,
+        9
+      ],
+      "reviewScope": "Indexandpage9position11/2016read. Notrepresentedasthe2026currentlistorcomplete50-pagereview.",
+      "bytes": 1663476,
+      "sha256": "8f01a0960ada72dd13b30d6eb40c463dbff68d0be90c26e16ae0d1474dc7b379"
+    }
+  ],
+  "services": [
+    {
+      "url": "https://www.gov.il/he/service/declaration-assets-sale-itc1399",
+      "reviewScope": "Full indexed official service text read via websearch; directopen403. Service lists2023andearlierformattachments;separateannual2025attachmentcaptured."
+    }
+  ],
+  "numericalFixtures": {
+    "currentOrdinaryNonsecurity": "No independently published numerical current ordinary nonsecurity/age60 case located in the examined official sources. Any such MAS examples must be labelled constructed.",
+    "historicalSection96": "Instruction6/2007pp10–11 has published historical examples, not current-tax fixtures."
+  },
+  "remaining": [
+    "Actualassetclassification, residence/exemptions, originaldate/basis/depreciation/indices and permissibleoffsets require independentverification.",
+    "Fullrelatedregulations,current-yearformavailability, legaldeadline extensions, treaty/foreigncredit, agespousecredits and specialregimes notcomprehensivelyreconciled.",
+    "Form1399י2025printedrow-formula/cross-referenceanomalies:do notautomatefield-numbermapping.",
+    "Latestreportablepositionlist/currentjudgmentsnotexhaustivelychecked."
+  ]
+}

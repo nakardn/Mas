@@ -1,0 +1,30 @@
+[
+  {
+    "file": "annual-routing-2023.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/inst-05-2024/he/IncomeTax_inst-05-2024.pdf",
+    "sha256": "c087d58a3b87394c3f951c6e02f5afd31edef2bb64df8028cdfb198380ff4873",
+    "bytes": 858703,
+    "retrieved": "2026-11-06"
+  },
+  {
+    "file": "rental-exemption-law.pdf",
+    "url": "https://www.btl.gov.il/Laws1/02_0103_100002.pdf",
+    "sha256": "8c12f75d1be7cf25365c93be1e99cedda2d239defc19b5c11529987225c8e8fa",
+    "bytes": 48055,
+    "retrieved": "2026-11-06"
+  },
+  {
+    "file": "rental-system-2026.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/inst-5-2026/he/IncomeTax_inst-5-2026.pdf",
+    "sha256": "14ee073102fc500ef38db157913299a10b1748e56c1698d146a6c9b211b114e5",
+    "bytes": 226082,
+    "retrieved": "2026-11-06"
+  },
+  {
+    "file": "form-1321-2025.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1321-2025-ACC.pdf",
+    "sha256": "0e951e1af9964ddad79babf8617b7978805480bee1c22fb84e5152f8826eeb77",
+    "bytes": 74445,
+    "retrieved": "2026-11-06"
+  }
+]

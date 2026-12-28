@@ -1,0 +1,138 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "retrieval": "Existing original captured2026-11-06reused",
+      "readScope": "Complete target6/7/8/8A/8B/8Coperative text onPDF14–16, all3rendered and visually inspected; surrounding chapter text not comprehensively reviewed.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "retrieval": "Existing structured revision3080806captured2026-11-06reused",
+      "readScope": "Target6/7/8/8A/8B/8Cfulltext and originalwikitext blocks; sourceannotations reviewed separately.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "raw-wikitext",
+      "path": "research/ordinance/ordinance.wikitext",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806&action=raw",
+      "retrieval": "Existing captured original reused",
+      "readScope": "Six targetblocks extracted unchanged, operative paragraphs and amendmentheader annotations read.",
+      "bytes": 1556122,
+      "sha256": "b87f2cf437ccfed35c3164681f4fc7ee015a111633454622751930c8894b81b6"
+    },
+    {
+      "id": "designs-law-2017",
+      "path": "research/legal-review-timing/designs-law-2017.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf",
+      "retrieval": "Fresh official download2026-11-06",
+      "readScope": "ActualPDF25printed1199section115andPDF28printed1202section128(a)/(b), publicationfooter7Aug2017; both rendered and visually inspected. Full32pageLaw/transition not reviewed.",
+      "bytes": 416822,
+      "sha256": "94777297c7d1b0757f826f84ab90a18f8b9822122bda9d8ef575ca30c08bfe4a"
+    },
+    {
+      "id": "circular-2-2022",
+      "path": "research/legal-review-timing/circular-2-2022.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-02-2022/he/IncomeTax_IncomeTax_professional-directives-02-2022.pdf",
+      "retrieval": "Fresh official download2026-11-06",
+      "readScope": "Coverdated2Jun2022/update7Apr2024andPDF14rendered/inspected;PDF2arrears text read. Other22pagesnot comprehensively reviewed.",
+      "bytes": 1739414,
+      "sha256": "ae1b741e6e73512a57c3541d1e70e6e6245262aa8d4decc63d647cb4599370c3"
+    },
+    {
+      "id": "reserve-update-2024",
+      "path": "research/legal-review-timing/reserve-update-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/pa080424-3/he/public_announcment_pa080424-3.pdf",
+      "retrieval": "Fresh official download2026-11-06",
+      "readScope": "Fullonepage8Apr2024notice read/rendered/inspected; prior-yearNIreservebenefit attribution onrequest/bothreturns.",
+      "bytes": 202232,
+      "sha256": "7ddb536993763c01a6d1adcb7961d6f6013ec4f6980c07fb3f946ab1e6ae0790"
+    },
+    {
+      "id": "form2604",
+      "path": "research/legal-review-timing/form2604.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc2604/en/Service_Pages_Income_tax_itc2604.pdf",
+      "retrieval": "Fresh official download2026-11-06",
+      "readScope": "Fullonepageform revised7.2021read/rendered/inspected; corroboration ofrequest/approval/evidence scope, not filing or actualapproval.",
+      "bytes": 278782,
+      "sha256": "2a1ac225eb3651f7bc377c9f3e736f26a563a64cdc1a2795f2269edc714ed329"
+    }
+  ],
+  "proofs": [
+    {
+      "file": "law-14.png",
+      "path": "research/legal-review-timing/law-14.png",
+      "bytes": 379786,
+      "sha256": "9b47db3ced098dd6b338a970c7b5aa8f2fc0a001f29caea28a563ccda7aa82b0"
+    },
+    {
+      "file": "law-15.png",
+      "path": "research/legal-review-timing/law-15.png",
+      "bytes": 431367,
+      "sha256": "00c60563eed4401603862165a033bf7930470461769bc93e4aa9c7f0db7e1888"
+    },
+    {
+      "file": "law-16.png",
+      "path": "research/legal-review-timing/law-16.png",
+      "bytes": 328527,
+      "sha256": "ec8a121ab41df55e8db42ee16f75e45cd964d7804dd0af8a495de04fc60642c2"
+    },
+    {
+      "file": "designs-25.png",
+      "path": "research/legal-review-timing/designs-25.png",
+      "bytes": 277495,
+      "sha256": "1c051d18903093bb074ff9fc06f3cbf120fb47ec547f3f9304fac66e4e016b72"
+    },
+    {
+      "file": "designs-28.png",
+      "path": "research/legal-review-timing/designs-28.png",
+      "bytes": 293051,
+      "sha256": "d95311f2e9e32a90cc96d3ed211db4e83bddefc78bf351d4022542759b2bec07"
+    },
+    {
+      "file": "circular-1.png",
+      "path": "research/legal-review-timing/circular-1.png",
+      "bytes": 202073,
+      "sha256": "daea055370fea6e2147a5c7bb1328d122459fcbca3489df580233c1db52e6ee5"
+    },
+    {
+      "file": "circular-14.png",
+      "path": "research/legal-review-timing/circular-14.png",
+      "bytes": 311073,
+      "sha256": "07ab6f0c128acda7199af617d7c5dde181ddab4c3988771ba197ea1ea2ed267a"
+    },
+    {
+      "file": "reserve-update-1.png",
+      "path": "research/legal-review-timing/reserve-update-1.png",
+      "bytes": 91891,
+      "sha256": "ff5563d76dd80e2e631ad792b4003e02c39a222ec2f6eb117c532da701da52d1"
+    },
+    {
+      "file": "form2604-1.png",
+      "path": "research/legal-review-timing/form2604-1.png",
+      "bytes": 242908,
+      "sha256": "0e1f1886f3b1407096ae6b40fb1f1c7b92b1a91ab2d571a14cde3529323b9ca0"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/he/service/itc2604",
+      "result": "Official indexed result read; directweb403; actualofficialPDFdownload succeeds."
+    },
+    {
+      "url": "https://www.gov.il/he/pages/income-tax-inst-05-2008",
+      "result": "Directwebreturnedemptybody; no fullinstructionreviewclaimed."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-02-2022/he/IncomeTax_IncomeTax_professional-directives-02-2022.pdf",
+      "result": "Webopen403; actualofficialPDFdownload succeeds."
+    }
+  ]
+}

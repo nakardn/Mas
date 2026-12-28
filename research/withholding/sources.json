@@ -1,0 +1,19 @@
+[
+  {
+    "file": "form-806.pdf",
+    "url": "https://www.gov.il/BlobFolder/service/itc806/he/Service_Pages_Income_tax_itc806-acc.pdf",
+    "bytes": 52377,
+    "sha256": "cc15f8aec6b4c745a2c8d6cade6f24d490199aff4235260018f475c3f6573162",
+    "retrieved": "2026-11-06",
+    "pages": 3
+  },
+  {
+    "retrieved": "2026-11-06",
+    "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+    "file": "../procedure/annual-guide-2025.pdf",
+    "bytes": 4991233,
+    "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+    "reusedCapture": true,
+    "pages": 152
+  }
+]

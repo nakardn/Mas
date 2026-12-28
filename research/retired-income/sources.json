@@ -1,0 +1,53 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "statute",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "scope": "PDF27–28; sections9B/9C/9D,88 determining date; structured retained Hebrew",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "guide2025",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "scope": "PDF33/53/85/91;70000/20years/9800 example; uncapped9B; conditional9C",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "form1321",
+      "path": "dist/legal/rental-schedule1321-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1321-2025-ACC.pdf",
+      "scope": "Actual2025 accessible form,3PDF pages; section5 continuesPDF3; short conditions omit statutory cohort",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 74445,
+      "sha256": "0e951e1af9964ddad79babf8617b7978805480bee1c22fb84e5152f8826eeb77"
+    },
+    {
+      "id": "circular6-2004",
+      "path": "dist/legal/rental9d-circular6-2004.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-6-2004/he/Policy_IncomeTaxInst_hoz6-2004.pdf",
+      "scope": "PDF2–6:net base/direct use;12complete tax years example;cohort;advance receipts;historical ages/ceiling not current",
+      "provenance": "Official-hosted retained PDF",
+      "bytes": 82583,
+      "sha256": "6211d31304b7941f0e0b53a77d488ee7b65a92923d7a4ce111c82faacd4cfd08"
+    }
+  ],
+  "decisions": [
+    "Keep55-by1January2003 cohort even though shortened2025 form omits it.",
+    "Use113160 annual2025 ceiling confirmed by form and guide; do not import2004 ages or ceiling.",
+    "Count complete continuous tax years; not calendar years merely touched.",
+    "9Ccomparison uses hypothetical foreign resident tax, not actual foreign withholding."
+  ],
+  "open": [
+    "Multiple-asset9Dceiling allocation, discontinuous use and historical years",
+    "Actual eligibility, pension categories, survivor interactions and commutation valuation",
+    "Foreign residence/treaty14(a)and Israeli pension-tax attribution, foreign-credit/final-assessment ordering",
+    "Full amendment, regulations and effective-date review"
+  ]
+}

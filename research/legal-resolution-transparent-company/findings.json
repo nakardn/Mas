@@ -1,0 +1,90 @@
+{
+  "checked": "2026-11-12",
+  "scope": "Selected commencement, transition, court and legislative history of §64א1.",
+  "findings": [
+    {
+      "id": "סעיף_64א1",
+      "number": "64א1",
+      "capturedTextSha256": "ae22decf6df9e779dd86f6693f5056648fc1e6a659bc849ff68c6fa4a6d00df7",
+      "snapshotHtmlSha256": "0961c05d8a2be3c61cb4ec12504f0072b4c3af9153eee25ab5aa5159a5dde5bb",
+      "result": "supported",
+      "question": "What triggers commencement of section 64א1 and its liquidation rule?",
+      "conclusion": "Amendment 132 §89(c)(1) ties the main framework and specified connected changes, including the §64א repeal, to the required regulations entering into force. Section 89(c)(2) separately ties §64א1(b)(11) liquidation treatment to the regulations under that paragraph. The stated §90(d) legacy transition links conversion of the covered existing companies to the framework’s commencement.",
+      "basis": [
+        {
+          "sourceId": "amendment132",
+          "pdfPages": [
+            52
+          ],
+          "reference": "§89(c)(1)–(2), printed 581",
+          "finding": "Identifies both regulation-dependent commencement conditions."
+        },
+        {
+          "sourceId": "amendment132",
+          "pdfPages": [
+            53,
+            54
+          ],
+          "reference": "§90(d), printed 582–583",
+          "finding": "Ties the covered conversion and opt-out mechanism to commencement and lists related transition rules."
+        }
+      ],
+      "temporalLimits": [
+        "The Act was published on 4 August 2002. Publication did not start the regulation-dependent election or liquidation rule."
+      ],
+      "remaining": [
+        "Verify the complete amendment and transition chain and any later published activation instrument for the provision, year and transaction at issue."
+      ],
+      "sources": [
+        "amendment132"
+      ]
+    },
+    {
+      "id": "סעיף_64א1",
+      "number": "64א1",
+      "capturedTextSha256": "ae22decf6df9e779dd86f6693f5056648fc1e6a659bc849ff68c6fa4a6d00df7",
+      "snapshotHtmlSha256": "0961c05d8a2be3c61cb4ec12504f0072b4c3af9153eee25ab5aa5159a5dde5bb",
+      "result": "supported",
+      "question": "What did the 2018 judgment and 2021 repeal proposal establish?",
+      "conclusion": "The Court recorded that the regulations had not been made and struck the petition after receiving updates about draft repeal legislation. Government Bill 1443 later proposed repealing the transparent-company framework and described its non-commencement. The Knesset split the whole relevant chapter from the main bill on 25 October 2021.",
+      "basis": [
+        {
+          "sourceId": "judgment",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "HCJ 8193/17, paragraphs 2–5",
+          "finding": "Records non-installation as of judgment and the procedural disposition."
+        },
+        {
+          "sourceId": "bill2021",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Chapter H, paragraph (8) and notes, original PDF 530",
+          "finding": "Proposes repeal and records that the regime had yet to commence."
+        },
+        {
+          "sourceId": "split2021",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Cover paragraph D",
+          "finding": "Records that the plenary approved splitting the entire partnerships and investment funds chapter from the bill."
+        }
+      ],
+      "temporalLimits": [
+        "The court evidence is dated 24 December 2018. The proposal and split record describe legislative steps in 2021."
+      ],
+      "remaining": [
+        "Verify any later enactment, new regulations or other published changes for the relevant period. The reviewed record does not establish a current election or a completed repeal."
+      ],
+      "sources": [
+        "judgment",
+        "bill2021",
+        "split2021"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Browser tab: 6, Title: "פרסומי רשומות | רשומות", URL: "https://www.gov.il/he/Departments/DynamicCollectors/gazette-official?skip=0&limit=10&FolderType=3&DocSummary=%D7%94%D7%92%D7%93%D7%9C%D7%AA%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%20%D7%94%D7%9E%D7%A7%D7%93%D7%9E%D7%95%D7%AA&BookletYear=94".
+There has been no change in the accessibility tree.
+The focused UI element is 364 button כפתור להסתרת מידע

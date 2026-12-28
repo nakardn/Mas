@@ -1,0 +1,14 @@
+{
+  "module": "credit-points.mjs",
+  "name": "childPoints",
+  "args": [{"year":2026,"birthYear":2025,"allocation":"column1"}],
+  "axes": {
+    "0.birthYear": [2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026],
+    "0.allocation": ["column1","column2","both"]
+  },
+  "proposed": {"edits":[
+    {"module":"credit-points.mjs","key":"CHILD_TABLE.1.0","expected":4.5,"value":5}
+  ]},
+  "output": "points",
+  "higherBetter": true
+}

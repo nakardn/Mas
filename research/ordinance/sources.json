@@ -1,0 +1,23 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "file": "research/ordinance/consolidation.json",
+      "url": "https://he.wikisource.org/w/api.php?action=parse&page=%D7%A4%D7%A7%D7%95%D7%93%D7%AA+%D7%9E%D7%A1+%D7%94%D7%9B%D7%A0%D7%A1%D7%94&prop=text%7Crevid%7Csections&format=json&formatversion=2",
+      "bytes": 2491373,
+      "sha256": "79c9882945c155e51371738de37fb94a6bb6ab4d4fe411ff1fc42e9ceec8dcc4"
+    },
+    {
+      "file": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "file": "dist/legal/amendment-292.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_13456035.pdf",
+      "bytes": 433337,
+      "sha256": "a615076221064f478a62588fa38fdb4bcd26ab14976c894ae8d786721cf65a42"
+    }
+  ]
+}

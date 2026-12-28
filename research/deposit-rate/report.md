@@ -1,0 +1,13 @@
+# Bank-interest rate/evidence component — 7 November 2026
+
+Actual retained law PDF120 was rendered/read for125C: individual25% ceiling and highest-slice wording; the unindexed/partially indexed15% branch; ordinary-rate business, financing-expense, substantial-holding, relationship and stated fund exceptions. The selected rate component excludes those exceptions and requires one verified resident claimant, one15/25 bucket and externally established lower-band entitlement. It uses actual2025/2026 bands already separately verified by the salary/rate research. It does not compute indexation, historical accrual splits, credits, additional tax, bank withholding or a complete liability/refund.
+
+Actual annual2025 guide PDF42 was rendered/read. It corroborates bank/savings25/15 treatment for post2012 accrual, separately treats old20/15 and15/10 accrual, discusses exempt indexation and requires annual867 interest/withholding evidence. This review does not turn its historical percentages into current rates or remove every broker gain from a special income base.
+
+For the expressly capped25% case, the component compares each highest-slice interest amount with the independently established ordinary rate. Under the ordinary passive starting bands, that produces the25% ceiling amount. Verified age60 entitlement can yield a lower ordinary slice. This is before personal credits and121B additional tax, with no whole-assessment claim.
+
+For the separately worded fixed15% branch, modern primary-source support for a lower age60 calculation was not located. Where an ordinary-band illustration differs from the15% reference, both amounts are preserved and `taxBeforeCredits` is null. A third-party description or a generic age60 table is not promoted into verification. Where the two amounts agree, the isolated component still is not a complete assessment.
+
+The official linked116ב PDF was downloaded, both pages extracted/rendered/read and retained. It is printed12.2016 with explicit2017 amounts, a historic institution list and incomplete cohort wording. It is useful evidence of the annex-to116 process and separate family-income columns, not a current numerical table or current bank directory. Current-year reduced withholding and completed-year return/refund remain distinct; actual867 gross income, tax withheld and automatic refunds must be reconciled to avoid double claiming. MAS requests no documents or personal bank details.
+
+Paths, hashes and precise read scopes are in `sources.json`. The companion current-relief review is `../deposit-relief/report.md`. No comprehensive legal, effective-date or regulations flag is promoted by this work.

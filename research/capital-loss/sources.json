@@ -1,0 +1,60 @@
+{
+  "checked": "2026-11-07",
+  "scope": "Selected ordinary resident-individual section92 allocation. No comprehensive legal/regulatory/effective-date closure.",
+  "retrieval": "Circular is the previously retained official PDF; direct web reopening7November2026 returned403. Official indexed text corroborates the relevant paragraphs. Accessible1322 downloaded directly7November2026.",
+  "law": {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "page": 93,
+    "review": "Complete section92 compared in rendered official-hosted consolidation and structured text."
+  },
+  "documents": [
+    {
+      "file": "../investments/capital-loss-circular-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-271125-1/he/IncomeTax_professional-directives-271125-1.pdf",
+      "date": "27 November2025",
+      "pages": 11,
+      "readPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "renderedPages": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "bytes": 261503,
+      "sha256": "9ab261ff65e00be3fdd0d691a4381f5ee9e16f8cfea7dda7de37004e650246ea"
+    },
+    {
+      "file": "form1322-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1322-2025-ACC.pdf",
+      "date": "Taxyear2025; printedrevisionDecember2025",
+      "pages": 6,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "renderedPages": [
+        1,
+        4
+      ],
+      "bytes": 101867,
+      "sha256": "7a40ee36e012057e359ada6c6a7f4e0c4a33a4d77e933066be6069ccb23f0bff"
+    }
+  ],
+  "notes": [
+    "Circular3.2pairs each real-gain/taxable-inflation amount before another gain;6.1permits ordering subject to the statute/circular. Foreign priority extends to eligible current securities income.",
+    "Circular4.3requires reporting in loss year and offset year. Comprehensive older amendments, full judgments/regulations and source/entitlement determination remain pending.",
+    "2025 accessible1322page4repeats a2022note before the2025note, and other corporate-rate references are stale. No form-field mapping or corporate computation uses them."
+  ]
+}

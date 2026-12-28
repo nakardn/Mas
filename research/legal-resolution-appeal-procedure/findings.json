@@ -1,0 +1,477 @@
+{
+  "checked": "2026-11-19",
+  "scope": "Selected District Court assessment appeal rules, calendar scope and the 2026 fee reference.",
+  "findings": [
+    {
+      "id": "סעיף_158",
+      "number": "158",
+      "capturedTextSha256": "1fee0c009145f741f139d9c7438d5a568a03fbc1ad99b1b73426690599d3ac95",
+      "snapshotHtmlSha256": "166c37cc2fa124e11f00bf965de7547343e204e935b94f82314cd5c303c6f276",
+      "question": "What documents start the three written stages of a District Court assessment appeal?",
+      "result": "supported",
+      "conclusion": "Regulations 2 and 5(a), (c) each specify 30 days from a distinct service event. Regulation 4 governs the written notice and assessment attachment. The 2021 amendment removed the old four-copy requirement and updated notice content and civil procedure references.",
+      "basis": [
+        {
+          "sourceId": "rules",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Regulations 2, 4 and 5",
+          "finding": "The assessment starts the notice stage. Service of the notice on the respondent starts the assessment reasons stage. Service of those reasons on the appellant starts the grounds stage."
+        },
+        {
+          "sourceId": "update",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "Amendment §§3–7 and 10",
+          "finding": "The amendment deletes the four-copy language, changes notice details, deletes the old service regulation 6 and revises the civil procedure references. The transition preserves the earlier rules for specified older proceedings."
+        }
+      ],
+      "temporalLimits": [
+        "The 2021 amendment was published on 22 July 2021. Section 10 supplies its application and transition conditions."
+      ],
+      "remaining": [
+        "Actual service and filing acceptance, court directions, counting rules, extensions, emergency instruments and the complete procedural chain remain case-specific."
+      ],
+      "sources": [
+        "rules",
+        "update"
+      ]
+    },
+    {
+      "id": "סעיף_158",
+      "number": "158",
+      "capturedTextSha256": "1fee0c009145f741f139d9c7438d5a568a03fbc1ad99b1b73426690599d3ac95",
+      "snapshotHtmlSha256": "166c37cc2fa124e11f00bf965de7547343e204e935b94f82314cd5c303c6f276",
+      "question": "What is the 2026 District Court item 17 fee, and what does the earlier fee dispute establish?",
+      "result": "supported",
+      "conclusion": "The published 2026 District Court item 17 fee is ₪1,067. The Supreme Court decision records the replacement of the 1987 fee regulations by the 2007 regulations and the Courts Administration’s 2010 cessation of separate charges per assessment year in one notice. The worksheet compares only a registry-confirmed standard item 17 charge for one 2026 notice.",
+      "basis": [
+        {
+          "sourceId": "fees",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "2026 fee notice §1 and Schedule item 17",
+          "finding": "The revised schedule applies from 1 January 2026. Item 17 under the District Court lists ₪1,067."
+        },
+        {
+          "sourceId": "judgment",
+          "pdfPages": [
+            3,
+            4,
+            5
+          ],
+          "reference": "Decision §§3–7",
+          "finding": "The Court describes the earlier cross-reference, the fee regulation replacement, the item 17 context and the administrative instruction after cessation. It presents competing readings of the fee rules."
+        },
+        {
+          "sourceId": "judgment",
+          "pdfPages": [
+            27,
+            28
+          ],
+          "reference": "Decision §37 and disposition",
+          "finding": "The Court dismissed the appeal concerning the award of compensation and legal fees after the cessation. The decision is evidence of that history and does not itself establish the charge for every later filing."
+        }
+      ],
+      "temporalLimits": [
+        "Amount applies to the 2026 published schedule. The 2010 administrative instruction is historical evidence."
+      ],
+      "remaining": [
+        "Registry classification, actual separately opened proceedings, fee exemptions or waivers, deposits, security, further appeals and other schedules require separate verification."
+      ],
+      "sources": [
+        "fees",
+        "judgment"
+      ]
+    },
+    {
+      "id": "סעיף_158",
+      "number": "158",
+      "capturedTextSha256": "1fee0c009145f741f139d9c7438d5a568a03fbc1ad99b1b73426690599d3ac95",
+      "snapshotHtmlSha256": "166c37cc2fa124e11f00bf965de7547343e204e935b94f82314cd5c303c6f276",
+      "question": "Does the 2021 version of tax appeal regulation 9 automatically import Civil Procedure Regulation 179(b)?",
+      "result": "supported",
+      "conclusion": "The 2021 Gazette amendment applies a specified list of civil procedure regulations, subject to the Ordinance and tax appeal rules. Neither the list in regulation 9(a) nor the qualified additions in 9(b1) includes regulation 179(b). The worksheet uses a calendar reference and accepts an independently verified operative date for the chosen stage.",
+      "basis": [
+        {
+          "sourceId": "update",
+          "pdfPages": [2],
+          "reference": "Amendment §§7 and 10",
+          "finding": "Amended regulation 9(a) specifies the imported rules. Regulation 9(b1) separately modifies the treatment of testimony and submissions. The transition retains earlier procedure for specified cases."
+        },
+        {
+          "sourceId": "rules",
+          "pdfPages": [2],
+          "reference": "Tax appeal regulation 7",
+          "finding": "The express reference to extended dates here concerns the two written submissions in regulation 5. The initial notice under regulation 2 has a separate procedural basis."
+        }
+      ],
+      "temporalLimits": [
+        "Use the 2021 amendment transition to identify whether the amended District Court rules govern the proceeding."
+      ],
+      "remaining": [
+        "Establish legal service and separately determine the effects of a final day of rest, holiday or recess, any emergency orders, any extension or another direction governing the selected filing."
+      ],
+      "sources": ["update", "rules"]
+    },
+    {
+      "id": "סעיף_157",
+      "number": "157",
+      "capturedTextSha256": "31ff1b7a0e21f3cebe8c7f87a9c249400ed0728de50a85197dc3ae82182ffb33",
+      "snapshotHtmlSha256": "0295d8cc77d8a2b7592befd825928fca40b1575f0652e0f6aadb50617a549174",
+      "question": "What is the ordinary period for a Supreme Court appeal of a final District Court tax judgment?",
+      "result": "supported",
+      "conclusion": "Section 157 gives the civil Supreme Court route from a §156 decision. Tax appeal regulation 12 brings in the civil appeals chapter with necessary modifications. Civil Procedure Regulation 137(a) ordinarily provides 60 days from service. The worksheet shows an unadjusted calendar reference for a verified ordinary service-triggered appeal.",
+      "basis": [
+        {
+          "sourceId": "btl-appeal-right",
+          "pdfPages": [139],
+          "reference": "Ordinance §§156–157",
+          "finding": "The District Court decision under §156 can be appealed to the Supreme Court sitting as a civil appellate court."
+        },
+        {
+          "sourceId": "update",
+          "pdfPages": [2],
+          "reference": "2021 amendment §§9–10",
+          "finding": "The amendment changes the civil appeal provisions referenced in tax appeal regulation 12 and addresses the transition for regulation 12 proceedings."
+        },
+        {
+          "sourceId": "civil-appeal-period",
+          "webPages": [1],
+          "reference": "Civil Procedure Regulations 137(a)–(c), 179",
+          "finding": "The 2020 amendment increased the ordinary period to 60 days. Confirm the applicable start event and apply the relevant recess and court-direction rules separately."
+        }
+      ],
+      "temporalLimits": [
+        "The new civil procedure regime began on 1 January 2021. Apply the separate transition terms to older proceedings."
+      ],
+      "remaining": [
+        "Review judgments given in the parties’ presence, respondent appeals, decisions on cancellation requests, leave requirements, fees, security, stays, accepted filing and any applicable orders or special instruments."
+      ],
+      "sources": ["btl-appeal-right", "update", "civil-appeal-period"]
+    },
+    {
+      "id": "סעיף_157",
+      "number": "157",
+      "capturedTextSha256": "31ff1b7a0e21f3cebe8c7f87a9c249400ed0728de50a85197dc3ae82182ffb33",
+      "snapshotHtmlSha256": "0295d8cc77d8a2b7592befd825928fca40b1575f0652e0f6aadb50617a549174",
+      "question": "What starts the clock for a respondent’s separate appeal or an appeal after a cancellation request?",
+      "result": "supported",
+      "conclusion": "Civil Procedure Regulation 137(b) starts the respondent’s 60-day period from the latest applicable service of the appeal, notice of deposit of security under regulation 135, or the decision exempting the appellant from security. Regulation 137(c) changes the starting event to service of the decision on a regulation 131 cancellation request concerning a decision given in one party’s absence.",
+      "basis": [
+        {
+          "sourceId": "update",
+          "pdfPages": [2],
+          "reference": "2021 amendment §§9–10",
+          "finding": "Tax appeal regulation 12 applies the civil appeals chapter, with necessary modifications, to the further appeal and requests for leave."
+        },
+        {
+          "sourceId": "civil-appeal-period",
+          "webPages": [1],
+          "reference": "Gazette 8085 regulations 131, 135, 137(b)–(c) and Gazette 8669 §45",
+          "finding": "Regulation 137(b) uses the latest of the listed service events and the 2020 amendment raises the number of days to sixty. Regulation 137(c) specifies service of the decision on the cancellation request as the different trigger."
+        }
+      ],
+      "temporalLimits": [
+        "Use these routes when the new civil appeal rules govern. Apply the separate transition terms to older proceedings."
+      ],
+      "remaining": [
+        "Verify whether the selected route applies, any unserved security notice, effective service, court recess, hearing-date effects, costs and security, leave requirements and case-specific directions."
+      ],
+      "sources": ["update", "civil-appeal-period"]
+    },
+    {
+      "id": "סעיף_157",
+      "number": "157",
+      "capturedTextSha256": "31ff1b7a0e21f3cebe8c7f87a9c249400ed0728de50a85197dc3ae82182ffb33",
+      "snapshotHtmlSha256": "0295d8cc77d8a2b7592befd825928fca40b1575f0652e0f6aadb50617a549174",
+      "question": "How does regular court recess affect the further civil appeal calendar?",
+      "result": "supported",
+      "conclusion": "Civil Procedure Regulation 179(b) excludes regular court recess days when counting the civil appeal period unless the court directs otherwise. Under regulation 1 of the Court Recess Regulations the regular intervals are 14–21 Nisan, 21 July–5 September and 14–22 Tishri, including both endpoints. The worksheet shows the count excluding these dates before final-day checks.",
+      "basis": [
+        {
+          "sourceId": "court-recess",
+          "webPages": [1],
+          "reference": "Civil Procedure Regulation 179(b), Court Recess Regulation 1 and amending Gazettes 6588, 7498 and 8055",
+          "finding": "Civil procedure excludes recess periods from the count absent a contrary direction. The court-specific recess regulation supplies the dates. Courts Administration registry hours do not change which dates form the recess."
+        },
+        {
+          "sourceId": "update",
+          "pdfPages": [2],
+          "reference": "2021 amendment §§7, 9 and 10",
+          "finding": "The amended District Court tax appeal regime and further civil appeal route use different civil procedural references. The worksheet applies this option to the further civil appeal."
+        }
+      ],
+      "temporalLimits": [
+        "This calculation uses the regular calendar under the modern civil procedure framework, beginning in 2021. Confirm any special instruments for the relevant period."
+      ],
+      "remaining": [
+        "Confirm service, case-specific orders, emergency instruments, final-day rules and actual filing acceptance."
+      ],
+      "sources": ["court-recess", "update"]
+    },
+    {
+      "id": "סעיף_157",
+      "number": "157",
+      "capturedTextSha256": "31ff1b7a0e21f3cebe8c7f87a9c249400ed0728de50a85197dc3ae82182ffb33",
+      "snapshotHtmlSha256": "0295d8cc77d8a2b7592befd825928fca40b1575f0652e0f6aadb50617a549174",
+      "question": "How do Friday and Saturday affect the last day to file in court?",
+      "result": "supported",
+      "conclusion": "Court Recess Regulation 4 treats Friday as a recess day if it is the last day to open a court proceeding or act in it. Saturday is a statutory rest day, and Interpretation Law §10(c) distinguishes final days of rest or recess from those inside the period. Where applicable the worksheet advances a final Friday or Saturday and displays that reference separately.",
+      "basis": [
+        {
+          "sourceId": "court-recess",
+          "webPages": [1],
+          "reference": "Court Recess Regulations 4, Interpretation Law §10(c), and Law and Administration Ordinance §18A",
+          "finding": "Regulation 4 applies to the last Friday. §18A lists Saturday as a rest day. §10(c) provides the last-day rule for days of rest, recess or statutory holidays."
+        }
+      ],
+      "temporalLimits": [],
+      "remaining": [
+        "Verify other last-day rest days or recesses, emergency provisions, filing acceptance, case-specific directions and the operative filing date."
+      ],
+      "sources": ["court-recess"]
+    },
+    {
+      "id": "סעיף_157",
+      "number": "157",
+      "capturedTextSha256": "31ff1b7a0e21f3cebe8c7f87a9c249400ed0728de50a85197dc3ae82182ffb33",
+      "snapshotHtmlSha256": "0295d8cc77d8a2b7592befd825928fca40b1575f0652e0f6aadb50617a549174",
+      "question": "Which regular statutory holidays may move the final day of a court filing period?",
+      "result": "supported",
+      "conclusion": "Interpretation Law §10(c) treats an applicable statutory day of rest, recess or statutory holiday differently when it is at the end of the period. The worksheet checks consecutive closing dates for regular court recess, weekends, Jewish statutory rest days and Independence Day under the verified ordinary calendar.",
+      "basis": [
+        {
+          "sourceId": "court-recess",
+          "webPages": [1],
+          "reference": "Interpretation Law §10(c), Law and Administration Ordinance §18A, and Independence Day Law §1 as amended",
+          "finding": "The legislation identifies the relevant classes of days and the separately observed date of Independence Day. The 2004 enactment moves the holiday from Monday 5 Iyar to Tuesday 6 Iyar."
+        }
+      ],
+      "temporalLimits": [
+        "The worksheet models the ordinary modern calendar from 2021 onward, subject to verified applicability."
+      ],
+      "remaining": [
+        "Verify any other applicable holidays, temporary rules, court directions, filing-service requirements and the actual filing date."
+      ],
+      "sources": ["court-recess"]
+    },
+    {
+      "id": "סעיף_183",
+      "number": "183",
+      "capturedTextSha256": "d52fdcb685394d9c8e036f1ea5fef6b05bfc61f9021135039ec190198cfe39e6",
+      "snapshotHtmlSha256": "7bca173f89492179ab56b6317a436de390ce056790032a9b0cf5f53c5881523a",
+      "question": "What controls payment when an initial assessment is served or challenged?",
+      "result": "supported",
+      "conclusion": "Section 183 uses a 15-day period from service of the §149 notice. The statutory base is the outstanding tax under the assessment, narrowed to the outstanding undisputed amount when an objection under §150 has been filed.",
+      "basis": [
+        {
+          "sourceId": "btl-appeal-right",
+          "pdfPages": [146],
+          "reference": "Ordinance §183",
+          "finding": "Service starts the payment period and the filed objection changes which balance the section identifies."
+        }
+      ],
+      "temporalLimits": [],
+      "remaining": ["Verify service, completed objection filing, the principal and disputed split, any extension or collection direction and ledger charges."],
+      "sources": ["btl-appeal-right"]
+    },
+    {
+      "id": "סעיף_184",
+      "number": "184",
+      "capturedTextSha256": "253102a2e533ce92ba946991d69506ce3014026334e1890d5efce34e7ecc47db",
+      "snapshotHtmlSha256": "ed0147e53445909d7ccb2943bffaa50d84868f0102136e6a67e2457198c849ed",
+      "question": "How does a filed District Court appeal affect the payment base after an objection?",
+      "result": "supported",
+      "conclusion": "Section 184 uses a separate 15-day period from service of a §152(a) corrected assessment or §152(b) order. When an appeal under §153 has been filed, the payment base under the section is the outstanding undisputed tax.",
+      "basis": [
+        {
+          "sourceId": "btl-appeal-right",
+          "pdfPages": [146],
+          "reference": "Ordinance §184",
+          "finding": "The period starts with the corrected assessment or order, and the appeal branch requires a §153 appeal."
+        },
+        {
+          "sourceId": "payment-after-decision",
+          "webPages": [1],
+          "reference": "Tax Authority notice code 19 and spring 2023 worked solution, question 7",
+          "finding": "Official sources distinguish the order and the demand for undisputed tax after appeal. The worked example separates the undisputed assessment amount from the specific contested component."
+        }
+      ],
+      "temporalLimits": [],
+      "remaining": ["Verify the operative notice, accepted filing, disputed components, interest, any stay or other direction and last-day rules."],
+      "sources": ["btl-appeal-right", "payment-after-decision"]
+    },
+    {
+      "id": "סעיף_185",
+      "number": "185",
+      "capturedTextSha256": "a7cfc21e35258f653b922a274f97e926d288a24889ae895524f072edeaff1787",
+      "snapshotHtmlSha256": "dd27a87caa62171485eae8d87c917386a627d6f757d0e40fa29009e1dcab2df2",
+      "question": "How is payment reconciled after a District Court or Supreme Court tax judgment?",
+      "result": "supported",
+      "conclusion": "Section 185 distinguishes overpaid principal from a shortfall after a qualifying judgment. The 15-day rule in paragraph (2) applies to an outstanding shortfall from service of the decision. For a refund, Tax Authority Instruction 3/2020 describes the tax-law period from payment until the refund is due and a separate Interest and Linkage Law period for late repayment.",
+      "basis": [
+        {
+          "sourceId": "btl-appeal-right",
+          "pdfPages": [146],
+          "reference": "Ordinance §185(1)–(2)",
+          "finding": "An overpayment is refunded with the statutory additions. A shortfall has a payment period and appeal-period additions subject to the court’s ruling."
+        },
+        {
+          "sourceId": "payment-after-decision",
+          "webPages": [1],
+          "reference": "Council of Certified Public Accountants worked solution, spring 2023, question 7",
+          "finding": "The official example applies §185 to the court's determination even where the taxpayer files a further appeal to the Supreme Court."
+        },
+        {
+          "sourceId": "judgment-refund",
+          "webPages": [1],
+          "reference": "Tax Authority Instruction 3/2020 §2.17, and Interest and Linkage Law Amendment 9",
+          "finding": "The instruction identifies the later of the judgment date and its stated payment date as the dividing point for late repayment. Amendment 9 commenced on 1 January 2025; check the post-due rates and transition applicable to the judgment."
+        }
+      ],
+      "temporalLimits": ["The instruction describes an arrangement from 1 January 2018. The Interest and Linkage Law changed on 1 January 2025."],
+      "remaining": ["Verify the operative judgment, how assessed principal and payments were reconciled, interest and indexation, any actual stay and case-specific calendar rules."],
+      "sources": ["btl-appeal-right", "payment-after-decision", "judgment-refund"]
+    },
+    {
+      "id": "סעיף_187",
+      "number": "187",
+      "capturedTextSha256": "77f5794c7f9b7393b2463acf396acfa320ed4f3be3eb1199e06995f1297af315",
+      "snapshotHtmlSha256": "d7404875e5a4e5566da5dcd85814105670fdd878e9c63b1d5d077946e3b887e1",
+      "question": "Can the ordinary unpaid-tax interest and indexation period include the same dates as §185(2) or §186?",
+      "result": "supported",
+      "conclusion": "Section 187(b) excludes periods already subject to interest and indexation under §185(2) or §186 from the ordinary §187(a) period. The worksheet shows disjoint elapsed periods for a single verified balance and flags overlap between the special periods for reconciliation.",
+      "basis": [
+        {"sourceId": "btl-appeal-right", "pdfPages": [146], "reference": "Ordinance §§185(2), 186 and 187(a)–(b)", "finding": "The three provisions identify the appeal, payment-deferral and ordinary unpaid-tax periods and exclude overlap with the ordinary charge."},
+        {"sourceId": "payment-after-decision", "webPages": [1], "reference": "Amendment 64 §§5, 10", "finding": "Section 5 of the enacted amendment replaced §187(b) with the exclusion. Section 10(a) separately addresses unpaid accrual at publication."}
+      ],
+      "temporalLimits": ["The worksheet traces the ordinary current rules. The historical transition in Amendment 64 is separate."],
+      "remaining": ["Verify any overlap between special periods, any change in principal, court orders, extensions, CPI values, rate, charge calculation and actual ledger."],
+      "sources": ["btl-appeal-right", "payment-after-decision"]
+    },
+    {
+      "id": "סעיף_187",
+      "number": "187",
+      "capturedTextSha256": "77f5794c7f9b7393b2463acf396acfa320ed4f3be3eb1199e06995f1297af315",
+      "snapshotHtmlSha256": "d7404875e5a4e5566da5dcd85814105670fdd878e9c63b1d5d077946e3b887e1",
+      "question": "Which provision does the enacted text of §187(d) reference for interest and indexation?",
+      "result": "supported",
+      "conclusion": "Amendment 118 §5 visibly prints §159A(a), while the two retained copies used in the text comparison display §59A(a). The Gazette also ties the accrual to a late §181B advance that could not have offset same-year advances or tax if timely paid, and counts from tax year-end to payment.",
+      "basis": [
+        {"sourceId": "amendment118", "pdfPages": [1, 2], "reference": "Amendment 118 §§5 and 8, printed pages 10–11", "finding": "The scan shows the initial digit 1 in §159A(a). Section 8 applies the amendment to qualifying advances paid or payable for tax year 1999 onward."},
+        {"sourceId": "btl-appeal-right", "pdfPages": [146], "reference": "Retained comparison for §187(d)", "finding": "The earlier comparison records §59A(a) in both retained texts. Agreement between those two copies did not establish the original wording."}
+      ],
+      "temporalLimits": ["Amendment 118 §8 applies from tax year 1999. The worksheet uses an ordinary calendar year and the ordinary rate when independently confirmed."],
+      "remaining": ["Verify the actual advance duty, due date, offset position, relevant CPI series, rate, ledger calculation, relief and any governing special rule."],
+      "sources": ["amendment118", "btl-appeal-right"]
+    },
+    {
+      "id": "סעיף_190",
+      "number": "190",
+      "capturedTextSha256": "15d53da74dda43cb21ebb89fec99b72dfac4a3d95de48356df54fe6db2b56f55",
+      "snapshotHtmlSha256": "6c75c077604f9aec41cb09e0efda6b90ac436cd2faea7af086b03ec16192d57a",
+      "question": "What date anchors a late-advance charge when the officer assesses one aggregate amount?",
+      "result": "supported",
+      "conclusion": "Amendment 118 adds §190(a)(1)(d), which treats the midpoint as the payment date for calculating the penalty where omission of a due date led to one aggregate advance for the assessed period. Amendment 99 supplies the strict more-than-seven-day test and the earlier-of-payment-or-year-end initial cutoff.",
+      "basis": [
+        {"sourceId": "amendment118", "pdfPages": [1, 2], "reference": "Amendment 118 §§6 and 8", "finding": "Section 6 inserts the midpoint rule. Section 8 sets out the amendment's tax-year application and advance-related transition."},
+        {"sourceId": "payment-after-decision", "webPages": [1], "reference": "Amendment 99 §3", "finding": "The enacted rule identifies late payment of an advance, the initial period and additions to the penalty itself after the initial period."}
+      ],
+      "temporalLimits": ["The model applies the verified ordinary timing and exposes bracketing dates for a midpoint between days."],
+      "remaining": ["Verify the actual assessed period, midpoint day convention, payment posting, any §175(f) deferral, principal, CPI, actual assessment and relief."],
+      "sources": ["amendment118", "payment-after-decision"]
+    },
+    {
+      "id": "סעיף_190",
+      "number": "190",
+      "capturedTextSha256": "15d53da74dda43cb21ebb89fec99b72dfac4a3d95de48356df54fe6db2b56f55",
+      "snapshotHtmlSha256": "6c75c077604f9aec41cb09e0efda6b90ac436cd2faea7af086b03ec16192d57a",
+      "question": "When does a missed statutory holiday deadline trigger an advance-payment penalty?",
+      "result": "supported",
+      "conclusion": "Section 190(a)(1)(c) requires both a delay of more than seven days from the original §175(a) or (b) date and nonpayment by the verified §175(f) date. Once both are met, the ordinary penalty period starts from the original date, as the Tax Authority guide explains.",
+      "basis": [
+        {"sourceId": "payment-after-decision", "webPages": [1], "reference": "1998 Reporting Date Postponement Act §1(2)–(3), Tax Authority guide page 182", "finding": "The Act sets both conditions. The guide expressly identifies the original statutory date as the start of the charge after a missed holiday deadline."}
+      ],
+      "temporalLimits": ["Use the rule only for a verified postponement under §175(f)."],
+      "remaining": ["Verify the prevailing calendar, particular posting date, any separate extension instrument, amount and relief."],
+      "sources": ["payment-after-decision"]
+    },
+    {
+      "id": "סעיף_190",
+      "number": "190",
+      "checked": "2026-11-23",
+      "capturedTextSha256": "15d53da74dda43cb21ebb89fec99b72dfac4a3d95de48356df54fe6db2b56f55",
+      "snapshotHtmlSha256": "6c75c077604f9aec41cb09e0efda6b90ac436cd2faea7af086b03ec16192d57a",
+      "question": "How are advances affected by a missing business notice used to compute a §190(a)(4) charge?",
+      "result": "supported",
+      "conclusion": "The missing §134 notice must have caused the §181 advance demand to be omitted or the §180 increase to go unmade. The initial charge uses the full advances due or the amount of the allowable increase, respectively. It runs from the midpoint between opening or change and period end. The resulting indexation and interest are treated as tax debt at period end for further indexation, interest and §195א payment allocation.",
+      "scope": "A single verified calendar tax year or approved special assessment period ending in 2025 or 2026. Each affected principal is established independently. An optional illustration applies a verified ordinary 4% annual rate to the CPI-adjusted base.",
+      "basis": [
+        {"sourceId":"btl-appeal-right","pdfPages":[128,145,147],"reference":"§§134, 180, 181 and 190(a)(4)–(5)","finding":"The notice requirement, the two demand consequences and the midpoint-to-period-end charge are separate statutory conditions. The accrued charge receives tax debt treatment at the period end."},
+        {"sourceId":"btl-appeal-right","pdfPages":[140],"reference":"§159א(a)","finding":"Indexation is based on the change in consumer prices. Interest applies to the amount after indexation, at the ordinary 4% annual rate or another applicable prescribed rate."}
+      ],
+      "remaining": ["Verify the actual notice duty and causal link, the affected demand, the account's midpoint and day-count method, CPI series and declining-index treatment, any payments or relief, and any additions and allocation after period end."],
+      "sources": ["btl-appeal-right"]
+    },
+    {
+      "id": "סעיף_192א",
+      "number": "192א",
+      "capturedTextSha256": "9e220e7ed3d19286fb5505f61334a133442eeed0ef5b5eb6836cddf59289e7f5",
+      "snapshotHtmlSha256": "c433df6fb3f4f327d6cd1fa190390df0bab65226771977cf57c12c73a46c199e",
+      "question": "What event starts the §192A payment period for an Ordinance charge notice?",
+      "result": "supported",
+      "conclusion": "The 30-day period begins from dispatch of the notice of interest, indexation with interest, or a fine owed under the Income Tax Ordinance. The dispatch day itself is excluded from the ordinary count under §10(a) of the Interpretation Law.",
+      "basis": [
+        {"sourceId": "amendment52", "pdfPages": [1, 2], "reference": "Amendment 52 §§5 and 7(c), printed pages 158–159", "finding": "Section 5 inserts the 30-day rule from dispatch. Section 7(c) applies it to notices sent after publication in the Gazette."},
+        {"sourceId": "btl-appeal-right", "pdfPages": [149], "reference": "Ordinance §192A", "finding": "The retained consolidation confirms the charge types and the dispatch trigger."}
+      ],
+      "temporalLimits": ["Gazette 1050 was published on 7 April 1982. Amendment 52 §7(c) applies to notices sent after publication."],
+      "remaining": ["Verify the notice type, actual dispatch, any rest day outside the worksheet’s 2025–2026 reference, extension or stay, and whether the ledger shows the payment applied to this charge."],
+      "sources": ["amendment52", "btl-appeal-right"]
+    },
+    {
+      "id": "סעיף_182",
+      "number": "182",
+      "checked": "2026-11-20",
+      "capturedTextSha256": "360519ef6d2c6aa8d77f8cefcc3cfc30396059bc93acbb337a1dc1a19eb32726",
+      "snapshotHtmlSha256": "437021d07520a4abef18b8508c00e8e3bdc1a67b09700b4c70b2b5e661c3da5d",
+      "question": "How do the Ordinance, the payment order and the Tax Authority guide describe payment with a return?",
+      "result": "supported",
+      "conclusion": "Section 182(a) requires a body of persons to pay at filing. Section 182(b) authorizes an order for other taxpayers and excludes an individual at or above the 75% threshold for taxable income under §2(2) or §2(5). The 1953 order uses actual filing and the predecessor provisions. The 2025 guide uses the earlier of the legal filing deadline and actual filing, and subtracts advances, withholding and other payments through filing from the tax shown on the return.",
+      "basis": [
+        {"sourceId": "btl-appeal-right", "pdfPages": [146], "reference": "Ordinance §182(a)–(b)", "finding": "The current section names filing under §131 or §133 and states the 75% threshold including equality."},
+        {"sourceId": "order1953", "pdfPages": [1, 2], "reference": "1953 order §1, Gazette 362, printed page 1048", "finding": "The original uses filing as the event and cross-refers to the predecessor Ordinance. It excludes an individual at or above 75% in the identified categories."},
+        {"sourceId": "return-guide2025", "pdfPages": [120], "reference": "2025 Tax Authority guide Chapter H §10(a), footnote 29", "finding": "The guide states the earlier-of-two-dates rule and defines the balance after tax payments. Its footnote cites §182."}
+      ],
+      "temporalLimits": ["The 1953 order retains predecessor numbering. The administrative explanation is the one published for the 2025 annual return."],
+      "remaining": ["Verify the operative authority for any date earlier than actual filing, applicable extensions, taxpayer and income classification, amount, and separate interest or collection rules."],
+      "sources": ["btl-appeal-right", "order1953", "return-guide2025"]
+    },
+    {
+      "id": "סעיף_122",
+      "number": "122",
+      "checked": "2026-11-20",
+      "capturedTextSha256": "6df20dc78a166036dabb4c9d14aeff34386e3811964286a68929ea031fffcb61",
+      "snapshotHtmlSha256": "7ba150548b7b87328362bf7fc998300a2e9b9253e8a4e4fa7401f873b9ae7abb",
+      "question": "How did Amendment 159 change the effect of late payment on the 10% rental rate?",
+      "result": "supported",
+      "conclusion": "Amendment 159 repealed former §122(b) and moved the payment timing into §122(a1). The Jerusalem District Court described the separation from 2007 onward but applied the former rule and transition to the 2005–2006 dispute. The Central District Court records the Tax Authority’s corresponding change of position. The 10 January 2024 Tax Authority notice explains the newer §122(f) deduction and describes indexation and interest for late payment.",
+      "basis": [
+        {"sourceId": "rental-amendment159", "pdfPages": [1], "reference": "Amendment 159 §§1–2, printed page 2", "finding": "The amendment inserts the 30-day year-end payment rule, repeals old subsection (b) and gives a separate 2006 transition."},
+        {"sourceId": "rental-decision403-10", "pdfPages": [30], "reference": "Tax appeal 403/10, paragraph 56", "finding": "The judgment distinguishes the post-amendment rate from the 2005–2006 regime that governed the case."},
+        {"sourceId": "rental-decision11034", "pdfPages": [2], "reference": "Tax appeal 11034-02-13, paragraph 7(b)", "finding": "The decision records the reduction to 10% during proceedings and the Tax Authority position after Amendment 159."},
+        {"sourceId": "rental-ita-2024", "pdfPages": [1], "reference": "Tax Authority notice of 10 January 2024", "finding": "The notice describes the deduction and specifies indexation and interest as the stated consequence of late payment."}
+      ],
+      "temporalLimits": ["The general Amendment 159 rule applies to rental income produced from tax year 2007. The 2006 transition expressly excludes the new §122(a1) and has its own timing and additions. The two decisions predate the §122(f) deduction."],
+      "remaining": ["Verify actual residential use and nonbusiness status, election and reporting, qualification under §122(f), the applicable due date and any interest and indexation charged."],
+      "sources": ["rental-amendment159", "rental-decision403-10", "rental-decision11034", "rental-ita-2024"]
+    }
+  ]
+}

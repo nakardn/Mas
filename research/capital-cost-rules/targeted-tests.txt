@@ -1,0 +1,71 @@
+✔ worker actual generated form has unique identifiers and separately labelled condition inputs (9.5775ms)
+✔ adaptation actual generated form has unique identifiers and separately labelled condition inputs (3.4435ms)
+✔ lease payments actual generated form has unique identifiers and separately labelled condition inputs (2.6592ms)
+✔ worker bindings use separate legal facts and numeric fields, then clear them for personal records (23.9629ms)
+✔ adaptation bindings read actual evidence separately and trace annual versus net exit components (16.7768ms)
+✔ lease-payment binding reads the partial/full/fee branches and clears all personal-record assumptions (14.3487ms)
+✔ four contractual branches give independently calculated annual references (1.1118ms)
+✔ partial return applies the returned fraction to the residual percentage before dividing by holding years (0.1474ms)
+✔ remaining history caps lifetime deduction without changing the formula reference (0.115ms)
+✖ exact rational export retains recurring annual components without invented cent rounding (1.0125ms)
+✔ the published strict49year boundary is preserved while48qualifies in selected scope (0.1676ms)
+✔ negative partial-return residual is unresolved and not silently clamped (0.0937ms)
+✔ zero residual yields the holding-period reference while a full-return branch keeps its statutory rate (0.0851ms)
+✔ related-control restrictions gate the actual land-tax-sale branch without inventing sale status (0.0977ms)
+✔ fee branch does not require investment or asset-rate confirmations (0.0996ms)
+✔ each applicable scope and history condition leaves the amount unresolved if not established (0.2141ms)
+✔ zero cost or exhausted history never generates another deduction (0.0901ms)
+✔ invalid periods, unsupported years, inconsistent branches and out-of-range inputs fail visibly (0.5385ms)
+✔ partial return stays between the no-return and full-return annual percentages for nonnegative residual (0.2655ms)
+✔ CSV preserves assumptions, null outcomes, sources and safe evidence text (0.2656ms)
+✔ new Gazette scans and inspected-page proofs match source inventories (27.9516ms)
+✔ directory exposes the new component without inflating provision implementation counts (0.1415ms)
+✔ Selected follow-ups preserve all original copy-comparison outcomes and pending comprehensive flags (1.8334ms)
+✔ Final-act basis references and conclusions retain their narrow historical scope (0.4296ms)
+✔ Follow-up binding rejects stale hashes, missing limits, invalid dates, unsupported claims and invented source pages (70.2848ms)
+✔ Follow-up reader keeps supported historical finding alongside the unresolved retained-copy card (23.8409ms)
+✔ Follow-up findings are searchable and compose with the comparison filter (49.4859ms)
+✔ Full and filtered evidence CSV retain follow-up conclusion, basis, limits and source IDs (0.6123ms)
+✔ Follow-up UI escapes text and labels archive links without claiming an official host (6.0149ms)
+✔ All new source bytes, inspected proof hashes and per-entry bindings are reproducible (78.5373ms)
+✔ every provision-linked destination is discoverable once, with its original section provenance (1.7944ms)
+✔ directory labels preserve partial calculation and preparation distinctions (0.3696ms)
+✔ exact section searches do not accidentally match similarly numbered provisions (1.0329ms)
+✔ layman searches support English, Hebrew, niqqud, subparagraph shorthand and combined terms (0.5692ms)
+✔ topic and capability filters intersect, and impossible combinations have a real empty state (0.163ms)
+✔ pagination includes every result without duplication and clamps stale pages (0.1935ms)
+✔ unknown or unsafe guide routes fail visibly instead of publishing a silent fallback card (0.3118ms)
+✔ directory form routes have actual selectable goals, and accessibility targets exist (38.0076ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 37
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 650.7435
+
+✖ failing tests:
+
+test at tests\lease-payments.test.mjs:11:1
+✖ exact rational export retains recurring annual components without invented cent rounding (1.0125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 33333.33333333333
+  - 33333.333333333336
+  
+      at TestContext.<anonymous> (tests/lease-payments.test.mjs:11:324)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 33333.33333333333,
+    expected: 33333.333333333336,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

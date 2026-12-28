@@ -1,0 +1,223 @@
+{
+  "checked": "2026-11-25",
+  "scope": "Selected historical discount instruments from 1979 through the repeal and their distinction from current tax-payment guidance.",
+  "findings": [
+    {
+      "id": "סעיף_181א",
+      "number": "181א",
+      "capturedTextSha256": "b8eaf4786ad3f6b354268f75b7863ff16cb86847309942536383307682ba9dbf",
+      "snapshotHtmlSha256": "6825e705b79ef91575042ad811bbd9a6c4e8e05ad30f5e21b5ff43ce6d413b6d",
+      "question": "What discount did the 1986 regulations provide, and when was the rate amended and repealed?",
+      "result": "supported",
+      "conclusion": "The regulation provided 10% from tax year 1986, subject to its full-payment, timing and category conditions. The 1987 amendment reduced it to 5% from tax year 1987. The 1989 repeal applies from tax year 1990.",
+      "basis": [
+        {
+          "sourceId": "gazette4905",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Regulations 1–3",
+          "finding": "Full §175(a) advance payment within 70 days. Excludes §177 offsets, the specified diamond-business advances and the stated 1986 special-period cohort. The discount is treated as tax paid for that year. The 1979 regulations were repealed."
+        },
+        {
+          "sourceId": "gazette4997",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Amendment regulations 1–2",
+          "finding": "Replaces 10% with 5% from tax year 1987."
+        },
+        {
+          "sourceId": "gazette5236",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Repeal regulations 1–2",
+          "finding": "Expressly repeals the 1986 regulations from tax year 1990."
+        }
+      ],
+      "temporalLimits": [
+        "The illustration covers only the evidenced 1986–1989 tax years under these instruments."
+      ],
+      "remaining": [
+        "Verify individual facts, special assessment-period approval, receipt/payment treatment and earlier or later instruments separately."
+      ],
+      "sources": [
+        "gazette4905",
+        "gazette4997",
+        "gazette5236"
+      ]
+    },
+    {
+      "id": "סעיף_181א",
+      "number": "181א",
+      "capturedTextSha256": "b8eaf4786ad3f6b354268f75b7863ff16cb86847309942536383307682ba9dbf",
+      "snapshotHtmlSha256": "6825e705b79ef91575042ad811bbd9a6c4e8e05ad30f5e21b5ff43ce6d413b6d",
+      "question": "Does the retained historic chain establish a current §181א discount?",
+      "result": "not-established",
+      "conclusion": "The 1989 repeal ends the verified historical regime from tax year 1990. Section 181א is an enabling power. The current Tax Authority chapter for 2026 directs taxpayers to their advance-payment notice and describes reduction requests and post-year-end relief from interest and indexation. It does not identify a replacement §181א rate. The reviewed sources do not establish a current rate-setting instrument.",
+      "basis": [
+        {
+          "sourceId": "gazette5236",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Repeal regulations 1–2",
+          "finding": "The operative repeal removes the 1986 regulations from tax year 1990. It does not determine the content of subsequent instruments."
+        },
+        {
+          "sourceId": "advance-discount-ordinance",
+          "pdfPages": [
+            145,
+            146,
+            147
+          ],
+          "reference": "§181א and §187א",
+          "finding": "Section 181א delegates rate setting. Section 187א relieves the relevant interest and indexation on a qualifying post-year-end tax payment."
+        },
+        {
+          "sourceId": "advance-discount-guide2025",
+          "pdfPages": [
+            118,
+            120,
+            121
+          ],
+          "reference": "Chapter H · 2026 advance payments and earlier balance payment",
+          "finding": "Uses the advance notice, provides Form 2216א for reduction, and explains the separate January, February and March relief. The guide does not supply a current advance discount percentage."
+        }
+      ],
+      "temporalLimits": [
+        "The repeal applies from tax year 1990."
+      ],
+      "remaining": [
+        "Check for a later rate-setting instrument if one is cited for the actual payment or taxpayer class."
+      ],
+      "sources": [
+        "gazette5236",
+        "advance-discount-ordinance",
+        "advance-discount-guide2025"
+      ],
+      "scope": "Current routine advance guidance checked against the statutory distinction. No comprehensive negative finding about all possible instruments."
+    },
+    {
+      "id": "סעיף_181א",
+      "number": "181א",
+      "capturedTextSha256": "b8eaf4786ad3f6b354268f75b7863ff16cb86847309942536383307682ba9dbf",
+      "snapshotHtmlSha256": "6825e705b79ef91575042ad811bbd9a6c4e8e05ad30f5e21b5ff43ce6d413b6d",
+      "question": "How did the advance discount and payment windows change between 1979 and 1984?",
+      "result": "supported",
+      "conclusion": "The March and June 1979 instruments provide a 12% discount in that year. The August 1979 rule used 12% within 70 days. The 1980, 1981 and 1982 amendments moved the rate to 15%, 25% and 20%. Separate temporary rules allow 80 days for 1981 and 91 days for 1982. In 1984 the rate returned to 25% and deductible §177 withholding counted toward the advance. A July 1984 amendment excluded diamond-business advances for taxpayers with foreign-currency books.",
+      "scope": "Terms of the identified pre-1986 instruments. Historical examples apply a percentage in the entered currency subject to verified applicability and payment conditions.",
+      "basis": [
+        {
+          "sourceId": "gazette3959",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Gazette 3959 · printed p. 885",
+          "finding": "12% for an individual paying the full §175 advance for tax year 1979 by 9 June."
+        },
+        {
+          "sourceId": "gazette3996",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Gazette 3996 · printed p. 1446",
+          "finding": "Changes the cutoff to 30 June and adds the stated special assessment-period condition for companies."
+        },
+        {
+          "sourceId": "gazette4021",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Gazette 4021 · printed p. 1790",
+          "finding": "12% on the full required advance paid within 70 days of the start of the tax year or special assessment period."
+        },
+        {
+          "sourceId": "gazette4118",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Gazette 4118 · printed p. 1476",
+          "finding": "Amends the August 1979 regulations by substituting 15% for 12%."
+        },
+        {
+          "sourceId": "gazette4235",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Gazette 4235 · printed p. 1000",
+          "finding": "Amends the general rule to 25% from tax year 1981."
+        },
+        {
+          "sourceId": "gazette4263",
+          "pdfPages": [
+            4
+          ],
+          "reference": "Gazette 4263 · printed p. 1350",
+          "finding": "Permits 80 days for full payment for tax year 1981, from the start of the tax year or special assessment year."
+        },
+        {
+          "sourceId": "gazette4319",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Gazette 4319 · printed p. 615",
+          "finding": "Substitutes 20% for 25% from tax year 1982."
+        },
+        {
+          "sourceId": "gazette4408",
+          "pdfPages": [
+            1
+          ],
+          "reference": "Gazette 4408 · printed p. 1681",
+          "finding": "For tax year 1982, full advance within 91 days from the start of the tax year."
+        },
+        {
+          "sourceId": "gazette4581",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Gazette 4581 · printed p. 776",
+          "finding": "Substitutes 25% and counts §177 deductible withholding as an advance. Applies to tax year 1984 onward for payments from 1 January 1984."
+        },
+        {
+          "sourceId": "gazette4667",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Gazette 4667 · printed p. 1975",
+          "finding": "The rule excludes advances for a diamond business with foreign-currency books."
+        },
+        {
+          "sourceId": "gazette4722",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Gazette 4722 · printed p. 159",
+          "finding": "The contemporary Gazette’s p. 159 is an emergency stock levy. This scan does not identify the prior discount instrument cited with page 159 in the 1986 footnote."
+        }
+      ],
+      "temporalLimits": [
+        "The special 80-day and 91-day terms apply only to the year expressly named.",
+        "The worksheet leaves 1985 open pending confirmation of the further Gazette reference."
+      ],
+      "remaining": [
+        "Trace the 1986 repeal footnote’s additional reference to page 159. Page 159 in the matching October 1984 Gazette contains a stock levy. Confirm the applicable historical versions, actual payment dates and any special periods."
+      ],
+      "sources": [
+        "gazette3959",
+        "gazette3996",
+        "gazette4021",
+        "gazette4118",
+        "gazette4235",
+        "gazette4263",
+        "gazette4319",
+        "gazette4408",
+        "gazette4581",
+        "gazette4667",
+        "gazette4722"
+      ]
+    }
+  ]
+}

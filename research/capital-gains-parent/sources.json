@@ -1,0 +1,85 @@
+{
+  "checked": "2026-11-06",
+  "officialConsolidation": {
+    "file": "../../dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "renderedReadPages": [
+      90,
+      91,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "scope": "All25new structured entries read; current content compared with rendered reference pages. Existing five PartV guides retained and91limits updated. Repealed100C–100E slots are structured-source markers not separately reproduced in nearbyPDF."
+  },
+  "conflicts": [
+    {
+      "section": "92א",
+      "structured": "Intro begins1July2017",
+      "officialFootnote": "Begins1July2016, ends31December2028",
+      "status": "Unresolvedcommencementdifference;qualifyingsubscriptionwindowseparate;noeligibilitycalculator"
+    },
+    {
+      "section": "100ג–100ה",
+      "structured": "Retainedrepealedslots",
+      "officialPDF": "NearbyPDFprints100Bonly",
+      "status": "Historicalreconstructionpending"
+    },
+    {
+      "section": "100א1",
+      "scope": "Minister-definedsurplustypes,actualregulationsandforeignactivationfootnoteneedfullchain",
+      "status": "Nogrossuporbasisresetcalculated"
+    },
+    {
+      "section": "101א(a)",
+      "structured": "Includes13repurchase/exposuretransferauthorization",
+      "officialPDF": "Page100listendsat12before(b)",
+      "status": "Amendment/commencementchainpending;norepurchasemethodenabled"
+    },
+    {
+      "section": "91(b)(3)",
+      "issue": "Statutory20percentdebtbranchdoesnotrepeatsecurities12monthwording",
+      "treatment": "Independentactual20percentratestatusinput;noautomaticimportofsecuritieslookback;fullinterpretationpending"
+    }
+  ],
+  "numericalExamples": {
+    "type": "Constructed,notpublishedcurrentofficialcases",
+    "ordinary": {
+      "grossValue": 220000,
+      "sellingExpenses": 20000,
+      "remainingCost": 100000,
+      "adjustedRemainingCost": 110000,
+      "lossUsed": 10000,
+      "otherOrdinaryIncome": 180000,
+      "age60": false,
+      "component": 20000
+    },
+    "age60": {
+      "grossValue": 160000,
+      "sellingExpenses": 0,
+      "remainingCost": 100000,
+      "adjustedRemainingCost": 100000,
+      "lossUsed": 0,
+      "otherOrdinaryIncome": 0,
+      "component": 6000
+    },
+    "debt": {
+      "grossValue": 130000,
+      "sellingExpenses": 0,
+      "remainingCost": 100000,
+      "lossUsed": 0,
+      "otherOrdinaryIncome": 0,
+      "component": 4500
+    }
+  },
+  "comprehensiveLegalReview": "pending",
+  "comprehensiveRegulationsReview": "pending",
+  "comprehensiveEffectiveDateReview": "pending"
+}

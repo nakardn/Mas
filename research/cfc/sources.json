@@ -1,0 +1,122 @@
+{
+  "checked": "2026-11-06",
+  "documents": [
+    {
+      "file": "research/cfc/circular05-2016.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-05-2016/he/Policy_IncomeTaxProfessionalInst_hoz05-2016.pdf",
+      "date": "2016-10-31",
+      "hosting": "official",
+      "pages": 19,
+      "readPages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "review": "Delegated primary-source review; parent read current circular pp4–5 for trust reporting and all delivered guides.",
+      "bytes": 925032,
+      "sha256": "7816361c74546e71315a2f8bed1902ed516ddce450ae6e8bc3c3f9643ea88382"
+    },
+    {
+      "file": "research/cfc/circular06-2016.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-06-2016/he/Policy_IncomeTaxProfessionalInst_hoz_06_2016_acc.pdf",
+      "date": "2016-11-03",
+      "hosting": "official",
+      "pages": 43,
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "review": "Delegated primary-source review; parent read current circular pp4–5 for trust reporting and all delivered guides.",
+      "bytes": 1035932,
+      "sha256": "16f0d13f06c2620734473e5221e74359c1b9accacd399865e829859ec3695c76"
+    },
+    {
+      "file": "research/cfc/form1324-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1324-2025.pdf",
+      "date": "2025-tax-year",
+      "hosting": "official",
+      "pages": 2,
+      "readPages": [
+        1,
+        2
+      ],
+      "review": "Delegated primary-source review; parent read current circular pp4–5 for trust reporting and all delivered guides.",
+      "bytes": 421003,
+      "sha256": "741a1ea645b6bf39392f3464e2966a27ce23e2abcc46c9b2665c87634fce9b93"
+    },
+    {
+      "file": "research/cfc/circular-04-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-180226-1/he/IncomeTax_professional-directives-180226-1.pdf",
+      "date": "2026-02-18",
+      "hosting": "official",
+      "pages": 33,
+      "readPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "review": "Delegated primary-source review; parent read current circular pp4–5 for trust reporting and all delivered guides.",
+      "bytes": 1243242,
+      "sha256": "990c91e3270bb60cb8d045aa905889bb6ac6d0ed58585d02e0e86b4518e37e93",
+      "selectiveReviewNotes": "Later examples selectively reviewed; annex form identified at31–33. Complete33-page capture is not represented as full legal review."
+    }
+  ],
+  "scope": "Three scoped legal guides and current reporting/cohort preparation, no complete CFC/professional company calculator.",
+  "pending": [
+    "75B1(f)(1)(a) printed reference(c) vs charging(d)",
+    "Historical26.5% vs current23%",
+    "Year-headings anomaly in circular6/2016 example4",
+    "Current circular thresholds/label anomalies and tax-law base interpretations",
+    "Full status, orders, regulations, cohorts, credits/refunds and two-stage tax"
+  ]
+}

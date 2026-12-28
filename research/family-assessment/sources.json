@@ -1,0 +1,150 @@
+{
+  "checkedOn": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Structured64B–67and relevant1definition read; originalPDF66–68personally visually checked. No whole-Ordinance audit."
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "PDF16–18,20and37read in retained extracted text;16and20personally visually checked. No full-guide audit."
+    },
+    {
+      "path": "research/family-assessment/form4435.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc4435/ar/Service_Pages_Income_tax_4435.ai_.pdf",
+      "bytes": 120664,
+      "sha256": "a3300aa65c5949288bbbd29af8a08e1f128d4c477bc05398050717e72fafc9ff",
+      "readScope": "All1page extracted text and original rendered image read; actual printed revision11.2014."
+    },
+    {
+      "path": "research/family-assessment/form4430.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/family-status-change-annual-report-4430/he/itc4430.pdf",
+      "bytes": 147155,
+      "sha256": "132201333812c76f727f7ba3a701410806b102c42302eb503a007e435d4092da",
+      "readScope": "All1page extracted original text read, printed revision2.2021."
+    },
+    {
+      "path": "research/family-assessment/form4440.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc4440/he/Service_Pages_Income_tax_itc4440.pdf",
+      "bytes": 27693,
+      "sha256": "6cec4c26b718306c799ae1f8c6f35fc023b79df9e3a4c009e72c83fb3e747265",
+      "readScope": "Entire1page personally visually inspected; extracted Hebrew encoding unusable. Printed revision12.2009."
+    }
+  ],
+  "derivedArtifacts": [
+    {
+      "path": "research/family-assessment/form4430-pages.json",
+      "bytes": 2724,
+      "sha256": "75d8dbac991dbced0fbe05b0a3aa05e8de0a58dae8841ff34320f60c0f6ef66b",
+      "type": "derived-extraction"
+    },
+    {
+      "path": "research/family-assessment/form4435-pages.json",
+      "bytes": 1436,
+      "sha256": "5c9305c1dce38ff1ee28ec50025518197359665eef510984c57ab1d7d9424cfc",
+      "type": "derived-extraction"
+    },
+    {
+      "path": "research/family-assessment/form4435.png",
+      "bytes": 64041,
+      "sha256": "b4162b9ebe6811e0b934608f2f698cb22591a5dec7af731832cd098a1d7ed764",
+      "type": "rendered-proof"
+    },
+    {
+      "path": "research/family-assessment/form4440-pages.json",
+      "bytes": 5464,
+      "sha256": "19e27d3844a6bc24661ae32555789675353d0f690a010facbf07ce926a96e167",
+      "type": "derived-extraction"
+    },
+    {
+      "path": "research/family-assessment/form4440.png",
+      "bytes": 185013,
+      "sha256": "2fa91fcbf0451622c4aac908a7dc3b31162f8d87850d8a2cd51f06f5f5a0f926",
+      "type": "rendered-proof"
+    },
+    {
+      "path": "research/family-assessment/guide-selected-pages.json",
+      "bytes": 40995,
+      "sha256": "64ccaf576d01d4591dc437351c31254f569d601b90dba53fa2bbea9e09051673",
+      "type": "derived-extraction"
+    },
+    {
+      "path": "research/family-assessment/guide16.png",
+      "bytes": 349625,
+      "sha256": "c1625d6cb6109453e4ea01633c77a515df59901673ef2d6c8a285f10432148ec",
+      "type": "rendered-proof"
+    },
+    {
+      "path": "research/family-assessment/guide20.png",
+      "bytes": 332911,
+      "sha256": "a6c9af00daad2e3d026331d49fcb3478058092f9665a1362b76d38783e4356dd",
+      "type": "rendered-proof"
+    },
+    {
+      "path": "research/family-assessment/law-066.png",
+      "bytes": 301210,
+      "sha256": "39602122b7af8cc4af12553dd6b2d62d9d50c08f7b067bf55bfc4dc2f810c99f",
+      "type": "rendered-proof"
+    },
+    {
+      "path": "research/family-assessment/law-067.png",
+      "bytes": 292286,
+      "sha256": "2e9031b75566a454f778bec77531a02cc7ec27d2ad8af204a694dd1759a8e813",
+      "type": "rendered-proof"
+    },
+    {
+      "path": "research/family-assessment/law68.png",
+      "bytes": 256083,
+      "sha256": "3bac15440253455ea493f18c79d2a5e54d61a2527d66613eeb1a4c44e36d4565",
+      "type": "rendered-proof"
+    },
+    {
+      "path": "research/family-assessment/sections.json",
+      "bytes": 29172,
+      "sha256": "21e644fb239074c7ab1f809bf9500c4d3ef198cc1f2e6622611a2512bd9a7081",
+      "type": "derived-extraction"
+    }
+  ],
+  "webReadSources": [
+    {
+      "url": "https://www.gov.il/he/service/itc4435",
+      "scope": "Official search-extracted service content read; direct web and shell returned403. No captured original HTML."
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc4440",
+      "scope": "Full web-extracted service body read; shell originalHTMLcapture403. Court-document wording differs in firmness from printed form;21dayofficefollow-up described."
+    },
+    {
+      "url": "https://www.gov.il/he/service/family-status-change-annual-report-4430",
+      "scope": "Full web-extracted service body read; shell originalHTMLcapture403. Generic office route supplemented by current annual guide online route."
+    }
+  ],
+  "uncaptured": [
+    {
+      "url": "https://www.gov.il/he/service/itc4435",
+      "status": "HTTP403 for direct retrieval; no invented HTML hash"
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc4440",
+      "status": "Shell HTTP403; read web extraction only, no invented original HTML hash"
+    },
+    {
+      "url": "https://www.gov.il/he/service/family-status-change-annual-report-4430",
+      "status": "Shell HTTP403; read web extraction only, no invented original HTML hash"
+    }
+  ],
+  "notCertified": [
+    "Complete64B(e)rules and deadline computation",
+    "Full family optimizer/assessment",
+    "Current judgments and nonstandard family-status cases",
+    "Original-asset replacement/substitution eligibility",
+    "Full amendment/commencement chain"
+  ]
+}

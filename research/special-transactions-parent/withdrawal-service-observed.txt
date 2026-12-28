@@ -1,0 +1,174 @@
+Browser tab: 2, Title: "בקשה למשיכת כספי תגמולים מקופת גמל בשל \"מיעוט הכנסות\" (טופס 159א) | רשות המסים בישראל", URL: "https://www.gov.il/he/service/withdrawal-funds".
+1 AXWebArea בקשה למשיכת כספי תגמולים מקופת גמל בשל "מיעוט הכנסות" (טופס 159א) | רשות המסים בישראל, URL: gov.il/he/service/withdrawal-funds
+	2 container
+		3 link Description: דלג לתוכן האתר, Value: gov.il/he/service/withdrawal-funds#content, ID: skip-to-site-btn
+		4 link Description: לדף הבית של Gov.il, Value: gov.il/he, ID: mainlogo-h
+		5 pop up button חיפוש שירות או מידע
+			6 text חיפוש שירות או מידע
+		7 content list topmenu
+			8 button (collapsed) שירותים, Secondary Actions: Expand
+			9 link Description: משרדים וגופי ממשל, Value: gov.il/he/departments/govil-landing-page, ID: tm-2
+			10 button (collapsed) מידע, ID: tm-3, Secondary Actions: Expand
+			11 link Description: קבלת קהל, Value: gov.il/he/government-service-branches, ID: tm-4
+		12 button (collapsed) Description: בחירת שפה, ID: lang-menu, Secondary Actions: Expand
+			13 image
+			14 text |
+		15 link Description: לחצו לחיוג למוקד מענה ממשלתי מרכזי שמספרו 1 2 9 9, Value: tel:1299, ID: phone
+		16 link Description: כניסה לאזור האישי הממשלתי, Value: my.gov.il/, ID: private-zone
+		17 container
+			18 container Description: מיקום באתר, ID: breadcrumbs
+				19 content list
+					20 container
+						21 link Description: gov.il, Value: gov.il/he
+					22 container
+						23 link Description: מסים ותשלומים, Value: gov.il/he/subjects/economy_and_finance
+					24 container
+						25 link Description: דיווחים ואישורי מס, Value: gov.il/he/subjects/economy_and_finance/taxonomyterm7620
+					26 text בקשה למשיכת כספי תגמולים מקופת גמל בשל "מיעוט הכנסות" (טופס 159א)
+			27 container content
+				28 container
+					29 heading בקשה למשיכת כספי תגמולים מקופת גמל בשל "מיעוט הכנסות" (טופס 159א), Value: 1
+						30 text בקשה למשיכת כספי תגמולים מקופת גמל בשל "מיעוט הכנסות" (טופס 159א)
+					31 heading שירות זה מאפשר לעמיתים להגיש בקשה למשיכת כספים מקופת גמל, בשל מיעוט הכנסות, ללא ניכוי מס., Value: 2
+						32 text שירות זה מאפשר לעמיתים להגיש בקשה למשיכת כספים מקופת גמל, בשל מיעוט הכנסות, ללא ניכוי מס.
+					33 text שתפו:
+					34 content list
+						35 link Description: שתפו בטלגרם נפתח בחלון חדש, Value: t.me/share/url?url=
+						36 link Description: שתפו באימייל נפתח בחלון חדש, Value: gov.il/he/service/withdrawal-funds
+						37 link Description: שתפו בטוויטר נפתח בחלון חדש, Value: twitter.com/intent/tweet?url=, ID: TwitterURL
+						38 link Description: שתפו בלינקדאין נפתח בחלון חדש, Value: linkedin.com/shareArticle?mini=true&url=, ID: LinkedinURL
+						39 link Description: שתפו בפייסבוק נפתח בחלון חדש, Value: facebook.com/sharer.php?u=, ID: FacebookURL
+						40 link Description: שתפו בוואטסאפ נפתח בחלון חדש, Value: web.whatsapp.com/send?text=, ID: WhatsappURL_Desktop
+					41 link Description: לקבלת הטופס, Help: לקבלת הטופס - בקשה למשיכת כספי תגמולים מקופת גמל בשל "מיעוט הכנסות" (טופס 159א), Value: gov.il/BlobFolder/service/withdrawal-funds/he/Service_Pages_Income_tax_annual-report-2025_itc159a.pdf
+					42 tab group accordion
+						43 container
+							44 link (expanded) Description: לפני שמתחילים, Value: gov.il/he/service/withdrawal-funds#collapseItem1, Secondary Actions: Collapse
+							45 container Description: לפני שמתחילים, ID: collapseItem1
+								46 heading מי יכול להגיש את הבקשה, Value: 3
+									47 text מי יכול להגיש את הבקשה
+								48 text עמיתים שסכום הכנסתם והכנסת בן או בת זוגם בחודש מסוים אינו עולה על "סכום ההכנסה המזערית".
+								49 text בבחינת סכום ההכנסה יש להביא את סכום ההכנסה הכולל של העמית ובן או בת זוגם מכל מקורות ההכנסה לרבות הכנסות פטורות ממס.
+								50 text "סכום ההכנסה המזערית":
+								51 table
+									52 row
+										53 cell
+											54 text העמית
+										55 cell
+											56 text הכנסה מזערית
+									57 row
+										58 cell
+											59 text יחיד  
+										60 cell
+											61 text  שכר מינימום לחודש 
+											62 text (נכון לחודש 4/2026 6,443.85 ₪)
+									63 row
+										64 cell
+											65 text זוג בלי ילדים או עם ילדים שמלאו להם גיל 18    
+									66 row
+										67 cell
+											68 text יחיד עם ילד אחד לפחות שטרם מלאו לו גיל 18
+										69 cell
+											70 text  כפל שכר מינימום לחודש 
+											71 text (נכון לחודש 4/2026 12,887.7 ₪)
+									72 row
+										73 cell
+											74 text זוג עם ילד אחד לפחות שטרם מלאו לו גיל 18   
+								75 container
+									76 text משיכת כספי תגמולים של עמית שכיר ללא ניכוי מס מתאפשרת בהתאם לתנאים הקבועים 
+									77 link Description: בתקנה 34 לתקנות מס הכנסה (כללים לאישור וניהול קופות גמל), התשכ"ד-1964, Value: nevo.co.il/law_html/law01/255_208.htm
+									78 text משיכת כפסי תגמולים של עמית עצמאי מתאפשרת בהתאם לתקנה 38.
+								79 heading מתי אפשר להגיש את הבקשה, Value: 3
+									80 text מתי אפשר להגיש את הבקשה
+								81 text את הבקשה ניתן להגיש במקרה בו סכום ההכנסה הכולל של  העמית ובן או בת זוגו בחודש מסוים אינו עולה על סכום ההכנסה המזערית, הגשת הבקשה תעשה תוך 60 ימים מתום אותו החודש.
+								82 text לדוגמה: בבקשה שתוגש לקופת הגמל במהלך חודש פברואר 2026, על העמית להצהיר על סכום ההכנסה הכולל ביחס לאחד מהחודשים ינואר 2026 או דצמבר 2025. ההצהרה תהיה תקפה למשך שני החודשים העוקבים.
+								83 heading איך מגישים את הבקשה, Value: 3
+									84 text איך מגישים את הבקשה
+								85 container
+									86 text יש למלא 
+									87 link Description: בקשת עמית למשיכת כספי תגמולים מקופת גמל ללא ניכוי מס - טופס 159א, Value: gov.il/BlobFolder/service/withdrawal-funds/he/Service_Pages_Income_tax_annual-report-2025_itc159a.pdf
+									88 text  ולשלוח לקופת הגמל.
+								89 heading המשך הטיפול בבקשה, Value: 3
+									90 text המשך הטיפול בבקשה
+								91 text הבקשה תטופל על ידי קופת הגמל.
+								92 text תקופת הזכאות של הצהרת העמית תהיה בתוקף לתקופה של שני החודשים הבאים אחרי החודש, שלגביו ניתנה ההצהרה, לדוגמה:
+								93 content list
+									94 container
+										95 AXListMarker • 
+										96 text ביחס להצהרה שניתנה לחודש 1/2026 - תקופת הזכאות תמשך במהלך החודשים 1/2026, 2/2026, 3/2026.
+									97 container
+										98 AXListMarker • 
+										99 text ביחס להצהרה שניתנה לחודש 12/2025 - תקופת הזכאות תמשך במהלך החודשים 12/2025, 1/2026, 2/2026.  
+								100 text ביחס לכל בקשה למשיכה, הסכום שניתן למשוך מקופת הגמל ללא ניכוי מס במקור לא יעלה על סכום ההפרש שבין "סכום ההכנסה המזערית" לבין "סכום ההכנסה הכולל" שהוא מוכפל בשלוש.
+					101 link Description: לקבלת הטופס, Help: לקבלת הטופס - בקשה למשיכת כספי תגמולים מקופת גמל בשל "מיעוט הכנסות" (טופס 159א), Value: gov.il/BlobFolder/service/withdrawal-funds/he/Service_Pages_Income_tax_annual-report-2025_itc159a.pdf
+					102 text u
+					103 text שימו לב, במקרה של סתירה או אי התאמה בין המידע המופיע בדף המידע לבין הוראות הדין הרלוונטיות יגברו הוראות הדין
+					104 tab group Description: קבצים מצורפים, ID: accordion-files
+						105 tab (selectable, settable, boolean) Description: קבצים מצורפים, ID: heading, קבצים מצורפים
+קבצים מצורפים
+קבצים מצורפים, Value: 0
+2
+קבצים מצורפים
+						106 button להורדת כל הקבצים
+						107 container Description: קבצים מצורפים, ID: file_collapseItems
+							108 container
+								109 heading קבצים להורדה, Value: 2
+									110 text קבצים להורדה
+								111 container Description: קבצים מצורפים, ID: group0_file_collapseItem0
+									112 link Help: טופס 159א - בקשת עמית למשיכת כספי תגמולים מקופת גמל ללא ניכוי מס בשל “מיעוט הכנסות”, Description: טופס 159א - בקשת עמית למשיכת כספי תגמולים מקופת גמל ללא ניכוי מס בשל “מיעוט הכנסות” סוג הקובץ : pdf משקל : 253.86 Kb, Value: gov.il/BlobFolder/service/withdrawal-funds/he/Service_Pages_Income_tax_annual-report-2025_itc159a.pdf
+								113 heading טפסים מונגשים לתוכנות הקראה, Value: 2
+									114 text טפסים מונגשים לתוכנות הקראה
+								115 container Description: קבצים מצורפים, ID: group1_file_collapseItem0
+									116 link Help: טופס 159א מונגש - בקשת עמית למשיכת כספי תגמולים מקופת גמל ללא ניכוי מס בשל “מיעוט הכנסות”, Description: טופס 159א מונגש - בקשת עמית למשיכת כספי תגמולים מקופת גמל ללא ניכוי מס בשל “מיעוט הכנסות” סוג הקובץ : docx משקל : 16.89 Kb, Value: gov.il/BlobFolder/service/withdrawal-funds/he/Service_Pages_Income_tax_annual-report-2025_itc159a-acc.docx
+				117 container
+					118 heading 2
+					119 heading רשות המסים בישראל, Value: 3
+						120 link Description: רשות המסים בישראל, Value: gov.il/he/departments/israel_tax_authority
+					121 heading מרכז המידע והשירותים המקוונים, Value: 2
+						122 text מרכז המידע והשירותים המקוונים
+					123 link Description: *4954, Value: tel:%20*4954
+					124 heading פרטי התקשרות, Value: 2
+						125 text פרטי התקשרות
+					126 heading טלפון:, Value: 3
+						127 text טלפון:
+					128 text טלפון נוסף: -
+					129 link Description: 02-5656400, Value: tel:%2002-5656400
+					130 content list
+						131 container
+							132 text שעות מענה טלפוני בימים א' עד ה' בין השעות 8:15 עד 15:45
+					133 content list
+						134 link Description: לאזור האישי באתר רשות המסים, Value: secapp.taxes.gov.il/srsherutatzmi
+		135 text דף זה עודכן לאחרונה בתאריך 12.08.2026
+		136 button (collapsed) Description: עוזר ה-AI הממשלתי, ID: chat-pill-button, Secondary Actions: Expand
+		137 button Description: חזרה לראש הדף, ID: backToTop
+		138 container footerContainer
+			139 heading מידע שימושי, Value: 5
+				140 text מידע שימושי
+			141 content list supportLinks_0
+				142 link Description: לכל השירותים, Value: gov.il/he/services
+				143 link Description: RSS, Value: gov.il/he/general/gov-rss
+				144 link Description: צרו קשר עם משרדי הממשלה, Value: gov.il/he/departments/contact
+				145 link Description: תנאי שימוש, Value: gov.il/he/general/terms_of_use
+			146 heading תמיכה, Value: 5
+				147 text תמיכה
+			148 content list supportLinks_1
+				149 link Description: התקשרו למוקד 1299, Value: tel:1299
+				150 link Description: למענה אנושי בצ'אט - מוקד 1299, Value: mygovchat.gov.il/icr/bot.aspx?l=3
+				151 link Description: תמיכה טכנית בשירותים מקוונים, Value: gov.il/he/departments/topics/online_forms1
+				152 link Description: מוקד מענה ממשלתי מרכזי, Value: gov.il/he/departments/central-government-call-center/govil-landing-page
+				153 link Description: פנייה לאבטחת מידע, Value: gov.il/he/departments/general/contact-sec
+			154 heading מידע נוסף, Value: 5
+				155 text מידע נוסף
+			156 content list supportLinks_2
+				157 link Description: אודות האתר, Value: gov.il/he/general/aboutus
+				158 link Description: הצהרת נגישות, Value: gov.il/he/general/accessibility_statement
+				159 link Description: מפת האתר, Value: gov.il/he/sitemap
+				160 link Description: חופש המידע, Value: gov.il/he/general/gov_freedom_of_information
+				161 link Description: שימוש בקבצי "cookies", Value: gov.il/he/departments/general/using_files_cookies
+			162 content list networksList
+				163 link Description: פייסבוק מערך הדיגיטל הלאומי, Value: facebook.com/israelGov
+				164 link Description: טוויטר מערך הדיגיטל הלאומי, Value: twitter.com/israelgov
+				165 link Description: יו טיוב מערך הדיגיטל הלאומי, Value: youtube.com/channel/UCqGqEABdf5Q0wlxEnc6RH5w
+				166 link Description: לינקדאין מערך הדיגיטל הלאומי, Value: linkedin.com/company/gov.il/
+				167 link Description: טלגרם מערך הדיגיטל הלאומי, Value: t.me/israelgov
+
+The focused UI element is 1 AXWebArea בקשה למשיכת כספי תגמולים מקופת גמל בשל "מיעוט הכנסות" (טופס 159א) | רשות המסים בישראל, URL: gov.il/he/service/withdrawal-funds

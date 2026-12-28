@@ -1,0 +1,49 @@
+{
+  "checked": "2026-11-08",
+  "scope": "Selected rounding, ordinary adjustment, freeze/amendment and2026allowance-point components. Exact future/historical amounts and comprehensive reviews remain unproven.",
+  "files": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Actual official-hosted statute PDF7 and118rendered/read: section1CPI and published-index boundary definition;120Bordinary January, allowance-point agreement, rounding authority,2025–2027freeze and2028prior-2027-only restart from unrounded2024base.120A117definition context separately read in retained structured text. Full legal/current-currency review remains pending.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "dist/legal/evidence/indexation-rounding-order.pdf",
+      "url": "https://www.btl.gov.il/Laws1/03_0103_000064.pdf",
+      "readScope": "All3pages text read through official web extraction; PDF1–2rendered/read. Clauses1–13category steps and exact half-up conditions;14historical1985conversion;15preserves unrounded next bases;16repeal;17commencement1January1986. Order13fine profile is rounding-only here, not a120Bfreeze finding.",
+      "bytes": 63035,
+      "sha256": "05cc9216a62a8bae5907937a48d645181528e0038b798fe27508aad287bbff75"
+    },
+    {
+      "path": "dist/legal/evidence/indexation-amend288.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_12235101.pdf",
+      "readScope": "Actual enacted Gazette3511 PDF4 / printed416rendered/read: Act288clause5new121boundaries;6effective1January2026for income then onwards;7deems specified amounts adjusted January2024bases for120B(e). Only this relevant page of the40-page Gazette is claimed reviewed in this increment.",
+      "bytes": 519764,
+      "sha256": "72244dba261c44d2818f80708fa2dece5d8b99f75e788f48e290942ff4734155"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-payroll2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "readScope": "Retained actual2026TaxAuthoritybooklet PDF4,10,12text checked for separate amendment, actual228000/301200annual boundaries and242monthly credit-point value. Existing salary presets remain unchanged; their published rounded values do not reveal hidden unrounded historical bases.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "Actual official2025annual guide PDF98table excerpt read to corroborate the prior193800annual20%boundary. The amendment example uses that rounded value as an explicitly assumed unrounded illustration, not a reconstructed actual unrounded historical amount.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    }
+  ],
+  "unresolved": [
+    "Actual amount classification and statutory periodic units; modernized order cross-references and all other instruments/updaters.",
+    "Actual index observations, publication cutoffs, series revisions/rebasing and historical unrounded amounts.",
+    "All separate substantive amendments and real-year commencement/base interactions outside the supplied selected288case.",
+    "Real2027CPI and future published2027/2028amounts are not available/certified by this2026component; future outputs are scenarios.",
+    "No universal update is inferred for donations, fines or any provision simply because it has a monetary amount.",
+    "Comprehensive legal, regulations and effective-date review remains pending."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "original": {
+    "year": 2025
+  },
+  "proposed": {
+    "year": 2026
+  },
+  "credits": [
+    0,
+    1000000000
+  ],
+  "property": {
+    "metric": "netChange",
+    "op": "<=",
+    "value": 419.89
+  }
+}

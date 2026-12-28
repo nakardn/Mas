@@ -1,0 +1,1558 @@
+{
+  "checked": "2026-11-06",
+  "scope": "All25captured deduction/loss/general-expense entries17–33; bounded text comparison with selected official administrative support, not comprehensive legal review.",
+  "reviews": [
+    {
+      "number": "17",
+      "id": "סעיף_17",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The production-of-income rule, listed deductions and their specific conditions agree. A deleted/repealed marker differs and year-specific annotations remain separate.",
+      "pdfPages": [
+        34,
+        35
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "17 opening",
+          "finding": "Expenses must be wholly incurred in producing that tax-year income for that purpose only, subject to section 31 restrictions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(1)(a)",
+          "finding": "Interest/indexation on borrowed capital used to obtain income, subject to assessing-officer satisfaction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(1)(b)",
+          "finding": "When exempt 9(24) interest/indexation is received, matching deduction restriction with the higher of the required/withheld overpayment exception and the self-assessment 15% exception.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(2)",
+          "finding": "Rent paid for occupied land/building used to obtain income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(3)",
+          "finding": "Repairs to income-producing premises/plant/machinery and renewal/repair/alteration of tools/utensils/items.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(4)",
+          "finding": "Business/professional bad and doubtful debts becoming bad in the year require officer satisfaction; earlier due dates do not bar them, and recovered previously deducted/written-off debts enter current receipts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(5)",
+          "finding": "Employer regular provident-fund contributions follow section 22 of the fund-supervision law; pension-preservation payments to named public/approved bodies and nonregular contributions have their specified approval/rate conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(5A)",
+          "finding": "Own training-fund payment deduction capped at 4.5% of qualifying business/professional taxable income before this deduction; qualifying-income cap and self-employed-fund definition compared.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(6)",
+          "finding": "Prevention of soil erosion, floods and other prescribed natural harms.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(7)",
+          "finding": "Air-attack precaution expenses.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(8)",
+          "finding": "Depreciation refers to chapter B.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(9)(a)",
+          "finding": "Cooperative annual patronage return capped by the proportion of member transactions to all transactions, applied to pre-return taxable income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(9)(b)",
+          "finding": "Benefit distributed within nine months of accounting-year end or later Director-set date.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(9)(c)",
+          "finding": "Members deemed to receive the benefit at that accounting-year end.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(10)",
+          "finding": "Reading copy says נמחקה; reference PDF 34 says בוטלה. Both retain an inactive slot, without historical reconstruction.",
+          "result": "difference"
+        },
+        {
+          "clause": "17(11)(a)",
+          "finding": "Return preparation/tax assessment and appeal expenses; unjustified harassment proceedings can disallow litigation costs; awarded costs reduce the claimed expense.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(11)(b)",
+          "finding": "No such expense for business/professional income lacking required books or a return not based on books.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(12)",
+          "finding": "Specified work-related temporary relocation rent in Israel for five years, deductible against rent received from the permanent home in the same period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(13)(a)",
+          "finding": "Specified development-area accommodation/rent for work away from the family home.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(13)(b)",
+          "finding": "Ministerial power to set ceiling and deduction period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(14)",
+          "finding": "Other deductions prescribed by regulations.",
+          "result": "aligned"
+        },
+        {
+          "clause": "17(15)",
+          "finding": "Petroleum/excess-profit levy actually paid by the liable person under the natural-resource-profit law.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "17(10): reading copy נמחקה versus official PDF 34 בוטלה. This is an inactive-marker difference, not a restored live deduction.",
+        "17(5A): the reference retains 156000 statutory nominal income; the reading copy adds current 293397 annotations. This is nominal/indexed presentation, not a newly identified 4.5% rate conflict. Applicable current amounts and salary coordination require separate sources.",
+        "Publication notes for development-area rent, foreign experts, seafarers, cash registers and oil deductions are marked reading-copy annotations, not additional operative 17 paragraphs. Underlying instruments were not fully reviewed here."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison.",
+        "All expense-specific and training-fund regulations, actual qualifying-income bases, employer/salary coordination, natural-harm orders and named-body approvals remain separately established."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "015978e1bd82297280382e8fb0a5ee4c87a1d5b0968673111747546600fde84c",
+      "snapshotHtmlSha256": "f5c43035da7503833f673ea8f4749ac3b3cc20d91c752436ad18a1c25577dc9e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "18",
+      "id": "סעיף_18",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All payment-timing, preferred-income allocation, construction allocation and nonresident-payment clauses agree.",
+      "pdfPages": [
+        35,
+        36
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "18(a)",
+          "finding": "Listed retirement/leave/recreation/holiday/sickness-type expenses deduct only when paid; last-month fund payments within one month after year end receive the stated attribution.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(b)",
+          "finding": "Closely held company controller payments: actual same-year payment or inclusion in controller return plus timely wage withholding within three months; remit within seven days with the specified indexation/interest period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(b1)",
+          "finding": "Finance Committee-approved ministerial exceptions for types of controller-exempt income, with conditions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(c)",
+          "finding": "Preferred/specially rated or exempt income bears its own producing costs; inability to identify costs uses income proportion unless Minister directs another allocation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(1), work unit",
+          "finding": "Building lasting more than a year, included components and specified attached works; capital-asset first-half use condition and ordinary/capital/real-estate gain scope; excavation/sewer/road/earthworks over a year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(1), interest expenses",
+          "finding": "Section 17 interest/indexation plus capital-asset construction/acquisition financing, net of specified financial/public/approved lending income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(1), other income(1)–(3)",
+          "finding": "Excludes work-unit sale, land sale and specified institutional/public lending receipts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(1), other income(4)",
+          "finding": "Separate inflation-tax, inflation-adjustment and post-adjustment capital-asset periods; securities income limited to its value change/profit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(1), financial institution",
+          "finding": "Deposit-taking cheque-on-demand company/cooperative and lawful bank-name company, with named-company exclusion.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(1), administration/general expenses",
+          "finding": "Not interest and not customarily assigned directly to a work unit, land or other income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(2) opening",
+          "finding": "Construction taxpayer with current work units or land inventory assigns administration/general and interest expenses under the named rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(2)(a)",
+          "finding": "Current-year unit administration/general costs proportion uses current-year unit costs divided by all unit costs plus other income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(2)(b)(1)",
+          "finding": "Interest proportion uses cumulative unit/land costs through current year divided by all such cumulative costs plus other income; prior-year allocations are included in costs.",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(d)(2)(b)(2)",
+          "finding": "Unassigned interest balance: preferred-income share of other income assigned under 18(c).",
+          "result": "aligned"
+        },
+        {
+          "clause": "18(e)",
+          "finding": "Nonresident income subject to 164/170 withholding deducts in relevant year only if paid or withheld within three months, remitted within seven days plus specified indexation/interest.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy’s 1998 controller-indexation regulation link is a publication annotation. This comparison does not certify that regulation’s entire operative chain or compute a filing/payment deadline."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "674841c9338fb5bbc1571af99c3044312b1cb4a77a617d88a4f3691387ca2639",
+      "snapshotHtmlSha256": "348f99cb9b24c9e733f25ef2d272352b6fb519201dd88f1e5877e27aee790719",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "19",
+      "id": "סעיף_19",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both retained copies expressly mark section 19 repealed.",
+      "pdfPages": [
+        36
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "19",
+          "finding": "Repeal marker compared; historical operative wording not reconstructed.",
+          "result": "historical-marker-aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "20",
+      "id": "סעיף_20",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All capital-expenditure rulemaking categories and depreciation/orchard powers agree.",
+      "pdfPages": [
+        36
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "20(a) opening",
+          "finding": "Finance Committee-approved Ministerial rules may prescribe whole/part deduction, duration and annual rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20(a)(1)",
+          "finding": "Protected-tenant building owner’s eviction and adjacent pavement/road/drainage-type payments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20(a)(2)",
+          "finding": "Land lessee’s lease, investment or related payments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20(a)(3)",
+          "finding": "Replanting expenses.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20(a)(4)",
+          "finding": "Other capital expenditure.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20(b)(1)",
+          "finding": "Additional depreciation on protected-tenancy buildings, rate and period.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20(b)(2)",
+          "finding": "Undepreciated uprooted-orchard balance and original basis consequences when replacement orchard planted before/after uprooting.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The several regulation/rule publication links in the reading copy are annotations. Their presence does not implement or verify every delegated deduction."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "058c562e66965d2b901baf8592d0673222a0ac1948007e8a3d1d3651f3066437",
+      "snapshotHtmlSha256": "388aa23ee9717fe4f294edd583a75aded8704811a598b66402df4b7f2c19260e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "20א",
+      "id": "סעיף_20א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Research categories, participation allocation, tax offsets, excess-investment charge and three-year alternative agree.",
+      "pdfPages": [
+        36
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "20A(a)(1) opening",
+          "finding": "Scientific research expenditure, including capital, in industry/agriculture/transport/energy approved by the authorized person; paid-year deduction subject to a listed branch.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(1)(a)",
+          "finding": "Research by/for a relevant plant owner to develop or promote that plant.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(1)(b)",
+          "finding": "Non-owner performer or financing participation for reasonable rights in results, with state grant support.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(1)(b), grant definition",
+          "finding": "Grant includes a Minister-prescribed Finance Committee-approved loan type.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(1)(b), allocation",
+          "finding": "Participation paid-year deduction uses remaining months after payment month /12 and next-year remainder; a prior commitment to twelve equal monthly payments is deemed fully paid with the first.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(1A)",
+          "finding": "Saved-tax offset against employment withholding or 175 advances starts next month; remaining annual offset on return. Individual 55% and corporate prior-year average are specifically advance-only saved-tax references.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(1B)",
+          "finding": "For 190A, this offset is treated like 177 withholding credit.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(1C)",
+          "finding": "Investor plus own funding exceeding actual approved research cost is taxable excess at 100%, no exemption/deduction/offset; specified 159A payment day and delegated excess/day rules.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(2)",
+          "finding": "Other plant-promoting capital research expenditure deducted in three equal annual amounts starting payment year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(a)(3)",
+          "finding": "State grant reduces eligible expenditure.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A(b)",
+          "finding": "No 20A deduction for expenditure invested in an asset receiving 21 depreciation.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison.",
+        "Full approval framework, actual research rights/reasonable participation, excess-computation rules and historical tax/offset application remain pending; no old 55% reference is silently turned into an ordinary current tax rate."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "ef8004f2d6c5e2eb452742804b44f66b96f9a842070356a77513a2f92e1722e1",
+      "snapshotHtmlSha256": "1a5dc159c249902c15d9a8ff2c8b1422c425481314dc82fe30cbc88a8240d3ba",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "20א1",
+      "id": "סעיף_20א1",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The 40% participation deduction ceiling and industrial holding-company exception agree.",
+      "pdfPages": [
+        37
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "20A1(a)",
+          "finding": "All stated participation-in-another-person’s R&D deductions under 20A(a)/other law capped at 40% of taxable income in the payment year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A1(b) exception",
+          "finding": "Controlled-company participation by an industrial holding company excepted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "20A1(b) definitions",
+          "finding": "80% asset investment test throughout year; foreign-listing proceeds exception until one year; shares or loans of at least three years to defined industrial company; control refers 25.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f060a7063cb71f0b0dbd7a3f9ab6fa4d8d5bf96bd3244b4aa112846bfce2fb57",
+      "snapshotHtmlSha256": "6d8f62eb32968f1f8cae1a70b7d56b8abcd4418e9cbdb005a3e8abc1b73af12d",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "20א2",
+      "id": "סעיף_20א2",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both copies add the specified saved tax to the 175 advance base.",
+      "pdfPages": [
+        37
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "20A2",
+          "finding": "Tax saved through deductions for participating in another person’s R&D under 20A(a)/other law added to 175 advance-base tax.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3df4201803ca22cc799c3671402a1ac2d1db65ebd4c0a01687ab7aae99095b4c",
+      "snapshotHtmlSha256": "dd52f1a3e317f38def4d8846ea1a3fcc32f1ddfc111bfb9a4f6086eb40e1a20a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "20א3",
+      "id": "סעיף_20א3",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both copies retain the repealed slot.",
+      "pdfPages": [
+        37
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "20A3",
+          "finding": "Repeal marker agrees; historical deduction not recreated.",
+          "result": "historical-marker-aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "20ב",
+      "id": "סעיף_20ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The foreign maintenance judgment/payment conditions and delegated lower/upper limits agree.",
+      "pdfPages": [
+        37
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "20B",
+          "finding": "Israeli-resident individual pays maintenance to nonresident under competent foreign judgment made while payer was also nonresident; deduction between Minister/Finance Committee-prescribed bounds.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading-copy 2023–2025 monthly amounts are marked regulation-derived annotations absent from the operative paragraph. This review neither extrapolates them to 2026 nor completes the underlying 1982 regulation/indexing chain."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "780730b8bcda543d62e3f2d0a09dfba085d356c639f10c0ba9ecee6f516597ba",
+      "snapshotHtmlSha256": "ba2673f6af50c7fec0a8bf7489ccb142dd3cc1b55e7c1a2a04fe6d46ba7bd7ce",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "21",
+      "id": "סעיף_21",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All depreciation conditions, basis reductions, accessibility rate and dwelling-rule delegation agree.",
+      "pdfPages": [
+        37
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "21(a) assets and rate",
+          "finding": "Owned income-producing building/machinery/plant/furniture/other assets including agricultural inventory/plantings; approved rates applied to original cost excluding land, subject to prescribed particulars.",
+          "result": "aligned"
+        },
+        {
+          "clause": "21(a) ownership extensions",
+          "finding": "49-year-or-longer land lease deemed ownership;83/84 transferor and retained-fruits transferor deemed owner, limited to otherwise available depreciation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "21(b)",
+          "finding": "Acquisition grant, acquisition-loan waiver within five years and deducted input VAT reduce original cost for 21/88; exception for amounts taxed under 3(b)(2).",
+          "result": "aligned"
+        },
+        {
+          "clause": "21(c)",
+          "finding": "Specified public-building accessibility arrangements depreciate at 16½% yearly, excluding buildings completed after 31 March 1981.",
+          "result": "aligned"
+        },
+        {
+          "clause": "21(d)",
+          "finding": "Finance Committee-approved Minister may prescribe dwelling-value depreciation/valuation rules for residential letting lacking chapter 7 Ainvestment-encouragement benefits.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The many depreciation-regulation publication notes are not additional operative clauses or a certified current asset-rate table. The displayed 16½fraction is not 161.5%."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison.",
+        "All actual 1941/1960/1986/1989 and accelerated-depreciation instruments, asset qualification/basis, use periods, VAT/grant treatment and temporary windows remain separately established."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "88cc380128f5e4bdb0b9c9f79abf13f8caf0a5813b92c02946f09078264f57f3",
+      "snapshotHtmlSha256": "bc6e3c8640641e0020353bcdde0a404c13f4e4f2af53b3778fb64aade2ec36f3",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "22",
+      "id": "סעיף_22",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The unabsorbed-depreciation business-loss and nonbusiness same-source branches agree.",
+      "pdfPages": [
+        37
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "22 first branch",
+          "finding": "No/insufficient source income leaves depreciation treated as 28 loss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "22 nonbusiness exception",
+          "finding": "If source is not business/profession, carry the undeducted amount successively against that same source only.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7d1c5a3dcce740473702bd5af2bdea29aca89a1946f9dedd9ff52de9a7971e12",
+      "snapshotHtmlSha256": "ef7b981a8cbb4ca1d305c76f3344559181b2e192fceabfe7da2478f40fb5a3ba",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "23",
+      "id": "סעיף_23",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The lifetime original-cost limit and pre 1950 citrus exception agree.",
+      "pdfPages": [
+        37
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "23 general cap",
+          "finding": "Allowed depreciation plus pre-start wear at prescribed rates cannot exceed original asset cost under 21 excluding land.",
+          "result": "aligned"
+        },
+        {
+          "clause": "23 citrus",
+          "finding": "For citrus-orchard original cost, disregard depreciation/wear before 1950.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3fd35c51ef53880df9eeef12c559a11c7b1767732e270ca91e48bde927093d83",
+      "snapshotHtmlSha256": "c88336887733081b548c264dbb571899096a78b0b73cc2a2bb8b2c5efe2279be",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "24",
+      "id": "סעיף_24",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All controlled-transfer continuity rules, reacquisition, capital-tax exception and appeal reference agree.",
+      "pdfPages": [
+        37,
+        38
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "24(a)",
+          "finding": "Director-found continuing control gives transferee the 21–23 depreciation the transferor would otherwise have received; pre 1 April 1946 excess is not unlawfully deducted but counts toward 23 cap.",
+          "result": "aligned"
+        },
+        {
+          "clause": "24(a1)",
+          "finding": "Seller reacquiring a depreciable asset retains otherwise available 21–23 depreciation continuity.",
+          "result": "aligned"
+        },
+        {
+          "clause": "24(b)",
+          "finding": "Multiple transferors treated as one where Director finds aggregate control remains with the same persons.",
+          "result": "aligned"
+        },
+        {
+          "clause": "24(c)",
+          "finding": "No(a)continuity where transfer attracted Part Vcapital tax or gain offset against loss; taxed 10% inflationary amount reduces original cost for this and 88.",
+          "result": "aligned"
+        },
+        {
+          "clause": "24(d)",
+          "finding": "Director decision appeal under 153–158.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d1ed8a3351354e4e321ef453cab2f0b51b8fa1e27c74fb0ddcd20071d525e703",
+      "snapshotHtmlSha256": "df9e27833c519a6d81bffac40895586941e0210c1fd917d4b90de488cb1297bb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "25",
+      "id": "סעיף_25",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The general control concept and both alternative majority-rights lists agree.",
+      "pdfPages": [
+        38
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "25 opening",
+          "finding": "Direct/indirect control, power to control and right to acquire control for 24.",
+          "result": "aligned"
+        },
+        {
+          "clause": "25(1)",
+          "finding": "Share-based majority of capital/issued capital/voting, rights to hold/acquire, majority profits/directors or acquisition rights.",
+          "result": "aligned"
+        },
+        {
+          "clause": "25(2)",
+          "finding": "Other control: majority capital/profits/voting/director appointment or acquisition rights.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "5a139f281c3ad2f80a0c5eef60edacd8d7e95e8736d8a9ff81141c5c0ba4357e",
+      "snapshotHtmlSha256": "6335f92f77844cc5685799cdbba0a67c7a07c1a612d23ff2b6ffaea5e0cc67c8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "26",
+      "id": "סעיף_26",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Relative attribution and the three-year return-of-control presumption agree.",
+      "pdfPages": [
+        38
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "26(a)",
+          "finding": "Relative under 76(d)treated as same person for 24 control.",
+          "result": "aligned"
+        },
+        {
+          "clause": "26(b)",
+          "finding": "Control returning to transferor at any time within three years deemed retained from outset.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "16666df55d11b0491281f4031c6b906d84196aad833901947a65e7551d993a12",
+      "snapshotHtmlSha256": "ad49e5609b675ed73b505287b1549e41d7a1a30f19ff344c10fcdeffd40e1e27",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "26א",
+      "id": "סעיף_26א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both copies preserve the alternative connected-transaction dates.",
+      "pdfPages": [
+        38
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "26A",
+          "finding": "Determining date under 24 is transfer, connected transaction or first connected transaction date, as applicable.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b8e569ec43d825fcc49d088a654f233d4e9da0ec91e11636244609503c2de8d1",
+      "snapshotHtmlSha256": "9ed27afb8f67c6af739b507d4fc1df3e8ed3b30496313e5bfb75d03ec8e3e663",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "27",
+      "id": "סעיף_27",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both replacement-asset deduction and private-motor-vehicle exclusion agree.",
+      "pdfPages": [
+        38
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "27(a)",
+          "finding": "Business/professional replacement machines/equipment: deduction is lesser of old acquisition cost less depreciation/sale proceeds and new expenditure; deducted amount reduces old-asset Part Vloss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27(b)",
+          "finding": "No(a)for private motor vehicle under Traffic Ordinance.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c767dfb00c47df4cee56745cdef198e08e79bf7a39084fe6bcac8acc952e8c01",
+      "snapshotHtmlSha256": "492e5a307270b171b9c1eb28f51c2cd0c2561ddca78ea4f25219c0d65efc126c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "27א",
+      "id": "סעיף_27א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All substituted-property depreciation bases and the qualifying-asset restriction agree.",
+      "pdfPages": [
+        38
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "27A(a)",
+          "finding": "Terms follow Real Estate Tax Lawunless expressly otherwise.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27A(b) opening",
+          "finding": "Chapter 5(3)real-estate replacement: depreciation and additional depreciation/reduction under inflation-adjustment 3.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27A(b)(1)(a)",
+          "finding": "Matching adjusted replacement value/sale value uses sold-right remaining original cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27A(b)(1)(b)",
+          "finding": "Lower adjusted replacement value uses remaining original cost of exempt sold right.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27A(b)(1)(c) as displayed",
+          "finding": "Both copies print the urban-renewal other-unit extension within this displayed sequence, applying(b)mutatis mutandis up to the value cap. No editorial relocation is inferred.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27A(b)(2)",
+          "finding": "Part replacement right uses sold-right remaining original cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27A(b)(3)",
+          "finding": "Additional replacement right uses acquisition-day value.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27A(b)(4)",
+          "finding": "Rate follows replacement/additional replacement right.",
+          "result": "aligned"
+        },
+        {
+          "clause": "27A(b)(5)",
+          "finding": "Depreciation only for qualifying depreciable rights.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison.",
+        "Actual property-law transaction windows, governing amendment/placement history, valuations and all inflation/additional-depreciation interactions remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c3d2c0d89e91b1fda88932b8a2476ab23c3ea1eac71824ba526d82c88e97736d",
+      "snapshotHtmlSha256": "5936389310fab88f1777ec104257124226720d70f4ae6cafa40aaf2063be31a6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "28",
+      "id": "סעיף_28",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Current and carried domestic losses, employment conditions, elections and special-source branches agree.",
+      "pdfPages": [
+        38,
+        39
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "28(a)",
+          "finding": "Taxable-if-profit business/professional current-year loss against other current taxable income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(b) opening",
+          "finding": "Unabsorbed loss carried successively to business/professional income including business capital gain, or 2(2)income only under all stated conditions; cannot skip an available offset year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(b)(1)–(3)",
+          "finding": "Employment branch: no current business/professional income, cessation of the loss activity and no house/family/transparent-company source under 64/64A/64A 1(a).",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(c)",
+          "finding": "On request, no loss offset against inflationary gain; for individual also capital gain/interest/dividend taxed at no more than 25%.",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(d)",
+          "finding": "Grafted citrus: fifth/sixth-year loss limited to same orchard’s sixth/seventh-year income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(e)",
+          "finding": "Ungrafted citrus: sixth/seventh-year loss limited to same orchard’s seventh/eighth-year income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(f)",
+          "finding": "Unabsorbed(d)/(e)loss follows(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(g)",
+          "finding": "Planting after 30 Novemberdeemed first month of next tax year for(d)/(e).",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(h)",
+          "finding": "Building-rental loss against that same building in later years.",
+          "result": "aligned"
+        },
+        {
+          "clause": "28(i)",
+          "finding": "Repealed slot agrees.",
+          "result": "historical-marker-aligned"
+        },
+        {
+          "clause": "28(j)",
+          "finding": "Taxable income and capital gain include Real Estate Tax Law 6 gain.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d387c565b477e9608b07c11f061ccc4b65dd56bed9d5b5848a8fff9b8ac6b3dd",
+      "snapshotHtmlSha256": "65116c37edc8670544f366c5cabd0bf5317f3caf4ee1b87ebc559c973e329834",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "29",
+      "id": "סעיף_29",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All foreign-loss baskets, sequencing, requested controlled-business routes and reporting conditions agree.",
+      "pdfPages": [
+        39
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "29 opening",
+          "finding": "Foreign-source losses override 28 as specified.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(1)(a)",
+          "finding": "Resident’s taxable-if-profit passive foreign loss against foreign passive taxable income; depreciation-derived building rent loss also against same-building sale gain; complete nonbusiness passive definition compared.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(1)(b)",
+          "finding": "Successive foreign-passive carry, no skipping available year; carried depreciation-derived building loss also same-building sale gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(2)(a)",
+          "finding": "Current foreign business/professional loss first against foreign business/professional income including capital gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(2)(b)",
+          "finding": "Remainder against foreign passive taxable income left after(1)(a).",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(2)(c)",
+          "finding": "On request, remaining foreign business controlled/managed in Israel loss against current Israeli-source taxable income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(2)(d)",
+          "finding": "Unabsorbed current loss, with(c)if elected, carried successively to foreign business/professional income including gain.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(2)(e)",
+          "finding": "Requested controlled-business carry remainder against Israeli business/professional income including gain/real-estate gain; used amounts not carried again under(d).",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(2)(f)",
+          "finding": "Deleted slot agrees.",
+          "result": "historical-marker-aligned"
+        },
+        {
+          "clause": "29(3)",
+          "finding": "No offset if equivalent foreign profit would not bear Israeli tax.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(4)",
+          "finding": "28(c)applies mutatis mutandis.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(5)",
+          "finding": "Loss-year return under 131/132 required.",
+          "result": "aligned"
+        },
+        {
+          "clause": "29(6)",
+          "finding": "Finance Committee-approved Ministerial implementation/evidence rules.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "ba0b3ee6535aa934d3c0edf88fa19dae03184abef308bbb247cce16fd34cdede",
+      "snapshotHtmlSha256": "779007273c365cd4b14a67762080e1aaa225365694067d7594c1352e05660804",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "30",
+      "id": "סעיף_30",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The necessary-expense limit, Director decision and appeal right agree.",
+      "pdfPages": [
+        39
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "30",
+          "finding": "17–27 deduction cannot exceed income-production needs; Director decides, preserving 153–158 appeal for aggrieved person.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "32e0a1dd395fa6882005261674259697764373fa50e5d4743557fcbdcd6109f6",
+      "snapshotHtmlSha256": "13154510cefbefb055222be117b2f649031743fd3c2ba88050af1faad0dc23d0",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "31",
+      "id": "סעיף_31",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The approved rulemaking power and all four listed methods agree.",
+      "pdfPages": [
+        39
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "31 opening",
+          "finding": "Finance Committee-approved Ministerial rules may restrict/disallow particular 17–27 expenses generally or by taxpayer class.",
+          "result": "aligned"
+        },
+        {
+          "clause": "31(1)",
+          "finding": "Expense calculation/estimation method.",
+          "result": "aligned"
+        },
+        {
+          "clause": "31(2)",
+          "finding": "Allowed amounts/rates.",
+          "result": "aligned"
+        },
+        {
+          "clause": "31(3)",
+          "finding": "Conditions for deduction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "31(4)",
+          "finding": "Proof methods.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy lists eight published expense/regulation references. They are annotations, not a complete current subordinate-law audit or automatically allowed categories."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "764a6f27f9734c0d7efd6d3a419bcf1cbb2227eae67ed078f2a6edf136e35fa3",
+      "snapshotHtmlSha256": "ee41cd69b3ccc1b1d8959976cd323a70f5ccef77ce20539296817a667f868ff6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "32",
+      "id": "סעיף_32",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "All disallowed-expense categories and exceptions agree apart from an inactive-marker distinction; indexed and nominal presentations remain explicit.",
+      "pdfPages": [
+        40,
+        41
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "32 opening /32(1)",
+          "finding": "Private/home/meals/commute/child-or-other-care expenses excluded under the integrated production-process definition; breakfast included in otherwise deductible lodging excepted from defined meal costs.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(2)–(6)",
+          "finding": "Exclusively producing-income requirement; capital withdrawals/use; improvements; insured/indemnified loss; nonproducing premises rent/repairs.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(7)",
+          "finding": "Income tax and defined domestic minimum top-up corporate tax excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(8)",
+          "finding": "Reading copy בוטלה; PDF 40 בוטל. Both inactive; no live deduction restored.",
+          "result": "difference"
+        },
+        {
+          "clause": "32(9)(a)(1)",
+          "finding": "Specified closely held controller retirement/death grant relating to service through 1975.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(9)(a)(2)",
+          "finding": "Compensation-fund contribution cap and training contribution cap 4.5% of qualifying salary, with named company/member scope.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(9)(a)(3)",
+          "finding": "Former controller/relative pension cap: average employment salary times 1.5% per service year; average salary definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(9)(a) tail",
+          "finding": "Qualifying salary under 3(e); two-year former-member tail; Director may direct otherwise.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(9)(a), controller definition",
+          "finding": "10% capital/votes, acquisition rights,10% profits or director-appointment right; direct/indirect/with relative.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(9)(a), relative/member",
+          "finding": "Relative under 76(d); member 5% capital/votes/acquisition/profits with spouse; pre-marriage/inherited spouse rights excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(9)(b)",
+          "finding": "Specified death-grant exception at lesser of 9(7A)exemption or per-service-year amount.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(10)(a)/(b)",
+          "finding": "Company/partnership key-person life premiums; fund exception and partner 10% capital/profit condition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(11)",
+          "finding": "Unattributed employee benefits and defined vehicle expenses excluded, with nature/no-personal-benefit exception; disallowed costs not employee wage income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(12)",
+          "finding": "Payments for actions prohibited by Wireless Telegraph 5A/5B.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(13)",
+          "finding": "NI 179 additional payments excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(14)(a)/(b)",
+          "finding": "Disability-insurance exclusion with preferred-policy 2(1)/(2)exception;3.5% cap, income ceiling of annual average wage/4.8, and employer contribution above 4% reduces wage percentage.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(14), preferred policy",
+          "finding": "If purchased before 60, minimum duration to 60(except group)and insured-benefit period until incapacity ends or at least 60, earlier applicable endpoint.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(14), definitions",
+          "finding": "Disability under 3(a), average wage/employer component under 3(e 3)(2), salary excluding car-use value, and deleted fund definition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(15)",
+          "finding": "Academic/professional acquisition study costs excluded; existing-profession maintenance training exception.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(16)",
+          "finding": "Payments reasonably suspected to constitute an offence under any law excluded.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(16A)",
+          "finding": "Actual cash-law violation decision plus 9 administrative sanction; successful sanction appeal triggers excess-tax refund with specified indexation/interest.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(17)(a)/(b)",
+          "finding": "Financial institution excess salary cost excluded; related-entity total costs and proportional allocation.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(17)(c)",
+          "finding": "Retirement grant allocated equally over service years; specified prior-year excess times service period added to retirement-year salary cost.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(17)(d)",
+          "finding": "Amounts adjusted under 120B.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(17)(e), share/retirement costs",
+          "finding": "Accounting-standard annual share-right expense,17(5)fund employer payments and 9(7A)retirement/death grant definitions.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(17)(e), entities/excess/cost",
+          "finding": "Remuneration Lawdefinitions; excess over 2.5 million; salary includes fund/training contributions and employer NIeven absent current 3 wage charge.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(17)(e), salary list",
+          "finding": "2(2),9(7A)grants and 2(1)/(10)earnings;3(t)asset-right and 102 share exclusions; direct/indirect including controlled company.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(17)(e), payment ceiling",
+          "finding": "Annual 2.5 million nominal/current 2810280 presentation, part-year proportion, less share-right expense and salary-cost excess.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32(18)",
+          "finding": "Dealer expense tied to input VATdisallowed under VAT 38(a 1); dealer definition follows VATlaw.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "32(8): reading copy בוטלה versus reference PDF 40 בוטל. This is an inactive-marker wording difference.",
+        "32(9)(a)(2): the reference prints 13750 with a 2026 footnote, while the reading copy retains 11950 nominal and year-specific annotations. 32(9)(b)retains 3900 nominal wording. The complete indexed history is not certified by this comparison.",
+        "32(17): PDF 41 prints 2810280 and footnote 38 identifies 2026; the reading-copy annotation lists 2810280 for 2023–2025. The amount agrees but the annotation’s year range does not certify 2026.",
+        "Circular 03/2026 is supporting administrative guidance for 32(16A)/32(18)/32A. The final Amendment 280 chain was not freshly captured by this task."
+      ],
+      "amendmentChecks": [
+        {
+          "sourceId": "circular03-2026",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "finding": "Actual 9 February 2026 guidance says cash/withholding changes apply to payments/expenses from 1 January 2026, and 32(18)to expenses paid from 1 August 2025. This is a selected guide-reading check, not independent final-act commencement certification."
+        }
+      ],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison.",
+        "Actual financial-sector cost definitions/indexing, disability-policy qualification/average-wage bases, cash/invoice/VAT/withholding decisions and the full final 2025/2026 amending/regulation chain remain separately established."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "circular03-2026"
+      ],
+      "capturedTextSha256": "1ee28c36db3c0b046d928aa67c8792c104152d6abda882bb1b963ac68b7753e7",
+      "snapshotHtmlSha256": "6ad3d9dcc0e6a600ac96b453976fda3d1504a5467f1e737550588ecf738a6d1c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "32א",
+      "id": "סעיף_32א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The strengthened withholding/remittance/report conditions and all three officer-satisfied exceptions agree.",
+      "pdfPages": [
+        41,
+        42
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "32A(a)",
+          "finding": "No expense deduction or 175(d)advance reduction for withholding-liable payments unless tax withheld/remitted and 166/171 return filed with accurate recipient name/address/IDor entity identifier sufficient to identify recipient.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32A(b)(1)",
+          "finding": "Officer satisfied recipient included payments in 131 return and paid the resulting tax.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32A(b)(2)",
+          "finding": "Tax withheld/remitted under 166/171 officer approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "32A(b)(3)",
+          "finding": "No withholding duty for the payment.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Circular 03/2026 PDF 4 expressly separates this 32 Amechanism from substantive private/business expense recognition; its private-residential-rent discussion does not make every home expense deductible."
+      ],
+      "amendmentChecks": [
+        {
+          "sourceId": "circular03-2026",
+          "pdfPages": [
+            3,
+            4
+          ],
+          "finding": "The actual circular describes the strengthened withholding/remittance condition, three exceptions and 1 January 2026 payment/expense application. The complete final-act/exception approval chain remains pending."
+        }
+      ],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "circular03-2026"
+      ],
+      "capturedTextSha256": "d1ab9292f281ef46075a71dde48c9aefaa89a9227eb811496cb6be31c6d570eb",
+      "snapshotHtmlSha256": "9bbb84ef121838a8593b028d885b369bbfb432bb68c45c401c1992fe21a8466e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "33",
+      "id": "סעיף_33",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All unacceptable-books sanctions and their distinct expense/loss/credit scopes agree.",
+      "pdfPages": [
+        42
+      ],
+      "comparisonMeaning": "All displayed operative clauses and identified historical markers were manually read against the named retained official-hosted consolidation pages. Aligned is not literal file equality, a current-law certificate or comprehensive review.",
+      "checks": [
+        {
+          "clause": "33(a)",
+          "finding": "Officer may reject expense accounts and estimate expenses for unacceptable books.",
+          "result": "aligned"
+        },
+        {
+          "clause": "33(b)",
+          "finding": "No prior-year loss offset for unacceptable books; aggravated unacceptable books additionally bar bad debt/loss deductions/offsets and recognition of that year’s loss.",
+          "result": "aligned"
+        },
+        {
+          "clause": "33(c)",
+          "finding": "Required books missing or return not based on them bars depreciation, interest, bad debt and loss deductions/offsets and current loss recognition.",
+          "result": "aligned"
+        },
+        {
+          "clause": "33(d)",
+          "finding": "Required acceptable books absent: no 121 Acredit. The retained reference is not silently turned into a current available 121 Arelief.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "The complete final enactment, amendment, commencement, transition and historical-version chain remains pending.",
+        "All applicable regulations, orders, judgments, actual income/expense classifications and complete tax/return consequences remain outside this captured-source text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "aa08a43bf84269277144986b76ed6735faa108a17ca37d02dfc597248131bf43",
+      "snapshotHtmlSha256": "a52012f3ab1621862e732653f84b3ec244569fb2b6f57992fcc15f457ae91574",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

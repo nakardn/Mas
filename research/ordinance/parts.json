@@ -1,0 +1,182 @@
+[
+  {
+    "order": 1,
+    "anchor": "חלק א",
+    "heading": "{{ח:קטע1|חלק א|חלק א׳: פרשנות}}",
+    "file": "rendered/part-01.html",
+    "sha256": "4cb5a47db9d7ff8fa3eddf7c40f0906f2488341b453000b9b1588faa12ac6bd2",
+    "bytes": 37944,
+    "sourceSha256": "f02871815270eeb624e9f5d5f9a3eff22d7281335575157d6f8d9e41fdd85e85"
+  },
+  {
+    "order": 2,
+    "anchor": "חלק ב",
+    "heading": "{{ח:קטע1|חלק ב|חלק ב׳: הטלת המס}}",
+    "file": "rendered/part-02.html",
+    "sha256": "6c118c67af89bf7506123d6bb8b54bfc3b4c49e76dec495cfc27591b0e73a763",
+    "bytes": 128058,
+    "sourceSha256": "8ad608e35ce2fbb0930779b98f0846e49feb3979c28ca6194a33c024b276e3d6"
+  },
+  {
+    "order": 3,
+    "anchor": "חלק ג",
+    "heading": "{{ח:קטע1|חלק ג|חלק ג׳: חישוב ההכנסה לענין מס}}",
+    "file": "rendered/part-03.html",
+    "sha256": "d92308ef1d6ede77347eb0e2356feafd2b99c97f6df620247a3b48b8c927d44b",
+    "bytes": 488501,
+    "sourceSha256": "1b33b05a1f26076be92cb02a4976c36078524d04bc157b850c0c71f7d024f3da"
+  },
+  {
+    "order": 4,
+    "anchor": "חלק ד",
+    "heading": "{{ח:קטע1|חלק ד|חלק ד׳: חישוב ההכנסה במקרים מיוחדים}}",
+    "file": "rendered/part-04.html",
+    "sha256": "0358ee334c3d110ac70679282815e79f90d765150b992f742a9f1ca6c9b07efe",
+    "bytes": 551511,
+    "sourceSha256": "acfcaa49720541201b726ba740a7881187158fbce97813b0cf8d0816a46c94ca"
+  },
+  {
+    "order": 5,
+    "anchor": "חלק ה",
+    "heading": "{{ח:קטע1|חלק ה|חלק ה׳: רווחי הון|תיקון: תשכ״ה}}",
+    "file": "rendered/part-05.html",
+    "sha256": "5052faf96a13369ace4d0644034d5ac5f7428497ad95ab62598881a178c04423",
+    "bytes": 174684,
+    "sourceSha256": "ad9e5fada9844ac8cdf49b7e7f807cb5507a483d3a5efa2510f70784733690aa"
+  },
+  {
+    "order": 6,
+    "anchor": "חלק ה1",
+    "heading": "{{ח:קטע1|חלק ה1|חלק ה׳1: הקצאת מניות לעובדים|תיקון: תשנ״ג־6}}",
+    "file": "rendered/part-06.html",
+    "sha256": "7c6cbbc4152012b175ec8473ed4cc025d9333a8c0a999cdbc016aa3a9d4a1719",
+    "bytes": 19640,
+    "sourceSha256": "0e5723f8cc6af65f8f29103e5c44cfe4877a25d4a4ba4398c772ce02f6fde1a3"
+  },
+  {
+    "order": 7,
+    "anchor": "חלק ה2",
+    "heading": "{{ח:קטע1|חלק ה2|חלק ה׳2: שינוי מבנה ומיזוג|תיקון: תשנ״ג־6}}",
+    "file": "rendered/part-07.html",
+    "sha256": "c3fe76f42a9b74e80996e128dc1653a168fef9245297eaf8950bed4d4a3b3e5b",
+    "bytes": 209967,
+    "sourceSha256": "307070be81e4a3a90f4b98b1df29379d6d0a72600807e63b39f10b53b13ee03f"
+  },
+  {
+    "order": 8,
+    "anchor": "חלק ה3",
+    "heading": "{{ח:קטע1|חלק ה3|חלק ה׳3: הכנסות מיוחדות משוק ההון {{ח:הערה|(בוטל)}}|תיקון: תשס״ב־9, תשס״ה־9}}",
+    "file": "rendered/part-08.html",
+    "sha256": "b1e8ff32d6110dd73c23a61b0d54f1ce80f1a48859a44de65a7b5a2290e659e5",
+    "bytes": 10467,
+    "sourceSha256": "61abd416033093f00ff0bc28402229d1ce6e4ed8089883a5f7d8ba1026782ed2"
+  },
+  {
+    "order": 9,
+    "anchor": "חלק ו",
+    "heading": "{{ח:קטע1|חלק ו|חלק ו׳: חיוב במס על ידי נציג}}",
+    "file": "rendered/part-09.html",
+    "sha256": "ef4fd5340d20100124de445dd22645f8d1f1c574e19100871c55344694728a7b",
+    "bytes": 25690,
+    "sourceSha256": "f98c8ada8f41f87a9f40a1428ee41da0278004e19b741ec27dfcece72c12b424"
+  },
+  {
+    "order": 10,
+    "anchor": "חלק ו1",
+    "heading": "{{ח:קטע1|חלק ו1|חלק ו׳1: הצמדת תקרות ההכנסה, נקודות זיכוי ונקודות קיצבה, הנחות סוציאליות וסכומי תרומה מוכרים|תיקון: תשל״ה־2, תשע״ב־9}}",
+    "file": "rendered/part-10.html",
+    "sha256": "658bed6e4173187fed0a6bd4776300fd278e7e7c856d8a54d727e5d4bcff06cb",
+    "bytes": 11075,
+    "sourceSha256": "5364e523d08a963ecfef07834d9b8560df31f4e381a0aedb387cb31a47e60666"
+  },
+  {
+    "order": 11,
+    "anchor": "חלק ז",
+    "heading": "{{ח:קטע1|חלק ז|חלק ז׳: שיעורי המס}}",
+    "file": "rendered/part-11.html",
+    "sha256": "813a5310a39a90c5e57d554b542a930388b5a34aba48627e27183830dec57120",
+    "bytes": 82131,
+    "sourceSha256": "e302878e69609b8bd90aab7800364f807bd7daf8877ad8e77357bff726de0354"
+  },
+  {
+    "order": 12,
+    "anchor": "חלק ח",
+    "heading": "{{ח:קטע1|חלק ח|חלק ח׳: דו״חות, הודעות וידיעות}}",
+    "file": "rendered/part-12.html",
+    "sha256": "3f0c494544fcbf4f4ccd972054fe8710b31fc577c9a4637856ddeb3da62b7802",
+    "bytes": 181569,
+    "sourceSha256": "c23103e9debb4f309da0b904ef2b5b344889dd00518f98cb8718133eb6cc0d7b"
+  },
+  {
+    "order": 13,
+    "anchor": "חלק ט",
+    "heading": "{{ח:קטע1|חלק ט|חלק ט׳: שומת הכנסה, החלטת מיסוי, השגה וערעור|תיקון: תשס״ה־9}}",
+    "file": "rendered/part-13.html",
+    "sha256": "3a3a476127d260ee10e0e1d1e1d008cff2a6965249fec3841271ba57063f19cb",
+    "bytes": 76611,
+    "sourceSha256": "318162fd612d0d75b13cd7bc4ebaea59e715c266edabfd813a1b9ab0cafa3f73"
+  },
+  {
+    "order": 14,
+    "anchor": "חלק י",
+    "heading": "{{ח:קטע1|חלק י|חלק י׳: תשלומים וגביה}}",
+    "file": "rendered/part-14.html",
+    "sha256": "9cce2b09c7f88ae7b981938bdb6ab26326aff17a2d27983baf357c8d15e19e58",
+    "bytes": 245783,
+    "sourceSha256": "b2a2929780dab3d90af235eb07e17b5dd5789809538e6cdba6f6679f496d08bd"
+  },
+  {
+    "order": 15,
+    "anchor": "חלק יא",
+    "heading": "{{ח:קטע1|חלק יא|חלק י״א: עונשין}}",
+    "file": "rendered/part-15.html",
+    "sha256": "35ea9459e8f5ec63ef3c7f0aebeceb73a274656090df829c4d7a9b39e4167f2a",
+    "bytes": 37871,
+    "sourceSha256": "210744d91bded6d12beb380624e014f908d2934a9bea9e158ec8cf9932b9b959"
+  },
+  {
+    "order": 16,
+    "anchor": "חלק יב",
+    "heading": "{{ח:קטע1|חלק יב|חלק י״ב: הוראות כלליות}}",
+    "file": "rendered/part-16.html",
+    "sha256": "2941a7e92eb14c618ac205ab0f17c7097b01c4e8f66f2c8cbdb05dc0627683c6",
+    "bytes": 64707,
+    "sourceSha256": "9c867e74ad22c4a640d652e2f6b3d645516b447b8751468bd735cd0d09c9418d"
+  },
+  {
+    "order": 17,
+    "anchor": "תוספת 1",
+    "heading": "{{ח:קטע2|תוספת 1|תוספת ראשונה {{ח:הערה|(אינה חלה)}}|תיקון: תשס״ג־4}}",
+    "file": "rendered/part-17.html",
+    "sha256": "b0362a9e8c2d7138657ddafde0a44d7fe574e07e22f24c134797a214a0ebf8ab",
+    "bytes": 3785,
+    "sourceSha256": "c703041e6f917b693c628c1c0a1bed562208e955df5ab3d337d5c923c776f6ab"
+  },
+  {
+    "order": 18,
+    "anchor": "תוספת 1א",
+    "heading": "{{ח:קטע2|תוספת 1א|תוספת ראשונה א׳|תיקון: תשס״ה־9}}",
+    "file": "rendered/part-18.html",
+    "sha256": "a243def7ec5c640f24208c2fcd0ca94d6a33a2dd379972c2c8a0c78123b27bd5",
+    "bytes": 5179,
+    "sourceSha256": "51c8070cff7db093076e65b3fed091d7036f1387e9b374df5367f752fe03be7b"
+  },
+  {
+    "order": 19,
+    "anchor": "תוספת 1א1",
+    "heading": "{{ח:קטע2|תוספת 1א1|תוספת ראשונה א׳1|תיקון: תשס״ה־6, תשס״ה־9}}",
+    "file": "rendered/part-19.html",
+    "sha256": "25e15125af1097b387a00b6341faa03a13f88f2b5e7f9ad18114dcdc3fa85c88",
+    "bytes": 4628,
+    "sourceSha256": "4b0cd7f635e9f404958807b66c865160bdcbda2c76a2261dd1cc229b575e50c7"
+  },
+  {
+    "order": 20,
+    "anchor": "תוספת 2",
+    "heading": "{{ח:קטע2|תוספת 2|תוספת שניה|תיקון: תשס״ג־4}}",
+    "file": "rendered/part-20.html",
+    "sha256": "a38940e935f523b621c5892fdc07c33295aef2452532222f20b03aace35a808c",
+    "bytes": 50562,
+    "sourceSha256": "e6b379efd64091b035f78b9311efc4fd9110ef5b4f2c381bf700663e9fd2f75e"
+  }
+]

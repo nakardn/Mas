@@ -1,0 +1,234 @@
+{
+  "checkedOn": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Retained official-hosted reference PDF; this agent read structured transcription of complete44,45,45A,46,47,121B and section1 taxable-income definition. No personal whole-PDF visual audit in this task."
+    },
+    {
+      "path": "dist/legal/ordinance.json",
+      "url": null,
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "Read only structured sections44,45,45A,46,47,121B and section1 taxable-income definition. Source transcription cross-reference; not an independent official source."
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Personally visually inspected PDF71 and72 from retained page images; extracted/read donation continuation PDF73. No whole-guide audit."
+    },
+    {
+      "path": "research/pension-credit/guide-071.png",
+      "url": null,
+      "bytes": 527866,
+      "sha256": "63338940610b7b0689ba8fb88cdc8defd706d6d9b78ba50b72bec4713c5b0cac",
+      "readScope": "Personally visually inspected entire rendered PDF71."
+    },
+    {
+      "path": "research/pension-credit/guide-072.png",
+      "url": null,
+      "bytes": 450007,
+      "sha256": "d6e16e4366b8e7d120a278d61a6b30810e931d2b1c1c04a468c7873b1ab8bc66",
+      "readScope": "Personally visually inspected entire rendered PDF72."
+    }
+  ],
+  "uncaptured": [
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/inst-12-2025/he/IncomeTax_inst-12-2025.pdf",
+      "status": "Discovery only; shell DNS failed and web403. No substantive reliance."
+    }
+  ],
+  "donationCarryIntegration": {
+    "checked": "2026-11-19",
+    "scope": "Prior excess-donation principal integrated into the annual ledger, using the existing bounded donationCarryBalances model. No comprehensive legal review closed.",
+    "reviewedSource": {
+      "path": "research/legal-resolution-donations/administration-2001.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/hor-malkar/he/targetaudience_malkar_hor03-2001.pdf",
+      "sha256": "3875977c3fdc98c42337a84aac2429d5f529944cef44789b87eaa8cbabac8cb4",
+      "readScope": "PDF page 2 rendered and visually read: nominal carried principal, shared annual ceiling and earlier balances before current gifts. Other historical form/process instructions are not treated as current-year rules.",
+      "proof": "research/legal-resolution-donations/carry-priority-proof.png",
+      "proofSha256": "4972782918f64473b3a87da7fa83c04f5278feb4a4cc93f8048dfac7c38806da",
+      "freshWebAccess": "403; retained official-source bytes used."
+    },
+    "invariants": [
+      "Actual remaining excess-donation principal, not unused credit due to tax exhaustion.",
+      "One post-personal-deduction annual donation ceiling for current and selected prior principal.",
+      "Original donation year and original three-year window preserved.",
+      "No mandatory ordering among competing original years inferred; per-year allocation ranges retained.",
+      "Nominal credit joins the shared annual pool once; no imported per-relief credit-used allocation.",
+      "Current-year gifts of 207 or less combined with an active prior balance remain blocked for separate review."
+    ]
+  },
+  "selectedInvestmentIntegration": {
+    "checkedOn": "2026-11-19",
+    "scope": "Annual resident individual ledger with independently verified ordinary taxable Israeli bank-deposit interest and domestic company dividends for 2024–2026.",
+    "sources": [
+      {
+        "path": "dist/legal/income-tax-ordinance-btl.pdf",
+        "bytes": 2823399,
+        "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+        "pages": [
+          120
+        ],
+        "scope": "Sections 125B and 125C establish ordinary dividends at 25% or 30% under the substantial-holder rule, 15% interest under the specified indexation condition, and the 25% interest maximum with exceptions."
+      },
+      {
+        "path": "research/procedure/annual-guide-2025.pdf",
+        "bytes": 4991233,
+        "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+        "pages": [
+          40,
+          41,
+          42,
+          43
+        ],
+        "scope": "Dividend classification, ordinary bank interest and withholding evidence, and distinct special interest relief."
+      },
+      {
+        "path": "research/investments/surcharge-instruction-2025.pdf",
+        "bytes": 236702,
+        "sha256": "f31aa82bcf2983ba0706cb8a007a77c24a30c8dea0e94040569c9af0f6d73e31",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "scope": "The two additional-tax bases and the published example totals. Uses the retained official PDF after direct access returned 403."
+      }
+    ],
+    "proofs": [
+      {
+        "path": "research/annual-relief/passive-law-p120.png",
+        "bytes": 349747,
+        "sha256": "a095cafb83b323d476b27834c026972ad2514b8ffe9e9b5714d687b4b1740c37"
+      },
+      {
+        "path": "research/annual-relief/passive-guide-p41.png",
+        "bytes": 428467,
+        "sha256": "c0f4f38765dc7586ef4507cd0242d39128b1697167fff49968170009ba6cae80"
+      },
+      {
+        "path": "research/annual-relief/passive-guide-p42.png",
+        "bytes": 424715,
+        "sha256": "eef7c571724d250fbeaa5d3f29f192a8edf6b70eac1387a786dc32475b5f390b"
+      }
+    ],
+    "limits": [
+      "The user verifies applicable rate and net taxable income. The 25% interest maximum requires a separate lower-rate check if its effect is unresolved.",
+      "Prior use of withholding, detailed mixed-income pension relief, and spillover of credits beyond ordinary earned-income tax require separate review.",
+      "The workbook estimates selected income tax only. Official return field mapping and complete assessment remain outside this integration."
+    ],
+    "indexedInterestAge60": {
+      "taxYears": [
+        2024,
+        2025,
+        2026
+      ],
+      "officialGuide": "https://www.gov.il/he/pages/guide-to-taxes-on-income-from-deposits-and-savings-and-tax-relief-programs?chapterIndex=2",
+      "reference": "Sections 121(b) and 125C(b). The Tax Authority guide confirms the age-60 bands. The Ordinance puts taxable interest at the top of the taxable-income scale and caps the applicable rate at 25%.",
+      "limit": "Indexed and unindexed bank deposit interest after independently verified relief are combined by type. Indexed interest is tested immediately after earned income and after all other entered taxable amounts. Unindexed interest compares the stated 15% under section 125C(c)(1) with starting just after earned income using age-60 bands capped at 15%. These comparisons preserve review where indexed placement or possible lower unindexed rates affect the outcome. Neither comparison certifies a mixed-income ordering or a lower unindexed rate. Unused credit allocation remains open.",
+      "ordinaryDividendReference": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1301-2025-ACC.pdf",
+      "unindexedRateReference": "https://fs.knesset.gov.il/16/law/16_lsr_299994.pdf"
+    }
+  },
+  "selectedResidentialRentIntegration": {
+    "sections": [
+      "122(a)",
+      "122(c)",
+      "122(f)",
+      "121B"
+    ],
+    "taxYears": [
+      2024,
+      2025,
+      2026
+    ],
+    "officialRentalGuide": "https://www.gov.il/he/pages/detail-tracks-payment-tax-relief-rental-apartments?chapterIndex=2",
+    "officialRentalInstruction": "https://www.gov.il/BlobFolder/policy/inst-5-2026/he/IncomeTax_inst-5-2026.pdf",
+    "officialAdditionalTaxInstruction": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+    "originalAmendmentGuidance": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-281223/he/IncomeTax_IncomeTaxRepresentInfo_represent-info-281223.pdf",
+    "scope": "Section 122(c) keeps the 10% tax outside the ordinary personal credits. The Tax Authority treats nonbusiness rent as a capital source for section 121B. MAS uses the taxable rent net of verified section 122(f) payments. The statutory taxable-income base is shared with selected care and donation calculations, while credits apply to ordinary earned tax only. Keep actually applied rent payments separate from withholding and do not reenact an assessment, refund, or payment date.",
+    "taxAuthority2024Guide": "https://taxes2024.mag.calltext.co.il/magazine/147/pages/28",
+    "taxAuthority2024ExemptionGuide": "https://taxes2024.mag.calltext.co.il/magazine/147/pages/30",
+    "taxAuthority2024PayrollBooklet": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/en/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2024.pdf",
+    "reportingEvidence": "2024 Tax Authority guide, section 24, confirms the 10% rate, sections 122(c) and (f), and Form 1301 fields 222, 284 and 344. Instruction 5/2026 sections 2 and 3 explain the reporting-system handoff and required rental contracts. No payment field is inferred. For 2024, only the general 3% additional tax applies; the capital-source 2% begins in 2025.",
+    "ordinaryRoute": {
+      "sections": [
+        "2(6)",
+        "121(a)–(b)",
+        "121B",
+        "125C(b)"
+      ],
+      "guide": "https://taxes2025.mag.calltext.co.il/pages/27",
+      "examples": "https://taxes2024.mag.calltext.co.il/magazine/147/pages/30",
+      "scope": "Use the independently established domestic nonbusiness taxable base after any allowable expenses and monthly household exemption. Ordinary rent uses the ordinary rate bands with the rental starting-rate rule and enters both applicable additional-tax bases. Indexed bank interest follows ordinary taxable income under section 125C(b). Unused credits require review where ordinary rental tax could be affected. Mixed property selections use separate amounts without calculating an automatic route or attributing between spouses.",
+      "basicCredit": {
+        "legalSections": [
+          "33A",
+          "34",
+          "36",
+          "36A",
+          "66(c)(4)–(5)",
+          "122(c)"
+        ],
+        "primaryAnnualGuide": "https://taxes2025.mag.calltext.co.il/pages/33",
+        "scope": "Sections 34, 36 and 36A are stated for the individual tax calculation, unlike credits explicitly limited to personal-exertion tax. For either confirmed full-year basic profile, the calculation identifies the amount left even if basic points were used first against earned income. It applies that amount against ordinary rental tax, without assuming a legal priority. Any unallocated amount that could change the remaining balance still needs review. Section 122(c) continues to bar credits against the 10% rental charge."
+      }
+    }
+  },
+  "selectedListedShareIntegration": {
+    "taxYears": [
+      2024,
+      2025,
+      2026
+    ],
+    "legalSections": [
+      "89(a)",
+      "91(b)(1)",
+      "92",
+      "121(b)",
+      "121B"
+    ],
+    "legislation": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "officialSecuritiesSchedule": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1322-2025-ACC.pdf",
+    "officialCapitalGainGuide": "https://taxes2025.mag.calltext.co.il/magazine/150/pages/29",
+    "officialSurchargeInstruction": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+    "scope": "Section 91(b)(1) caps taxable real gain at 25% and puts it at the top of taxable income. The selected integration takes an independently verified net real gain after costs, indexation and permitted offsets and any withholding still available once. When age-60 bands matter, test the gain after ordinary-rate income and after all other entered taxable income. The comparison preserves cases where unresolved ordering changes tax. Real gain enters applicable annual taxable-income bases, including both additional-tax calculations from 2025. No loss optimizer, official return submission, substantial-holder, foreign or employee-share calculation is provided by this integration.",
+    "sharedCap": {
+      "legalSections": [
+        "91(b)(1)",
+        "121(b)",
+        "125C(b)"
+      ],
+      "referenceInterest": "https://www.gov.il/he/pages/guide-to-taxes-on-income-from-deposits-and-savings-and-tax-relief-programs?chapterIndex=2",
+      "referenceGains": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da_2019.pdf",
+      "arithmetic": "Under both provisions, eligible income at the top of the annual scale follows the same 25% capped marginal rates. Consequently the combined amount produces the same aggregate tax regardless of how its two constituents are interleaved. Test the total once immediately above ordinary taxable income and once with any other special-rate income below it. These are bounds on the combined calculation, not a claimed legal ordering or a Tax Authority worked example. Keep separate review of unindexed interest and credits."
+    },
+    "losses": {
+      "legalSections": [
+        "92(a)(1)",
+        "92(a)(4)",
+        "92(b)"
+      ],
+      "source": "https://www.gov.il/BlobFolder/policy/professional-directives-271125-1/he/IncomeTax_professional-directives-271125-1.pdf",
+      "historicalGuide": "https://www.gov.il/files/taxes/KnowYourRights2018/files/basic-html/page79.html",
+      "reference": "Circular 10/2025 paragraphs 3.1–3.3, 4.1–4.3 and 6.1. The taxpayer may choose order within section 92; a prior pool cannot offset dividend or interest. Requiring a choice for two pools preserves their distinct unused balances. Use one verified Israeli net real gain as the target; no taxable inflation or cross-source ordering. Unused current securities losses with entered dividends require review, no approved carry-forward is inferred.",
+      "dividends": "Circular 10/2025 paragraphs 3.3.1–3.3.2, 3.7, 4.1 and 6.1. After the selected gain-first allocation, any current-year securities loss may offset the selected verified ordinary 25% dividend pool. Other income and carried losses are excluded. Because selected dividends have the same rate, aggregate their net amount without inventing a record-level order. Recompute taxable income and additional-tax bases and preserve available documented withholding. 30% same-security treatment and other unresolved dividends require separate review.",
+      "bondInterest": {
+        "legalSections": [
+          "92(a)(4)",
+          "125C(b)",
+          "125C(d)"
+        ],
+        "guide": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+        "scope": "Selected fully indexed ordinary Israeli bond interest accrued since 2012, independently verified as subject to the 25% ceiling and outside the statutory exceptions. Circular 10/2025 paragraphs 3.3 and 3.7 distinguish interest paid on eligible securities from bank deposits. Remaining current-year securities loss can offset the selected bond interest or 25% dividends according to the chosen order. Use the net interest for capped bands and both surcharge bases, and retain actual available withholding."
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      88
+    ],
+    "scope": "Actual87C–87G,ordinary87Econditions,specific87D(c)retained bars,87E(b)next-two-year rule and87Fofficer discretion.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/micro-guide-july2025.pdf",
+    "url": "https://www.gov.il/BlobFolder/policy/income-tax-small-business-owner-24-210725/he/IncomeTax_procedures-210725-1.pdf",
+    "readPages": [
+      14
+    ],
+    "textReadPages": [
+      2,
+      14,
+      15
+    ],
+    "scope": "Dated simplified-report versus full-return context;120000ceiling and ordinary2024/2025dates not current2026presets. PDF15official-service links extracted.",
+    "bytes": 507768,
+    "sha256": "4ed12e79ca6837c06b56effcbf5e60de696330b8345b8154dc4d8318d53b56f6",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/micro-clarification-dec2024.pdf",
+    "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/income-tax-represent-info121224-1/he/IncomeTax_IncomeTaxRepresentInfo_income-tax-represent-info-121224-1.pdf",
+    "readPages": [
+      1
+    ],
+    "printedDate": "2024-12-11",
+    "scope": "Actual cooling-off explanation and specifically2024file-type concession. Indexed12Decversus printed11Decpreserved;no universal2026waiver.",
+    "bytes": 218336,
+    "sha256": "741537864f7d65fd6c7b16566dd957d3d290bdf4254f8b74be16fcfd6748f1e2",
+    "checked": "2026-11-09"
+  },
+  {
+    "url": "https://www.gov.il/he/pages/faq-small-business-owner",
+    "checked": "2026-11-09",
+    "indexedUpdated": "2026-02-24",
+    "capture": "official-indexed-text",
+    "directFetch": "403",
+    "scope": "Current indexed FAQ distinguishes income deduction/full return,exceptional advance demand,voluntary advances and movement of ordinary advances. Complete service availability/current directions not verified."
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "checked": "2026-11-03",
+  "published2026": {
+    "source": "https://www.gov.il/BlobFolder/reports/press-income-tax-brackets/he/SalaryDataDetails_tax_bracket_2026.pdf",
+    "publisher": "Israeli Ministry of Finance, Wage and Labor Agreements Department",
+    "edition": "April 2026",
+    "kind": "Published cumulative monthly income tax, before credits",
+    "rounding": "The source prints whole shekels; compare to the exact model with tolerance 0.50 ILS. Do not replace published values with model-generated expected values.",
+    "cases": [
+      {"gross":7010,"tax":701},
+      {"gross":10060,"tax":1128},
+      {"gross":19000,"tax":2916},
+      {"gross":25100,"tax":4807},
+      {"gross":46690,"tax":12364},
+      {"gross":60130,"tax":18680}
+    ]
+  },
+  "insurance2026": {
+    "source": "https://www.btl.gov.il/Insurance/Rates/Pages/לעובדים%20שכירים.aspx",
+    "kind": "Independent hand derivations from published official rates; these are NOT examples published by National Insurance",
+    "assumptions": "Israeli resident employee, age 18 to retirement, not a controlling shareholder; reduced threshold 7703 and ceiling 51910; rates national 1.04%/7%, health 3.23%/5.17%",
+    "cases": [
+      {"gross":0,"national":0,"health":0},
+      {"gross":7703,"national":80.1112,"health":248.8069},
+      {"gross":10000,"national":240.9012,"health":367.5618},
+      {"gross":18000,"national":800.9012,"health":781.1618},
+      {"gross":51910,"national":3174.6012,"health":2534.3088},
+      {"gross":100000,"national":3174.6012,"health":2534.3088}
+    ]
+  },
+  "annual": {
+    "source": "https://he.wikisource.org/wiki/פקודת_מס_הכנסה",
+    "additionalSource": "https://www.capitax.co.il/Attachments/15042026.pdf",
+    "kind": "Independently hand-calculated salary-only scenarios under s.121, s.121B, s.45A and credit-point rules, not official assessments",
+    "cases": [
+      {"name":"2025 steady salary of 18000 for twelve months", "input":{"year":2025,"gross":216000,"withheld":25648.2,"points":2.25,"pension":12960,"insuredIncome":216000},"beforeCredits":35034,"tax":25648.2,"balance":0},
+      {"name":"2026 widened brackets, same yearly pay", "input":{"year":2026,"gross":216000,"withheld":25648.2,"points":2.25,"pension":12960,"insuredIncome":216000},"beforeCredits":32592,"tax":23206.2,"balance":2442},
+      {"name":"2026 six months at 18000; full-year resident and point entitlement", "input":{"year":2026,"gross":108000,"withheld":11603.1,"points":2.25,"pension":6480,"insuredIncome":108000},"beforeCredits":11755.2,"tax":2953.2,"balance":8649.9},
+      {"name":"Underpayment is shown, never promised as refund", "input":{"year":2026,"gross":216000,"withheld":0,"points":2.25,"pension":12960,"insuredIncome":216000},"beforeCredits":32592,"tax":23206.2,"balance":-23206.2}
+    ]
+  }
+}

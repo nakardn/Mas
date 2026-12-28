@@ -1,0 +1,136 @@
+{
+  "checked": "2026-11-06",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "capture": "Retained unchanged original reused, not a fresh source download.",
+      "readScope": "Only33A–48AonPDF42–48read in full and all7pages freshly rendered/visually inspected; other page-sharing provisions are not claimed reviewed.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "capture": "Retained unofficial revision3080806reused.",
+      "readScope": "All36target entries read in full, including deleted slots, alternate-cohort paragraphs and marked annotations. Whole-file hash identifies the source, not review of all581entries.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "combatant-guidance",
+      "path": "research/credits/combatant-points.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info161225-1/he/IncomeTax_employers-info161225-1.pdf",
+      "capture": "Existing official original reused/rehashed after fresh official indexed verification.",
+      "readScope": "All three pages read, freshly rendered and visually inspected: two-page16December2025instruction with2026–2027and2028tables, prior-year service, certificate/Form101and1January2026start; page3is a watermarked demonstration IDFcertificate, not an actual taxpayer certificate. No final283act capture claimed.",
+      "bytes": 430803,
+      "sha256": "54f0f4168a95b74ab32dda2c1f6b490663fd375dacde78ae4c86670aa4648f31"
+    },
+    {
+      "id": "form119",
+      "path": "research/study-credit/form119-service-2024.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc119/he/Service_Pages_Income_tax_annual-report-2024_itc119-2024.pdf",
+      "capture": "Retained official original reused, actual revision11.2024.",
+      "readScope": "Both complete pages freshly rendered/read/inspected; current study counts, historical2014–2022shorthand, internship timing and evidence declarations. No form filled or full historical final-chain certification.",
+      "bytes": 346435,
+      "sha256": "93f61db652e074df4d738008f09630b3b8892eb87c6ce354e1f6e60ffa9d6bce"
+    },
+    {
+      "id": "amendment266",
+      "path": "research/ni-deduction/amendment266-gazette.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_2572039.pdf",
+      "capture": "Retained official final Gazette3045original reused/rehashed.",
+      "readScope": "PDF31section40andPDF32section41read and freshly rendered/inspected. Confirms47Arefund insertion and specifictax2025onwardapplication. Other32page-act provisions not comprehensively reviewed.",
+      "bytes": 414996,
+      "sha256": "6d90d3c4393a55874bca61b2cf7d3a57cba60ec900df57560563d1d2cc7474af"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-credits/amendment266-31.png",
+      "bytes": 195555,
+      "sha256": "544e34a300c71be03393fcbefc42ecd19913336b2198fde18511a12a20ef2eb0"
+    },
+    {
+      "path": "research/legal-review-credits/amendment266-32.png",
+      "bytes": 47878,
+      "sha256": "269f5adcda724b6e46445900d02ff3cb48a107ca77353a86508c7c1e94f9aba9"
+    },
+    {
+      "path": "research/legal-review-credits/combatant-1.png",
+      "bytes": 169789,
+      "sha256": "1fb053ac220912ea7b2fd9101e5ff8f98b80bc36f98c9c74b88d13185f8d1f6f"
+    },
+    {
+      "path": "research/legal-review-credits/combatant-2.png",
+      "bytes": 126862,
+      "sha256": "26c7b5b263a0ff8638b769f36929432e043504c2826bf4a1a0bc22109137c1fc"
+    },
+    {
+      "path": "research/legal-review-credits/combatant-3.png",
+      "bytes": 139069,
+      "sha256": "cd793ed29b2d2e2fae53552a288ad3f9fa4fbb48bcacad4ba9fbacd31f566ee6"
+    },
+    {
+      "path": "research/legal-review-credits/form119-1.png",
+      "bytes": 148831,
+      "sha256": "91a38f4437c4d89453063df09f05bcf915d3e14cead5e93a03b7b1ae3a06a8f5"
+    },
+    {
+      "path": "research/legal-review-credits/form119-2.png",
+      "bytes": 326324,
+      "sha256": "64f03801d343e42fe5498b754e23c208014fbb4d5c6f78d5d0727bad868d5520"
+    },
+    {
+      "path": "research/legal-review-credits/law-042.png",
+      "bytes": 306327,
+      "sha256": "686dd7ff7db49b918f163381543c31305a2afec2612606c36b31ae435edcfc04"
+    },
+    {
+      "path": "research/legal-review-credits/law-043.png",
+      "bytes": 292369,
+      "sha256": "98da2293e5bfb8de70b2b5237bee97c82fd613f378872c1eb639ca154b9f1007"
+    },
+    {
+      "path": "research/legal-review-credits/law-044.png",
+      "bytes": 328282,
+      "sha256": "40de10f60aa4d5ca12a3657555b9ed7deed269b3e784674e722cdb3af172b4e9"
+    },
+    {
+      "path": "research/legal-review-credits/law-045.png",
+      "bytes": 258375,
+      "sha256": "f35727f25f4c906baaf6f2e184981af4759477b450d78f168111a4978ee47d4d"
+    },
+    {
+      "path": "research/legal-review-credits/law-046.png",
+      "bytes": 310630,
+      "sha256": "594f623179af8364704f28b27db2719d03c8d7c44a8d20d88226a49bd7985d3a"
+    },
+    {
+      "path": "research/legal-review-credits/law-047.png",
+      "bytes": 302565,
+      "sha256": "28c983e1c06c07cb35dfab48dae9ab5482e9f7aaa639df502c04cad8173cc6e4"
+    },
+    {
+      "path": "research/legal-review-credits/law-048.png",
+      "bytes": 314592,
+      "sha256": "da9ed1293fa142ebeb5b49aa1c105d7f7553ad917170a550bf851fd86657396f"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employers-info161225-1/he/IncomeTax_employers-info161225-1.pdf",
+      "result": "Fresh official indexed result read; actual retained PDF supplies full inspected text."
+    },
+    {
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/pages/lawprimary.aspx?lawitemid=2000944",
+      "result": "Official indexed record identifies final283/Gazette3461/23November2025. Located ls1/ls2documents are proposals, not silently substituted for a final act."
+    }
+  ],
+  "limits": [
+    "No exhaustive current enactment, regulation, judgment or actual taxpayer-status audit.",
+    "Two absent historical slots are inconclusive, not verified from omission."
+  ]
+}

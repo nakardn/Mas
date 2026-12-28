@@ -1,0 +1,1358 @@
+{
+  "checked": "2026-11-07",
+  "scope": "All29assessment/objection/appeal/ruling/refund entries; bounded retained-source comparison.",
+  "reviews": [
+    {
+      "number": "145",
+      "id": "סעיף_145",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Every self-assessment, checking, correction and missing-return limb agrees.",
+      "pdfPages": [
+        136
+      ],
+      "checks": [
+        {
+          "clause": "145(a)(1)",
+          "finding": "A131return is self-assessment; officer sends tax-due notice treated as149assessment notice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145(a)(2)(a)",
+          "finding": "Within four years from end of return-delivery tax year, officer may examine and approve self-assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145(a)(2)(b)",
+          "finding": "Reasonable grounds of incorrect return permit best-judgment income, deductions, offsets, exemptions and tax, including by agreement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145(a)(2A)",
+          "finding": "Within one further year after(a)(2), officer on own/taxpayer initiative can correct arithmetic errors in deductions, credits or exemptions in(a)(2)(b)assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145(a)(3)(a)",
+          "finding": "Within six months from receiving self-assessment, arithmetic errors may be corrected while retaining self-assessment status.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145(a)(3)(b)",
+          "finding": "Same six-month route applies relevant law for required but absent/part-year books or a return not based on books.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145(a)(3)(c)",
+          "finding": "It can apply law after a final books-unacceptable determination, meaning no remaining objection/appeal right.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145(b)",
+          "finding": "If no return and officer considers tax due, best-judgment taxable-income assessment does not remove other nonfiling responsibility.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "0cb61b6c4deda2a70d129dfde41b8e94ec451efe2e0eab78a2433828965507a7",
+      "snapshotHtmlSha256": "ee68e280e79ff30ad937f5c41dacba0fe85d0fdc23c6226bcbbe431f1c1ce00a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "145א",
+      "id": "סעיף_145א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The special small-business estimation power and books-status safeguard agree.",
+      "pdfPages": [
+        136
+      ],
+      "checks": [
+        {
+          "clause": "145A",
+          "finding": "For the Minister-defined small-business category with Director-required130records, unreasonable recorded income may be estimated by best judgment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145A / books",
+          "finding": "That estimation alone does not make books unacceptable. The historic category/order is not automatically the newer87Bmicrobusiness regime.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy adds a1982small-business order publication locator, absent as operative text in print. The actual order and present class/application remain pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "18dc45f21b9bad7fd8c436a3a31c97902e159a7b62dbe55b87feee615295362d",
+      "snapshotHtmlSha256": "8e6651785a9d420c17dba260b1b4890320f6d67276f8ab6af22dc1f4c4f421a5",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "145א1",
+      "id": "סעיף_145א1",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The repealed numbered slot is expressly printed.",
+      "pdfPages": [
+        136
+      ],
+      "checks": [
+        {
+          "clause": "145A1",
+          "finding": "Actual PDF136 individually prints the section as repealed; no inference from a missing number.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fb44a79ac074093f016f59b56187930af405db53ae60f181dbabbc1b74db4e66",
+      "snapshotHtmlSha256": "7b56566c186aa79d77ad655e59a7ca3b89f9923381dde11e654c1189d5840050",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "145א2",
+      "id": "סעיף_145א2",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Both partial-assessment routes and their procedural coordination agree.",
+      "pdfPages": [
+        136
+      ],
+      "checks": [
+        {
+          "clause": "145A2(a)",
+          "finding": "Reported131(g)reportable action may be separately assessed for its income/deductions/offsets/exemptions/tax, provided no145assessment yet for that year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145A2(a1)(1)",
+          "finding": "For a131return, one or more chosen topics may similarly be partially assessed before a145assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145A2(a1)(2)–(3)",
+          "finding": "Topic-based partial assessment only once for that tax year; taxpayer is notified of intended topics before deciding to issue it.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145A2(b)",
+          "finding": "The partial assessment may be by agreement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145A2(c)",
+          "finding": "It is treated as145(a)including147/150/152/153/158A, without impairing officer powers or taxpayer rights for remaining income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145A2(d)",
+          "finding": "Where partial and whole-income assessments coexist, including agreement/order/judgment, officer determines reciprocal effects and adjustments.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Selected final Amendment147 section50, actual PDF40/printed804, inserts the original partial-assessment architecture. It does not itself prove the complete later(a1)amendment chain."
+      ],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "b30b3bae642e082d07794e96ef19729d37b44286e43dac0fbd3e82dc439a62ee",
+      "snapshotHtmlSha256": "04d3ac8c501c4f494abecbcb1430cef82e4755b000c0bb4fd77cd72acb1ecfcd",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "145ב",
+      "id": "סעיף_145ב",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "Complete nonrecording and cash-register powers were compared; one appeal cross-reference differs.",
+      "pdfPages": [
+        136,
+        137
+      ],
+      "checks": [
+        {
+          "clause": "145B(a)(1) / nonrecording",
+          "finding": "Failure to record a required receipt in listed records makes books unacceptable unless officer accepts a sufficient reason.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(a)(1) / reconsideration and appeal",
+          "finding": "Reconsideration request within30days of receipt to defined130(k)(2)officer; rejected request appeal as152(b)order within60days of decision.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(a)(2)(a)",
+          "finding": "At least two missed receipts in one year or consecutive12months over two years, at least one after written warning, create the stated prior-two-year/previous-year presumption unless sufficient reason accepted, even after earlier accepted assessments.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(a)(2)(a) / corrected assessment",
+          "finding": "Officer may correct the affected earlier-year assessments; they are treated as152(b)orders.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(a)(2)(b) / appeal reference",
+          "finding": "Reading copy says appeal as141(b)order; actual PDF137 says152(b). Both retain60days from decision or appeal with resulting assessments. Reference difference is preserved, not silently repaired.",
+          "result": "difference"
+        },
+        {
+          "clause": "145B(a)(2)(b) / successful assessment appeal",
+          "finding": "If reason decision remains upheld but assessments are fully reversed in the stated nonrecording determination, the prior-year unacceptability presumption does not apply.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(b)",
+          "finding": "Required but absent cash-register tape makes books unacceptable.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(c)(1)",
+          "finding": "A130(a)(4)institution missing required receipts at least twice in consecutive12months has unacceptable books unless Director accepts sufficient reason.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(c)(2)",
+          "finding": "Institution may appeal refusal as152(b)order within60days from notification service.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(d) / seizure",
+          "finding": "Receipt above Minister-set amount permits seizure/forfeiture of half unless sufficient reason;60-day decision appeal as152(b)order.",
+          "result": "aligned"
+        },
+        {
+          "clause": "145B(d) / officer",
+          "finding": "For this power assessing officer excludes deputy, assistant and chief collector.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "145B(a)(2)(b)cross-reference is141(b)in the reading copy versus152(b)on actual PDF137. No statutory text or actual appeal route is silently rewritten.",
+        "The2003receipt-amount regulation and nominal2004NIS20,000-or-more annotation are reading-copy locators, not a verified current indexed amount; full regulation chain remains pending."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending.",
+        "Final original/amending text governing the disputed145B(a)(2)(b)reference and actual procedural route remain to be reconciled."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "d200ab20956d35b4f1f338ae5b7eeeac9e651f5a89accf98f6c65bfd65fb928c",
+      "snapshotHtmlSha256": "9bdda2a1c27c1bb67943b8590cd64ca543c0cd8cdc2cb2c1495533a32cfe2f12",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "146",
+      "id": "סעיף_146",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Committee composition, review powers, evidence, costs and rule-making agree.",
+      "pdfPages": [
+        137
+      ],
+      "checks": [
+        {
+          "clause": "146(a)(1)–(3)",
+          "finding": "Minister after Justice consultation appoints persons; Director composes three-member committees: public accounting-expert chair, two accountants with only one state/public employee, Gazette notice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "146(b)",
+          "finding": "Officer/Director must justify130(c)/147books-admissibility decisions on review.",
+          "result": "aligned"
+        },
+        {
+          "clause": "146(c)",
+          "finding": "For130(a)(2)Director decision, committee may approve, reject or otherwise decide.",
+          "result": "aligned"
+        },
+        {
+          "clause": "146(d)(1)–(2)",
+          "finding": "For130(c)/147books decisions, committee may affirm including aggravated unacceptability, or reverse for no defect/deviation or immaterial defect/deviation affecting income determination.",
+          "result": "aligned"
+        },
+        {
+          "clause": "146(d1)",
+          "finding": "Inactive subsection expressly printed repealed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "146(e)",
+          "finding": "Specified130(a)(2),(d),(h)review decision final, with power to refer a legal question to District Court.",
+          "result": "aligned"
+        },
+        {
+          "clause": "146(f)–(g)",
+          "finding": "Committee can gather evidence and award appeal costs including representative fees, travel and witness lost time.",
+          "result": "aligned"
+        },
+        {
+          "clause": "146(h)(1)–(4)",
+          "finding": "Justice Minister may prescribe committee summoning, procedure, fees and member remuneration.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The1978Income Tax/VAT committee procedural regulations are an added source locator, not a newly verified full regulation text."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "2422687317c194b1b4946387db3f6d81f6398981552e9d97e2fbd1efccdf44ae",
+      "snapshotHtmlSha256": "6a3828671533701ad037a10d1e9303990bbb940b5f3331e73543b666ea6514e7",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "147",
+      "id": "סעיף_147",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All reopening periods, limits, hearing and appeal consequences agree.",
+      "pdfPages": [
+        137,
+        138
+      ],
+      "checks": [
+        {
+          "clause": "147(a)(1)",
+          "finding": "Director own/taxpayer initiative within one year after later145(a)/152(c)period, or six years from145(b)assessment as applicable; may demand record, investigate and issue lawful orders.",
+          "result": "aligned"
+        },
+        {
+          "clause": "147(a)(2)",
+          "finding": "Specified income-tax/VAT conviction or compounding permits action until later one year from conviction/compounding payment or ordinary(a)(1)end.",
+          "result": "aligned"
+        },
+        {
+          "clause": "147(a)(3)",
+          "finding": "Where self-assessment filed and145(a)(2)unused, Director may act only with listed conviction or221compounding.",
+          "result": "aligned"
+        },
+        {
+          "clause": "147(b)",
+          "finding": "Director or authorized person issues order; resulting assessment has order-equivalent appeal treatment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "147(c)–(d)",
+          "finding": "An increasing order requires reasonable hearing opportunity and appeals as152(b)order.",
+          "result": "aligned"
+        },
+        {
+          "clause": "147(e)",
+          "finding": "Reducing order before appeal filed but before its deadline removes appeal of original assessment, substituting appeal of order as152(b).",
+          "result": "aligned"
+        },
+        {
+          "clause": "147(f)",
+          "finding": "Order during pending assessment appeal is treated as if appeal against that order.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Selected final Amendment147 section51 on actual PDF40 inserts216(8)in the specified reopening references. Complete later periods/offence-chain reconciliation remains pending."
+      ],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "32dbcf69c688423caf5b205cb4e3aa5a5ecf2bd31b172e612eaabd9cc2db5bd4",
+      "snapshotHtmlSha256": "72e1b356b8e9bbb96d6454b4e0f94e71d7e0962ac6e8f3634d77bc47741c9f1e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "148",
+      "id": "סעיף_148",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Assessment-list preparation, contents and filed-notice substitution agree.",
+      "pdfPages": [
+        138
+      ],
+      "checks": [
+        {
+          "clause": "148(a)–(b)",
+          "finding": "Officer prepares assessment lists promptly with taxpayer name/address, taxable income, tax paid and prescribed other particulars.",
+          "result": "aligned"
+        },
+        {
+          "clause": "148(c)",
+          "finding": "Filed complete copies of all assessment and amending notices count as assessment lists.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "69f031f79ccb867ee619b714aa7be9cfd9ce3e04004f5b60071a72b0f085bf7f",
+      "snapshotHtmlSha256": "30c3f8e56cff0be66986cf5b03e82e6e670c9d14f6010ba51fe084e321bf0bc1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "149",
+      "id": "סעיף_149",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Service method, address, assessed amounts and rights notice agree.",
+      "pdfPages": [
+        138
+      ],
+      "checks": [
+        {
+          "clause": "149",
+          "finding": "Listed assessed person receives hand/registered-post notice at usual residence/business address with taxable income, tax payable and150or153rights as applicable.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1568eb77e6b428513394ac9aac2440f263f3e1897735ec6c9354fe770f9bfda1",
+      "snapshotHtmlSha256": "fead968bc7b6a2fb8360094638191478e8a53fd2c226da77a30d647561214dd2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "150",
+      "id": "סעיף_150",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Written objection, conditional extension and missing-return route agree.",
+      "pdfPages": [
+        138
+      ],
+      "checks": [
+        {
+          "clause": "150(a) / ordinary objection",
+          "finding": "Written objection requests reconsideration/change, with precise grounds within30days from assessment-notice service.",
+          "result": "aligned"
+        },
+        {
+          "clause": "150(a) / extension",
+          "finding": "Officer can extend reasonably if satisfied absence abroad, illness or other reasonable cause prevented timely application. No automatic extension.",
+          "result": "aligned"
+        },
+        {
+          "clause": "150(b)",
+          "finding": "For nonfiled year with145(b)assessment, only that year’s filed return counts as objection unless officer satisfied no filing duty or filing impossible.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "4d5b149d87b4293b6fadb1d1cdcadda773e3275eafb4efe5cef7b76bdcfb83a6",
+      "snapshotHtmlSha256": "264be4932c532557b8086486c872885c17ac6f2f5f040cac6532045ccd32707a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "150א",
+      "id": "סעיף_150א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "The original assessor cannot hear the objection.",
+      "pdfPages": [
+        138
+      ],
+      "checks": [
+        {
+          "clause": "150A",
+          "finding": "The person who prepared the assessment must not discuss/hear its objection.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "fdc12150a5b2f5f206bb88faa9c78cd7dd62a45ae60f637da248e1a5fc242f11",
+      "snapshotHtmlSha256": "ecf4f88f0fea15a4e31bc0c4b8ca10c4b1576e9eb15e1b07b5454ec719c82b56",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "151",
+      "id": "סעיף_151",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Information, documents, witnesses and confidentiality-role exception agree.",
+      "pdfPages": [
+        138
+      ],
+      "checks": [
+        {
+          "clause": "151 / information and documents",
+          "finding": "After150objection officer may require income particulars and relevant books/documents in custody or possession.",
+          "result": "aligned"
+        },
+        {
+          "clause": "151 / witnesses",
+          "finding": "May summon a person considered able to testify and examine on oath or otherwise.",
+          "result": "aligned"
+        },
+        {
+          "clause": "151 / trusted roles",
+          "finding": "Taxpayer officer/agent/employee or other personally trusted business-role person examined only at taxpayer request; other lawful investigation powers preserved.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "2dc9e9093ad829638a882c619db2070ff7993f64b7962c8ee93bf099a65088c3",
+      "snapshotHtmlSha256": "3a2734bdd6c1b14b40fda6f600007d68d2c4a69fde433733ced549cbe7afbc4c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "152",
+      "id": "סעיף_152",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Agreement, written-order powers and both deemed-acceptance periods agree.",
+      "pdfPages": [
+        138
+      ],
+      "checks": [
+        {
+          "clause": "152(a)",
+          "finding": "Agreement on assessable amount amends assessment with notice of tax payable.",
+          "result": "aligned"
+        },
+        {
+          "clause": "152(b)",
+          "finding": "Without agreement officer sets tax by written order, confirming/increasing/reducing assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "152(c) / ordinary return",
+          "finding": "If no agreement/order within later four years after end of131return-delivery tax year or one year after objection, objection deemed accepted.",
+          "result": "aligned"
+        },
+        {
+          "clause": "152(c) / missing return",
+          "finding": "For145(b)objection, deemed acceptance only if powers unused within five years after end of objection-delivery tax year.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "5dbbe3a3870fc8d98140dd1749ef09d32174aee7933e6c71d178aa39331a31b3",
+      "snapshotHtmlSha256": "68b000d97a2f4f0e1663f6af291184f20eca8a74bf57a9c6025dc73fd22d7077",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "153",
+      "id": "סעיף_153",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "District Court venue, procedure and respondent agree.",
+      "pdfPages": [
+        138
+      ],
+      "checks": [
+        {
+          "clause": "153(a)",
+          "finding": "Person aggrieved by152(b)decision can appeal to District Court for officer’s territorial jurisdiction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "153(b)",
+          "finding": "Appeal follows ordinance and procedural regulations, with assessing officer respondent. No court deadline is supplied by this section alone.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c25b20b7dd13d48093867a2e2bba20f0720b32aa74edaf63d6b22822aa4303d1",
+      "snapshotHtmlSha256": "5777a025599fa8c63fbdb8d213aa15bab32c8114299743f3eeac5417649d9531",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "154",
+      "id": "סעיף_154",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Judicial composition, alternative venue and private hearing rule agree.",
+      "pdfPages": [
+        138
+      ],
+      "checks": [
+        {
+          "clause": "154(a)",
+          "finding": "District Court president determines one/more judges generally or for a particular appeal.",
+          "result": "aligned"
+        },
+        {
+          "clause": "154(b)",
+          "finding": "At appellant request court may move hearing or stage to another District Court seat.",
+          "result": "aligned"
+        },
+        {
+          "clause": "154(c)",
+          "finding": "Appeal heard behind closed doors unless court orders otherwise on appellant request.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "12d33e210104ad2641081dfb6995abfff89e6e18e18d4d2022657e9fb5dce1ef",
+      "snapshotHtmlSha256": "b84c79c18fec48bdc94eda2407ebe9b6ba0ef4308e680ded693e001c305420ed",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "155",
+      "id": "סעיף_155",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Appellant burden and acceptable/audited-books qualification agree.",
+      "pdfPages": [
+        138,
+        139
+      ],
+      "checks": [
+        {
+          "clause": "155 / burden",
+          "finding": "Appellant bears proof assessment excessive.",
+          "result": "aligned"
+        },
+        {
+          "clause": "155 / qualification",
+          "finding": "For acceptable books, and130(h)appeal with audited accounts and unqualified or immaterially qualified opinion, officer/Director must justify decision as applicable.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "4d77074836f2df4d9374ac8c023c1d33905788bae81eb9556f70f204b372bd68",
+      "snapshotHtmlSha256": "588b6227bca79b0183523ab5e125583da8af592d5dd97020d55919e1be5b8788",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "156",
+      "id": "סעיף_156",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Appellate assessment powers and notice to both parties agree.",
+      "pdfPages": [
+        139
+      ],
+      "checks": [
+        {
+          "clause": "156",
+          "finding": "Court can confirm, reduce, increase, cancel or otherwise dispose; taxable-income/tax notice under its decision goes to both parties.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "70dbad07cd981db3723d6e0065ccd9f1b157055f72d7e8ec14f69c21f1e03080",
+      "snapshotHtmlSha256": "af7ec63aceb105a49b98b491ba29dc42017e243eac234432638c6c626c752f2e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "157",
+      "id": "סעיף_157",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Supreme Court civil-appeal route agrees.",
+      "pdfPages": [
+        139
+      ],
+      "checks": [
+        {
+          "clause": "157",
+          "finding": "District Court156decision appealable to Supreme Court as civil appellate court.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "31ff1b7a0e21f3cebe8c7f87a9c249400ed0728de50a85197dc3ae82182ffb33",
+      "snapshotHtmlSha256": "0295d8cc77d8a2b7592befd825928fca40b1575f0652e0f6aadb50617a549174",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "158",
+      "id": "סעיף_158",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Justice Minister procedural delegation agrees.",
+      "pdfPages": [
+        139
+      ],
+      "checks": [
+        {
+          "clause": "158",
+          "finding": "Regulations may govern153–157appeals including fees, security, court deposit and proof.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy appends the1978Income Tax court-appeal regulations title and amendment marker. This is a locator, not the complete verified current procedural instrument."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "1fee0c009145f741f139d9c7438d5a568a03fbc1ad99b1b73426690599d3ac95",
+      "snapshotHtmlSha256": "166c37cc2fa124e11f00bf965de7547343e204e935b94f82314cd5c303c6f276",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "158א",
+      "id": "סעיף_158א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Hearing, reasons/method and specified nonfiling exclusion agree.",
+      "pdfPages": [
+        139
+      ],
+      "checks": [
+        {
+          "clause": "158A(a)",
+          "finding": "Best-judgment145assessment or152order requires reasonable opportunity for taxpayer representations.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158A(b)",
+          "finding": "Notice/order details reasons for rejecting return/objection and the assessment method.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158A(c)",
+          "finding": "The(a)/(b)safeguards do not apply for nonfiling the listed131,135,161,166,171or181Breturns; retained reference to161 is not silently deleted.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "25b0cd2c45ebccd5ea8f1d4b4c6f0f8e36aa2229245ce95c3d8a2e5df4315856",
+      "snapshotHtmlSha256": "1ce37a4063ca0431bd95b05383bc5baee835405d35b1dd2c90991a51af626b5b",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "158ב",
+      "id": "סעיף_158ב",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All tax-law and ruling definitions agree, including the shared historic year reference.",
+      "pdfPages": [
+        139
+      ],
+      "checks": [
+        {
+          "clause": "158B tax laws(1)–(2C)",
+          "finding": "Ordinance,VAT,Customs,1952Purchase Tax and1937Customs Tariff/Exemptions instruments are listed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158B tax laws(3)–(8)",
+          "finding": "Real-estate tax,inflation adjustments,capital encouragement,1980agricultural capital encouragement,industry encouragement and related tax provisions are listed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158B ruling / agreement ruling",
+          "finding": "Decision concerns applicant liability,tax result/effect for action or income/gain/expense/loss; agreement ruling by agreement with applicant.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158B applicant / tax / action / gain",
+          "finding": "Applicant requests under chapter; tax under listed laws; action includes transaction/sale; gain includes real-estate appreciation.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "Both retained copies print industry encouragement law as5729–1968 in this definition. This shared year inconsistency is not a difference between copies; underlying law and interpretation remain separate."
+      ],
+      "amendmentChecks": [
+        "Final Amendment147 section52, actual PDF40–41, inserts the original definitions. Later Customs/Purchase Tax additions require their own chain."
+      ],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "040503707d67b9b180bc4daef8174fca3d27af8de358e00dec12f543b7bfa23c",
+      "snapshotHtmlSha256": "d4ebb6f17ea2ff3e8c00e9f4d3f5dddad97bb63d9f056e4d6fe86849728a28bf",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "158ג",
+      "id": "סעיף_158ג",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Ruling discretion, conditions, hearing and agreement appeal distinction agree.",
+      "pdfPages": [
+        139
+      ],
+      "checks": [
+        {
+          "clause": "158C(a)–(b)",
+          "finding": "Director may grant/agreed ruling, require extra applicant, refuse or route answer through officer outside ruling.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158C(c)–(d)",
+          "finding": "Decision can have time/other limits or conditions and requires reasonable hearing opportunity.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158C(e)",
+          "finding": "Agreed ruling not appealable; nonagreed ruling challenged as part of assessment review/appeal.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Final Amendment147 section52, actual PDF41, inserts the same158Carchitecture. Selected80(a)on PDF55 states general1January2006commencement subject to express exceptions."
+      ],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "3dd9a865bf716b08352410f96b0712b82e0f6daaefc81f99766484351ae5d711",
+      "snapshotHtmlSha256": "b41dab8fe972481747a5934ca55d48246b2c76adcee2cad47fb4144af4d51bfe",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "158ד",
+      "id": "סעיף_158ד",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All request timing, evidence, identity, withdrawal and special-law coordination agree.",
+      "pdfPages": [
+        139,
+        140
+      ],
+      "checks": [
+        {
+          "clause": "158D(a)",
+          "finding": "Income-tax/other nonVAT/nonrealestate request may be before/after action but before applicable132/133deadline for131return including its facts.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158D(b)",
+          "finding": "VAT/real-estate ruling application must precede action.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158D(c)",
+          "finding": "All material facts/details plus documents,approvals,opinions,declarations,valuations,contracts/drafts and Director-prescribed material particulars and158Efee proof.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158D(d)–(e)",
+          "finding": "Director may demand needed document/detail; missing name/ID may follow later but no ruling before supplied.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158D(f)",
+          "finding": "Applicant cannot withdraw before decision without Director approval.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158D(g)",
+          "finding": "Other tax-law ruling-request provisions prevail over inconsistent chapter provisions; compatible chapter provisions adapted.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Final Amendment147 section52, actual PDF41–42, inserts these timing and evidence/withdrawal rules. No actual filing or withdrawal is performed."
+      ],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "ea401b6f110519b196babca74fb1f176aee84a353189dddb075dd521ef0615e1",
+      "snapshotHtmlSha256": "87d0188c47990576c688697368bdc62ec7f242490eff4bc49b137a9bb24d76d7",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "158ה",
+      "id": "סעיף_158ה",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Graduated/value/income-linked fee power agrees.",
+      "pdfPages": [
+        140
+      ],
+      "checks": [
+        {
+          "clause": "158E",
+          "finding": "Finance Minister with Finance Committee approval may prescribe amount/graduated fee by transaction value,applicant income or another test; no universal fee amount here.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Final Amendment147 section52, actual PDF42, inserts158Efee power; complete current fee instruments remain pending."
+      ],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "c2b6206f8ae439d6320f10abb467bfe1f30f2158da712545809ea24ca7448d53",
+      "snapshotHtmlSha256": "cd724e0430791c714450d208079c723ea274cfdaf826d92637658d63ca54bbcb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "158ו",
+      "id": "סעיף_158ו",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Decision reliance, applicant obligations and anonymized publication powers agree.",
+      "pdfPages": [
+        140
+      ],
+      "checks": [
+        {
+          "clause": "158F(a)",
+          "finding": "Director cannot withdraw ruling except missing material information/document, changed circumstances or false/incorrect/misleading information.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158F(b)",
+          "finding": "Agreed-ruling applicant complies with conditions unless action not done,income not received or expense not incurred as applicable.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158F(c)",
+          "finding": "Director may publish abstracts without consent under chosen manner/text, excluding applicant name/ID.",
+          "result": "aligned"
+        },
+        {
+          "clause": "158F(d)",
+          "finding": "Director can prescribe ruling rules and refusal circumstances.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [
+        "Final Amendment147 section52, actual PDF42, inserts158F. Current official ruling-service page opened7November corroborates discretion,information-change exceptions and consent-required withdrawal; it does not replace the complete statute or make a request."
+      ],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "amendment147"
+      ],
+      "capturedTextSha256": "524c14066cef36fcdf0d949ba54d4853b0756c6cd657198066b331ead4d3ae65",
+      "snapshotHtmlSha256": "ade5717935a49f09da407e6b550618e3732e7f5f9e2dd0c83c66e40ed1622288",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "159",
+      "id": "סעיף_159",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Formal-defect protection and properly served substantial-details qualification agree.",
+      "pdfPages": [
+        140
+      ],
+      "checks": [
+        {
+          "clause": "159(a)",
+          "finding": "Apparently lawful assessment/payment/proceeding not void/voidable for form,error/defect/omission if substantially conforms to ordinance/amendments/intent and identifies affected person in ordinary meaning.",
+          "result": "aligned"
+        },
+        {
+          "clause": "159(b)",
+          "finding": "Name/income-description/tax-amount/assessment-notice discrepancy does not invalidate assessment if notice properly served and substantially contains assessment particulars.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8072e476717bc00df2212c708628c53b670270b2e5267421f5e20aa85289a987",
+      "snapshotHtmlSha256": "157e618e25d1ec0a8b94074da3aa19d8d81616a27b223827a6e620ec3aa9e3c4",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "159א",
+      "id": "סעיף_159א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "Full return-based refund, interest and erroneous-refund debt framework agrees.",
+      "pdfPages": [
+        140
+      ],
+      "checks": [
+        {
+          "clause": "159A(a)",
+          "finding": "CPI increase plus4%annual interest on indexed sum, subject to other Minister/Finance Committee prescribed rate.",
+          "result": "aligned"
+        },
+        {
+          "clause": "159A(b) / amount and evidence",
+          "finding": "Tax paid by withholding/otherwise above131return amount, supported by books or adequate documents if no books duty.",
+          "result": "aligned"
+        },
+        {
+          "clause": "159A(b) / timing and books exception",
+          "finding": "Refund by later90days from return or31Julyfollowing tax year; latest assessed unacceptable-books exception unless taxpayer proves absent ground in refund year.",
+          "result": "aligned"
+        },
+        {
+          "clause": "159A(b1)",
+          "finding": "Unfiled required131/135returns before refund date permit Director delay no more than90days after those returns filed.",
+          "result": "aligned"
+        },
+        {
+          "clause": "159A(c)",
+          "finding": "Refund interest/linkage from later year-end/payment to refund; special assessment period substitutes its end.",
+          "result": "aligned"
+        },
+        {
+          "clause": "159A(d)",
+          "finding": "Erroneous refund excluding linkage/interest becomes taxpayer tax debt from end of year to which refund return relates.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The reading copy adds historical rate summaries and a1989order locator; actual printed footnote80 separately lists changes effective1July1989,1March1991,15June1993. The4%printed rate agrees; this is not a new current-rate-order audit.",
+        "The1983excess-tax-refund regulations title is a source locator, not a full freshly reviewed instrument."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "3ae03a7f6a40de8d21ec638ef79b4e2a56c21b0f3c5e8f42c527250ca390d432",
+      "snapshotHtmlSha256": "62756bfca9423e51a19576d95ff06ffe600e7089d4f22e06120c53a509838f6c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "160",
+      "id": "סעיף_160",
+      "checked": "2026-11-07",
+      "result": "difference",
+      "summary": "All captured refund limbs agree, but the printed reference adds a further erroneous-refund debt subsection absent from the reading copy.",
+      "pdfPages": [
+        140,
+        141
+      ],
+      "checks": [
+        {
+          "clause": "160(a) / eligibility and six-year return",
+          "finding": "Officer-satisfied overpaid tax with year return filed no later than end of six years thereafter qualifies under the stated route.",
+          "result": "aligned"
+        },
+        {
+          "clause": "160(a) / payment time and interest",
+          "finding": "Refund due by later one year from assessment fixing excess or two years after end of payment year, with159A(a)linkage/interest from later relevant year-end/payment until refund.",
+          "result": "aligned"
+        },
+        {
+          "clause": "160(b)",
+          "finding": "Nonfiled/neglected return or notified assessment above return requires proof no fraud/wilful act/omission; exception for refunds after objection/appeal.",
+          "result": "aligned"
+        },
+        {
+          "clause": "160(c)",
+          "finding": "Amount-refund decision has the same appeal right as an assessment grievance.",
+          "result": "aligned"
+        },
+        {
+          "clause": "160(d) / printed-only limb",
+          "finding": "Actual printed PDF141 adds(d): sums refunded under this section and found not due, excluding linkage/interest, are tax debt from end of return’s relevant year. The reading copy ends at(c)and does not include this limb.",
+          "result": "difference"
+        }
+      ],
+      "observations": [
+        "Printed160(d)is absent from the structured text/HTML. The comparison does not establish whether this retained printed addition is the governing enactment or an editorial carry-over; the final insertion/commencement chain must be found. Source text is not silently changed."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending.",
+        "Reconcile the actual final enactment and commencement of printed160(d),including whether the consolidation repeated159A(d)editorially; do not treat the omission/addition alone as complete current-law proof."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a79d241ede8d8507ef3a0170fe4fa83122647a0a8563662516ae8dbcec99af7e",
+      "snapshotHtmlSha256": "169195e89cfb7fe905cfa7f10e290842b4ea53633da2aba8433a692e52babc78",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "160א",
+      "id": "סעיף_160א",
+      "checked": "2026-11-07",
+      "result": "aligned",
+      "summary": "All refund-hold ceilings, stages and judicial override agree.",
+      "pdfPages": [
+        141
+      ],
+      "checks": [
+        {
+          "clause": "160A(a)",
+          "finding": "On direction to examine return, officer may hold lesser half refund or disputed amount despite159A/160.",
+          "result": "aligned"
+        },
+        {
+          "clause": "160A(b) / initial and assessment",
+          "finding": "Initial hold up to90days from receipt; best-judgment assessment within90days permits hold up to half assessed tax another90days.",
+          "result": "aligned"
+        },
+        {
+          "clause": "160A(b) / objection",
+          "finding": "If150objection filed, additional hold no more than180days from objection filing.",
+          "result": "aligned"
+        },
+        {
+          "clause": "160A(c)",
+          "finding": "Decision under152within180days permits hold up to assessed tax until legally collectible under Tax Collection Ordinance, unless appeal court under154/158orders otherwise.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final enactment, amendment, commencement, savings, transition and later override chains remain pending. Textual agreement with the retained consolidation is not certification of governing law.",
+        "All applicable regulations, orders, judgments, actual facts, notices, service, extensions and legal classifications require separate review; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "890cf64a30673f11a720846548837119ab5a816eabec5d2f8ae215d5cce1e80b",
+      "snapshotHtmlSha256": "6a963dd2313360776673ad1fd1a3096238b7b819cb0a4e052967d7cfc21374f5",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

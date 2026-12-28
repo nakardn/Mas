@@ -1,0 +1,179 @@
+{
+  "checkedOn": "2026-11-06",
+  "kind": "constructed-independent-arithmetic-not-published-assessments",
+  "source": "Direct47A(a),(b1); Gazette266§§40–41; official2025guidePDF65. No production modules called.",
+  "rules": {
+    "rate": 0.52,
+    "supportedReceiptYears": [
+      2025,
+      2026
+    ],
+    "noAutomaticLossOrCarry": true,
+    "refundAdditionExcluded": "Actual statutory addition under NIAct362, not arbitrary bank interest."
+  },
+  "fixtures": [
+    {
+      "id": "ordinary-no-refund",
+      "year": 2025,
+      "eligiblePayments": 12000,
+      "priorYearRefundPrincipal": 0,
+      "verifiedNonwageCap": 100000,
+      "expected": {
+        "netEligiblePayments": 12000,
+        "nominalDeduction": 6240,
+        "deduction": 6240,
+        "businessIncomeAddition": 0,
+        "unusableNominal": 0
+      }
+    },
+    {
+      "id": "current-refund-reduces-payments",
+      "year": 2026,
+      "eligiblePayments": 12000,
+      "priorYearRefundPrincipal": 3000,
+      "verifiedNonwageCap": 100000,
+      "expected": {
+        "netEligiblePayments": 9000,
+        "nominalDeduction": 4680,
+        "deduction": 4680,
+        "businessIncomeAddition": 0,
+        "unusableNominal": 0
+      }
+    },
+    {
+      "id": "equal-refund",
+      "year": 2025,
+      "eligiblePayments": 12000,
+      "priorYearRefundPrincipal": 12000,
+      "verifiedNonwageCap": 100000,
+      "expected": {
+        "netEligiblePayments": 0,
+        "nominalDeduction": 0,
+        "deduction": 0,
+        "businessIncomeAddition": 0,
+        "unusableNominal": 0
+      }
+    },
+    {
+      "id": "excess-refund-income",
+      "year": 2026,
+      "eligiblePayments": 5000,
+      "priorYearRefundPrincipal": 11000,
+      "verifiedNonwageCap": 100000,
+      "expected": {
+        "netEligiblePayments": -6000,
+        "nominalDeduction": 0,
+        "deduction": 0,
+        "businessIncomeAddition": 3120,
+        "unusableNominal": 0
+      }
+    },
+    {
+      "id": "refund-with-no-current-payments",
+      "year": 2025,
+      "eligiblePayments": 0,
+      "priorYearRefundPrincipal": 12000,
+      "excluded362Addition": 300,
+      "verifiedNonwageCap": 0,
+      "expected": {
+        "netEligiblePayments": -12000,
+        "nominalDeduction": 0,
+        "deduction": 0,
+        "businessIncomeAddition": 6240,
+        "unusableNominal": 0
+      }
+    },
+    {
+      "id": "exclude-health-wage-and-late",
+      "year": 2026,
+      "grossPaymentRecords": 24600,
+      "excludedHealth": 3200,
+      "excludedEmployeeWageNI": 9000,
+      "excludedLatePaymentAdditions": 400,
+      "eligiblePayments": 12000,
+      "priorYearRefundPrincipal": 0,
+      "verifiedNonwageCap": 100000,
+      "expected": {
+        "netEligiblePayments": 12000,
+        "nominalDeduction": 6240,
+        "deduction": 6240,
+        "businessIncomeAddition": 0,
+        "unusableNominal": 0
+      }
+    },
+    {
+      "id": "nonwage-cap-no-loss",
+      "year": 2025,
+      "eligiblePayments": 10000,
+      "priorYearRefundPrincipal": 2000,
+      "verifiedNonwageCap": 3000,
+      "expected": {
+        "netEligiblePayments": 8000,
+        "nominalDeduction": 4160,
+        "deduction": 3000,
+        "businessIncomeAddition": 0,
+        "unusableNominal": 1160
+      }
+    },
+    {
+      "id": "zero-cap-no-deduction",
+      "year": 2026,
+      "eligiblePayments": 10000,
+      "priorYearRefundPrincipal": 0,
+      "verifiedNonwageCap": 0,
+      "expected": {
+        "netEligiblePayments": 10000,
+        "nominalDeduction": 5200,
+        "deduction": 0,
+        "businessIncomeAddition": 0,
+        "unusableNominal": 5200
+      }
+    },
+    {
+      "id": "paid-for-earlier-year-counted-now",
+      "year": 2026,
+      "liabilityYear": 2024,
+      "eligiblePayments": 8000,
+      "priorYearRefundPrincipal": 0,
+      "verifiedNonwageCap": 100000,
+      "expected": {
+        "netEligiblePayments": 8000,
+        "nominalDeduction": 4160,
+        "deduction": 4160,
+        "businessIncomeAddition": 0,
+        "unusableNominal": 0
+      }
+    },
+    {
+      "id": "inferred-cap-after-confirmed47",
+      "year": 2026,
+      "businessIncomeAfterOtherOrdinaryDeductions": 1000,
+      "externallyEstablished47Deduction": 70,
+      "eligiblePayments": 2000,
+      "priorYearRefundPrincipal": 0,
+      "verifiedNonwageCap": 930,
+      "expected": {
+        "netEligiblePayments": 2000,
+        "nominalDeduction": 1040,
+        "deduction": 930,
+        "businessIncomeAddition": 0,
+        "unusableNominal": 110
+      },
+      "qualification": "Cap after actual47 is a statutory-definition inference, not a published integrated assessment. The70deduction can correspond to a clean ordinary7%income base with70actual pension payments; no full tax or45Acredit certified."
+    }
+  ],
+  "scopeFixtures": [
+    {
+      "route": "microbusiness-30-percent",
+      "result": "Noordinary47Adeduction; excess-refund income interaction remains unverified, route toreview."
+    },
+    {
+      "route": "special-employer-not-legally-liable-47A-b",
+      "result": "Directlaw extension exists for legally obligated ownwage contributions; do not conflate ordinary employee NI or an employer merely failingtopay. Verify entitlement/base separately."
+    },
+    {
+      "route": "historical-medical-parallel-tax",
+      "result": "47A(d)ends the parallel-tax provisions31December1996; do not turn(c)into an ordinary current privatehealth-insurance deduction."
+    }
+  ]
+}

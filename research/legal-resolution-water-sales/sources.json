@@ -1,0 +1,26 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette4013",
+      "title": "1979 water-sale income exemption order · Gazette 4013",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/H9uB+1+uPflZuSsIDOPDMlm~mYc3uaL7lo3iKevGTNY=",
+      "path": "research/legal-resolution-water-sales/mas-water4013.pdf",
+      "readScope": "PDF 1 and 6. Publication, enabling authority, definition, five sets of conditions, income scope and original start tax year.",
+      "capture": "Official Gazette publication. Cover and provision page inspected visually.",
+      "bytes": 389136,
+      "sha256": "cb8ad76d65241f1804b414dcd1ca29054aa504dfe59429c618c85cc8868aef93"
+    },
+    {
+      "id": "gazette4112",
+      "title": "1980 amendment to the water-sale exemption order · Gazette 4112",
+      "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/3VdQa5eCEWDjVPlzrIX41XONonvlawGjr8MOxpejoHk=",
+      "path": "research/legal-resolution-water-sales/mas-water4112.pdf",
+      "readScope": "PDF 1 and 13. Publication, enabling authority and replacement of the start tax year.",
+      "capture": "Official Gazette publication. Cover and provision page inspected visually.",
+      "bytes": 404308,
+      "sha256": "6de0eadc4092d5585f576cb4e0343cafb934a7e355278b7bfb37d619b4a66815"
+    }
+  ],
+  "renderedProofs": []
+}

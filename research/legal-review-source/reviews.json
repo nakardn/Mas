@@ -1,0 +1,433 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Sections4/4A/5 only; complete displayed operative clause comparison, bounded historical commencement checks, all comprehensive statuses pending.",
+  "reviews": [
+    {
+      "checked": "2026-11-06",
+      "comparisonKind": "complete-captured-operative-clause-comparison",
+      "comparisonMeaning": "All operative clauses displayed for this section were compared with the named official-hosted consolidation pages. Aligned means no operative textual discrepancy identified within that comparison, not literal file equality or a comprehensive legal/effective-date/regulations review.",
+      "snapshotRevision": 3080806,
+      "sourceIds": [
+        "official-consolidation",
+        "structured-snapshot"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "id": "סעיף_4",
+      "number": "4",
+      "officialPdfPages": [
+        13
+      ],
+      "textComparison": "aligned",
+      "summary": "Both export-sale paragraphs and their limiting conditions agree with the official-hosted reference. Earlier enactment and full interpretive history remain unverified.",
+      "clauses": [
+        {
+          "ref": "4 opening",
+          "result": "aligned",
+          "detail": "Israeli agricultural, industrial or other productive enterprise scope.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4(1)",
+          "result": "aligned",
+          "detail": "Wholesale export/delivery abroad; contract-location irrelevance; Israeli source; actual proved foreign-product enhancement exception; listed handling/sorting/fattening/grading/packing/conversion exclusions.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4(2)",
+          "result": "aligned",
+          "detail": "Other overseas conversion/use/dealing; deemed profit from best-terms wholesale export and Israeli-source treatment.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        }
+      ],
+      "sourceDifferences": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Original1961/new-version and any predecessor amendments/commencement were not reconstructed.",
+        "Interaction with4A,85A, treaties196 and all applicable judgments/attribution rules is not fully reviewed.",
+        "No export-profit allocation, valuation or source determination is calculated."
+      ],
+      "snapshotTextSha256": "1022eb1f1da90e22a0b96d11adc6aa1944ae911200bf7a19c06168dda91da6c8",
+      "snapshotHtmlSha256": "b6bd85b97d403fdc5bb6f9406b3ec1be4ce80087febf3a15700981579dcff2b7",
+      "checkedClauseCount": 3
+    },
+    {
+      "checked": "2026-11-06",
+      "comparisonKind": "complete-captured-operative-clause-comparison",
+      "comparisonMeaning": "All operative clauses displayed for this section were compared with the named official-hosted consolidation pages. Aligned means no operative textual discrepancy identified within that comparison, not literal file equality or a comprehensive legal/effective-date/regulations review.",
+      "snapshotRevision": 3080806,
+      "sourceIds": [
+        "official-consolidation",
+        "structured-snapshot"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "id": "סעיף_4א",
+      "number": "4א",
+      "officialPdfPages": [
+        14
+      ],
+      "textComparison": "aligned",
+      "summary": "All eleven source categories, both exception groups and the two rulemaking powers agree with the reference. The insertion and lottery-source addition have directly checked commencement clauses.",
+      "clauses": [
+        {
+          "ref": "4A(a) opening",
+          "result": "aligned",
+          "detail": "Income, earnings and profit from the listed source categories.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(1)",
+          "result": "aligned",
+          "detail": "Business: place of income-producing business activity.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(2)",
+          "result": "aligned",
+          "detail": "Commercial occasional transaction/business: place carried out.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(3)",
+          "result": "aligned",
+          "detail": "Profession: place service performed.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(4)",
+          "result": "aligned",
+          "detail": "Employment: place work performed.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(5)",
+          "result": "aligned",
+          "detail": "Interest, discount and indexation: payer residence.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(6)",
+          "result": "aligned",
+          "detail": "Property rent/use charges: place property used.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(7)",
+          "result": "aligned",
+          "detail": "Intangible-property earnings/profit including royalties: payer residence.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(8)",
+          "result": "aligned",
+          "detail": "Pension, maintenance and annuity: payer residence.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(9)",
+          "result": "aligned",
+          "detail": "Agriculture: place income-producing property situated.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(10)",
+          "result": "aligned",
+          "detail": "Dividend: residence of distributing entity.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(a)(11)",
+          "result": "aligned",
+          "detail": "Section2A gambling/lottery/prize income: payer residence.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(b)(1)",
+          "result": "aligned",
+          "detail": "Overrides(a)(4)/(8) for the actual named section1employer bodies and employment relationship that began while employee resident inIsrael.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(b)(2) opening",
+          "result": "aligned",
+          "detail": "Exception expressly refers to(a)(5),(7)and(8), not only interest/royalties.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(b)(2)(a)",
+          "result": "aligned",
+          "detail": "Foreign payer with expense of its Israeli permanent establishment: Israeli source.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(b)(2)(b)",
+          "result": "aligned",
+          "detail": "Israeli payer with expense of its foreign permanent establishment: foreign source.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(c) opening",
+          "result": "aligned",
+          "detail": "FinanceMinister with FinanceCommittee approval may prescribe the following.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(c)(1)",
+          "result": "aligned",
+          "detail": "Allocation rules for income produced in more than one place without another applicable rule.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "4A(c)(2)",
+          "result": "aligned",
+          "detail": "Source rules for specified otherwise-unprovided cases.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        }
+      ],
+      "sourceDifferences": [],
+      "amendmentChecks": [
+        {
+          "sourceId": "amendment132",
+          "actSection": "5",
+          "pdfPages": [
+            4,
+            5
+          ],
+          "finding": "Inserts4A(a)(1)–(10),b1,b2a/b,c1/2. Actual printed b1 says employment began(החלו) while resident; b2 already includes(a)(8). Some search/OCR renderings omit/misread these; printed original controls this audit."
+        },
+        {
+          "sourceId": "amendment132",
+          "actSection": "89(a)",
+          "pdfPages": [
+            52
+          ],
+          "finding": "General commencement1January2003 and application to income produced/accrued in tax2003 onward unless otherwise expressly specified. The checked4A insertion is not one of89(c)conditional regulations-start entries."
+        },
+        {
+          "sourceId": "amendment134",
+          "actSection": "32(2)",
+          "pdfPages": [
+            31
+          ],
+          "finding": "Enlarges(a)opening to earnings/profit and adds(a)(11) linked to2A."
+        },
+        {
+          "sourceId": "amendment134",
+          "actSection": "40(a)/(b)",
+          "pdfPages": [
+            45
+          ],
+          "finding": "Chapter starts1July2003; the named2A/4A(a)/related amendments apply to2A gains produced/accrued on or after that date. This is not a blanket1January2003 commencement for lottery-source addition."
+        }
+      ],
+      "pending": [
+        "Complete current/historical amendments and corrections, treaty priority, permanent-establishment interpretation and judgments are not comprehensively audited.",
+        "Full rules/orders under4A(c), overseas-work/residence definitions and specific allocations remain to be reconciled.",
+        "Comparing the printed source categories does not determine actual residency/source, treaty outcome, allocation, final tax or filing."
+      ],
+      "snapshotTextSha256": "e266c63e9f367b618fe86c35bb01aad1714f34f76dcf544168fdd58ea98bcb6c",
+      "snapshotHtmlSha256": "d4d6f1b498adfb50d0043532f059294632be4338ce3b7835f95731f62d66b52e",
+      "checkedClauseCount": 19
+    },
+    {
+      "checked": "2026-11-06",
+      "comparisonKind": "complete-captured-operative-clause-comparison",
+      "comparisonMeaning": "All operative clauses displayed for this section were compared with the named official-hosted consolidation pages. Aligned means no operative textual discrepancy identified within that comparison, not literal file equality or a comprehensive legal/effective-date/regulations review.",
+      "snapshotRevision": 3080806,
+      "sourceIds": [
+        "official-consolidation",
+        "structured-snapshot"
+      ],
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending",
+      "id": "סעיף_5",
+      "number": "5",
+      "officialPdfPages": [
+        14
+      ],
+      "textComparison": "aligned",
+      "summary": "The current enabling paragraph and deletion slots agree in operative content. A historical act/consolidation wording issue and the full exemption-order chain still need reconciliation.",
+      "clauses": [
+        {
+          "ref": "5(1)",
+          "result": "aligned",
+          "detail": "Deleted slot; officialPDFgroups(1)–(3), structured source expands the three markers.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "5(2)",
+          "result": "aligned",
+          "detail": "Deleted slot.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "5(3)",
+          "result": "aligned",
+          "detail": "Deleted slot.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "5(4)(a)",
+          "result": "aligned",
+          "detail": "Deleted slot; editorial grammatical marker differs but both identify deletion.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "5(4)(b)",
+          "result": "aligned",
+          "detail": "FinanceMinister plus FinanceCommittee may grant conditional whole/partial relief for international-route aircraft/vessel charter rent and acquisition-loan interest/indexation, generally or by charter/loan categories.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        },
+        {
+          "ref": "5(5)",
+          "result": "aligned",
+          "detail": "Deleted slot.",
+          "sourceIds": [
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        }
+      ],
+      "sourceDifferences": [
+        {
+          "kind": "editorial-layout",
+          "ref": "5(1)–(3)",
+          "detail": "ReferencePDFgroups three deleted slots; reading copy expands them separately. No missing operative provision inferred."
+        },
+        {
+          "kind": "editorial-wording",
+          "ref": "5(4)(a)",
+          "detail": "ReferencePDFprintsנמחק; reading-copy note printsנמחקה. Both are deletion annotations, not differing live exemption conditions."
+        },
+        {
+          "kind": "source-annotation",
+          "ref": "5 following(4)(b)",
+          "detail": "Reading copy adds a marked note linking the1976aircraft/vessel exemption order. That publication note is absent from the consolidated statutory paragraph; it must not be represented as enacted paragraph text."
+        }
+      ],
+      "amendmentChecks": [
+        {
+          "sourceId": "amendment132",
+          "actSection": "6",
+          "pdfPages": [
+            5
+          ],
+          "finding": "Deletes(1)–(3)/(4)(a), amends heading, directs deletion ofכאמור in(4)(b), and introduces historical foreign-professional-company(5). This is historical text, not the complete present section."
+        },
+        {
+          "sourceId": "amendment132",
+          "actSection": "89(a)",
+          "pdfPages": [
+            52
+          ],
+          "finding": "General1January2003/income2003+ commencement/application checked; all later section5 amendments not reconstructed."
+        }
+      ],
+      "temporalDifferences": [
+        {
+          "status": "unresolved",
+          "ref": "5(4)(b)",
+          "detail": "Original132§6(3) directs deletion ofכאמור, while both current captured consolidations retainכאמור in the charter-rent paragraph. A later correction/amendment may explain this. The complete chain was not located/reconstructed here; no silent correction or definitive current invalidity is inferred.",
+          "sourceIds": [
+            "amendment132",
+            "official-consolidation",
+            "structured-snapshot"
+          ]
+        }
+      ],
+      "pending": [
+        "Complete1966/1975/1978/1984/2002/2008/2014amendment/deletion/commencement history, including present heading and former(5)move, remains unreviewed.",
+        "The1976 exemption order and all amendments/actual charter/loan conditions have not been fully checked against official enacted instruments.",
+        "The enabling paragraph itself is not an automatic taxpayer exemption, charter qualification, withholding relief or final-tax rule."
+      ],
+      "snapshotTextSha256": "64f516bf317bf6997aa8024bae477b8062a49179527f0402b11859cdb43356a8",
+      "snapshotHtmlSha256": "d7768db0ea69f84f51df3abd2c0e5e4db093e3ff4b873e4a4a329e38a86b52e0",
+      "checkedClauseCount": 6
+    }
+  ]
+}

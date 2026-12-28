@@ -1,0 +1,106 @@
+{
+  "checked": "2026-11-14",
+  "sources": [
+    {
+      "id": "ordinance",
+      "title": "Official-hosted Ordinance consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "PDF 10 and 46–48, average-wage definition, §47 cross-reference, and adult-child age and relief rules.",
+      "capture": "Selected official pages inspected.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "payroll2025",
+      "title": "Tax Authority 2025 payroll booklet",
+      "path": "research/legal-resolution-pension-wage/payroll2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2025.pdf",
+      "readScope": "PDF 4–5 and 10, wage-base explanation and published annual threshold.",
+      "capture": "Selected official pages inspected.",
+      "bytes": 634379,
+      "sha256": "41496dd374f5e3a397b17b5dfdfd2055537b66bac4c2fc4543d544406522fd73"
+    },
+    {
+      "id": "payroll2026",
+      "title": "Tax Authority 2026 payroll booklet",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "readScope": "PDF 12, wage and annual threshold table.",
+      "capture": "Selected official pages inspected.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "id": "amendment153",
+      "title": "Amendment 153 · Sefer HaHukkim 2076, pp. 44–47",
+      "path": "research/legal-resolution-pension-wage/amendment153-knesset.pdf",
+      "url": "https://fs.knesset.gov.il/17/law/17_lsr_300685.pdf",
+      "readScope": "PDF 3–4, enacted §4 and §§6–7.",
+      "capture": "Enacted Gazette PDF from the Knesset. Cited pages visually inspected.",
+      "bytes": 99287,
+      "sha256": "ad9bbd0aabd2b37f7b4e4ac23d41b7329e28b4ca0e2448eb899738c9e5f74d16"
+    },
+    {
+      "id": "amendment173",
+      "title": "Amendment 173 · Sefer HaHukkim 2220, pp. 294–296",
+      "path": "research/legal-resolution-pension-wage/amendment173-knesset.pdf",
+      "url": "https://fs.knesset.gov.il/18/law/18_lsr_300924.pdf",
+      "readScope": "PDF 1–3, §§2, 5 and 6.",
+      "capture": "Enacted Gazette PDF from the Knesset. Cited pages visually inspected.",
+      "bytes": 69897,
+      "sha256": "f3e7c4014a056bc1ecf35bba8d66ad80dd14301c70be6b3cb4330e0969c8aa87"
+    },
+    {
+      "id": "economic-law-2015",
+      "title": "Economic Efficiency Law for 2015–2016 · Sefer HaHukkim 2511, p. 238",
+      "path": "research/legal-resolution-pension-wage/economic-law-2015-knesset.pdf",
+      "url": "https://fs.knesset.gov.il/20/law/20_lsr_316719.pdf",
+      "readScope": "PDF 22, §§13–14, Gazette marginal heading identifies the Ordinance amendment as No. 209.",
+      "capture": "Enacted Gazette PDF from the Knesset. Cited pages visually inspected.",
+      "bytes": 434026,
+      "sha256": "6c99d23c7d2521bd8691d5cc7b62c43eca6d76fec27f8ee0d2958dfee9c50797"
+    },
+    {
+      "id": "annual-guide2025",
+      "title": "Tax Authority 2025 annual return guide",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF 63–64 and 70, printed pp. 61–62 and 68, membership threshold, worked second-pool calculation, and adult-child deduction and credit language.",
+      "capture": "Selected official pages visually inspected.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "assessment-2025",
+      "title": "Tax Authority Instruction 08/2026 · processing 2025 returns and assessments",
+      "path": "research/legal-resolution-pension-wage/assessment-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-08-2026/he/IncomeTax_inst-08-2026.pdf",
+      "readScope": "PDF 1, 77–78 · tax year, Annex A heading and preferred-member minimum under item 6(b).",
+      "capture": "Official PDF downloaded directly and retained. Checked the annex and searched the extracted document text for a separate Form 158 instruction.",
+      "bytes": 952197,
+      "sha256": "235771e3dfff20d97ae29199fac6bb8b7b5abfa648a5b9f3eb49cd49804cdedf"
+    },
+    {
+      "id": "form158-2025",
+      "title": "Tax Authority Form 158 for 2025 · accessible version, December 2025",
+      "path": "research/legal-resolution-pension-wage/form158-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_158-2025-ACC.pdf",
+      "readScope": "PDF 1–2, threshold, parent and child declarations, annual certificates.",
+      "capture": "Both official pages visually inspected.",
+      "bytes": 105159,
+      "sha256": "a01c085903be6b41d9502993f647afe665f9102ce1e1ee642c3f159850f38b6f"
+    },
+    {
+      "id": "form158-print-2025",
+      "title": "Tax Authority Form 158 for 2025 · printable version, December 2025",
+      "path": "research/legal-resolution-pension-wage/form158-print-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc158-2025.pdf",
+      "readScope": "PDF 1, declared parent minimum, age condition in both declarations, and the child and spouse’s statement about prior use of listed amounts.",
+      "capture": "Official printable page visually inspected.",
+      "bytes": 204001,
+      "sha256": "0a7e3cb72860d5e7b3d66f2e71eac3d130b542df650f7f7ca0500b46147f2066"
+    }
+  ],
+  "renderedProofs": []
+}

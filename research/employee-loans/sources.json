@@ -1,0 +1,55 @@
+{
+  "checked": "2026-11-07",
+  "documents": [
+    {
+      "path": "dist/legal/employee-loan-regulations.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100070.pdf",
+      "hosting": "Official-hosted consolidation",
+      "scope": "Both PDF pages read; page 1 rendered and inspected. Regulations 1–5 selected employee valuation. Not a full historical amendment audit.",
+      "bytes": 75020,
+      "sha256": "169cf7e1712041a4ca83cee62064f7bf8574898683d8373c43ff7acaa2351bfd"
+    },
+    {
+      "path": "dist/legal/employee-loan-booklet-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "hosting": "Tax Authority official booklet",
+      "scope": "PDF15 read/rendered/visually checked: 2025 6.69%, CPI loan threshold 8640.",
+      "bytes": 652237,
+      "sha256": "c86ad63b6ed736bb8429dcc7049f94533325dc27a26267aa8fd58590224e7066"
+    },
+    {
+      "path": "dist/legal/evidence/deposit-payroll2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "hosting": "Tax Authority official booklet",
+      "scope": "PDF15 read/rendered/visually checked: 2026 6.53%, CPI loan threshold 8640.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "path": "dist/legal/employee-loan-rate-2025-gazette.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-11640.pdf",
+      "hosting": "Third-party mirror of original Gazette publication",
+      "scope": "Gazette11640 published29December2024; original notice signed25December2024, printed652/PDF2, 2025 6.69%. Read/rendered/visually checked.",
+      "bytes": 116263,
+      "sha256": "4ed9a36eeca5e77a7ed36fb29ecf4953ee3bcd169b0b4a8d551f7ce11bcd4472"
+    },
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "hosting": "Official-hosted consolidation",
+      "scope": "Section3 PDF8–13; captured structured Hebrew all21top-level units read. Full applicability/effective-date/regulatory reconciliation pending.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    }
+  ],
+  "discoveryOnly": [
+    "Wikisource interest-regulations consolidation revision2970784; primary sources above used for implementation."
+  ],
+  "unresolved": [
+    "Full historical amendment/commencement reconstruction",
+    "Raw repayment-to-statutory balance allocation and complete regulation4/5 automation",
+    "Mixed employer/control/service/lender cases and section3T1 withdrawal interaction",
+    "Automatic statutory CPI endpoint/accrual allocation and official CPI ingestion",
+    "Other section3 charging/timing computations"
+  ]
+}

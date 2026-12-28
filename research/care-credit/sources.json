@@ -1,0 +1,49 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Full structured sections44/45 read; actual section44/45(a) PDF45 and45(b)-(d) PDF46 visually inspected. Section66 full structured text read for coordination context, no full spouse-assessment audit.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "research/care-credit/regulations-1996.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100088.pdf",
+      "readScope": "Entire one-page retained official-hosted consolidation read/rendered/visually checked. STALE after1996: regulations2/3/appendix superseded by2017Gazette amendment. Regulation1relative+spouse income definition incl exempt and regulation4indexation read; historic100000/160000base amounts not current thresholds.",
+      "bytes": 38450,
+      "sha256": "06555a5f37881627b09a9b03b907349f68ebef5665cfaf2969857bb3a572e0c0"
+    },
+    {
+      "path": "research/care-credit/regulations-amendment-2017-gazette7871.pdf",
+      "url": "https://olaw.org.il/takanot/takanot-7871.pdf",
+      "readScope": "Original Gazette7871 dated3October2017; actual care-regulation amendment onPDF6/printed96 fullyread/rendered/visuallychecked. Replacesreg2suffix, repealsreg3andappendix; unchangedreg1incomeceiling. Capturedfromidentifiedthird-party archive, NOTgovernment-host. No unrelatedGazette laws audited; not exhaustive later-amendment audit.",
+      "bytes": 126427,
+      "sha256": "62412d6f0705e3add5affb0d1869f689701c8245aa10352e546944eff8e633e7"
+    },
+    {
+      "path": "research/care-credit/form116a23.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc-request-for-tax-credits-disabled-relative/en/116a23.pdf",
+      "readScope": "Actual2page HebrewForm116א printedrevision2.2023. Bothpagesextracted/read; page1withnotes1-8 and income/44vs45fields rendered/visuallychecked. Page2evidence table read, no medical/statusclassification. URL/en/ and filename23not2026revision.",
+      "bytes": 253837,
+      "sha256": "6e50a34e2b368ae46746fb9241edf4ae673c457c5d29b70a39caa56bf144e09d"
+    },
+    {
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "Section77care passage onPDF72/printed70 read/rendered/visuallychecked, includes actual80000/14000→1400 workedexample, relative+spouse taxable/exempt ceiling and same-child anti-duplication. Section68endingPDF68read for45incomeceiling/alternatives. Unrelatedguide material not audited.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "readScope": "PDF13 care/44/45annualthresholdrows188000/301000 read/rendered/visuallychecked. No other payrollrule review in this subtask.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    }
+  ],
+  "scope": "Bounded institutional-care legal/formula research only; no medical decision, eligibility certification, form submission, product/test/Git/deployment edit."
+}

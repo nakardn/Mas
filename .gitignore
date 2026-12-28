@@ -1,0 +1,13 @@
+mas-preview.png
+qa-*.png
+*.tar.gz
+node_modules/
+/.he-publication/
+
+# Local validation output and developer credentials
+/.openai/hosting.json
+/tmp/pdfs/
+/research/**/*.log
+.env
+.env.*
+!.env.example

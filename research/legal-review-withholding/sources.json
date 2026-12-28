@@ -1,0 +1,122 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Actual PDF141–150freshly rendered/visually inspected for complete161–195targets;180dpi rechecks146/149settle186/192wording. Surrounding160A/195Acontext is outside this batch.",
+      "capture": "Existing retained original reused unchanged; not a new capture or complete current-law certificate."
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "All49target bodies read in full; text/HTML hashes bind actual entries. Regulation notes are not complete regulations.",
+      "capture": "Existing snapshot reused unchanged."
+    },
+    {
+      "id": "amendment147",
+      "title": "Final Amendment147 · selected161repeal and regulatory commencement",
+      "path": "research/schedules/amendment147-2005.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/multi-annual-tax-plan-committee-report-2005/he/Publications_CommitteesReports_multi-annual-tax-plan-committee-report-2005_taxesplanlow147.pdf",
+      "bytes": 361878,
+      "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db",
+      "readScope": "Actual PDF42/60freshly rendered and visually inspected for53repeal and80(יז)conditional commencement. Other clauses are context, not full62-page review.",
+      "capture": "Retained6Novemberoriginal reused unchanged; exact government URL opened7November."
+    },
+    {
+      "id": "amendment277",
+      "title": "Final Amendment277 · selected deficiency definition and2029application",
+      "path": "research/legal-review-withholding/amendment277.pdf",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_5396731.pdf",
+      "bytes": 257583,
+      "sha256": "ed0c6396e5b4a75846b81a219f9c71071aaa3761245eaa6e8362b60765ac4d18",
+      "readScope": "Actual PDF11/printed163freshly rendered and visually inspected for1(7),2and3(c). Full16-page company regime not claimed reviewed in this batch.",
+      "capture": "Fresh direct official Knesset capture7November2026; normal web open also succeeded."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-withholding/amendment147-42.png",
+      "bytes": 196506,
+      "sha256": "02cc5acfdfe5a662fd60dec5b61d165a329d28c0984e1cf08c55582261b0364d"
+    },
+    {
+      "path": "research/legal-review-withholding/amendment147-60.png",
+      "bytes": 196578,
+      "sha256": "394494f7a7175820bec636afa26094978c01f39175bdec0b18aba0cc8a7c75e5"
+    },
+    {
+      "path": "research/legal-review-withholding/amendment277-11.png",
+      "bytes": 196017,
+      "sha256": "b2775882019b7b8c5522d8ae0e97d42233019e1ba973dcaee34456dda4b2294e"
+    },
+    {
+      "path": "research/legal-review-withholding/detail-146.png",
+      "bytes": 542633,
+      "sha256": "75b8c593b3c70fac12cac0b40ea04e9a86757ed1234f76bdee48a5827406293c"
+    },
+    {
+      "path": "research/legal-review-withholding/detail-149.png",
+      "bytes": 541623,
+      "sha256": "8f45802d0c238f72a2775adb07b2461dae341b495600e90f1fdc94baadec25c3"
+    },
+    {
+      "path": "research/legal-review-withholding/law-141.png",
+      "bytes": 285287,
+      "sha256": "19de5ff8ca4e63728b0652cd3085a8fa1d2061fd15228ac6204930c10d88c683"
+    },
+    {
+      "path": "research/legal-review-withholding/law-142.png",
+      "bytes": 280592,
+      "sha256": "1fbf8d5255c0084cf88374fdd5264d03604c8c23aeea06cb47cdac7cfc9e93de"
+    },
+    {
+      "path": "research/legal-review-withholding/law-143.png",
+      "bytes": 279472,
+      "sha256": "76e40dea1bc7f79b7fa82a56687f9a3bdb21834abd63177df885c87218d8e104"
+    },
+    {
+      "path": "research/legal-review-withholding/law-144.png",
+      "bytes": 271971,
+      "sha256": "f6e534e7a2ee0dd61a19804ac8ba63bf2836effca02e342589f37d0bb235bbf1"
+    },
+    {
+      "path": "research/legal-review-withholding/law-145.png",
+      "bytes": 289046,
+      "sha256": "0a21862ab6fc0195024412ccf945ea53c1c503eca9853ad055a9e78f12cdec0b"
+    },
+    {
+      "path": "research/legal-review-withholding/law-146.png",
+      "bytes": 272965,
+      "sha256": "8093d1cc6ad16f6974b8bb39f56b79942021f771b939e1960fb4b664871a9c1e"
+    },
+    {
+      "path": "research/legal-review-withholding/law-147.png",
+      "bytes": 310112,
+      "sha256": "dcdb5c168f903db4afe9fe18851292e5ad1472fba9951c72b4e98862dcda0a40"
+    },
+    {
+      "path": "research/legal-review-withholding/law-148.png",
+      "bytes": 292783,
+      "sha256": "d9202f57b98dc820482256fa49e23038a077551a2201f677a378be5e54fd338d"
+    },
+    {
+      "path": "research/legal-review-withholding/law-149.png",
+      "bytes": 273782,
+      "sha256": "52aa1036366dae51eb10f23aa95f7feae5dd1accf071d93b18d0020deb96dc41"
+    },
+    {
+      "path": "research/legal-review-withholding/law-150.png",
+      "bytes": 261215,
+      "sha256": "739a3e5108b74d70eff1e9cf06b4b7d0b8fa29aafe4b3d52410e2fe91436d459"
+    }
+  ]
+}

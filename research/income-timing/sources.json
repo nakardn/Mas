@@ -1,0 +1,46 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "law",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "8B/8G,PDF15–16; retained structured Hebrew",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "provenance": "Official-hosted retained PDF"
+    },
+    {
+      "id": "circular5-2011",
+      "path": "dist/legal/income-timing-circular5-2011.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-5-2011/he/Policy_IncomeTaxInst_hoz5-2011.pdf",
+      "readScope": "PDF2–5receipt/expense/earliest noncash triggers/appraisal/deferred-cost/exclusions;PDF6–8official noncash examples",
+      "bytes": 209561,
+      "sha256": "abe81f3c350027eee1ba202ae2a2a4a901bb10ee95f67a0ef850023b94acf7f3",
+      "provenance": "Official-hosted retained PDF"
+    },
+    {
+      "id": "guide2025",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF39/printed37:exchange income accrues even with later receipt and cash-basis reporting",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "provenance": "Official-hosted retained PDF"
+    }
+  ],
+  "decisions": [
+    "Receipt-year income is not spread merely because rent is prepaid.",
+    "Later eligible expense uses independently established shared current-year capacity, then traces the remainder to the original receipt year; no automatic tax/refund/deadline.",
+    "Noncash earliest-event/value helper has explicit applicability limits; construction cost is recorded separately.",
+    "Fixed-principal FX movements are accrued annually; negative movement is not an automatic deductible loss and cumulative settlement movement is not counted again.",
+    "Post2026figures are scenarios under retained rules, not forecasts or future-law verification."
+  ],
+  "open": [
+    "Actual source/eligibility and expense-year capacity, foreign/special regimes and loss ordering",
+    "Deferred pre-recognition improvement costs, excluded arrangements, tax-deferral transfers and capital basis/depreciation",
+    "Actual amendments, interest/refund amounts and procedural deadlines",
+    "Mixed FX principal/transactions, tax valuation, exemptions and negative-loss eligibility",
+    "Full historical, amendment, regulatory and effective-date review"
+  ]
+}

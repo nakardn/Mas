@@ -1,0 +1,49 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "file": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Complete section39A on PDF43 read and visually inspected. Other clauses on same page not certified."
+    },
+    {
+      "file": "research/procedure/annual-guide-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+      "readScope": "Complete discharged-service passage and example on PDF69/printed67 read and visually inspected; unrelated study/immigrant content not audited here."
+    },
+    {
+      "file": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1",
+      "readScope": "PDF12 point-value row read;242monthly. No fullbooklet review."
+    },
+    {
+      "file": "research/discharged-credit/electronic101-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc-application-for-electronic-101/ar/IncomeTax_employers-info-120126-1.pdf",
+      "bytes": 365540,
+      "sha256": "3faf431244704200dc177e0d7f91e52a7be3513ecfc0b1dcde612ab1050f66fc",
+      "readScope": "PDF1 heading/date read;PDF20 discharged-service row14 read and visually inspected. No complete101system approval review."
+    },
+    {
+      "file": "research/discharged-credit/mod-tax.html",
+      "url": "https://www.hachvana.mod.gov.il/Benefits/migufey/Pages/kitsbat.aspx",
+      "bytes": 118293,
+      "sha256": "fd46043cba9544e247b291759cfcd29b988f3ff1a874cf6bd04013216a489f49",
+      "readScope": "Tax-credit content, table labelled2025 and implementation/annualization text read. Page mixes 2/1credit tier with4.25/4.75total examples; generic tax-free wage table not used as taxfixture."
+    },
+    {
+      "file": "research/discharged-credit/mod-law.html",
+      "url": "https://www.hachvana.mod.gov.il/AboutUs/Pages/Law.aspx",
+      "bytes": 120353,
+      "sha256": "5713e5ae8dbf01f13bce84a600f948335de2767b498834d2294129b76f114b72",
+      "readScope": "Discharged-soldier summary definition and2017lastamendmentclaim read; actual currentfullchain not certified."
+    }
+  ],
+  "scope": "Bounded current39A period research; eligibility remains external. Definition-law full-current-chain review not complete."
+}

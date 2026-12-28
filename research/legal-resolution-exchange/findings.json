@@ -1,0 +1,149 @@
+{
+  "checked": "2026-11-07",
+  "scope": "Two selected final-enactment questions, not comprehensive legal reconciliation.",
+  "findings": [
+    {
+      "id": "סעיף_197",
+      "number": "197",
+      "checked": "2026-11-07",
+      "result": "supported",
+      "scope": "Selected final-act wording and commencement only; complete later legal reconciliation remains pending.",
+      "question": "Does a final enactment substantiate the Chapter Four safeguard missing from the retained consolidation?",
+      "conclusion": "Yes. Final Amendment 207 section 1 expressly adds the Chapter Four qualification to section 197. Its section 3 commences the Act on 1 January 2016. The shorter retained consolidation is therefore missing wording substantiated by this final act; complete subsequent history remains separate.",
+      "basis": [
+        {
+          "sourceId": "amendment207",
+          "pdfPages": [
+            2
+          ],
+          "reference": "Final Amendment 207 section 1 · Gazette 2509, printed 34",
+          "finding": "Expressly appends בכפוף להוראות פרק רביעי to section197, matching the captured reading-copy qualification."
+        },
+        {
+          "sourceId": "amendment207",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Final Amendment 207 sections 2–3 · printed 34–35",
+          "finding": "The same final Act inserts the information-exchange chapter and commences the law on1January2016. This is distinct from publication26November2015 and from later FATCA/AML amendments."
+        }
+      ],
+      "temporalLimits": [
+        "Selected final207insertion and commencement are verified. This is not a complete audit of every later international agreement, disclosure safeguard, override or actual request."
+      ],
+      "remaining": [
+        "Complete later amendment, savings, interpretation, judgment and actual taxpayer/event chains remain pending. This selected finding does not certify every present legal consequence.",
+        "The original retained-copy comparison remains a source difference. Neither statutory reading copy nor original comparison record has been silently rewritten; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "amendment207"
+      ],
+      "capturedTextSha256": "437ad0d4c2365a9c129e68f83db811ce8820f311158ce3f71595aeeaf688f70e",
+      "snapshotHtmlSha256": "d75bcf35ddad031162081c1a4ba0b36c9b2d96f73304aba0591ae380730a95d3"
+    },
+    {
+      "id": "סעיף_195ז",
+      "number": "195ז",
+      "checked": "2026-11-07",
+      "result": "supported",
+      "scope": "Selected final-act wording and commencement only; complete later legal reconciliation remains pending.",
+      "question": "Does the final online-reporting amendment remove the late-addition phrase retained in the reading copy?",
+      "conclusion": "Yes. The 2015/2016 Economic Efficiency Act section 15(11) expressly deletes ותוספת הפיגורים from section 195G. Section 16(a) commences that amendment and the adjoining 195F repeal on 1 January 2016. The actual heading identifies this online-reporting amendment as Income Tax Amendment 210, rather than treating the whole omnibus act as one amendment number.",
+      "basis": [
+        {
+          "sourceId": "gazette2511",
+          "pdfPages": [
+            1,
+            22
+          ],
+          "reference": "Gazette 2511 cover and section 15 heading · printed 238",
+          "finding": "The omnibus publication contains multiple numbered Income Tax amendments; the online-reporting section15heading explicitly identifies Amendment210."
+        },
+        {
+          "sourceId": "gazette2511",
+          "pdfPages": [
+            24
+          ],
+          "reference": "2015/2016 Economic Efficiency Act sections 15(10)–(11) · printed 240",
+          "finding": "Section15(10)repeals195F;15(11)expressly deletes the late-addition phrase from195G. The retained reading-copy phrase is not supported by this amended sentence."
+        },
+        {
+          "sourceId": "gazette2511",
+          "pdfPages": [
+            24
+          ],
+          "reference": "Same Act section 16(a)",
+          "finding": "Expressly commences195Gand the195Frepeal on1January2016. Section16(c)separately defers specified electronic-report branches and must not be imported into this charge amendment."
+        }
+      ],
+      "temporalLimits": [
+        "Publication30November2015and selected1January2016commencement are distinct. Actual historical accrued charges, current collection powers and every later amendment remain separately pending."
+      ],
+      "remaining": [
+        "Complete later amendment, savings, interpretation, judgment and actual taxpayer/event chains remain pending. This selected finding does not certify every present legal consequence.",
+        "The original retained-copy comparison remains a source difference. Neither statutory reading copy nor original comparison record has been silently rewritten; comprehensive legal, effective-date and regulations review remains pending."
+      ],
+      "sources": [
+        "gazette2511"
+      ],
+      "capturedTextSha256": "ed5a081947aa7f096c5e88d1b4df20fd53afb23863a3f7c53c700e1807224c22",
+      "snapshotHtmlSha256": "05a43f9914c88c6de77eeff0f41ac62518a371a971ba04c976bd5aa663c6d534"
+    },
+    {
+      "id": "סעיף_214א",
+      "number": "214א",
+      "checked": "2026-11-24",
+      "capturedTextSha256": "73b48b880512bc38201669833df8c980b66f2ae164eeac24c2ab733370734448",
+      "snapshotHtmlSha256": "3b3579506f5329c0b6cca0c6e38914fe2372ad79c4262afe7277db0d6d1752ae",
+      "question": "Which agreements fall within the international information-exchange chapter?",
+      "result": "supported",
+      "conclusion": "The enacted definition covers both an agreement given effect by a §196 order and an information-exchange agreement. The latter concerns assistance, including exchange of information, for enforcing the relevant tax laws.",
+      "scope": "Selected legal issue only. Comprehensive review of legislation, amendments and case application remains pending.",
+      "basis": [
+        {
+          "sourceId": "amendment207",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "reference": "Amendment 207 §§2–3, Gazette 2509",
+          "finding": "The enacted definitions appear on PDF 2. The Act commenced on 1 January 2016 under §3."
+        }
+      ],
+      "remaining": [
+        "Verify the instrument, parties, date, tax laws and scope of the actual request or transfer."
+      ],
+      "sources": [
+        "amendment207"
+      ]
+    },
+    {
+      "id": "סעיף_214ד",
+      "number": "214ד",
+      "checked": "2026-11-24",
+      "capturedTextSha256": "6d93f01864a53e85ec012e3c2a6d5b5d25b6a1ef8d1ba8819f8186a268ffa95e",
+      "snapshotHtmlSha256": "5d8f5e1006d9783e1a91c4c2d8f045dbeaea39ebe58a15cd33e73c132c28f3fe",
+      "question": "What must be published when an information-exchange agreement is concluded?",
+      "result": "supported",
+      "conclusion": "The Minister of Finance must publish notice in the Gazette when an information-exchange agreement is concluded. The notice is a way to check the underlying instrument and its terms.",
+      "scope": "Selected legal issue only. Comprehensive review of legislation, amendments and case application remains pending.",
+      "basis": [
+        {
+          "sourceId": "amendment207",
+          "pdfPages": [
+            3
+          ],
+          "reference": "Amendment 207 §§2–3, Gazette 2509",
+          "finding": "The enacted publication rule for a concluded information-exchange agreement appears on PDF 3."
+        }
+      ],
+      "remaining": [
+        "Locate the actual Gazette notice and agreement for the relevant jurisdiction."
+      ],
+      "sources": [
+        "amendment207"
+      ]
+    }
+  ]
+}

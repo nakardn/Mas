@@ -1,0 +1,9 @@
+# Complete captured section1 — 7 November 2026
+
+Read all 8,878 captured characters and compared every definition, including all nested resident/foreign-resident and personal-exertion conditions, with freshly rendered actual PDF5–7. One record contains55 named clause-group checks. All text/HTML/source/proof hashes are reproduced by `build-records.mjs`. The comparison result is a source difference, with full legal/applicability chains pending.
+
+The official-hosted retained consolidation omits the employer definition from its printed section1; the reading copy contains it. A fresh direct official Knesset binary download of Gazette2459,15July2014, was verified as a seven-page PDF. Cover and actual PDF4/printed602 were visually inspected: section2, Income Tax Amendment201, expressly inserts both Hebrew employer terms after Director, matching the captured definition. The web-reader open failed474, but the direct official-host download succeeded; this distinction is recorded. Other acts in that Gazette and full subsequent chains are not certified.
+
+The printed PDF6 also retains an inactive duplicate former exchange definition; the reading copy omits it. This does not repeal the matching operative exchange definition printed on PDF5. Editorial references to the2004 exchange order and2006 individual-residency regulations are not additional verified operative clauses. Minor ordering and typography differences are not inflated into substantive discrepancies.
+
+The183-day and30/425-day residence presumptions remain rebuttable by either party; the four-year foreign-resident route and corporate-control newcomer exception are separately preserved. No automatic residence determination, new calculator assumption or Hebrew legal-text correction follows from this comparison. Full original/amendment/commencement/savings chains, linked laws, regulations/orders, judgments, treaty and actual facts remain independently pending.

@@ -1,0 +1,16 @@
+{
+  "checked": "2026-11-06",
+  "source": "https://www.gov.il/BlobFolder/policy/professional-directives-180226-1/he/IncomeTax_professional-directives-180226-1.pdf",
+  "discovery": "Official gov.il search result for Circular 04/2026 and Form 150; no guessed URL used for capture",
+  "publicationDate": "2026-02-18",
+  "formPublicationDate": "2024-12-08",
+  "formTaxYearsFrom": 2023,
+  "capture": "circular-04-2026.pdf",
+  "bytes": 1243242,
+  "sha256": "990c91e3270bb60cb8d045aa905889bb6ac6d0ed58585d02e0e86b4518e37e93",
+  "pdfPages": 33,
+  "extraction": "circular-04-2026-pages.json",
+  "readPages": "2-24 substantive instructions; later examples selectively; annex form identified at 31-33",
+  "visuallyVerifiedPages": [2,24],
+  "reviewStatus": "bounded reporting review; comprehensive law/effective-date/current-online-form review pending"
+}

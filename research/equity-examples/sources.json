@@ -1,0 +1,48 @@
+{
+  "checked": "2026-11-06",
+  "pathBase": "repository-root",
+  "documents": [
+    {
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Complete structured section102 read; actual official-hosted PDF100/101 section102 definitions and operative subsections visually checked. No comprehensive full-ordinance audit.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "path": "research/equity-law/circular3-2003.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-3-2003/he/Policy_IncomeTaxInst_hoz3-2003.pdf",
+      "readScope": "PDF3-7 applicable route/event/value/listed split passages read; PDF6 actual numeric A/B table rendered and visually inspected. This original uses obsolete year-end holding-period wording elsewhere; numeric split evidence only, not a current holding/timing/deadline source.",
+      "bytes": 131114,
+      "sha256": "7ca21d2d8266642146d52101e66f667ec92add309094de5d43997027fac169ca"
+    },
+    {
+      "path": "research/equity-examples/cpa-exam-fall2022.pdf",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/taxes_b_fall_2022/he/roei_heshbon_test_exmes_fall2022_taxes_b_fall_2022.pdf",
+      "readScope": "Ministry of Justice CPA Council fall2022 exam and official solution: PDF8 complete options question and PDF22 complete solution read/rendered/visually checked. Source scenario realizes in2020 and explicitly ignores surcharge; no current-year personal-assessment/rate claim. Other questions not audited. Web reader403; official URL directdownload succeeded.",
+      "bytes": 1756178,
+      "sha256": "c638b7e7f272f6d68dd6e1e501e74eec80299e0e0dc19888fbd961412fd952c6"
+    },
+    {
+      "path": "research/investments/capital-loss-circular-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-271125-1/he/IncomeTax_professional-directives-271125-1.pdf",
+      "readScope": "PDF8 section6.6 read and visually checked: permitted capital loss against102capital component, not employment/business classified benefit. Not a full section92 loss-eligibility/order audit.",
+      "bytes": 261503,
+      "sha256": "9ab261ff65e00be3fdd0d691a4381f5ee9e16f8cfea7dda7de37004e650246ea"
+    },
+    {
+      "path": "research/investments/surcharge-instruction-2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/inst-05-2025/he/IncomeTax_inst-05-2025.pdf",
+      "readScope": "PDF2 current additional2percent definition and explicit inclusion of102capital component read/rendered/visually checked; not full mixed-income/special-property/additional-tax review.",
+      "bytes": 236702,
+      "sha256": "f31aa82bcf2983ba0706cb8a007a77c24a30c8dea0e94040569c9af0f6d73e31"
+    },
+    {
+      "path": "research/work-relief/payroll-2026.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "readScope": "PDF10 annualpersonal-exertionrate table read/rendered/visually checked; PDF11 additional-tax threshold and3/2percent references read. No entire payroll-booklet audit.",
+      "bytes": 1380469,
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    }
+  ]
+}

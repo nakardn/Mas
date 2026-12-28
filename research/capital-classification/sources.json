@@ -1,0 +1,86 @@
+[
+  {
+    "file": "dist/legal/income-tax-ordinance-btl.pdf",
+    "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+    "readPages": [
+      89,
+      91
+    ],
+    "scope": "Actual asset exclusions and89(a)–(e). Comprehensive legal/regulatory/effective-date review remains pending.",
+    "bytes": 2823399,
+    "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/character-judgment5369-18.pdf",
+    "url": "https://www.gov.il/BlobFolder/legalinfo/law5369-18/he/LegalInformation_kesher_5369-18%20.pdf",
+    "readPages": [
+      16,
+      17
+    ],
+    "textReadPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "scope": "Official-hosted judgment: bounded reading of multifactor analysis and ordinary priority after character analysis; not a complete compensation-case survey. Re-fetch9Nov returned403; retained capture inspected.",
+    "bytes": 532554,
+    "sha256": "203914854b13975bce52375e2de7373f26ed403285fa46531be1844ec4caf03a",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/character-circular13-2004-mirror.pdf",
+    "url": "https://www.capitax.co.il/Attachments/132004.pdf",
+    "readPages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "printedDate": "2004-06-30",
+    "scope": "Original Authority circular reproduced by identified third-party mirror; official-hosted copy not established. Asset-specific securities classification, no mathematical score. Historical rates/105regime not current presets.",
+    "bytes": 49742,
+    "sha256": "cb3d26951c564cb83533df5af7eccaa416b2f6e448f8905609d2bf2f24cf7cfd",
+    "checked": "2026-11-09"
+  },
+  {
+    "file": "dist/legal/evidence/deposit-annual2025.pdf",
+    "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+    "readPages": [
+      48
+    ],
+    "scope": "2025return guide capital-gain reporting/components; not complete2026liability or operative deadline.",
+    "bytes": 4991233,
+    "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0",
+    "checked": "2026-11-09"
+  }
+]

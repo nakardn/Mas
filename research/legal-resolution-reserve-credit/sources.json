@@ -1,0 +1,16 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette3461",
+      "title": "Enacted Amendment 283 · Gazette 3461",
+      "url": "https://fs.knesset.gov.il/25/law/25_lsr_9914119.pdf",
+      "path": "research/currency-audit/amend283.pdf",
+      "readScope": "PDF 1–2, cover and printed page 26, clauses 1–4. Operative page visually checked.",
+      "capture": "Final Gazette PDF from the Knesset.",
+      "bytes": 75828,
+      "sha256": "4f9c8ba14a813e3579bccaee14e415e888f853ec563f180c99956322c43c56a7"
+    }
+  ],
+  "renderedProofs": []
+}

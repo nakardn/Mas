@@ -1,0 +1,11 @@
+{
+  "checked": "2026-11-23",
+  "sources": [
+    ["Ordinance Amendment 37, Gazette 958", "PDF 4, printed page 55, §21. The Gazette image confirms §220א covers a fine under its own Part or Part X with an income base and raises the base by the increase between the last published indices before tax-year end and before imposition. The render resolves erroneous automated extraction of Part X.", "https://fs.knesset.gov.il/9/law/9_lsr_208783.PDF#page=4"],
+    ["Income Tax Ordinance, National Insurance Institute consolidation", "PDF 158, §220א. The retained current consolidated text agrees on the referenced Parts, income base and the two publication triggers.", "https://www.btl.gov.il/Laws1/00_0103_000000.pdf#page=158"],
+    ["CBS release 404/2025", "PDF 1. On 15 December 2025 the November 2025 general index was published at 103.6 on the average-2024 base.", "https://www.cbs.gov.il/he/mediarelease/Madad/DocLib/2025/404/10_25_404e.pdf"],
+    ["CBS release 362/2026", "PDF 1. On 15 November 2026 the October 2026 general index was published at 105.2 on the same average-2024 base. Dividing 105.2 by 103.6 independently verifies the linked-series ratio used in the example.", "https://www.cbs.gov.il/he/mediarelease/Madad/DocLib/2026/362/10_26_362b.pdf"],
+    ["CBS price index data documentation", "The published API documentation identifies series 120010 and how to obtain linking factors and values on comparable bases. The worksheet reuses the locally retained release dates and linked values.", "https://www.cbs.gov.il/he/cbsNewBrand/Pages/%D7%9E%D7%93%D7%93%D7%99-%D7%9E%D7%97%D7%99%D7%A8%D7%99%D7%9D-%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA-API.aspx"]
+  ],
+  "limits": "One independently verified income base with its own tax-year end and date of imposition. The model compares ordinary calendar dates and asks for confirmed ordering when a release shares a date with the event. A CPI fall remains for legal review because §220א provides for increasing the base. The worksheet does not establish the fine category, multiplier, payable amount or consequences for other periods or civil charges."
+}

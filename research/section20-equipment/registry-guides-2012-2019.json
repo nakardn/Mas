@@ -1,0 +1,75 @@
+{
+  "checked": "2026-11-26",
+  "copies": [
+    {
+      "year": 2014,
+      "url": "https://www.prisha.co.il/UserFiles/File/pdf/daz2014.pdf",
+      "originalPath": "research/section20-equipment/guide-2014.pdf",
+      "bytes": 12477135,
+      "sha256": "94d0f9b1f12290d42df11ea722a262681cce0f08b5f7ff00d814d5450dd0f4b8",
+      "pdfPage": 63,
+      "printedPage": 62,
+      "observation": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2014."
+    },
+    {
+      "year": 2015,
+      "url": "https://www.prisha.co.il/UserFiles/File/pdf/daz2015.pdf",
+      "originalPath": "research/section20-equipment/guide-2015.pdf",
+      "bytes": 8475020,
+      "sha256": "952484f12a1f2050414e8a0cb894e49133757f3bf1899d4f0b69fb2fec30f30d",
+      "pdfPage": 60,
+      "printedPage": 62,
+      "observation": "The direct connection paragraph names 2015 and states a ₪2,400 ceiling. The software sentence labels the ₪6,000 figure as 2014."
+    },
+    {
+      "year": 2016,
+      "url": "https://www.prisha.co.il/UserFiles/File/pdf/daz2016.pdf",
+      "originalPath": "research/section20-equipment/guide-2016.pdf",
+      "bytes": 8600844,
+      "sha256": "2ac0d843f479004a50e8f79792ce9e9baa09f88f731a13bbe81f3eaa81a4242c",
+      "pdfPage": 62,
+      "printedPage": 62,
+      "observation": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2016."
+    },
+    {
+      "year": 2017,
+      "url": "https://www.haimasher.com/Media/Uploads/da_2017.pdf",
+      "originalPath": "research/section20-equipment/guide-2017.pdf",
+      "bytes": 8241320,
+      "sha256": "35b0857925d7d6a2b8aec842ffcf510640396e220bfb2170dc2faa0598dabd8e",
+      "pdfPage": 64,
+      "printedPage": 65,
+      "observation": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2017."
+    }
+  ],
+  "officialIndex": [
+    {
+      "year": 2012,
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_daz2012.pdf",
+      "reference": "Chapter D, initial deduction sub-item (b)",
+      "observation": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2012.",
+      "access": "Verified in indexed text from the Tax Authority publication. Direct retrieval did not yield the original page bytes."
+    },
+    {
+      "year": 2013,
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_daz2013.pdf",
+      "reference": "Chapter D, initial deduction sub-item (b)",
+      "observation": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2013.",
+      "access": "Verified in indexed text from the Tax Authority publication. Direct retrieval did not yield the original page bytes."
+    },
+    {
+      "year": 2018,
+      "url": "https://www.gov.il/files/taxes/KnowYourRights2018/files/basic-html/page138.html",
+      "reference": "Chapter D, page 138",
+      "observation": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2018.",
+      "access": "Verified in indexed text from the Tax Authority publication. Direct retrieval did not yield the original page bytes."
+    },
+    {
+      "year": 2019,
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da_2019.pdf",
+      "reference": "Chapter D, initial deduction sub-item (b)",
+      "observation": "The paragraph states ₪2,400 for a direct state connection and ₪6,000 for approved registry-data security software for tax year 2019.",
+      "access": "Verified in indexed text from the Tax Authority publication. Direct retrieval did not yield the original page bytes."
+    }
+  ]
+}

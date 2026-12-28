@@ -1,0 +1,49 @@
+# Annual salary and multiple payers: bounded primary-source review
+
+Checked 2026-11-06. This is research for the annual salary ledger, not a claim to implement every annual-return rule. Sources and captured-file SHA-256 values are in `research/annual-payroll/sources.json`.
+
+## Annual basis and multiple employers
+
+Section 6 imposes tax for each tax year on that year's taxable income. The 2025 Tax Authority annual guide identifies the reporting period as 1 January–31 December (PDF 8). Section 2(2) includes employment receipts in cash or kind, benefits, allowances, and taxable reimbursements. Section 121 applies the individual's annual personal-exertion bands; an extra employer does not create an extra annual band table. Consequently, the supported salary case aggregates the person's ordinary taxable employment income across sequential and concurrent employers before applying one annual table. This aggregation conclusion is an application of those provisions, not a quoted worked example.
+
+The 2026 payroll booklet, PDF 10, corroborates annual personal-exertion endpoints 84,120; 120,720; 228,000; 301,200; 560,280, with marginal rates 10%, 14%, 20%, 31%, 35%, 47%. PDF 11 states 3% additional tax above 721,560 of relevant annual taxable income, and distinguishes the additional 2% capital-source tax. A salary-only annual calculation must not apply the capital 2% to salary. Other income can change the overall additional-tax result; restrict the salary-only result accordingly. PDF 12 gives 242 monthly point value.
+
+## Form 106 is an annual source, not another income stream
+
+Captured and read all nine accessible PDF pages of the official Form 106, revised January 2026. It is a reflowed accessible version of a nominal two-page form. Page 1 marks actual work months and identifies the employer, employee and tax year. Its salary definition explicitly includes employment benefits even when later itemised: overtime, bonuses, 13th salary, one-off payments, recreation pay, car value, taxable employer fund contributions and employment-route equity benefit. Salary is field 158/172; the ordinary salary line excludes separately reported industrial shift income.
+
+Pages 1–3 repeatedly mark detailed employer contributions, reimbursements, overtime, car use and equity employment benefit as already included in salary 158/172. Do not add those detail rows again. Pages 6–7 identify income tax withheld, including additional tax, as field 042. Employee pension contributions appear separately (045/086); annual insured salary and employer contributions also have distinct fields. These are different legal quantities, not interchangeable cash-pay totals. Page 7 says eligible union dues and professional-liability premiums have already reduced the reported salary field: subtracting them again duplicates a deduction.
+
+For implementation: use either employer annual totals or the monthly components that reconcile to those totals for that payer and year. An annual certificate and its underlying monthly salary are two representations of the same income, not additive records. Require confirmation of whether a bonus/benefit is already included. A corrective certificate replaces the original record. These are data-integrity design inferences from the form, not additional statutory rules. Do not automatically map every salary-looking field to ordinary taxable wages: pension, severance, exempt payments, capital equity gains, shifted industrial income and previous-year amounts have separate fields and special treatment.
+
+## National Insurance payments and timing
+
+The 2025 guide, PDF 30 (printed 28), explicitly says reserve benefits missing from Form 106 belong in fields 194/196; reserve benefits included in Form 106 belong in salary 158/172. Attach annual National Insurance certificates. The same payment must appear once. Maternity allowance (distinct from birth grant), unemployment and work-injury benefits are taxable; the guide lists old-age/survivor pensions, disability/mobility allowances and specified one-off grants as exempt, reported in the exempt-income part.
+
+PDF 30 says employment backpay is normally taxed in the receipt year, with a separate request to the assessing officer for permitted allocation/spreading using Form 116ג. Do not automatically move a bonus or arrears to the earning month or spread years. The guide also permits a requested proportional cross-year attribution for maternity/reserve payments covering another tax year and requires returns for attributed years. Such cases need explicit approved/allocation treatment, not an automatic generic receipt ledger.
+
+**Actual official worked example (not invented):** maternity allowance of 84,000, with tax withheld 21,000, relates to 1 November 2024–13 February 2025: 105 days, of which 61 are in 2024 and 44 in 2025. Under the illustrated attribution, 2024 receives income 48,800 and withholding 12,200; 2025 receives income 35,200 and withholding 8,800. These are income/withholding allocation amounts, not final income-tax liabilities. The source does not supply a clean uneven-month salary/multiple-employer final-tax fixture in the pages reviewed. Label new salary arithmetic examples as constructed.
+
+## Employer contribution aggregation
+
+Guide PDF 31 (printed 29) says employer pension/advanced-training contribution ceilings relate to salaries and payments from all employers. Where excess contributions or disability-premium adjustments arise across payers, Form 134 may be required. The individual Form 106 contribution field is not sufficient evidence that combined employer contributions have been fully reconciled. Ordinary annual wage inputs should already include correctly assessed taxable excess; unresolved aggregate excess should block an unqualified final result or route to reconciliation. Do not invent a second automatic excess charge on top of an already taxed salary amount.
+
+## Credit points and calendar
+
+Section 33A defines the credit point as an annual offset; the structured consolidation annotates 2,904 for 2024–2027. The 2025 guide PDF 66 (printed 64) expressly states annual point value 2,904 and basic resident/commuting points 2 + 0.25, with the separate female half-point rule. Work months shown on Form 106 do not establish that annual point entitlement should be multiplied by months worked. In a supported full-year resident case, six months worked does not itself halve annual basic credit points.
+
+A 12-month entitlement calendar can represent independently established, legally monthly entitlements as annual point equivalents: sum monthly points / 12. It must include calendar months of entitlement, including zero-income months. It is not authority to prorate every annual credit by work months or by arrival/departure date. Child/year-of-age, graduate, discharge, immigration and other credits each require their own legal rule. Partial residence is not resolved by the sources in this bounded review and should remain excluded unless independently supported.
+
+**Section 41 warning:** read the entire provision and visually checked official PDF 45. It addresses a non-registered spouse married during only part of the year: 1/12 specified unmarried-period points times unmarried months, and 1/12 section 66 points times married months. It is not a general partial-residence rule and not a months-worked rule. Guide PDF 67 also explicitly refers part-year marriage to section 41. Marriage/status transitions should remain outside a simple universal monthly point input unless the correct spouse/assessment rules are represented.
+
+## Withholding versus liability
+
+Read operative sections 164, 165 and 166 and visually checked official PDF 142–143. Section 164 imposes payment-stage withholding under prescribed methods/rates. Section 165 credits withheld amounts against the recipient's assessment in the year withheld or following year at the assessing officer's election; controlling-shareholder remittance conditions qualify that rule. Section 166 addresses remittance/reporting, including employer 126 and nonwage 856 annual reports. Its statutory electronic annual-report date is 30 April, subject to current filing instructions/extensions; it is not the Form 106 employee-delivery deadline.
+
+For an ordinary employee annual illustration, compare estimated annual liability with documented withholding once across all payers; describe positive/negative differences as estimated balance/refund, not an already assessed refund or payment instruction. Outstanding corrections, allocations, tax coordination or credit allocation across years can affect the result. Controlling-shareholder remittance disputes are outside the simple supported case.
+
+## Read scope and limitations
+
+Read the relevant structured law text for 2 opening and full 2(2), 6, 33A, 41, 121, and operative 164/165/166; structured law text is an unofficial transcription and annotations are not themselves legislation. Read and visually checked actual official-hosted PDF 45 (41), 142–143 (164–166), guide PDF 30–31 and accessible Form 106 PDF 1. Read Form 106 PDF 1–9 in full via extracted text, including revision marker on PDF 5. Read payroll 2026 PDF 10–12 in full via extracted text; PDF 1 identifies April 2026 revision. Read annual guide PDF 66 in full and bounded relevant excerpts on PDF 8 and 67. No claim of a complete manual/guide audit.
+
+The canonical English Form 106 service page returned HTTP 403 during this review. The indexed official service states employer-issued annual salary/withholding certificate and delivery by 31 March following the tax year, but its full page body was not accessible. The legacy manual PDF `/he/IncomeTax_106.pdf` returned an official not-found page. Neither is represented as a captured/read source. The accessible official PDF was captured successfully and is independently sufficient for the field and duplication findings above.

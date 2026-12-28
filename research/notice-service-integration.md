@@ -1,0 +1,13 @@
+# Notice signatures, actual delivery and alleged document defects
+
+Checked2026-11-09. All comprehensive legal/regulatory/effective-date reviews remain pending.
+
+Three preparation routes cover237signature/issuer/appearance-demand evidence,238actual dispatch/address/recipient and event timeline, and159substance/person/notice-service conditions for alleged errors. Official address/representation finder adds140service guidance and preserves113distinct form/service cards. No authenticity, signer authority, validity, lawful service, deemed-service date, response/appeal deadline, assessment cancellation, tax/refund or submission is determined.
+
+Actual law PDF140and161were visually inspected. Official Tax Authority-hosted District Court15217-12-20judgment actualPDF16–20read visually; bounded actual discrepancy/representative-delivery analysis only, not all48pages/current appellate history. Actual current instruction3/2026PDF16read visually; cover extracted3Feb2026concerns2024return processing. Selected5.2/5.3address discussion distinguishes individual Population Authority postal/residential records from business/corporate updates. Current official online address service directly read; Form140service indexed/direct403. Sources and exact hashes:notice-service/sources.json.
+
+16meaningful new tests; full suite1667passing. Source paths/hashes, strict context/events/dates, ordinary versus appearance-demand signature, contrary evidence, registered dispatch/address proof, domestic versus overseas wording, actual refusal versus unclaimed, representative/digital/hand separation, original event order versus sorted timeline, unresolved evidence,159conditions, safe CSV and finder coverage verified.
+
+Browser: actual synthetic registered-post/Israel/representative evidence with input-order opened8Nov, dispatched1Nov, unclaimed3Nov displays chronology1/3/8without choosing a service date or converting unclaimed to refusal. CSV download succeeded.320px viewport has305px document and223px result/scroll width. Appearance demand with officer-name form retains specific authorisation review. Actual amount-discrepancy branch preserves proper-service conditions. Finder shows140and2279A. Twelve-row cap works; removal/replacement numbering was corrected and verified1/2/3. Source, input changes and row changes clear result/scope. Desktop/mobile screenshots retained in visualization root.
+
+134limited/343workflow/104reading-only;68readingpaths;240destinations:116calculation/113preparation/11forms;238provision-linkedroutes. Manual initial workflow gaps remain5; all legal/full implementation claims remain open. Raw ordinance unchanged.

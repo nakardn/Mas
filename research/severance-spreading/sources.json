@@ -1,0 +1,74 @@
+{
+  "checked": "2026-11-25",
+  "comprehensiveLegalReview": false,
+  "sources": [
+    {
+      "id": "form116c",
+      "path": "research/severance-spreading/form116c.pdf",
+      "url": "https://www.gov.il/BlobFolder/service/itc-request-spread-income-over-number-years/he/Service_Pages_Income_tax_itc116c.pdf",
+      "checked": "2026-11-07",
+      "bytes": 458713,
+      "sha256": "533b183d1cc7ea67f9525dc3e8e29e2f68a80d41718cdafce38c544cf460a76e",
+      "readScope": "Both pages actually read from text and rendered page proofs; printed revision12.2023, reserve-benefit wording later; no exhaustive current-law certificate.",
+      "proofs": [
+        {
+          "path": "research/severance-spreading/form116c-01.png",
+          "page": 1,
+          "sha256": "0430e3c46789b92847ca777238ef4d7e31abec9e03848d69d753ca7b4e259938"
+        },
+        {
+          "path": "research/severance-spreading/form116c-02.png",
+          "page": 2,
+          "sha256": "4d082d449374dfad95a7e06e42e56c15db01197dc617578fc418b8753691ca7d"
+        }
+      ]
+    },
+    {
+      "id": "circular2-2022",
+      "path": "research/severance-spreading/circular2-2022.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/professional-directives-02-2022/he/IncomeTax_IncomeTax_professional-directives-02-2022.pdf",
+      "checked": "2026-11-25",
+      "bytes": 1739414,
+      "sha256": "ae1b741e6e73512a57c3541d1e70e6e6245262aa8d4decc63d647cb4599370c3",
+      "readScope": "PDF 1 and 4–6 previously read and rendered. PDF 2–3, 5 and 18 revisited on 25 November for backward spreading, filing and the exact-six conflict within the circular. The retained cover includes the 7 April 2024 update.",
+      "proofs": [
+        {
+          "path": "research/severance-spreading/circular-01.png",
+          "page": 1,
+          "sha256": "9f78465b4faff965c38f696905ed6adf6789b2c136ceb3f9754aaadbeac695bc"
+        },
+        {
+          "path": "research/severance-spreading/circular-04.png",
+          "page": 4,
+          "sha256": "95fad4f9b73219d48cc7c6557dfd832302c15096964305cf8a0862f7827170ac"
+        },
+        {
+          "path": "research/severance-spreading/circular-05.png",
+          "page": 5,
+          "sha256": "81bd3e6d82342e2c01b40d5ed8db1c4a91f5cd4a894b3cc1da3b95fb8d774e4a"
+        },
+        {
+          "path": "research/severance-spreading/circular-06.png",
+          "page": 6,
+          "sha256": "47fbb8049199324683c05f6c11048a8f1d937298e05eec09cf459000be4aa02e"
+        }
+      ]
+    },
+    {
+      "id": "ordinance",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "checked": "2026-11-07",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Retained source reused; actualPDF15 section8(c)(3) read/rendered; full amendment and regulations reconciliation pending.",
+      "proofs": [
+        {
+          "path": "research/severance-spreading/law-015.png",
+          "page": 15,
+          "sha256": "6cc6bd12b025ebb264aaf3d0575f18fd30821109c0f99cb45c6bca0cb7637f7b"
+        }
+      ]
+    }
+  ]
+}

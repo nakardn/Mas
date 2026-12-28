@@ -1,0 +1,30 @@
+.header-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.language-picker{display:flex;align-items:center;gap:6px;font-size:12px;margin:0;color:var(--green)}
+.language-picker select{width:auto;min-height:38px;padding:6px 26px 6px 9px;font-size:12px;background:transparent;border-radius:20px}
+.language-picker>span{float:none;color:inherit}
+html[lang=he] body{font-family:Arial,'Noto Sans Hebrew',sans-serif;line-height:1.75}
+html[lang=he] :is(h1,h2,h3,h4,.brand,.net-value,.raise-result,.balance){font-family:Arial,'Noto Sans Hebrew',sans-serif;letter-spacing:normal}
+html[lang=he] :is(.eyebrow,.step-label,.brand-caption){letter-spacing:normal}
+html[dir=rtl] :is(.text-button,th){text-align:start}
+html[dir=rtl] label>span{float:left}
+html[dir=rtl] label.language-picker>span{float:none}
+html[dir=rtl] select{padding-left:30px;padding-right:12px}
+html[dir=rtl] .brand-caption{margin-left:0;margin-right:7px}
+html[dir=rtl] h1 em{margin-left:0;margin-right:12px}
+html[dir=rtl] .intro-aside{margin-right:0;margin-left:15px}
+html[dir=rtl] .guide-trigger span{margin-left:0;margin-right:10px}
+html[dir=rtl] .task-tabs b{margin-left:0;margin-right:auto}
+html[dir=rtl] .result-metrics div+div{border-left:0;border-right:1px solid var(--line);padding-left:0;padding-right:22px}
+html[dir=rtl] .allocation-row .hebrew{display:none}
+html[lang=he] .form-card .he-name{display:none}
+html[dir=rtl] :is(.bracket-amount,.allocation-row small){text-align:end}
+html[dir=rtl] .bracket-fill{inset:0 0 0 auto}
+html[dir=rtl] .bracket-track span{padding-left:0;padding-right:8px}
+html[dir=rtl] :is(input[type=number],input[type=range],.net-value,.raise-result,.balance,.allocation-row strong,.allocation-row small,.bracket-rate,.bracket-amount,.result-metrics strong,.range-labels){direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] input[type=number]{text-align:right}
+html[dir=rtl] .range-labels{flex-direction:row-reverse}
+html[dir=rtl] :is(.law-text,[lang=en],[dir=ltr]){unicode-bidi:isolate}
+@media(min-width:1101px){header{gap:18px}nav{gap:18px}}
+@media(max-width:1100px){header{flex-wrap:wrap}.header-actions{margin-inline-start:auto}header nav{order:3;flex-basis:100%;justify-content:center;flex-wrap:wrap}}
+@media(max-width:600px){header{gap:12px;padding:18px 20px}.header-actions{gap:8px}.header-actions .guide-trigger{display:none}.language-picker select{min-height:44px}header nav{justify-content:flex-start;gap:10px 18px}html[dir=rtl] h1 em{margin-right:0}html[lang=he] h1{font-size:42px;line-height:1.2}.intro-aside{display:none}}
+@media print{.header-actions{display:none!important}}

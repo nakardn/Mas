@@ -1,0 +1,62 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "title": "Income Tax Ordinance · official-hosted retained consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815",
+      "readScope": "Actual PDF163–164 freshly rendered and visually read for all four schedules, all opening definitions and all twelve Second Schedule paragraphs. Separate locality transition annex excluded from this completed comparison.",
+      "capture": "Previously retained original reused unchanged; live official URL opened7November2026. No fresh capture or complete governing-law certification claimed."
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd",
+      "readScope": "All four captured schedule bodies and headings read in full; per-entry text/HTML hashes identify compared boundaries.",
+      "capture": "Previously retained snapshot reused unchanged."
+    },
+    {
+      "id": "amendment147",
+      "title": "Final Amendment147 · selected schedule renaming/insertion and transitions",
+      "path": "research/schedules/amendment147-2005.pdf",
+      "url": "https://www.gov.il/BlobFolder/reports/multi-annual-tax-plan-committee-report-2005/he/Publications_CommitteesReports_multi-annual-tax-plan-committee-report-2005_taxesplanlow147.pdf",
+      "bytes": 361878,
+      "sha256": "9f668be84bb82f9a7afbf67ef669fc146d68627c493de6375e3a48424b6146db",
+      "readScope": "Actual PDF43,55,56 freshly rendered and visually inspected: sections59/62,80(a),80(d). Other clauses on those pages are context, not a completed review of the62-page enactment.",
+      "capture": "Retained original from6November reused unchanged; exact official government URL rediscovered and opened7November."
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-schedules/law-163.png",
+      "bytes": 246352,
+      "sha256": "1e4943d7a3effe95de86d3ad0cf89ef7cae0fc6d8037babb5bf5a02a9be0b29a"
+    },
+    {
+      "path": "research/legal-review-schedules/law-164.png",
+      "bytes": 337667,
+      "sha256": "c6eca669156311b2fe5f4487a0785c2579f78b31e7f1bccc6802918c3d1751cc"
+    },
+    {
+      "path": "research/legal-review-schedules/amendment147-43.png",
+      "bytes": 174883,
+      "sha256": "20d44dfa039c9006ad949a06d924bc2b7b3e7eed94e94267855ccbc85dea3613"
+    },
+    {
+      "path": "research/legal-review-schedules/amendment147-55.png",
+      "bytes": 218244,
+      "sha256": "885ddbbc0b5603bc34c40fd589e7285200f903d53e2532736d4f20f77aa9969d"
+    },
+    {
+      "path": "research/legal-review-schedules/amendment147-56.png",
+      "bytes": 200866,
+      "sha256": "4179a0bb348ed78f5e0b7de535e4cbb12c24b94a2222a50c9fb992d676743dd7"
+    }
+  ]
+}

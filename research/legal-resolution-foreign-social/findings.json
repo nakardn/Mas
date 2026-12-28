@@ -1,0 +1,101 @@
+{
+  "checked": "2026-11-12",
+  "scope": "The two named orders and their statutory preservation. The actual residence, award, foreign law, treaty and reporting treatment remain case-specific.",
+  "findings": [
+    {
+      "id": "סעיף_14ב",
+      "number": "14ב",
+      "capturedTextSha256": "e0787209314904bce3fd6d37dec977c6bf8fc20ff9f967511a33e5f94d30269a",
+      "snapshotHtmlSha256": "9f84403fb72c41805e132c536bd8297d7a59b53b5477335da702e1e6b4a9bda1",
+      "question": "What do the two orders preserved under section 14ב cover?",
+      "result": "supported",
+      "conclusion": "The 1976 order exempts defined foreign social insurance received in Israel by an Israeli resident. The 2001 order exempts defined French government compensation received in Israel by an Israeli resident under the French decision of 13 July 2000 for orphans whose parents were murdered in the Holocaust. Both distinguish foreign domestic law from treaty-based non-taxation. Section 45(a) of the 2002 act preserves both under §14ב until changed under that section.",
+      "basis": [
+        {
+          "sourceId": "gazette3631",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "reference": "1976 order §§1–3, printed 490",
+          "finding": "Requires receipt in Israel from a foreign state authority and no tax under the paying country’s law. Excludes receipts untaxed under a treaty that assigns taxation exclusively to the country of residence. Commences 1 April 1975."
+        },
+        {
+          "sourceId": "gazette6108",
+          "pdfPages": [
+            1,
+            3,
+            4
+          ],
+          "reference": "2001 order §§1–3, printed 837–838",
+          "finding": "Defines the covered compensation and French domestic-law/treaty condition. Applies to compensation received on or after 13 July 2000."
+        },
+        {
+          "sourceId": "gazette1881",
+          "pdfPages": [
+            4,
+            22
+          ],
+          "reference": "2002 act §§6(b), 44(a), 45(a), printed 129 and 147",
+          "finding": "Adds §14ב and carries forward both orders originally made under former §14."
+        }
+      ],
+      "temporalLimits": [
+        "The orders’ application dates precede their respective publication dates. The 2002 act preserves the orders and changes their statutory basis."
+      ],
+      "remaining": [
+        "Verify foreign-law treatment, treaty version and article, programme and year-specific reporting. The Tax Authority’s 2025 guide describes foreign social insurance and uses the former §14 label in its summary table."
+      ],
+      "sources": [
+        "gazette3631",
+        "gazette6108",
+        "gazette1881"
+      ]
+    },
+    {
+      "id": "סעיף_14ב",
+      "number": "14ב",
+      "capturedTextSha256": "e0787209314904bce3fd6d37dec977c6bf8fc20ff9f967511a33e5f94d30269a",
+      "snapshotHtmlSha256": "9f84403fb72c41805e132c536bd8297d7a59b53b5477335da702e1e6b4a9bda1",
+      "question": "Does the secondary reference to 1992 printed page 1210 establish an amendment to the social insurance order?",
+      "result": "not-established",
+      "conclusion": "The cited page is in Gazette 5454. It contains depreciation, seafarer deduction and food-business licensing rules. That page does not identify an amendment to this social insurance order.",
+      "basis": [
+        {
+          "sourceId": "gazette5454",
+          "pdfPages": [
+            1,
+            6
+          ],
+          "reference": "Gazette 5454, printed 1210",
+          "finding": "The exact cited page contains three unrelated instruments."
+        }
+      ],
+      "temporalLimits": [],
+      "remaining": [
+        "A correct reference or another Gazette instrument would be needed to establish a later change."
+      ],
+      "sources": [
+        "gazette5454"
+      ]
+    },
+    {
+      "id": "סעיף_14ב",
+      "number": "14ב",
+      "checked": "2026-11-20",
+      "capturedTextSha256": "e0787209314904bce3fd6d37dec977c6bf8fc20ff9f967511a33e5f94d30269a",
+      "snapshotHtmlSha256": "9f84403fb72c41805e132c536bd8297d7a59b53b5477335da702e1e6b4a9bda1",
+      "question": "Where does the 2025 annual guide place receipts exempt under the foreign social insurance order?",
+      "result": "supported",
+      "conclusion": "For the 2025 Form 1301, the Tax Authority discusses qualifying foreign social insurance under Part J item 45, other exempt income. Item 46, field 209, totals Part J items 41–45. The guide’s Chapter F table uses the former §14 label. Section 45(a) of the 2002 amendment carried the order forward under §14ב.",
+      "basis": [
+        {"sourceId": "guide2025", "pdfPages": [53, 55, 91], "reference": "2025 guide Chapter D item 45(i), footnote 92, and Chapter F table", "finding": "Printed pages 51 and 53 identify the field and describe the exemption, citing the 1976 order. The summary table on printed page 89 retains the former section label."},
+        {"sourceId": "form2025", "pdfPages": [3], "reference": "2025 Form 1301 Part J, items 45–46", "finding": "Item 45 asks for details of other sources. Item 46, field 209, is the combined exempt and non-taxable income amount."},
+        {"sourceId": "gazette1881", "pdfPages": [22], "reference": "2002 amendment §45(a), printed page 147", "finding": "The original order remains in force and is treated as if issued under new §14ב."}
+      ],
+      "temporalLimits": ["The form reference is for tax year 2025."],
+      "remaining": ["Confirm the particular award and domestic-law or treaty treatment, whether a return is required, the amount to report and any instructions for the actual year."],
+      "sources": ["guide2025", "form2025", "gazette1881"]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "readScope": "Complete part12operative text on actualPDF123–135freshly rendered and visually inspected;PDF136boundarycontext. Every target captured text was read; derived extraction only locator.",
+      "capture": "Unchanged retained original reused; no fresh governing-law certification.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "readScope": "All38target entries read in full,with separate entry text/HTML hashes. Whole-file hash identifies copy,not review scope.",
+      "capture": "Unchanged retained snapshot reused.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "amendment272",
+      "title": "Final Amendment272 · selected return/controller,newcomer and wealth-report clauses",
+      "path": "research/legal-review-exemptions/amendment272.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law272/he/LegalInformation_kesher_%D7%A1%D7%A4%D7%A8%20%D7%94%D7%97%D7%95%D7%A7%D7%99%D7%9D-3205.pdf",
+      "readScope": "ActualPDF2–4freshly rendered and visually inspected,particularly sections4–7and12. Other sections context,not full later chain.",
+      "capture": "Original captured6November2026reused unchanged for7Novembercomparison.",
+      "bytes": 216567,
+      "sha256": "66380f3fa933a6e726a0bc9400a3db7dafe28e01bc988ab8053c0e6d7967d80a"
+    },
+    {
+      "id": "amendment274",
+      "title": "Final PrivacyAmendment13 · tax Amendment274and selected commencement",
+      "path": "research/legal-review-returns/gazette3287-privacy.pdf",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law3287.pdf",
+      "readScope": "ActualPDF62section42andPDF67section74freshly rendered/visually read;selected four141Achanges and general commencement only,not complete68pageact.",
+      "capture": "Fresh direct official-government binary download7November2026succeeded. Web-reader govopen403;Knesset official counterpart25_lsr_4810658.pdfopened successfully.",
+      "bytes": 2655124,
+      "sha256": "5cdc0cb705020b5238462bc6e32847b17553666915809eea036e2d68b1e2e975"
+    },
+    {
+      "id": "capital-statement-order2026",
+      "title": "Final Gazette12523order · primary-publication scan on identified mirror",
+      "path": "research/legal-review-returns/capital-statement-order2026-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/06092026.pdf",
+      "readScope": "Whole single-page actualGazette2616order read and visually inspected:individual wealth-report135(1)(a1)commences1January2027. Signed3September,published6September2026.",
+      "capture": "Fresh7Novembercapturefrom identified Capitax archive mirror;NOT government-host download. Primary-publication scan,not third-party article paraphrase.",
+      "bytes": 24764,
+      "sha256": "e8714bc40ff235c91ee8a6f65f79175ba1848a081afce6d8911adb6aac02e7c7"
+    },
+    {
+      "id": "capital-statement-rules2026",
+      "title": "Final Gazette12479rules · primary-publication scan on identified mirror",
+      "path": "research/legal-review-returns/capital-statement-rules2026-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/19072026.pdf",
+      "readScope": "Both actual pages2440–2441rules1–7read/visually inspected:scope,identity,representative certificate,transmission,infected-file rejection,correctness/signature,receipt and completion,application.",
+      "capture": "Fresh7Novembercapturefrom identified Capitax archive mirror;NOT government-host download. Publication19July2026,signature13July.",
+      "bytes": 27876,
+      "sha256": "92ec283cc932bcfd677a2ed046d564d3201eb64575f95713a6d69422583b78ad"
+    },
+    {
+      "id": "capital-statement-guidance2026",
+      "title": "Tax Authority7September2026notice · official-origin document on identified mirror",
+      "path": "research/legal-review-returns/capital-statement-guidance2026-mirror.pdf",
+      "url": "https://www.capitax.co.il/Attachments/07092026.pdf",
+      "readScope": "Whole one-page signed notice read/visually inspected:before2027threechannels;from1January2027full digitalonly,not scanned-inquiry/physical.",
+      "capture": "Fresh7Novembercapturefrom identified Capitax archive mirror,NOT government-host download. Exact government presspage https://www.gov.il/he/pages/sa080926-2returned403.",
+      "bytes": 126656,
+      "sha256": "7c252c88a42f0a2478df8a4bede32e427e097bd229ceed9bb929fdae8e20ed51"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-returns/amendment272-2.png",
+      "bytes": 173521,
+      "sha256": "5dab7a4a0e56f551e53da45fbe84a900324f48a4fe269c741602715a041c280b"
+    },
+    {
+      "path": "research/legal-review-returns/amendment272-3.png",
+      "bytes": 190593,
+      "sha256": "bbd76be3d7094a2193945436e8227b49a467d15e7cffecc0fbdec6880e80d223"
+    },
+    {
+      "path": "research/legal-review-returns/amendment272-4.png",
+      "bytes": 118832,
+      "sha256": "bfcc9dcb99c49dfa0bb444a414c5a7cc27ea07d764405be80d754cd6fa118a9c"
+    },
+    {
+      "path": "research/legal-review-returns/guidance-1.png",
+      "bytes": 187300,
+      "sha256": "b5b475a506a29b00dd5914b2d30589989766f53961dedc82fe0708026210e6f6"
+    },
+    {
+      "path": "research/legal-review-returns/law-123.png",
+      "bytes": 258570,
+      "sha256": "bcea595190aa3b39225513c35f10412f4886ef55e9f95e2d1d7cafce9956d8fb"
+    },
+    {
+      "path": "research/legal-review-returns/law-124.png",
+      "bytes": 358724,
+      "sha256": "0cdcd3375ab537f1f28fe6e656a42b6e65e974cacad7c02108d41800533230b2"
+    },
+    {
+      "path": "research/legal-review-returns/law-125.png",
+      "bytes": 344749,
+      "sha256": "2058bb16b760d4843e7580f998d3a2c6c5a0b674185f585321d1498410b950e4"
+    },
+    {
+      "path": "research/legal-review-returns/law-126.png",
+      "bytes": 319715,
+      "sha256": "5e930cf928697aa623588e6ccbaddf94633e6966f5b8d600c9f61a68f541b97a"
+    },
+    {
+      "path": "research/legal-review-returns/law-127.png",
+      "bytes": 262725,
+      "sha256": "5d22e60ffed07052fdfbc8bc8058357f4900a55a2365b1904277fef505a5cf48"
+    },
+    {
+      "path": "research/legal-review-returns/law-128.png",
+      "bytes": 298758,
+      "sha256": "f208d3c61c0cb007cb80230701d8b25ea64e6051f30bf3085c0ca6b8be101aa2"
+    },
+    {
+      "path": "research/legal-review-returns/law-129.png",
+      "bytes": 282337,
+      "sha256": "2d91e9e77268a08758451f7713500d2cc239a218a6ee00946cd9aeccfa8efb47"
+    },
+    {
+      "path": "research/legal-review-returns/law-130.png",
+      "bytes": 319246,
+      "sha256": "847fde29cd25b8f2f6cf4617620a48e5b4db95d607bf393f9103b896d83fb973"
+    },
+    {
+      "path": "research/legal-review-returns/law-131.png",
+      "bytes": 318424,
+      "sha256": "ae242894e4fd13314bc0ee7ef2b80f9dfc3f47663e4a6c33b065bb77943e1e1e"
+    },
+    {
+      "path": "research/legal-review-returns/law-132.png",
+      "bytes": 288373,
+      "sha256": "cf25fd8166e2f10297320f86813bec8000ed74207b291497af14a885115a2b25"
+    },
+    {
+      "path": "research/legal-review-returns/law-133.png",
+      "bytes": 329944,
+      "sha256": "a3da59761017f651e4e217bec59757400b8dceaf355d2e3d83eff69d6cc32991"
+    },
+    {
+      "path": "research/legal-review-returns/law-134.png",
+      "bytes": 346752,
+      "sha256": "ef0bb63e4c4dafb7083497df8cf6109bca0a6fa187442e685098d693a56dee4d"
+    },
+    {
+      "path": "research/legal-review-returns/law-135.png",
+      "bytes": 289630,
+      "sha256": "fda04bb87d867e2f34bba612cc3cd4c7a7006c439e30bc87e2bc4b213f93f619"
+    },
+    {
+      "path": "research/legal-review-returns/law-136.png",
+      "bytes": 308848,
+      "sha256": "0aec2a2c927da9a0873dc9edb76dc31b40713c106f27c6b53cf928478ca63ba4"
+    },
+    {
+      "path": "research/legal-review-returns/order-1.png",
+      "bytes": 77195,
+      "sha256": "6b6b737d6e2624b237a7d3db094b5925b8fc4db2ef0617ec1f31d5e1e9e82f8c"
+    },
+    {
+      "path": "research/legal-review-returns/privacy-62.png",
+      "bytes": 215293,
+      "sha256": "d09dccad44e93c8d4a008f1ce3eae47bf4982462a42ae30cf75efb839bbf9ec9"
+    },
+    {
+      "path": "research/legal-review-returns/privacy-67.png",
+      "bytes": 194469,
+      "sha256": "dd51b9d0ef775f4f5b10afc8c5c3b0cbae30e429c334e32212b8af1823a66d23"
+    },
+    {
+      "path": "research/legal-review-returns/rules-1.png",
+      "bytes": 185246,
+      "sha256": "4513d4b45513b94407e475d98fe89b1a4feb968aa87b2c08f7e774db9e0a9558"
+    },
+    {
+      "path": "research/legal-review-returns/rules-2.png",
+      "bytes": 95901,
+      "sha256": "474080e8c1a4b188cdf8fe5efcfe989cef9ab693f086e6f72e1ac150503ec2f7"
+    }
+  ]
+}

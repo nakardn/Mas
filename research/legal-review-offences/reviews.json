@@ -1,0 +1,961 @@
+{
+  "checked": "2026-11-06",
+  "scope": "Dedicated manual comparison of all23navigation-part15entries, statutoryHebrewחלקי״א:עונשין;59 named clause checkpoints, not comprehensive current-law certification.",
+  "reviews": [
+    {
+      "number": "215",
+      "id": "סעיף_215",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The entire residual offence and its imprisonment/fine alternatives agree across the compared captures.",
+      "pdfPages": [
+        156,
+        157
+      ],
+      "checks": [
+        {
+          "clause": "215",
+          "finding": "Offence under the Ordinance or its regulations; only where no other express punishment is provided; one-year imprisonment or Penal Law61(a)(2) fine or both. The1977Act designation and part-level short name continue ontoPDF157.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "b676dfd89d24e27362c5722e15a6386542aa53050b91d46d5eecbcf2c198509b",
+      "snapshotHtmlSha256": "a4f7060e8df6ca8beb9c659e2b5d4fbdffbfcd27189015a3d539c8a6da0256d1",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "215א",
+      "id": "סעיף_215א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both notification offences agree, including the additional failure to file the first required annual return.",
+      "pdfPages": [
+        157
+      ],
+      "checks": [
+        {
+          "clause": "215A(a)",
+          "finding": "Opening a business/profession requires both untimely notification and untimely first annual return; three-year imprisonment or61(a)(3)fine with1.5times the tax liability.",
+          "result": "aligned"
+        },
+        {
+          "clause": "215A(b)",
+          "finding": "Additional location/relocation has the same conjunction with first-return failure; eighteen-month imprisonment or61(a)(3)fine with1.5times tax liability.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "100cb9afd2ad908e15167c7b24700318b19c95c8bc6d26a6a3aa4a081bcb2bef",
+      "snapshotHtmlSha256": "5c569f4d57dc3874885f50506ab505be996e68852dc18658a6cd46f891294427",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "215ב",
+      "id": "סעיף_215ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The complete shelf-planning-notice offence and its precise cross-reference agree.",
+      "pdfPages": [
+        157
+      ],
+      "checks": [
+        {
+          "clause": "215B",
+          "finding": "Failure to notify shelf planning under131D(f); one-year imprisonment or61(a)(2)fine. The captured prohibition is not an automatic conclusion that every opinion or position is shelf planning.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "ec0c401377b4fb854c6205e1d67cad8b7b5f17b6b6cca9d7c981d51b0860afce",
+      "snapshotHtmlSha256": "1541df801f68fb5699066c20ce80a447f8adabaaa249893992aee9a84cd9c3b5",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "216",
+      "id": "סעיף_216",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The opening condition and every listed offence agree in operative scope. The receipt-recording paragraph contains a recorded literal spelling difference.",
+      "pdfPages": [
+        157
+      ],
+      "checks": [
+        {
+          "clause": "216 opening",
+          "finding": "Without sufficient reason; listed offence; one-year imprisonment or61(a)(2)fine or both.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(1)",
+          "finding": "Failure to comply with a requirement included in an Ordinance notice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(2)",
+          "finding": "Failure to attend when required by notice, or attendance without answering a lawfully asked question.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(3)",
+          "finding": "Refusal to receive an Ordinance notice.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(4)",
+          "finding": "Failure to file in time under132 or133.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(4A)",
+          "finding": "Failure to file the online withholding-agent or employer report in time under166.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(5)",
+          "finding": "Books not kept according to Director instructions under130(a).",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(6)",
+          "finding": "Destruction or concealment of documents relevant to assessment.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(7), recording rule",
+          "finding": "The listed till/receipt/invoice/daily-receipts/other-document methods and130instruction requirement agree; failure to record a required receipt is the relevant conduct.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216(7), employee/agent and defence",
+          "finding": "Employee or nonemployee agent is liable; taxpayer is also liable unless lack of knowledge AND all reasonable preventive measures are proved. Literal source word differs as recorded; no effect is inferred.",
+          "result": "difference"
+        },
+        {
+          "clause": "216(8)",
+          "finding": "Undisclosed reportable transaction under131(g), with express131(a)(5D),131(b1)or131(g)references retained.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "216(7): reading copy has שהעברה; the rendered referencePDF157 has שהעבירה. This literal spelling difference is preserved without deciding material effect or silently correcting either source."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "34dca6d0b58e054cc28449a1823414bab68ae1d2e8aba9130554dd648b4cd22d",
+      "snapshotHtmlSha256": "072860dc312bba459308309da8174ddaee35c001b9fe4dda25bb34d3272e68ed",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "216א",
+      "id": "סעיף_216א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both assault/interference paragraphs and their different fault and penalty formulations agree.",
+      "pdfPages": [
+        157
+      ],
+      "checks": [
+        {
+          "clause": "216A(a)",
+          "finding": "Assault on a person executing/employed in execution of the Ordinance, with obstructive intent or attacker armed with firearm/other weapon; five-year imprisonment or61(a)(4)fine.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216A(b)",
+          "finding": "Act intended to interfere with lawful performance or obstruct the person; three-year imprisonment or61(a)(3)fine.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "361f56b47cd6945cf9d27dc56696bd3c9d3fc48cfd06ac4a197b9a55fdd70042",
+      "snapshotHtmlSha256": "eb2289e64353edff4ca8d0256311cde298ed56ae0e7b794f6d026d7246bae02f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "216ב",
+      "id": "סעיף_216ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both asset-transfer offences agree, including the retained-control test and the company-distribution fine ceiling.",
+      "pdfPages": [
+        157
+      ],
+      "checks": [
+        {
+          "clause": "216B(a)",
+          "finding": "Transfer without transferring control, intent to prevent collection, specified earlier/current/multiyear income periods and the responsible corporate transfer actor; two-year imprisonment or61(a)(3)fine.",
+          "result": "aligned"
+        },
+        {
+          "clause": "216B(b)",
+          "finding": "Distribution of company assets to members with collection-prevention intent and specified periods; two-year imprisonment or61(a)(3)fine, with fine not exceeding the debt.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "8e900de5dc6d5cbe8e1f1f8ec8154e5b574591994decaaf2e98111d673b7917a",
+      "snapshotHtmlSha256": "ee38306f8414c3bd903742da0edc67ce6822048796c60230bffc1b0c55cd7021",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "216ג",
+      "id": "סעיף_216ג",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The entire unlawful-representation offence agrees with the reference paragraph.",
+      "pdfPages": [
+        157
+      ],
+      "checks": [
+        {
+          "clause": "216C",
+          "finding": "Violation of236; one-year imprisonment or61(a)(4)fine under the named Penal Law1977, or both. The actual permitted-representation conditions require their own236review.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f6818cc6ca433addce28f7342349c363d159c52aa05cf1a75f317bf9ac6a31d3",
+      "snapshotHtmlSha256": "d2e50be8be313816439c4a5e25d9646ba0470afdef37a187474073c0ac1e1f66",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "217",
+      "id": "סעיף_217",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The inaccurate-return/information offence, reasonable-justification language and burden sentence agree in operative content.",
+      "pdfPages": [
+        157
+      ],
+      "checks": [
+        {
+          "clause": "217 conduct and sanctions",
+          "finding": "Without reasonable justification: omitted/understated reportable income or incorrect information affecting personal/other/partnership tax; two-year imprisonment or61(a)(3)fine plus the actual/potential income shortfall, or both.",
+          "result": "aligned"
+        },
+        {
+          "clause": "217 burden",
+          "finding": "The person asserting reasonable justification bears its proof. It is not the distinct intentional-evasion requirement of220.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "a54cbfde3b5c05034f797dcfed81864ea8c1815522b007012118dfd4311ade44",
+      "snapshotHtmlSha256": "ebc55f5f58fdfcb91320847715a4c6de580372c76bd40d54f54976c9564f0625",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "218",
+      "id": "סעיף_218",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both actor branches, retained withholding references and sanction formula agree.",
+      "pdfPages": [
+        157
+      ],
+      "checks": [
+        {
+          "clause": "218 actors",
+          "finding": "Failure to deduct required tax under161/164/170; also recipient of employment or2(5)income knowing tax was not deducted under those sections.",
+          "result": "aligned"
+        },
+        {
+          "clause": "218 sanctions",
+          "finding": "One-year imprisonment or61(a)(2)fine plus twice the undeducted amounts, or both. Referenced161is retained in both captures, not silently removed because of its status elsewhere.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "ee92dafc20557229950bf5ea1db568066b68fd683cfe8d2e80425d0010340a15",
+      "snapshotHtmlSha256": "d605dd630d75b1a8f559ce09c4088d8753f9585a0d43aa984b3ec31f23a7fc9c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "219",
+      "id": "סעיף_219",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The non-remittance offence, reasonable-justification burden and all cited sections agree.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "219 duty and sanctions",
+          "finding": "Tax deducted under161/164/170 but not paid, without reasonable justification, under161/166/171; withholding obligor faces two-year imprisonment or61(a)(3)fine plus twice the deductions, or both.",
+          "result": "aligned"
+        },
+        {
+          "clause": "219 burden",
+          "finding": "Claimant of reasonable justification bears its proof.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "ReferencePDF158footnote92 expressly addresses the166citation in the1968amending version. This footnote is source commentary, not a separately reviewed final enactment or an added offence condition."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e58c4ec314e0590fd6aefd7bd0deae79998cf9448aa23d2595715a077c65d2c4",
+      "snapshotHtmlSha256": "6ba28b1d788bc6c3b4b40d9b29ed5cd2f4481e73951923e4f3bebad682fdc75e",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "220",
+      "id": "סעיף_220",
+      "checked": "2026-11-06",
+      "result": "difference",
+      "summary": "The intentional-evasion opening and all six branches agree in operative scope; branch2has a recorded literal orthographic difference.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "220 opening",
+          "finding": "Wilful conduct with intent to evade tax or help another evade; seven-year imprisonment or61(a)(4)fine plus twice income concealed/intended/helped to conceal, or both.",
+          "result": "aligned"
+        },
+        {
+          "clause": "220(1)",
+          "finding": "Omission from a return of income that must be included.",
+          "result": "aligned"
+        },
+        {
+          "clause": "220(2)",
+          "finding": "False statement or record in an Ordinance return; reading copy אמרה versus reference אימרה is recorded without a material-effect conclusion.",
+          "result": "difference"
+        },
+        {
+          "clause": "220(3)",
+          "finding": "False oral/written answer to an Ordinance question or information demand.",
+          "result": "aligned"
+        },
+        {
+          "clause": "220(4)",
+          "finding": "Preparing/keeping/authorizing false books or other false records; falsifying/authorizing falsification of books/records.",
+          "result": "aligned"
+        },
+        {
+          "clause": "220(5)",
+          "finding": "Using/authorizing fraud, contrivance or deception.",
+          "result": "aligned"
+        },
+        {
+          "clause": "220(6)",
+          "finding": "Presenting a false document to an income payer to prevent/reduce source withholding.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "220(2): the reading copy prints אמרה while the rendered referencePDF158 prints אימרה. This is a literal orthographic difference; no substantive distinction or silent replacement is inferred."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "f53df6af2f0380ad7b879a661ea33795e42e1016192dfb3bef4f72565cbed429",
+      "snapshotHtmlSha256": "4e017ed321a545153b4288139a8e7fabac475840aa2b47dc3d7287e895e9919a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "220א",
+      "id": "סעיף_220א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The fine-base indexation rule and both index endpoints agree.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "220A",
+          "finding": "Income-based fine under this part orPartX: uplift its income base byCPIincrease from the last index before relevant tax-year end to the last index before fine imposition. It does not supply current fines or all rounding/negative-index treatment.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "40b5da1b4e7dfed70aaf93366e6d0f3c0501c063afe306826f17196b22710edc",
+      "snapshotHtmlSha256": "2cc93eb57e6e02f9717df4493c38c2fa5dc5552fb24d070d61ace212df0ccb98",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "220ב",
+      "id": "סעיף_220ב",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The prohibition, triple-payment fine and defined entity exclusion agree.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "220B prohibition and fine",
+          "finding": "Entity must not directly/indirectly pay another person’s fine or compounding amount for215–220offence; breach fine is three times the amount paid.",
+          "result": "aligned"
+        },
+        {
+          "clause": "220B entity exclusion",
+          "finding": "The definition excludes the specified entity whose members must supply their full labour and transfer assets; not a blanket payment exemption for every cooperative.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "e4e97453b6ee01b106c7eef882f97b086993cbec209867bb21d78a41abc82ef1",
+      "snapshotHtmlSha256": "3f363204a52916009a758c8f66c8c2daa9244b3bfdce4b2ebb2e57eb8129f35c",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "221",
+      "id": "סעיף_221",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The discretionary compounding power, consent, statutory maximum and procedural consequences agree.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "221 power and consent",
+          "finding": "Director may accept money compounding from a215–220offender with that person’s consent; it is not an automatic entitlement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "221 ceiling",
+          "finding": "Maximum twice the highest fine permitted for that offence; not a universal percentage of undeclared turnover, tax or income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "221 consequences",
+          "finding": "If accepted, every proceeding for that offence ceases and detention on that offence ends. Civil tax and other-law consequences are not extinguished by this sentence.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The official2024decisions introduction identifies case-by-case administrative discretion and publishes accepted applications only. It is not an offence tariff, a grant of immunity in all cases or a replacement for civil tax."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison.",
+        "The2025voluntary-disclosure procedure’s captured31August2026expiry is not a newNovember2026application window; no extension or replacement was verified."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot",
+        "compounding-2024",
+        "disclosure-procedure-2025"
+      ],
+      "capturedTextSha256": "e1714ca4d9dedb954546aa10b5a8e6de8df0406d8fdb1829bf315cf985cb45de",
+      "snapshotHtmlSha256": "a0d228df76b370cbe354637f88cf83df0d182778aa547e9d2694aef92307a428",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "222",
+      "id": "סעיף_222",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "All three expressly allocated proof burdens and their cross-references agree.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "222(a)",
+          "finding": "For216(4)charge, accused bears proof that no return-delivery duty exists.",
+          "result": "aligned"
+        },
+        {
+          "clause": "222(b)",
+          "finding": "For216(6)charge, accused bears proof destroyed/concealed documents had no assessment value.",
+          "result": "aligned"
+        },
+        {
+          "clause": "222(c)",
+          "finding": "For person subject to161/164/170and charged under218/219, proof of compliance with those duties lies on that person.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "0d4425b12afe9ede37cad125b6df2a973aad962b2e3273b085e7bb91d40c4cb6",
+      "snapshotHtmlSha256": "48dc6591d3923e38040e4b4bfab673d119167d64e5d3440a6ca27d0f9fab184f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "223",
+      "id": "סעיף_223",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The prima-facie presumption and both evidentiary alternatives agree.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "223 opening",
+          "finding": "For omitted/understated income under217, either specified fact establishes prima-facie guilt, not a final automatic conviction.",
+          "result": "aligned"
+        },
+        {
+          "clause": "223(1)",
+          "finding": "Tax-year household/private spending exceeds reported income.",
+          "result": "aligned"
+        },
+        {
+          "clause": "223(2)",
+          "finding": "Person/spouse/under20children wealth increase over period not exceeding five years exceeds the couple’s reported income for the period after tax paid; all stated family/period qualifications retained.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "c1c0b498da88a5ecc373acd7d2eb4d44975ea5c2ee957d033e050e6a3a006e26",
+      "snapshotHtmlSha256": "80904f9c35eefa5b99184e35228783c44653659f19e2908faeda2f4fd98b36ea",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "224",
+      "id": "סעיף_224",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "Both knowingly assisted-report and knowingly false-representation branches agree.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "224 assistance",
+          "finding": "Knowingly helping prepare an incorrect return, notice or other Ordinance document.",
+          "result": "aligned"
+        },
+        {
+          "clause": "224 representation and effect",
+          "finding": "Knowingly giving incorrect information as taxpayer representative; treated as doing the acts for215–217and220. No blanket strict liability for every preparer is added.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "350bff32783cfbb7a15bdd9086cef69a52a415b68e2b785b5149c2d3bbd16233",
+      "snapshotHtmlSha256": "60b28628fe7a23645003a6555992084f33d3d3186e5cd903da3147072aaf36af",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "224א",
+      "id": "סעיף_224א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The entity-officer provision and its two alternative defences agree.",
+      "pdfPages": [
+        158
+      ],
+      "checks": [
+        {
+          "clause": "224A persons and charge",
+          "finding": "Entity215–220offence; active director, partner, bookkeeper, responsible official, trustee or agent at the time also treated as guilty unless a stated alternative is proved.",
+          "result": "aligned"
+        },
+        {
+          "clause": "224A(1)",
+          "finding": "Lack of knowledge is one expressly alternative defence.",
+          "result": "aligned"
+        },
+        {
+          "clause": "224A(2)",
+          "finding": "All reasonable preventive measures is the second alternative; do not import216(7)’s conjunctive wording into this section.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "7a6b495f93f10e0ac5fd033a4b598afa4db515fc51f29d5882c792aae68828d1",
+      "snapshotHtmlSha256": "fa8f19f4f985362fa1d45c865a4dd413c53543328993727dd4f9c10a8ab7d1a8",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "225",
+      "id": "סעיף_225",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The entire captured special limitation sentence agrees, including the longer220period.",
+      "pdfPages": [
+        159
+      ],
+      "checks": [
+        {
+          "clause": "225",
+          "finding": "No criminal proceeding under the Ordinance after six years from the offence tax year;220offence after ten years. Actual counting, interruption, transitional/general criminal-law interactions and proceedings are not determined from this sentence alone.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison.",
+        "Six/ten-year text agreement is not a calculation of an actual limitation date or review of every procedural override."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "eeef21e4fa4feef6377ed1c6f990ee3a2cafdb39e30a7876eedaae7917f63ae0",
+      "snapshotHtmlSha256": "abfb29a6353cdec8a9213885a423c28f9d394a4159f860040e943f282505242f",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "226",
+      "id": "סעיף_226",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The complete separation between punishment and tax-payment liability agrees.",
+      "pdfPages": [
+        159
+      ],
+      "checks": [
+        {
+          "clause": "226",
+          "finding": "Starting/imposing punishment, fine or imprisonment does not discharge tax already due or that may become due.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "21045dabeedbf9b5ecc263c24310b0be9efbfc89f979d3fd6cd60d88c16ff1cd",
+      "snapshotHtmlSha256": "edf40c9ae41eb39e2e974daeb27577c7803e482dadd9ed70010cf8a4b44f919a",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "227",
+      "id": "סעיף_227",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The authorization, all enumerated powers and the release proviso agree; historic external-code references are preserved.",
+      "pdfPages": [
+        159
+      ],
+      "checks": [
+        {
+          "clause": "227 opening",
+          "finding": "Ministerial authorization of an assessment officer for investigations/searches to prevent or uncover Ordinance offences is the stated gateway.",
+          "result": "aligned"
+        },
+        {
+          "clause": "227(1)",
+          "finding": "Inspector-or-above police powers underCriminalProcedure(Evidence)2, with3/4applying to recorded statement.",
+          "result": "aligned"
+        },
+        {
+          "clause": "227(2)",
+          "finding": "Police power underCriminalProcedure(Arrest/Search)17(1)(a), excluding seizure of property other than documents.",
+          "result": "aligned"
+        },
+        {
+          "clause": "227(3)(a)",
+          "finding": "Officer-in-charge power under1969Ordinance9to release on bail;10–15apply.",
+          "result": "aligned"
+        },
+        {
+          "clause": "227(3)(b)",
+          "finding": "If no indictment within180days after that release, suspect/sureties discharged;1982CriminalProcedure55(b)also applies.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [
+        "The captured text retains historic ministerial and external procedural-code titles/citations. Agreement of the two retained copies does not establish every present delegation, replacement, transition or operational power."
+      ],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison.",
+        "All current delegation instruments and the complete replacement/transition chain for the cited historical procedural codes remain pending."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "632202fe8c84fb3cf2fc46c0004bb732013a4bb942f0db2f2a48702e33cd4fd1",
+      "snapshotHtmlSha256": "0b5d766a5fef276b03b6400b3c8275f6873a0a6d842d2a8c816164c3df7089fb",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "228",
+      "id": "סעיף_228",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The entire saving of criminal proceedings under other laws agrees.",
+      "pdfPages": [
+        159
+      ],
+      "checks": [
+        {
+          "clause": "228",
+          "finding": "Ordinance provisions do not affect criminal proceedings under another law; no general immunity or exclusive-prosecution rule is introduced.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "dcdee745cb694c2e30c9aa56b3c4a3c3b2b0f7f21ff3be6a5972a466316c159a",
+      "snapshotHtmlSha256": "c003e1f998004b6c715933d62ea44cc29f1e3b2ab60cb7ac920032a0c5cf66f6",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    },
+    {
+      "number": "228א",
+      "id": "סעיף_228א",
+      "checked": "2026-11-06",
+      "result": "aligned",
+      "summary": "The publication power, final-conviction scope, previous-year condition and minimum channels agree.",
+      "pdfPages": [
+        159
+      ],
+      "checks": [
+        {
+          "clause": "228A",
+          "finding": "Director may publish annually all taxpayers finally convicted in previous year of220offence; publication in at least two daily newspapers. This is not automatic publication of mere suspicion or every tax debt.",
+          "result": "aligned"
+        }
+      ],
+      "observations": [],
+      "amendmentChecks": [],
+      "pending": [
+        "Complete original/final amendment, commencement, transition and historical wording chains are not reconstructed for every clause.",
+        "Current Penal Law fine amounts, applicable administrative-offence alternatives, criminal-procedure/evidence rules, prosecutorial policies and judgments require separate applicable-version review.",
+        "No actual offence, defence, criminal deadline, fine, compounding entitlement, disclosure eligibility or tax liability is decided by this text comparison."
+      ],
+      "sources": [
+        "ordinance-official",
+        "structured-snapshot"
+      ],
+      "capturedTextSha256": "93e1c526275b1da9a9390000684d34e0ce7cc5eea4783bee20e014c98e5c057b",
+      "snapshotHtmlSha256": "5ff4e413228a1a4abb27ac4be478a326a0cf9392e62febba90cfaba45ec900e2",
+      "comprehensiveLegalReview": "pending",
+      "comprehensiveEffectiveDateReview": "pending",
+      "comprehensiveRegulationsReview": "pending"
+    }
+  ]
+}

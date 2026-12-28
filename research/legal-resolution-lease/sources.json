@@ -1,0 +1,62 @@
+{
+  "checked": "2026-11-10",
+  "sources": [
+    {
+      "id": "regulations",
+      "title": "1998 leasehold-adaptation regulations · official-hosted consolidated copy",
+      "path": "dist/legal/evidence/leasehold-regulations.pdf",
+      "url": "https://www.btl.gov.il/Laws1/02_0103_100093.pdf",
+      "readScope": "Single page regulations1–6 visually and text read; footnote records Gazette5911,p1029(16July1998)and2008amendment6676,p928(29May2008). Not a complete original-Gazette/later-amendment audit.",
+      "capture": "Retained official-hosted PDF; reviewed scope specified separately.",
+      "bytes": 38555,
+      "sha256": "a90f17e1d225f8637d5d2b9059bdca5ee9bb6e45b9d95a5aa541e14afc538782"
+    },
+    {
+      "id": "guide2025",
+      "title": "Tax Authority2025guide · adaptation deductions for tenant and landlord",
+      "path": "dist/legal/evidence/deposit-annual2025.pdf",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "readScope": "PDF82/printed80 and PDF83/printed81 visually and text read for selected tenant/landlord adaptation rules. Adjacent other depreciation rules not newly reviewed.",
+      "capture": "Retained official-hosted PDF; reviewed scope specified separately.",
+      "bytes": 4991233,
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "id": "circular2011",
+      "title": "Tax Authority circular5/2011 · improvements and adaptation distinction",
+      "path": "dist/legal/evidence/leasehold-circular2011.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/income-tax-professional-inst-5-2011/he/Policy_IncomeTaxInst_hoz5-2011.pdf",
+      "readScope": "PDF4sections2.4–2.5 and PDF5section3 text and visually read. Adaptation does not mean every improvement; separate income-in-kind/circular framework not implemented.",
+      "capture": "Retained official-hosted PDF; reviewed scope specified separately.",
+      "bytes": 209561,
+      "sha256": "abe81f3c350027eee1ba202ae2a2a4a901bb10ee95f67a0ef850023b94acf7f3"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/leasehold/regulations-1.png",
+      "bytes": 295005,
+      "sha256": "838ef4a095b464e457fccc174d644381db8b690d37db21bf1dfd4da92c486b04"
+    },
+    {
+      "path": "research/leasehold/guide-082.png",
+      "bytes": 409697,
+      "sha256": "12f091155d131a2697feb5a79e6dc18d61a2a5716943d60b798f6382a72f2e78"
+    },
+    {
+      "path": "research/leasehold/guide-083.png",
+      "bytes": 384038,
+      "sha256": "b4f6a9f67ee5505d743ff291ee1d29c431530a1872c5fcfe78e50b7fde5bc4cf"
+    },
+    {
+      "path": "research/leasehold/circular5-2011-4.png",
+      "bytes": 195889,
+      "sha256": "8cf62a748d319e8e6581f50a75be311086d7902af899c7c3857ee70af6027d1c"
+    },
+    {
+      "path": "research/leasehold/circular5-2011-5.png",
+      "bytes": 125598,
+      "sha256": "8cc805bcbda9118974417090dec8b10cbc03be6bc18a36f8406963328742ca65"
+    }
+  ]
+}

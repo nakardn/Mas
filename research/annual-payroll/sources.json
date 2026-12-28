@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "bytes": 2823399,
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "readScope": "Actual PDF visually checked pages45,142,143; relevant structured transcription sections2(2),6,33A,41,121,164-166 read separately.",
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "bytes": 4991233,
+      "id": "annual-guide-2025",
+      "path": "research/procedure/annual-guide-2025.pdf",
+      "readScope": "PDF30-31 text and visual; PDF66 full text; bounded relevant excerpts PDF8,67. No whole-guide audit.",
+      "sha256": "5012033e55e0c415a3b50a797acb2d5b5ddae06e2bdbe16c466c78baec9960d0"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "bytes": 1380469,
+      "id": "payroll-2026",
+      "path": "research/work-relief/payroll-2026.pdf",
+      "readScope": "PDF10-12 full extracted text; PDF1 revision metadata. April2026 revision.",
+      "sha256": "de6fee7208bdde4ec8b8731be95bcea2106aba449d949e5e646c2a0d5f2182a1"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/service/itc-106/ar/IncomeTax_106-acc.pdf",
+      "bytes": 177022,
+      "id": "form106-accessible",
+      "path": "research/annual-payroll/form106-accessible.pdf",
+      "readScope": "All9 accessible PDFpages extracted and read; PDF1 visually checked; January2026 revision marker PDF5.",
+      "sha256": "af87af8c346137fe118fca381208489de1942bbedb3942b804dd85cfb26072dc"
+    }
+  ],
+  "unavailable": [
+    {
+      "status": "HTTP403; fullbody notread",
+      "url": "https://www.gov.il/en/service/itc-106"
+    },
+    {
+      "status": "officialnotfound; notcaptured",
+      "url": "https://www.gov.il/BlobFolder/service/itc-106/he/IncomeTax_106.pdf"
+    }
+  ],
+  "checked": "2026-11-06"
+}

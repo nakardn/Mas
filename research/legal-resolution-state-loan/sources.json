@@ -1,0 +1,66 @@
+{
+  "checked": "2026-11-12",
+  "sources": [
+    {
+      "id": "gazette5108",
+      "title": "Named Industrial Development Bank loan order · Gazette 5108",
+      "url": "https://olaw.org.il/takanot/takanot-5108.pdf",
+      "path": "research/legal-resolution-state-loan/mas-state-5108.pdf",
+      "readScope": "PDF 1 and 5, printed 825. Definition, exemption and application from October 1987.",
+      "capture": "Scan of the original official Gazette hosted by a third-party archive. Cover and provision pages inspected visually.",
+      "bytes": 932988,
+      "sha256": "dd914eb18259569e8403150a7657847bb43194965fd9bf96970de5d610ddd043"
+    },
+    {
+      "id": "gazette5328",
+      "title": "Foreign-currency loan order · Gazette 5328",
+      "url": "https://olaw.org.il/takanot/takanot-5328.pdf",
+      "path": "research/legal-resolution-state-loan/mas-state-5328.pdf",
+      "readScope": "PDF 1 and 7, printed 475. Original definition and exemption.",
+      "capture": "Scan of the original official Gazette hosted by a third-party archive. Cover and provision pages inspected visually.",
+      "bytes": 523416,
+      "sha256": "2682afaac3f48dc53c536f84c6765d3fbd1f3d018dd182a8ee6337704f94993c"
+    },
+    {
+      "id": "gazette5758",
+      "title": "Named Industrial Development Bank loan amendment · Gazette 5758",
+      "url": "https://olaw.org.il/takanot/takanot-5758.pdf",
+      "path": "research/legal-resolution-state-loan/mas-state-5758.pdf",
+      "readScope": "PDF 1 and 3, printed 957. CPI or dollar linkage and retrospective commencement.",
+      "capture": "Scan of the original official Gazette hosted by a third-party archive. Cover and provision pages inspected visually.",
+      "bytes": 547143,
+      "sha256": "11140e5a55a11e832b13f6f49b96e7982bbde104cd218ec7b2b2c9c326e38b42"
+    },
+    {
+      "id": "gazette5885",
+      "title": "Foreign-currency loan amendment · Gazette 5885",
+      "url": "https://olaw.org.il/takanot/takanot-5885.pdf",
+      "path": "research/legal-resolution-state-loan/mas-state-5885.pdf",
+      "readScope": "PDF 1 and 6, printed 486. Recipient status and savings clause.",
+      "capture": "Scan of the original official Gazette hosted by a third-party archive. Cover and provision pages inspected visually.",
+      "bytes": 641699,
+      "sha256": "84dae2607755b0b67b16c9f1c46172d1542e6bf306d05db7b121a23cfa727d58"
+    },
+    {
+      "id": "gazette6351",
+      "title": "Listed state-loan interest regulations · Gazette 6351",
+      "url": "https://olaw.org.il/takanot/takanot-6351.pdf",
+      "path": "research/legal-resolution-state-loan/mas-state-6351.pdf",
+      "readScope": "PDF 1 and 7–8, printed 183–184. Definitions, exemption, substitute interest and commencement.",
+      "capture": "Scan of the original official Gazette hosted by a third-party archive. Cover and provision pages inspected visually.",
+      "bytes": 666580,
+      "sha256": "3501aa9b827313c1be120ad4ba0cc421b0cebc029d1f275151c28c894129d55d"
+    },
+    {
+      "id": "gazette7006",
+      "title": "Listed state-loan interest amendment · Gazette 7006",
+      "url": "https://olaw.org.il/takanot/takanot-7006.pdf",
+      "path": "research/legal-resolution-state-loan/mas-state-7006.pdf",
+      "readScope": "PDF 1 and 2, printed 1058. Maturity threshold and transition formula.",
+      "capture": "Scan of the original official Gazette hosted by a third-party archive. Cover and provision pages inspected visually.",
+      "bytes": 222272,
+      "sha256": "b8fb43702e6b7e63e690342db534593695a7a55cf53a45677cb40a2147b0c8d4"
+    }
+  ],
+  "renderedProofs": []
+}

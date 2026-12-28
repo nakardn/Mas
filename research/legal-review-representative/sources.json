@@ -1,0 +1,73 @@
+{
+  "checked": "2026-11-07",
+  "sources": [
+    {
+      "id": "ordinance-official",
+      "path": "dist/legal/income-tax-ordinance-btl.pdf",
+      "url": "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
+      "title": "Income Tax Ordinance · retained official-hosted consolidation",
+      "capture": "Existing original reused unchanged and rehashed; actual comparison7November2026, not a fresh capture.",
+      "readScope": "Complete27 target entries in internal parts08/09 against actual printedPDF115–117; all3 pages freshly rendered/visually inspected. PartV3 explicit repeal groups and their63–65footnotes inspected; surrounding restructuring/rates paragraphs are boundaries, not claimed reviewed here.",
+      "bytes": 2823399,
+      "sha256": "6deb4dc4ee99460cbdc6d468618169db411812847bb23ee653ad6cce6b14b815"
+    },
+    {
+      "id": "structured-snapshot",
+      "path": "dist/legal/ordinance.json",
+      "url": "https://he.wikisource.org/w/index.php?title=%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94&oldid=3080806",
+      "title": "Unofficial structured reading copy · revision3080806",
+      "capture": "Retained snapshot reused and rehashed.",
+      "readScope": "All11 part08 and16 part09 entries read in full including inactive slots. Whole-file hash identifies the retained source, not review of all581entries.",
+      "bytes": 3702311,
+      "sha256": "c63ce4a92158b4e2d028d0f86ac20ad716aceb398629d35651517196d8c488cd"
+    },
+    {
+      "id": "estate-instruction-11-2019",
+      "path": "research/representatives/estate-instruction-11-2019.pdf",
+      "url": "https://www.gov.il/BlobFolder/policy/hor11-2019/he/bezua-11-2019.pdf",
+      "title": "Tax Authority Instruction11/2019 · selected estate-file/advance-payment passages",
+      "capture": "Unchanged official original captured6November2026 reused; current direct web opening7November returned403. No fresh capture claimed.",
+      "readScope": "PDF4–5 only freshly rendered and read for sections3.3–3.12, particularly advance-payment basis, reduction request and incomplete-heir process. Not a full current administrative or collection audit.",
+      "bytes": 878773,
+      "sha256": "d4fba16b9cbf549fd7993c4b3136f185ac8ec719c640b1ec606c6758582ac118"
+    }
+  ],
+  "renderedProofs": [
+    {
+      "path": "research/legal-review-representative/estate-04.png",
+      "bytes": 276105,
+      "sha256": "0811bcd1f0823f4012b538ecde13af765422255cf947b0fff58f80f5ce7f5ea8"
+    },
+    {
+      "path": "research/legal-review-representative/estate-05.png",
+      "bytes": 303111,
+      "sha256": "d686de4ccba5dd6617e5d61595acd374e8ddb50b232df290738f7c8d4cfbb1dc"
+    },
+    {
+      "path": "research/legal-review-representative/law-115.png",
+      "bytes": 389445,
+      "sha256": "7b9ab23fa83fab9d62eef74f1e989637b53adf3ab159cd1fefb1e24b8e429fa0"
+    },
+    {
+      "path": "research/legal-review-representative/law-116.png",
+      "bytes": 435515,
+      "sha256": "93b8576c23dd50f13003dcdbc5e6bb4cb5713f5dc638b3781045a2153d0f6268"
+    },
+    {
+      "path": "research/legal-review-representative/law-117.png",
+      "bytes": 480720,
+      "sha256": "8be9e5606707084e303432ae1b3d3ebd912d4269e7d9c55d6ca132810c9b5c1b"
+    }
+  ],
+  "webChecks": [
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/hor11-2019/he/bezua-11-2019.pdf",
+      "result": "Direct open403; retained unchanged official original reused for selectedPDF4–5."
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/legalinfo/law1839-19/he/LegalInformation_kesher_1839-19.pdf",
+      "result": "Search surfaced government-hosted judgment referring to Amendment147section80(i), but direct open403. Not used as a newly read authority or final-act proof."
+    }
+  ],
+  "limits": "All comprehensive reviews remain pending. No complete final Amendment147 enactment/transition chain or present-day case-law audit was completed."
+}
